@@ -1,11 +1,92 @@
 [
-  {"area": "economia", "titulo": "Dólar passa de R$ 6 pela manhã e vira para queda no fim do dia", "data": "2026-11-23", "hora": null, "duracao_min": 30, "descricao": "Pela primeira vez desde abril de 2025, o dólar comercial chegou a R$ 6,006 durante a segunda. A virada veio à tarde: fechou a R$ 5,926, queda de 0,14%, e os juros futuros recuaram em toda a curva depois de abrir em alta, com o DI para janeiro de 2028 caindo de 14,850% para 14,645%. O medo continua sendo o fiscal: o boletim Focus da manhã trouxe projeções maiores para dólar, inflação e Selic, e a Fazenda cortou a previsão de crescimento para 2026 e 2027. Ajudou a aliviar a queda do petróleo, que reduziu o receio de juros mais altos nos Estados Unidos. A bolsa não acompanhou: o Ibovespa caiu 0,95%, a 164.796 pontos, terceira queda seguida, com a Petrobras perdendo 3,21% na véspera do seu plano de negócios.", "confianca": "agenda", "fonte": "InfoMoney (Felipe Alves e Fernando Lopes), fechamento de mercado de 23 de novembro de 2026"},
-  {"area": "economia", "titulo": "Pacote fiscal sancionado e dólar volta a R$ 5,91", "data": "2026-11-24", "hora": null, "duracao_min": 30, "descricao": "Na terça, o dólar chegou a cair mais de 2% de manhã, a R$ 5,80, e terminou a R$ 5,911, recuo de 0,26%. O alívio veio de Brasília: o presidente sancionou sem vetos o pacote fiscal aprovado pela Câmara na segunda, por 353 votos a 128, com ganho estimado pelo governo de cerca de R$ 50 bilhões no resultado primário de 2027, e autorizou uma proposta de emenda constitucional para limitar o crescimento das despesas obrigatórias a 2% acima da inflação, que ainda precisa ser apresentada e votada. Os juros futuros caíram de novo, com o contrato de janeiro de 2028 a 14,455%. O Ibovespa, porém, perdeu 0,43%, a 164.090 pontos, puxado pela Vale (queda de 5,51%) e pela Petrobras.", "confianca": "agenda", "fonte": "OReporter.com (Redação), fechamento de mercado de 24 de novembro de 2026; InfoMoney, 23 de novembro de 2026, para a taxa anterior"},
-  {"area": "agro", "titulo": "Diesel recua a R$ 7,26 na bomba", "data": "2026-11-21", "hora": null, "duracao_min": 30, "descricao": "O motorista de caminhão pagou um pouco menos no posto: o diesel S10 custou em média R$ 7,26 o litro na semana de 15 a 21 de novembro, queda de 0,41% sobre a semana anterior, segundo a ANP. A gasolina também cedeu, a R$ 6,47 (menos 0,15%), enquanto o etanol subiu 0,94%, a R$ 4,29. O levantamento saiu com atraso, só na segunda e na terça, por causa do feriado da Consciência Negra. O diesel pesa no frete, e o frete chega ao preço da comida no mercado.", "confianca": "agenda", "fonte": "ANP, Síntese Semanal de Preços nº 47/2026, semana de 15 a 21 de novembro de 2026, via Terra Brasil Notícias, 24 de novembro de 2026"},
-  {"area": "agro", "titulo": "Arroba do boi para em R$ 395,45", "data": "2026-11-24", "hora": null, "duracao_min": 30, "descricao": "A carne continua cara no açougue, mas a arroba parou de subir: o indicador do boi gordo Cepea/Esalq fechou terça, 24 de novembro, a R$ 395,45 em São Paulo, praticamente estável. Falta boi pronto no mercado à vista, porque boa parte dos animais já está comprometida em contratos, e os frigoríficos trabalham com escalas curtas, de três a sete dias. O que segura uma nova alta é o consumo fraco: o preço da carne não acompanhou a arroba, e o Cepea diz que os agentes já esperam mais estabilidade. Em Rondonópolis (MT) e no centro sul da Bahia, porém, as cotações ainda subiram de R$ 5 a R$ 10 por arroba.", "confianca": "agenda", "fonte": "Cepea/Esalq, indicador do boi gordo de 24 de novembro de 2026, via Canal Rural (Hildeberto Jr.), 25 de novembro de 2026"},
-  {"area": "agro", "titulo": "Subsídio de R$ 2,12 ao diesel deve ganhar mais 30 dias", "data": "2026-11-25", "hora": null, "duracao_min": 30, "descricao": "A subvenção que ajuda a segurar o preço do diesel acabaria nesta quinta, 26 de novembro, e o governo anunciou que pretende renová-la. O ministro do Planejamento, Bruno Moretti, disse nesta quarta que o pagamento de R$ 2,12 por litro a produtores e importadores seguirá por mais 30 dias, por causa do petróleo caro ligado à guerra no Oriente Médio, e que o valor pode diminuir aos poucos se essa pressão ceder. A prorrogação ainda depende de portaria do Ministério da Fazenda. Na véspera, uma lei complementar publicada em edição extra do Diário Oficial permitiu deixar até R$ 10,5 bilhões desse gasto fora da meta fiscal de 2026. O subsídio não baixa R$ 2,12 na bomba: ele evita que o preço suba.", "confianca": "agenda", "fonte": "Ministério do Planejamento e Orçamento, entrevista de Bruno Moretti sobre o relatório do 5º bimestre, 25 de novembro de 2026, via Diário do Transporte e Melhor Investimento (Julia Peres), 25 de novembro de 2026"},
-  {"area": "investidor", "titulo": "IPCA-15 de novembro mostra a inflação da prévia", "data": "2026-11-26", "hora": "09:00", "duracao_min": 30, "descricao": "O IBGE divulga às 9h a prévia da inflação de novembro. Em outubro, o IPCA-15 subiu 0,32%, e o acumulado em 12 meses estava em 4,62%. O número chega numa semana em que o boletim Focus elevou as projeções de inflação e de Selic e o dólar encostou em R$ 6, o que tende a encarecer importados e combustíveis nos meses seguintes. Às 8h30, o Banco Central publica as contas externas de outubro. Nos Estados Unidos é feriado de Ação de Graças, e as bolsas americanas não abrem.", "confianca": "agenda", "fonte": "IBGE, calendário de divulgações; agenda econômica Boletim Nacional, 22 de novembro de 2026; Investidor10, agenda de 23 a 27 de novembro de 2026"},
-  {"area": "investidor", "titulo": "IGP-M de novembro, o índice do aluguel", "data": "2026-11-27", "hora": "08:00", "duracao_min": 30, "descricao": "Quem tem contrato de aluguel corrigido pelo IGP-M fica sabendo às 8h quanto o índice da FGV subiu em novembro. Em outubro a alta foi de 1,47% no mês, puxada pelos preços no atacado, que reagem rápido ao dólar e às commodities. Com o real mais fraco nas últimas semanas, é o primeiro indicador de preços a mostrar esse efeito.", "confianca": "agenda", "fonte": "FGV Ibre, calendário do IGP-M; agenda econômica Boletim Nacional, 22 de novembro de 2026; Investidor10, agenda de 23 a 27 de novembro de 2026"},
-  {"area": "investidor", "titulo": "Desemprego do trimestre até outubro e Wall Street pela metade", "data": "2026-11-27", "hora": "09:00", "duracao_min": 30, "descricao": "O IBGE divulga a taxa de desemprego da Pnad Contínua no trimestre de agosto a outubro. Na leitura anterior, de julho a setembro, ficou em 5,2%, e a massa de rendimento real somou R$ 387,5 bilhões, 4,7% acima de um ano antes. Mercado de trabalho apertado sustenta o consumo, mas também a inflação de serviços, e por isso pesa na decisão de juros. No mesmo dia, depois do feriado de Ação de Graças, as bolsas americanas fecham mais cedo, às 15h de Brasília, com volume reduzido na sexta da Black Friday.", "confianca": "agenda", "fonte": "IBGE, calendário de divulgações da Pnad Contínua; Business Moment, agenda de 23 a 27 de novembro de 2026; agenda econômica Boletim Nacional, 22 de novembro de 2026"},
-  {"area": "energia", "titulo": "Aneel decide a cor da bandeira de dezembro", "data": "2026-11-27", "hora": null, "duracao_min": 30, "descricao": "Nesta sexta a Aneel anuncia a bandeira tarifária que vai valer nas contas de luz de dezembro. Em novembro vigora a verde, sem cobrança extra. A decisão depende da chuva prevista para as bacias das hidrelétricas e do custo das térmicas: quando os reservatórios precisam de reforço e as térmicas são ligadas, a bandeira muda de cor e a conta sobe.", "confianca": "agenda", "fonte": "Aneel, calendário de acionamento das bandeiras tarifárias de 2026, via Terra Brasil Notícias, 24 de novembro de 2026"}
+ {
+  "area": "economia",
+  "titulo": "Dólar sobe a R$ 5,568 e a bolsa fecha novembro com alta de 6,2%",
+  "data": "2026-11-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem olhou o painel de cotações na segunda viu o dólar subir cerca de 1%, a R$ 5,568, enquanto o Ibovespa avançava 1,01%, a 178.348 pontos, e fechava novembro com ganho de 6,2%, a segunda maior alta mensal do ano. Os juros futuros recuaram na maior parte dos vencimentos. O mercado reagiu ao Caged de outubro, que mostrou só 3.271 vagas formais criadas, uma freada forte que reforça a aposta de juros menos pressionados, ao superávit primário de R$ 49,1 bilhões do governo central no mês e à indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, que melhorou a percepção sobre a política fiscal. O Boletim Focus da semana, por outro lado, elevou a projeção de inflação de 2026 para 5,17%.",
+  "confianca": "agenda",
+  "fonte": "Exame, fechamento de 30 de novembro de 2026 (atualizado às 18h45); OReporter, fechamento de 30 de novembro de 2026"
+ },
+ {
+  "area": "economia",
+  "titulo": "Ibovespa cai 2,08% e dólar vai a R$ 5,5865 no primeiro pregão de dezembro",
+  "data": "2026-12-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A terça abriu dezembro no vermelho: o Ibovespa recuou 2,08% e o dólar subiu para R$ 5,5865. As coberturas do dia ligam o movimento aos dados dos Estados Unidos e à expectativa de juros mais altos por lá, que puxam capital de países emergentes de volta para o dólar e pesam sobre as ações brasileiras. A queda devolve boa parte da alta de novembro, e o recuo do dia se somou à cautela com a decisão do Copom de 9 de dezembro, com a Selic em 13,75% ao ano.",
+  "confianca": "agenda",
+  "fonte": "OReporter, fechamento de 1º de dezembro de 2026; TV Sim Brasil, 1º de dezembro de 2026; Rankia Brasil, próxima reunião do Copom"
+ },
+ {
+  "area": "economia",
+  "titulo": "PIB cai 0,4% no terceiro trimestre, a primeira queda desde 2021",
+  "data": "2026-12-02",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "A economia brasileira encolheu 0,4% entre julho e setembro na comparação com o trimestre anterior, a primeira queda trimestral desde o segundo trimestre de 2021, e ficou abaixo das projeções do mercado, que iam de queda de 0,1% a 0,3%. Foram os serviços que puxaram para baixo (menos 0,4%, com comércio caindo 1,3% e informação e comunicação 2,3%), junto com o consumo das famílias (menos 0,1%, segundo recuo seguido) e os investimentos (menos 0,7%). A indústria cresceu 1,0% e a agropecuária 0,6%, com café 20,1% acima do ano passado. Sobre o terceiro trimestre de 2025, a alta foi de 1,1%, e o acumulado em quatro trimestres caiu de 2,3% para 2,0%. Um novo recuo no quarto trimestre configuraria recessão técnica, e analistas veem a Selic parada em 13,75% até pelo menos meados de 2027.",
+  "confianca": "agenda",
+  "fonte": "IBGE, Contas Nacionais Trimestrais, divulgação de 2 de dezembro de 2026, via InfoMoney (Élida Oliveira), 2 de dezembro de 2026"
+ },
+ {
+  "area": "agro",
+  "titulo": "Arroba do boi chega a R$ 398,20 e escalas dos frigoríficos seguem longas",
+  "data": "2026-11-27",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A carne continua pesando no açougue porque o boi pronto está raro: o indicador do boi gordo Cepea/Esalq, em São Paulo, fechou sexta, 27 de novembro, a R$ 398,20 por arroba, alta de 0,76% na semana (R$ 3) e de 0,38% sobre a quinta. Os frigoríficos paulistas têm escalas de abate de cerca de 9 dias, o que mostra pouca oferta de animais, sobretudo fêmeas. Para dezembro, o 13º salário e as festas podem aquecer o consumo, mas o atacado de novembro mostrou cautela por falta de poder de compra, e a reposição de estoques de supermercados e açougues vai decidir o preço.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicador do boi gordo de 27 de novembro de 2026, via Folha Agrícola, 30 de novembro de 2026 (escalas: Scot Consultoria; demanda: Safras & Mercado)"
+ },
+ {
+  "area": "agro",
+  "titulo": "Diesel S10 fecha novembro a R$ 7,25 e gasolina fica em R$ 6,47",
+  "data": "2026-11-28",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na bomba, a semana foi de pouca mudança: segundo a ANP, na semana de 22 a 28 de novembro o diesel S10 custou em média R$ 7,25 o litro (um centavo a menos que na anterior), a gasolina ficou estável em R$ 6,47 e o etanol subiu 0,7%, a R$ 4,32. Com isso o etanol representa 66,8% do preço da gasolina, abaixo dos 70% em que costuma compensar, então vale a conta em estados onde a diferença é maior. No mês, o diesel S10 recuou 0,8% depois de subir cerca de 2% em outubro, e a gasolina caiu 0,15%. O botijão de gás de 13 kg subiu 0,39% no mês, a R$ 115,58. O diesel pesa no frete e chega ao preço da comida.",
+  "confianca": "agenda",
+  "fonte": "ANP, Levantamento de Preços, semana de 22 a 28 de novembro de 2026, via Melhor Investimento (1º de dezembro de 2026) e Canal Rural/Estadão Conteúdo (27 de novembro de 2026)"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Produção industrial de outubro e PMIs do Brasil saem na quinta",
+  "data": "2026-12-03",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "O IBGE divulga às 9h a produção industrial de outubro. Em setembro ela recuou 0,8% sobre agosto, e a projeção reunida pelo InfoMoney é de alta de 0,5% no mês. Às 10h a S&P Global publica os PMIs de novembro: em outubro, o índice composto estava em 44,4 e o de serviços em 44,5, ambos abaixo de 50, que separa contração de expansão. A indústria é onde o PIB do terceiro trimestre mostrou força, mas a de transformação já acumulava quatro quedas trimestrais seguidas.",
+  "confianca": "agenda",
+  "fonte": "IBGE, calendário de divulgações; S&P Global, calendário de PMIs; Boletim Nacional e InfoMoney (Erick Souza), agenda econômica de 30 de novembro a 4 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "ISM de serviços dos EUA e pedidos de seguro-desemprego",
+  "data": "2026-12-03",
+  "hora": "12:00",
+  "duracao_min": 30,
+  "descricao": "Às 12h (Brasília) sai o ISM de serviços dos Estados Unidos para novembro, com projeção de estabilidade em 54,5, o mesmo de outubro, quando o subíndice de preços estava em 73,0. Às 10h30 saem os pedidos semanais de seguro-desemprego, com projeção de 195 mil contra 189 mil da semana anterior. São os últimos dados americanos antes do relatório de emprego de sexta, e o mercado os usa para decidir quanto apostar em juros mais altos nos EUA, que vêm pressionando os emergentes.",
+  "confianca": "agenda",
+  "fonte": "ISM, calendário de divulgações; Boletim Nacional, agenda econômica de 30 de novembro a 4 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Payroll americano e balança comercial brasileira na sexta",
+  "data": "2026-12-04",
+  "hora": "10:30",
+  "duracao_min": 30,
+  "descricao": "O relatório de emprego dos Estados Unidos (payroll) de novembro sai às 10h30, com projeção de 90 mil vagas não agrícolas contra 165 mil no mês anterior, desemprego estável em 4,1% e ganho médio por hora de 0,3% no mês. É o dado que mais mexe com dólar e juros na semana, e um número fraco ou forte demais muda a aposta sobre o Fed. Às 15h o Brasil divulga a balança comercial de novembro; em outubro o superávit foi de US$ 9,32 bilhões.",
+  "confianca": "agenda",
+  "fonte": "Bureau of Labor Statistics, calendário do relatório de emprego; Ministério do Desenvolvimento, Indústria, Comércio e Serviços, balança comercial; Boletim Nacional e InfoMoney, agenda de 30 de novembro a 4 de dezembro de 2026"
+ },
+ {
+  "area": "energia",
+  "titulo": "Aneel mantém a bandeira verde nas contas de luz de dezembro",
+  "data": "2026-11-27",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem abrir a conta de luz de dezembro não vai encontrar cobrança extra: a Aneel decidiu manter a bandeira tarifária verde, a mesma de novembro. A bandeira muda de cor quando o custo de gerar energia sobe, por exemplo com térmicas acionadas por falta de água nos reservatórios; verde significa que esse custo adicional não precisou ser repassado.",
+  "confianca": "agenda",
+  "fonte": "Aneel, decisão sobre a bandeira tarifária de dezembro de 2026, via NC News, 27 de novembro de 2026; SBT News, 2026"
+ }
 ]
