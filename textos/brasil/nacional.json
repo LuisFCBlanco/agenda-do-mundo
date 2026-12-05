@@ -1,422 +1,542 @@
 [
  {
-  "area": "historia",
-  "titulo": "Canal de Suez é inaugurado (1869)",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 17 de novembro de 1869, uma fila de navios liderada pelo iate imperial francês L'Aigle entrou no canal que liga o Mediterrâneo ao Mar Vermelho. Foram dez anos de escavação no deserto egípcio, sem eclusas, porque os dois mares estão praticamente no mesmo nível. A viagem da Europa à Índia deixou de contornar a África e encolheu milhares de quilômetros, mudando o comércio mundial e a geopolítica do Oriente Médio.",
-  "confianca": "agenda",
-  "fonte": "Suez Canal Authority, história do canal; Encyclopaedia Britannica, verbete Suez Canal"
- },
- {
-  "area": "historia",
-  "titulo": "O dia dos dois meios-dias: nascem os fusos horários (1883)",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 18 de novembro de 1883, muitos relógios de cidades americanas marcaram meio-dia duas vezes. As ferrovias dos Estados Unidos e do Canadá abandonaram as dezenas de horas locais, cada cidade com o seu sol, e adotaram quatro fusos padronizados. O problema era prático: com trens cada vez mais rápidos, uma tabela de horários com hora local de cada estação virava um quebra-cabeça e causava acidentes. Um ano depois, a Conferência Internacional do Meridiano escolheu Greenwich como referência mundial.",
-  "confianca": "agenda",
-  "fonte": "Library of Congress, Today in History, 18 de novembro; Smithsonian National Museum of American History"
- },
- {
-  "area": "historia",
-  "titulo": "Apollo 12 pousa no Oceano das Tempestades (1969)",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quatro meses depois da Apollo 11, Pete Conrad e Alan Bean desceram o módulo Intrepid na Lua em 19 de novembro de 1969, a poucas centenas de metros da sonda Surveyor 3, que estava lá desde 1967. O pouso de precisão provou que a NASA sabia escolher o ponto exato de descida. Os astronautas trouxeram peças da Surveyor de volta à Terra para estudar o que dois anos e meio de vácuo, radiação e variações de temperatura fazem com os materiais.",
-  "confianca": "agenda",
-  "fonte": "NASA, Apollo 12 Mission Overview"
- },
- {
-  "area": "historia",
-  "titulo": "Zarya, a primeira peça da Estação Espacial Internacional (1998)",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem vê hoje a Estação Espacial Internacional cruzar o céu como um ponto brilhante está olhando para algo que começou em 20 de novembro de 1998, quando um foguete Proton levou o módulo russo Zarya de Baikonur à órbita. Sozinho, ele fornecia energia e propulsão; duas semanas depois, o ônibus espacial Endeavour acoplou o módulo americano Unity. Desde novembro de 2000, a estação nunca ficou sem tripulação.",
-  "confianca": "agenda",
-  "fonte": "NASA, International Space Station Assembly, Zarya Control Module"
- },
- {
-  "area": "historia",
-  "titulo": "Primeiro voo tripulado em balão de ar quente (1783)",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 21 de novembro de 1783, Pilâtre de Rozier e o marquês d'Arlandes subiram dos jardins do Château de la Muette, em Paris, num balão de papel e tecido construído pelos irmãos Montgolfier. Voaram cerca de 25 minutos e pousaram a uns 9 km dali, alimentando o fogo com palha durante o trajeto. O princípio é o mesmo de qualquer balão de hoje: o ar aquecido fica menos denso que o ar em volta e empurra o envelope para cima.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian National Air and Space Museum, The Montgolfier Brothers; Encyclopaedia Britannica, verbete Montgolfier"
- },
- {
-  "area": "historia",
-  "titulo": "Concorde começa a voar para Nova York (1977)",
-  "data": "2026-11-22",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 22 de novembro de 1977, a British Airways e a Air France inauguraram a rota supersônica entre a Europa e o aeroporto JFK, em Nova York, depois de meses de disputa judicial por causa do barulho. O Concorde cruzava o Atlântico a duas vezes a velocidade do som em cerca de três horas e meia, voando tão alto que os passageiros viam a curvatura da Terra. O custo do combustível e o estrondo sônico limitaram o avião a poucas rotas, e ele foi aposentado em 2003.",
-  "confianca": "agenda",
-  "fonte": "British Airways Heritage Collection, Concorde; Encyclopaedia Britannica, verbete Concorde"
- },
- {
-  "area": "historia",
-  "titulo": "A primeira máquina de música a moeda (1889)",
-  "data": "2026-11-23",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 23 de novembro de 1889, no Palais Royale Saloon, em San Francisco, Louis Glass instalou um fonógrafo de cilindro Edison dentro de um armário de carvalho com quatro tubos de escuta. Uma moeda de níquel tocava uma gravação. Era o avô da jukebox: a música gravada passava a ser vendida por faixa, num bar, muito antes do rádio e do streaming.",
-  "confianca": "agenda",
-  "fonte": "Library of Congress, Inventing Entertainment: The Early Motion Pictures and Sound Recordings of the Edison Companies; Encyclopaedia Britannica, verbete jukebox"
- },
- {
-  "area": "historia",
-  "titulo": "Darwin publica A Origem das Espécies (1859)",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 24 de novembro de 1859, o editor John Murray pôs à venda em Londres a primeira edição de On the Origin of Species, de Charles Darwin, com 1.250 exemplares. O livro apresentava a seleção natural: indivíduos com variações mais vantajosas deixam mais descendentes, e ao longo de muitas gerações as espécies se transformam. Darwin juntou vinte anos de observações, parte delas feitas no Brasil durante a viagem do Beagle, em 1832.",
-  "confianca": "agenda",
-  "fonte": "Darwin Correspondence Project, Universidade de Cambridge; Natural History Museum, Londres"
- },
- {
-  "area": "materiais",
-  "titulo": "CSN vende sua fábrica de cimento a grupo chinês",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O saco de cimento da obra da esquina pode passar a sair de fábricas com dono chinês. A CSN oficializou em 9 de novembro a venda de 99,99% da CSN Cimentos à Huaxin Building Materials por R$ 12,74 bilhões, superando a proposta do consórcio entre Votorantim Cimentos e Cementir. A empresa vendida é a segunda maior do país, com cerca de 21% do mercado, sete fábricas, seis moagens e 17 milhões de toneladas de capacidade por ano. A CSN diz que quer reduzir a dívida, de R$ 42,1 bilhões no segundo trimestre, e se concentrar em aço, mineração e energia. O negócio ainda depende do Cade, da Aneel e de reguladores chineses.",
-  "confianca": "agenda",
-  "fonte": "Terra Brasil Notícias, 9 de novembro de 2026, com base no fato relevante da CSN"
- },
- {
-  "area": "materiais",
-  "titulo": "Votorantim amplia fábrica de cimento em Xambioá (TO)",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No norte do Tocantins, a fábrica que abastece obras do próprio estado, do Pará e do Maranhão vai ganhar uma nova linha de moagem. A Votorantim Cimentos anunciou R$ 260 milhões para levar a unidade de Xambioá a 1,5 milhão de toneladas por ano, 500 mil a mais, com produção extra prevista para julho de 2028. A moagem é a etapa em que o clínquer sai do forno e é moído com gesso e adições até virar o pó cinza do saco; ampliar só essa etapa é o jeito mais rápido de aumentar a oferta regional. A empresa também moderniza o forno de clínquer.",
-  "confianca": "agenda",
-  "fonte": "Mercado Hoje (Estado de Minas), 3 de novembro de 2026"
- },
- {
-  "area": "materiais",
-  "titulo": "Patente do arame farpado de Glidden (1874)",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A cerca de arame farpado que divide pastos no Brasil inteiro tem certidão de nascimento: em 24 de novembro de 1874, o escritório de patentes dos Estados Unidos concedeu a Joseph Glidden, fazendeiro de Illinois, a patente nº 157.124. A ideia era enrolar farpas curtas em volta de um fio de aço e travá-las torcendo um segundo fio junto. O arame barato, que dependia do aço produzido em massa pelo processo Bessemer, cercou as pradarias americanas em poucas décadas e mudou a pecuária.",
-  "confianca": "agenda",
-  "fonte": "US Patent 157,124, J. F. Glidden, 24 de novembro de 1874; Smithsonian National Museum of American History"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial da Prematuridade",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Prédios e monumentos iluminados de roxo marcam o dia de lembrar os bebês que nascem antes de 37 semanas de gestação. Segundo a Organização Mundial da Saúde, cerca de 1 em cada 10 bebês no mundo nasce prematuro, e as complicações do parto prematuro são a principal causa de morte de crianças pequenas. A data serve para divulgar o que salva vidas com pouca tecnologia, como o método canguru, o contato pele a pele com a mãe.",
-  "confianca": "agenda",
-  "fonte": "Organização Mundial da Saúde, World Prematurity Day e nota descritiva Preterm birth"
- },
- {
-  "area": "dias",
-  "titulo": "Semana Mundial de Conscientização sobre Resistência aos Antimicrobianos",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "De 18 a 24 de novembro, a OMS lembra que bactérias, fungos e outros micróbios estão aprendendo a sobreviver aos remédios. Cada vez que um antibiótico é usado sem necessidade, ou o tratamento é interrompido no meio, os micróbios mais resistentes sobrevivem e se multiplicam. Infecções comuns, como as urinárias, já ficam mais difíceis de tratar em várias partes do mundo.",
-  "confianca": "agenda",
-  "fonte": "Organização Mundial da Saúde, World AMR Awareness Week"
- },
- {
-  "area": "dias",
-  "titulo": "Dia da Bandeira",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nas escolas, é dia de hastear a bandeira e cantar o hino a ela. A data lembra o Decreto nº 4, de 19 de novembro de 1889, que adotou a bandeira republicana quatro dias depois da Proclamação. O céu azul mostra as estrelas como estavam sobre o Rio de Janeiro na manhã de 15 de novembro de 1889, e o lema Ordem e Progresso vem do positivismo de Auguste Comte.",
-  "confianca": "agenda",
-  "fonte": "Decreto nº 4, de 19 de novembro de 1889; Lei nº 5.700/1971"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial do Banheiro",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A ONU dedica um dia ao banheiro porque bilhões de pessoas ainda não têm um que funcione de forma segura. Sem esgoto tratado, fezes contaminam água e solo e espalham diarreia, cólera e verminoses, que matam sobretudo crianças. A data foi criada pela Assembleia Geral em 2013 e acompanha a meta de saneamento para todos até 2030.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/67/291; ONU Água, World Toilet Day"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial da Filosofia",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na terceira quinta-feira de novembro, a UNESCO convida a perguntar por quê. A data, criada em 2005, defende o ensino de filosofia como treino para pensar por conta própria, discutir ideias diferentes e conviver com elas. Em 2026, cai em 19 de novembro.",
-  "confianca": "agenda",
-  "fonte": "UNESCO, World Philosophy Day, resolução 33 C/37 (2005)"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Nacional de Zumbi e da Consciência Negra",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Feriado nacional: comércio com horário especial, rodas de samba e capoeira, marchas e atos nas capitais. A data lembra 20 de novembro de 1695, quando Zumbi, líder do Quilombo dos Palmares, na Serra da Barriga (AL), foi morto. Palmares resistiu por quase um século à escravidão colonial. Desde a Lei 14.759, de 2023, o dia é feriado em todo o país, e o mercado financeiro doméstico funciona em ritmo reduzido.",
-  "confianca": "agenda",
-  "fonte": "Lei nº 14.759, de 21 de dezembro de 2023; Lei nº 12.519/2011; Fundação Cultural Palmares"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial da Criança",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 20 de novembro, a ONU lembra duas datas: a Declaração dos Direitos da Criança, de 1959, e a Convenção sobre os Direitos da Criança, de 1989, o tratado de direitos humanos mais ratificado da história. O Brasil levou a Convenção para o Estatuto da Criança e do Adolescente, de 1990.",
-  "confianca": "agenda",
-  "fonte": "UNICEF e Nações Unidas, World Children's Day"
- },
- {
-  "area": "dias",
-  "titulo": "Dia da Industrialização da África",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Criado pela Assembleia Geral da ONU em 1989, o dia chama atenção para um continente que exporta minério, petróleo, cacau e café em estado bruto e importa os produtos prontos. Industrializar significa ficar com a parte da cadeia que gera mais emprego e renda.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/44/237; UNIDO, Africa Industrialization Day"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial da Televisão",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A ONU escolheu 21 de novembro porque nesse dia, em 1996, aconteceu o primeiro Fórum Mundial de Televisão. A data reconhece a TV como formadora de opinião pública e lembra o papel dela na circulação de informação, mesmo na era do streaming e das redes sociais.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/51/205"
- },
- {
-  "area": "esporte",
-  "titulo": "Singapura x Brasil, último amistoso da seleção em 2026",
-  "data": "2026-11-17",
-  "hora": "07:00",
-  "duracao_min": 120,
-  "descricao": "Café da manhã com futebol: a seleção de Ancelotti fecha o ano no Estádio Nacional de Singapura, três dias depois de enfrentar o Japão no mesmo lugar. Os dois jogos fazem parte da Mizuho Blue Challenge, série de amistosos da data Fifa de novembro, e servem para testar estreantes antes da temporada de 2027.",
-  "confianca": "agenda",
-  "fonte": "CBF, programação da seleção na data Fifa de novembro; imirante.com, 9 de novembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Brasileirão, 35ª rodada: Cruzeiro x Palmeiras e Flamengo x Athletico",
-  "data": "2026-11-18",
-  "hora": "20:30",
-  "duracao_min": 120,
-  "descricao": "Quarta à noite com a reta final do Brasileirão: às 20h30 começam ao mesmo tempo Cruzeiro x Palmeiras e Flamengo x Athletico-PR, os dois candidatos ao título jogando em paralelo. Na mesma noite tem Coritiba x Santos às 19h30, Remo x Chapecoense às 20h e, às 21h30, Corinthians x Botafogo e Grêmio x Bahia.",
-  "confianca": "agenda",
-  "fonte": "CBF, tabela detalhada das rodadas 35 e 36 do Brasileirão 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Brasileirão, 35ª rodada: São Paulo x Fluminense",
-  "data": "2026-11-19",
-  "hora": "21:30",
-  "duracao_min": 120,
-  "descricao": "A rodada termina na quinta com São Paulo x Fluminense às 21h30. Antes, às 19h30, jogam Vasco x Internacional e Vitória x Bragantino. Com três rodadas por fazer depois desta, cada ponto pesa na briga por vaga na Libertadores e contra o rebaixamento.",
-  "confianca": "agenda",
-  "fonte": "CBF, tabela detalhada das rodadas 35 e 36 do Brasileirão 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Palmeiras x Flamengo, o jogo que pode decidir o Brasileirão",
-  "data": "2026-11-21",
-  "hora": "16:30",
-  "duracao_min": 120,
-  "descricao": "No Nubank Parque, sábado à tarde, os dois times que disputavam a liderança do Brasileirão no fim de outubro se enfrentam pela 36ª rodada. A rodada segue no sábado com Bahia x Coritiba às 17h30 e Chapecoense x Cruzeiro às 21h, e se espalha até segunda, 23, com Internacional x Vitória, Botafogo x São Paulo e Santos x Grêmio.",
-  "confianca": "agenda",
-  "fonte": "CBF, tabela detalhada da 36ª rodada do Brasileirão 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Fórmula 1: classificação do GP de Las Vegas",
-  "data": "2026-11-21",
-  "hora": "01:00",
-  "duracao_min": 60,
-  "descricao": "Madrugada de sexta para sábado: os carros aceleram pela Strip, a avenida dos cassinos, em uma das poucas corridas noturnas do calendário. Las Vegas é a 21ª de 23 etapas da temporada, a antepenúltima antes do Catar e de Abu Dhabi.",
-  "confianca": "agenda",
-  "fonte": "FIA e Formula 1, calendário 2026; BNews São Paulo"
- },
- {
-  "area": "esporte",
-  "titulo": "Fórmula 1: GP de Las Vegas",
-  "data": "2026-11-22",
-  "hora": "01:00",
-  "duracao_min": 120,
-  "descricao": "Corrida na madrugada de sábado para domingo pelo horário de Brasília, com o asfalto frio do deserto em novembro desafiando os pneus. Depois de Las Vegas restam só Catar, em 29 de novembro, e Abu Dhabi, no início de dezembro.",
-  "confianca": "agenda",
-  "fonte": "FIA e Formula 1, calendário 2026; BNews São Paulo"
- },
- {
-  "area": "telas",
-  "titulo": "Jogos Vorazes: Amanhecer na Colheita estreia nos cinemas",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A fila mais longa do cinema nesta quinta deve ser a de Panem. O filme volta 24 anos antes da saga de Katniss e conta a juventude de Haymitch Abernathy, o mentor bêbado dos primeiros filmes, nos 50º Jogos Vorazes, o segundo Massacre Quaternário, em que o número de tributos dobrou. É baseado no livro de Suzanne Collins de 2025, com direção de Francis Lawrence, o mesmo dos episódios anteriores.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, lista de estreias de novembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "Verão da Lata: a lenda de 1987 vira comédia policial",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem viveu o verão de 1987 no litoral do Rio e de São Paulo lembra das latas de maconha boiando na praia. Elas vieram do navio Solana Star, que jogou entre 13 mil e 15 mil latas ao mar antes de chegar à Baía de Guanabara, fugindo das autoridades. O filme de Santiago Dellape mistura o caso real com personagens inventados: Samantha Schmütz e Babu Santana fazem dois policiais federais atrás da carga.",
-  "confianca": "agenda",
-  "fonte": "O Liberal, setembro de 2026; Ingresso.com, estreias de novembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "Querido Mundo, de Miguel Falabella, chega aos cinemas",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em preto e branco, Malu Galli e Eduardo Moscovis ficam presos entre os escombros de um prédio desabado na véspera de Ano-Novo, no Rio. Ela vive um casamento abusivo; ele acabou de se divorciar e está sem rumo. Falabella dirige com Hsu Chien a adaptação da peça que escreveu com Maria Carmem Barbosa nos anos 1990, inspirada numa notícia de jornal. O filme passou por Gramado e Tiradentes.",
-  "confianca": "agenda",
-  "fonte": "Tribuna de Minas, 28 de janeiro de 2026; Ingresso.com, estreias de novembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "Malês volta às salas na semana da Consciência Negra",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Às vésperas do 20 de novembro, o filme de Antônio Pitanga sobre a Revolta dos Malês volta aos cinemas. A história acompanha dois jovens muçulmanos escravizados em Salvador que entram no levante de janeiro de 1835, a maior revolta urbana de escravizados do Brasil, organizada por africanos que liam e escreviam em árabe.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, estreias de novembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "O Projeto: documentário sobre privilégio branco no Brasil",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Também nesta quinta, o documentário O Projeto acompanha dois ativistas para discutir como o privilégio branco funciona no Brasil e fora dele. A estreia cai na semana do feriado da Consciência Negra.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, estreias de novembro de 2026"
- },
- {
   "area": "energia",
-  "titulo": "Conta de luz de novembro sem cobrança extra",
-  "data": "2026-11-17",
+  "titulo": "Conta de luz de dezembro sem cobrança extra",
+  "data": "2026-12-01",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A conta que chega neste mês vem com bandeira verde, sem acréscimo, depois de meses de bandeira amarela, que somava R$ 1,885 a cada 100 kWh. A Aneel decidiu em 30 de outubro por causa da volta das chuvas no Sul e no Sudeste, que estabilizaram os reservatórios das hidrelétricas e tornaram menos necessário ligar térmicas caras. A CCEE já via bandeira verde nos cinco cenários que simulou. Ficam no radar um possível El Niño forte até dezembro e a nova metodologia de Itaipu a partir de janeiro.",
+  "descricao": "Nada de adicional na fatura deste mês: a bandeira segue verde, como desde outubro. A Aneel diz que as chuvas melhoraram os reservatórios, e com mais água nas hidrelétricas é preciso ligar menos usina térmica, que queima combustível e custa mais.",
   "confianca": "agenda",
-  "fonte": "Aneel, decisão de 30 de outubro de 2026, conforme Times Brasil"
- },
- {
-  "area": "energia",
-  "titulo": "Cantareira passa da metade, mas segue em faixa de atenção",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Depois de um ano de reservatório baixo, o Cantareira chegou a 51,2% do volume útil na manhã de 31 de outubro, puxado pelas chuvas de setembro e outubro; no fim de setembro estava em 41,10%. Mesmo assim, a ANA e a SP Águas mantiveram o sistema na faixa 2, de atenção (entre 40% e 60%), durante todo novembro. Com isso a Sabesp pode retirar no máximo 31 mil litros por segundo, contra 33 mil em condição normal.",
-  "confianca": "agenda",
-  "fonte": "ANA e SP Águas, comunicado sobre a operação de novembro (Resolução Conjunta nº 925/2017), via Agência Brasil, 31 de outubro de 2026"
- },
- {
-  "area": "agro",
-  "titulo": "Boi gordo em recorde, e o açougue sente",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O preço da carne no açougue acompanha uma arroba que nunca esteve tão cara. O indicador do boi gordo Cepea/Esalq fechou 10 de novembro em R$ 393,30 em São Paulo. Em outubro, o Cepea já apontava recorde acima da inflação, com alta de 17,75% em doze meses: há menos boi pronto para o abate do que os frigoríficos querem comprar, e o pecuarista consegue cobrar mais pela arroba.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicador do boi gordo, 10 de novembro de 2026, via Brasil 61; Cepea, balanço de outubro de 2026, via Compre Rural"
- },
- {
-  "area": "agro",
-  "titulo": "Café arábica se mantém acima de R$ 1.600 a saca",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O pacote de café no mercado segue caro porque a matéria-prima não cede: a saca de 60 kg do arábica fechou 10 de novembro a R$ 1.611,30 na cidade de São Paulo, alta de 0,81% no mês, segundo o indicador Cepea/Esalq. É o período em que os cafezais florescem com as chuvas da primavera, e o mercado acompanha a florada para estimar a safra de 2027.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicador do café arábica, 10 de novembro de 2026, via Brasil 61"
- },
- {
-  "area": "agro",
-  "titulo": "IBGE divulga abate, leite e ovos do terceiro trimestre",
-  "data": "2026-11-19",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Quanto boi, porco e frango o Brasil abateu entre julho e setembro, quanto leite as indústrias compraram e quantos ovos as granjas produziram: tudo sai nesta quinta, às 9h, nas pesquisas trimestrais do IBGE. É o dado que mostra se a carne mais cara vem de menos animais no abate, e se o ovo e o leite estão com oferta folgada ou apertada.",
-  "confianca": "agenda",
-  "fonte": "IBGE, Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha; agenda Safras & Mercado de 16 a 20 de novembro de 2026"
+  "fonte": "Aneel, anúncio de 27 de novembro de 2026, via Agência Gov"
  },
  {
   "area": "economia",
-  "titulo": "Dólar sobe com emprego americano forte e aposta em alta de juros nos EUA",
-  "data": "2026-11-17",
+  "titulo": "PIB encolhe 0,4% no terceiro trimestre",
+  "data": "2026-12-02",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "O dólar fechou 6 de novembro a R$ 5,5087, o maior valor desde o fim de 2025, com alta de 1,18% na semana. O gatilho foi o payroll, o relatório de empregos dos Estados Unidos, que veio acima do esperado. Para Luca Girardi, da Nomad, o dado reforçou a expectativa de nova alta de juros pelo Fed em dezembro; juros maiores lá atraem dinheiro para títulos americanos e tiram das moedas emergentes. A cautela com a política fiscal no Brasil limitou qualquer alívio para o real.",
+  "descricao": "Loja com menos movimento aparece agora na conta oficial: a economia recuou 0,4% de julho a setembro ante o trimestre anterior, a primeira queda desde 2021. Segundo o IBGE, os serviços puxaram para baixo, com o comércio em queda de 1,3%, enquanto a indústria cresceu 1% e a agropecuária 0,6%. O consumo das famílias caiu 0,1% e o investimento, 0,7%. No ano, o PIB ainda sobe 1,9%.",
   "confianca": "agenda",
-  "fonte": "Money Times, 6 de novembro de 2026"
+  "fonte": "IBGE, Contas Nacionais Trimestrais, 2 de dezembro de 2026, via InfoMoney"
  },
  {
-  "area": "investidor",
-  "titulo": "Vendas no varejo dos EUA em outubro",
-  "data": "2026-11-17",
-  "hora": "10:30",
+  "area": "esporte",
+  "titulo": "Flamengo é campeão brasileiro de 2026",
+  "data": "2026-12-02",
+  "hora": "21:30",
+  "duracao_min": 120,
+  "descricao": "O Maracanã fechou a quarta-feira em festa: o empate com a Chapecoense na última rodada bastou para o Flamengo levantar o título. Na outra ponta, caíram Botafogo, Internacional, Remo e Chapecoense. Pedro, do Flamengo, e Kevin Viveros, do Athletico, dividiram a artilharia com 21 gols.",
+  "confianca": "agenda",
+  "fonte": "Terra, 3 de dezembro de 2026; Metrópoles, 4 de dezembro de 2026"
+ },
+ {
+  "area": "economia",
+  "titulo": "Produção das fábricas cai 0,2% em outubro",
+  "data": "2026-12-03",
+  "hora": null,
   "duracao_min": 30,
-  "descricao": "Às 10h30, o governo americano divulga quanto o consumidor gastou nas lojas em outubro. Com o mercado apostando em alta de juros pelo Fed em dezembro, um varejo forte reforça essa aposta e tende a fortalecer o dólar.",
+  "descricao": "O mercado esperava alta de 0,5%, e veio queda. Contra outubro de 2025, o tombo foi de 2,8%. Crédito caro ajuda a explicar: financiar máquina para a fábrica ou carro e geladeira para a casa fica mais pesado, e a encomenda encolhe.",
   "confianca": "agenda",
-  "fonte": "US Census Bureau, calendário de indicadores; agenda econômica Boletim Nacional, 15 de novembro de 2026"
+  "fonte": "IBGE, Pesquisa Industrial Mensal de outubro, 3 de dezembro de 2026; análise da Gazeta Mercantil"
  },
  {
-  "area": "investidor",
-  "titulo": "Nvidia divulga resultado do terceiro trimestre fiscal",
-  "data": "2026-11-17",
-  "hora": "19:00",
+  "area": "energia",
+  "titulo": "Cantareira volta à faixa normal, com o triplo de um ano atrás",
+  "data": "2026-12-03",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A represa que há um ano preocupava a Grande São Paulo aparece cheia de novo: 62,78% do volume útil em 3 de dezembro, contra 20,50% na mesma data de 2025. Como tinha 60,78% em 30 de novembro, acima do corte de 60%, o sistema passou à faixa 1, normal, e a Sabesp pode retirar até 33 mil litros por segundo em dezembro.",
+  "confianca": "agenda",
+  "fonte": "ANA, boletim diário do Sistema Cantareira de 3 de dezembro de 2026 e comunicado de 30 de novembro"
+ },
+ {
+  "area": "agro",
+  "titulo": "Boi gordo continua perto dos R$ 400 a arroba",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No açougue, o contrafilé segue sem dar trégua. A arroba fechou a R$ 397,50 em São Paulo, quase parada no mês. A explicação é oferta curta de boi pronto, com frigoríficos trabalhando com poucos dias de abate garantidos, e o 13º salário pode sustentar a procura de fim de ano.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicador de 4 de dezembro de 2026, via GuairaNews; análise do Banco do Brasil"
+ },
+ {
+  "area": "agro",
+  "titulo": "Café arábica cai pelo terceiro dia, mas segue acima de R$ 1.600",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O pacote na prateleira ainda não sentiu, mas a saca começou dezembro em baixa: R$ 1.616,84, queda de 2,33% no mês. Pesa a maior oferta no mundo; ao mesmo tempo, a consultoria StoneX projeta arábica 13,7% menor na safra brasileira e conilon recorde.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicador de 4 de dezembro de 2026, e StoneX, via GuairaNews"
+ },
+ {
+  "area": "agro",
+  "titulo": "Pausa das Filipinas pressiona o preço da carne suína",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O lombo pode ficar mais em conta no mercado interno. As Filipinas suspenderam temporariamente a importação de carne suína brasileira, anúncio feito em novembro, e o que não embarca tende a sobrar por aqui. A carcaça especial estava a R$ 7,85 o quilo, queda de 1,88% em dezembro; o frango congelado em São Paulo, a R$ 8,19.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicadores de 4 de dezembro de 2026, via GuairaNews"
+ },
+ {
+  "area": "agro",
+  "titulo": "Soja e milho abrem dezembro quase parados",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Para quem compra ovo, frango e leite, a ração não trouxe susto na primeira semana do mês. O milho fechou a R$ 67,23 a saca, queda de 1,09% em dezembro, e a soja em Paranaguá a R$ 165,44, alta de 0,21% no mês. A Conab aponta umidade favorável às lavouras na maior parte do país, com bolsões de falta de chuva.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicadores de 4 de dezembro de 2026, via GuairaNews"
+ },
+ {
+  "area": "agro",
+  "titulo": "Diesel e botijão recuam um pouco, gasolina não se mexe",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na bomba, a gasolina ficou na média de R$ 6,47 o litro. O diesel S-10, que move o caminhão da verdura, caiu 0,4%, para R$ 7,19, e o botijão de 13 kg, 0,8%, para R$ 115,11.",
+  "confianca": "agenda",
+  "fonte": "ANP, levantamento semanal de preços divulgado em 4 de dezembro de 2026, via Times Brasil e Estadão Conteúdo"
+ },
+ {
+  "area": "economia",
+  "titulo": "Dólar passa de R$ 5,70 à espera do pacote fiscal",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem ia comprar moeda para viajar levou susto: o dólar fechou a sexta a R$ 5,708, com alta de 3,5% na semana, a quinta alta seguida. O motivo apontado é a cautela com as contas públicas e o adiamento do anúncio de medidas de ajuste. O emprego fraco nos Estados Unidos, com 6 mil vagas contra 90 mil esperadas, derrubou o dólar diante de moedas fortes, mas não aliviou o real.",
+  "confianca": "agenda",
+  "fonte": "Agência Brasil, via O Tempo, 4 de dezembro de 2026"
+ },
+ {
+  "area": "energia",
+  "titulo": "ONS espera Sul quase cheio e consumo maior em dezembro",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Ventilador e ar-condicionado ligados, e o sistema elétrico faz as contas: o ONS prevê carga de 89.616 MW médios em dezembro, 6,3% acima de um ano antes, com o Nordeste subindo 14%. Nos reservatórios, o Sul deve ir de 83,6% para 93,2%, enquanto o Sudeste/Centro-Oeste recua um pouco, de 57,9% para 56,2%.",
+  "confianca": "agenda",
+  "fonte": "ONS, revisão do programa mensal de operação de dezembro, via Cenário Energia, 4 de dezembro de 2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Hadjar faz a primeira pole da carreira em Abu Dhabi",
+  "data": "2026-12-05",
+  "hora": "11:00",
   "duracao_min": 60,
-  "descricao": "A empresa que virou termômetro da corrida da inteligência artificial apresenta os números do terceiro trimestre do ano fiscal de 2027, com teleconferência às 17h de Nova York, 19h em Brasília. As vendas de chips para data centers indicam se as grandes empresas de tecnologia continuam investindo pesado em IA, e o resultado costuma mexer com bolsas no mundo todo.",
+  "descricao": "O francês Isack Hadjar, da Red Bull, colocou o carro na frente pela primeira vez na Fórmula 1, no circuito de Yas Marina, à frente de Antonelli e Russell. Entre os brasileiros, Bortoleto larga em 16º, depois de uma falha mecânica, e Rafael Câmara em 18º.",
   "confianca": "agenda",
-  "fonte": "NVIDIA Investor Relations, comunicado NVIDIA Sets Conference Call for Third Quarter Financial Results"
+  "fonte": "AFP, via O Tempo, 5 de dezembro de 2026"
  },
  {
-  "area": "investidor",
-  "titulo": "Ata do Fed",
-  "data": "2026-11-18",
+  "area": "esporte",
+  "titulo": "Fórmula 1: GP de Abu Dhabi fecha a temporada",
+  "data": "2026-12-06",
+  "hora": "10:00",
+  "duracao_min": 120,
+  "descricao": "Domingo de manhã com motor ligado na TV: a última corrida do ano larga às 10h, com 58 voltas e Hadjar na pole. O título já tem dono desde o México: Kimi Antonelli, de 20 anos, chega com 427 pontos, e a Mercedes é campeã de construtores. Ainda há briga pelo terceiro lugar entre Russell, Hamilton e Norris.",
+  "confianca": "agenda",
+  "fonte": "Grande Prêmio, 2 de dezembro de 2026; SpeedRacing, 3 de dezembro de 2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Final da Copa do Brasil: Grêmio x Palmeiras em Brasília",
+  "data": "2026-12-06",
   "hora": "16:00",
-  "duracao_min": 30,
-  "descricao": "Às 16h sai a ata da última reunião do comitê de política monetária do Fed, o banco central americano. O mercado vai procurar no texto sinais de quantos dirigentes defendem subir os juros em dezembro, tema que puxou o dólar para cima no começo do mês.",
+  "duracao_min": 150,
+  "descricao": "Camisas tricolores e alviverdes dividem o caminho até o Mané Garrincha, onde a taça se decide em jogo único às 16h. O Grêmio busca o sexto título, que o igualaria ao Cruzeiro como maior vencedor; o Palmeiras, o quinto.",
   "confianca": "agenda",
-  "fonte": "Federal Reserve, calendário do FOMC; agenda econômica Boletim Nacional, 15 de novembro de 2026"
+  "fonte": "Gazeta Esportiva, 5 de dezembro de 2026"
+ },
+ {
+  "area": "historia",
+  "titulo": "Edison faz uma máquina repetir a voz (1877)",
+  "data": "2026-12-06",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um cilindro com folha de estanho, uma agulha, uma manivela e, de repente, a máquina devolve os versos infantis que Thomas Edison tinha acabado de dizer. Em 6 de dezembro de 1877, na oficina de Menlo Park, o fonógrafo montado pelo mecânico John Kruesi funcionou. A voz fazia um diafragma vibrar, a agulha marcava a vibração em sulcos, e ao passar de novo pelo sulco ela movia o diafragma e refazia o som.",
+  "confianca": "agenda",
+  "fonte": "Thomas A. Edison Papers, Rutgers University; Library of Congress, History of the Cylinder Phonograph"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia da Aviação Civil Internacional",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O avião que cruza o céu agora segue regras combinadas entre países: altitude, idioma do rádio, sinais da pista. Em 7 de dezembro de 1944, em Chicago, foi assinada a convenção que criou a base para a Organização da Aviação Civil Internacional, a OACI. A ONU reconheceu a data em 1996.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/51/33; OACI, International Civil Aviation Day"
+ },
+ {
+  "area": "historia",
+  "titulo": "A Terra vira uma bolinha azul na foto da Apollo 17 (1972)",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A imagem do planeta inteiro, redondo e iluminado, que aparece em camiseta e livro escolar, foi tirada em 7 de dezembro de 1972 pela tripulação da Apollo 17, horas depois da decolagem. Com o Sol às costas da nave, o disco apareceu todo aceso, com a África e a calota da Antártida visíveis. Foi a última viagem tripulada em que alguém pisou na Lua.",
+  "confianca": "agenda",
+  "fonte": "NASA, Apollo 17 Mission Overview e imagem AS17-148-22727"
  },
  {
   "area": "investidor",
-  "titulo": "Reunião do Conselho Monetário Nacional",
-  "data": "2026-11-19",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "O CMN, formado pelo ministro da Fazenda, pela ministra do Planejamento e pelo presidente do Banco Central, se reúne às 9h. É o conselho que fixa a meta de inflação e as regras do crédito e do sistema financeiro.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil; agenda econômica Boletim Nacional, 15 de novembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Boletim Focus da semana",
-  "data": "2026-11-23",
+  "titulo": "Boletim Focus antes da semana do Copom",
+  "data": "2026-12-07",
   "hora": "08:25",
   "duracao_min": 30,
-  "descricao": "Toda segunda, às 8h25, o Banco Central publica o Focus com as projeções de cerca de cem instituições financeiras para inflação, Selic, dólar e PIB. É a primeira leitura da semana sobre como o mercado vê a inflação de 2026 e 2027.",
+  "descricao": "Às 8h25 sai a pesquisa do Banco Central com bancos e consultorias. Vale olhar o que mudou nas projeções de inflação, juros e dólar depois da semana em que o câmbio passou de R$ 5,70 e o PIB veio negativo.",
   "confianca": "agenda",
-  "fonte": "Banco Central do Brasil, Relatório Focus"
+  "fonte": "Banco Central do Brasil, Relatório Focus; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "Patente da baquelite, o plástico que não derrete (1909)",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Aquele telefone preto e pesado da casa dos avós, o cabo de panela que não esquenta: muito disso era baquelite. Em 7 de dezembro de 1909, Leo Baekeland recebeu a patente do processo que cozinhava fenol e formaldeído sob calor e pressão. As moléculas se amarram numa rede tridimensional única, por isso a peça endurece de vez e não volta a amolecer.",
+  "confianca": "agenda",
+  "fonte": "US Patent 942,699, L. H. Baekeland, 7 de dezembro de 1909; American Chemical Society, National Historic Chemical Landmarks"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia da Justiça",
+  "data": "2026-12-08",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Fórum fechado e prazo processual parado: o 8 de dezembro é feriado no Judiciário. A data está na Lei 1.408, de 1951, e coincide com o dia de Nossa Senhora da Conceição, feriado municipal em várias cidades. Quem tem audiência ou protocolo para a semana precisa contar com isso.",
+  "confianca": "agenda",
+  "fonte": "Lei nº 1.408, de 9 de agosto de 1951"
+ },
+ {
+  "area": "historia",
+  "titulo": "Sonda Galileo pega impulso na Terra a caminho de Júpiter (1990)",
+  "data": "2026-12-08",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Para chegar a Júpiter, a Galileo voltou para casa. Em 8 de dezembro de 1990, a sonda passou a menos de mil quilômetros da Terra e saiu mais rápida do que entrou: a gravidade de um planeta em movimento pode ceder um pouco de velocidade a quem passa perto, sem gastar combustível. Foram necessárias uma passagem por Vênus e duas pela Terra até a chegada, em 1995.",
+  "confianca": "agenda",
+  "fonte": "NASA Jet Propulsion Laboratory, Galileo mission timeline"
+ },
+ {
+  "area": "investidor",
+  "titulo": "IBGE mostra as vendas do varejo de outubro",
+  "data": "2026-12-08",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Às 9h dá para saber se o comércio reagiu depois de ter puxado o PIB para baixo no terceiro trimestre. O número mede o volume vendido, já descontada a inflação.",
+  "confianca": "agenda",
+  "fonte": "IBGE, Pesquisa Mensal de Comércio; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "Os plásticos que conduzem eletricidade viram aula de Nobel (2000)",
+  "data": "2026-12-08",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Fio de luz é encapado de plástico justamente porque plástico isola. Em 8 de dezembro de 2000, em Estocolmo, Alan Heeger, Alan MacDiarmid e Hideki Shirakawa deram suas conferências Nobel mostrando a exceção: o poliacetileno dopado com iodo passa a conduzir, porque elétrons ganham caminho livre ao longo da cadeia de carbonos. Dessa família saíram telas orgânicas e camadas antiestáticas.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize Outreach, Prêmio de Química 2000, conferências de 8 de dezembro de 2000"
+ },
+ {
+  "area": "telas",
+  "titulo": "Only Murders in the Building leva o crime para Londres",
+  "data": "2026-12-08",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O trio de vizinhos podcasters de Steve Martin, Martin Short e Selena Gomez troca o prédio de Nova York por Londres na sexta temporada. Chegam dois episódios ao Disney+, e os seguintes saem às terças.",
+  "confianca": "agenda",
+  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia de memória das vítimas de genocídio",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Neste dia, em 1948, a ONU aprovou a Convenção para a Prevenção e a Repressão do Crime de Genocídio, um ano depois dos julgamentos que expuseram a escala do Holocausto. A palavra era nova, criada pelo jurista Raphael Lemkin para nomear a tentativa de destruir um povo. A data lembra as vítimas e a obrigação de agir antes.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/69/323"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Internacional contra a Corrupção",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Obra parada, merenda que não chega, remédio em falta no posto: é onde o desvio aparece para quem não lê processo. A data marca a assinatura, em 2003, em Mérida, no México, da Convenção da ONU contra a Corrupção, da qual o Brasil faz parte.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/58/4; Decreto nº 5.687/2006"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Intercontinental: Palmeiras estreia contra o Toluca em Doha",
+  "data": "2026-12-09",
+  "hora": "14:00",
+  "duracao_min": 120,
+  "descricao": "Quarta-feira de TV ligada no meio do expediente: às 14h de Brasília, o Palmeiras encara o Toluca, do México, no estádio Jassim Bin Hamad, no Catar. Quem passar segue para enfrentar o Mamelodi Sundowns; a decisão do torneio é contra o PSG.",
+  "confianca": "agenda",
+  "fonte": "O Imparcial, 1º de dezembro de 2026, tabela da Copa Intercontinental da FIFA"
+ },
+ {
+  "area": "historia",
+  "titulo": "A demonstração que mostrou o mouse ao mundo (1968)",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma plateia em San Francisco viu um homem mexer numa caixinha sobre a mesa e um ponto se mover na tela. Em 9 de dezembro de 1968, Douglas Engelbart apresentou de uma vez o mouse, as janelas, os links entre textos, a edição a quatro mãos e a videoconferência, ligados a um computador a dezenas de quilômetros dali. Quase tudo só chegou às casas décadas depois.",
+  "confianca": "agenda",
+  "fonte": "SRI International e Doug Engelbart Institute, registro da demonstração de 9 de dezembro de 1968"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Fed decide os juros dos Estados Unidos",
+  "data": "2026-12-09",
+  "hora": "16:00",
+  "duracao_min": 30,
+  "descricao": "Às 16h de Brasília, o banco central americano anuncia a taxa. Juro maior lá atrai dinheiro para títulos dos EUA e costuma encarecer o dólar aqui. O emprego fraco de novembro reduziu as apostas numa alta mais forte.",
+  "confianca": "agenda",
+  "fonte": "Federal Reserve, reunião do FOMC de 8 e 9 de dezembro; agenda Safras & Mercado; Agência Brasil, 4 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Copom define a Selic",
+  "data": "2026-12-09",
+  "hora": "18:30",
+  "duracao_min": 30,
+  "descricao": "No começo da noite sai o número que mexe com a prestação, o cartão e o rendimento da poupança. A taxa está em 13,75% ao ano desde setembro, e a mediana do Focus apontava manutenção: a inflação em 12 meses estava em 4,63% em outubro, acima do teto de 4,5% da meta.",
+  "confianca": "agenda",
+  "fonte": "Banco Central do Brasil, 283ª reunião do Copom; Rankia, 4 de dezembro de 2026, com dados do Focus"
+ },
+ {
+  "area": "telas",
+  "titulo": "Rauls: série brasileira sobre golpe virtual na Netflix",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem nunca recebeu mensagem pedindo um Pix urgente? Rauls acompanha Biel, que entra no mundo dos golpes pela internet para melhorar as finanças da família.",
+  "confianca": "agenda",
+  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
+ },
+ {
+  "area": "telas",
+  "titulo": "Maxton Hall chega à temporada final no Prime Video",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Ruby tenta provar que é inocente depois de ser suspensa, com a vaga em Oxford por um fio. É a terceira e última temporada do romance alemão de colégio de elite, com Harriet Herbig-Matten e Damian Hardung.",
+  "confianca": "agenda",
+  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
+ },
+ {
+  "area": "agro",
+  "titulo": "Relatório de safra dos EUA mexe com soja e milho",
+  "data": "2026-12-10",
+  "hora": "14:00",
+  "duracao_min": 30,
+  "descricao": "Às 14h de Brasília, o Departamento de Agricultura americano atualiza a conta de produção e estoques do mundo, incluindo a safra brasileira. Se a oferta estimada cai, o preço em Chicago sobe e arrasta a cotação nos portos daqui, e dela dependem a ração e o óleo de cozinha.",
+  "confianca": "agenda",
+  "fonte": "USDA, relatório WASDE de dezembro; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia dos Direitos Humanos",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em 10 de dezembro de 1948, em Paris, a Assembleia Geral da ONU proclamou a Declaração Universal dos Direitos Humanos: trinta artigos sobre vida, liberdade, julgamento justo, trabalho, escola e voto. Foi escrita logo depois da Segunda Guerra, para dizer que esses direitos não dependem da boa vontade de cada governo.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução 217 A (III) e 423 (V)"
+ },
+ {
+  "area": "historia",
+  "titulo": "Entregues os primeiros prêmios Nobel (1901)",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No quinto aniversário da morte de Alfred Nobel, em 10 de dezembro de 1901, Wilhelm Röntgen recebeu o primeiro prêmio de Física pela descoberta dos raios X. A data virou ritual: é nela que os premiados do ano recebem as medalhas. Em 2026, entre eles estão Francis Halzen, na Física, pelo observatório de neutrinos IceCube na Antártida, e Henri Kagan e Kenso Soai, na Química.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize Outreach, nobelprize.org; NC News, 13 de outubro de 2026, premiados de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "IBGE divulga o volume de serviços de outubro",
+  "data": "2026-12-10",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Salão, transporte, aplicativo, escritório: o setor que mais pesa na economia e que caiu no terceiro trimestre ganha às 9h o primeiro retrato do quarto.",
+  "confianca": "agenda",
+  "fonte": "IBGE, Pesquisa Mensal de Serviços; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "O transistor ganha o Nobel de Física (1956)",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Dentro do celular há bilhões de interruptores descendentes de uma peça feita com germânio. Em 10 de dezembro de 1956, William Shockley, John Bardeen e Walter Brattain receberam o Nobel pelo estudo dos semicondutores e pela descoberta do efeito transistor. Pequenas impurezas no cristal decidem por onde a corrente passa, e um sinal fraco passa a comandar um forte, sem válvula nem filamento aquecido.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize Outreach, Prêmio de Física 1956"
+ },
+ {
+  "area": "telas",
+  "titulo": "Talismã: mãe, filha e um concurso de talentos",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma dançarina pouco reconhecida pega a estrada do Rio ao Rio Grande do Sul com a filha de 6 anos, depois do infarto do pai. Quando a menina brilha num concurso infantil, as frustrações da mãe vêm à tona. Direção de Thaís Fujinaga, com Fernanda Chicolet e Stepan Nercessian.",
+  "confianca": "agenda",
+  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
+ },
+ {
+  "area": "telas",
+  "titulo": "A Última Praia: um pastor contra o resort",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na Sardenha, um pastor se recusa a vender a terra a um grupo que quer erguer um resort de luxo, e o povoado racha entre quem quer emprego e quem quer a praia como está. Riccardo Milani dirige a comédia inspirada em história real.",
+  "confianca": "agenda",
+  "fonte": "Ingresso.com, 30 de novembro de 2026; Showmetech, 23 de novembro de 2026"
+ },
+ {
+  "area": "telas",
+  "titulo": "O Sertão das Nossas Memórias, de Lúcia Murat",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O documentário percorre cerca de 2 mil quilômetros do Rio ao sertão da Bahia com sobreviventes que relatam um massacre da ditadura militar, no qual morreram Carlos Lamarca e José Campos Barreto. Comunidades da região homenageiam as vítimas todos os anos.",
+  "confianca": "agenda",
+  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
+ },
+ {
+  "area": "telas",
+  "titulo": "Sobre Memória e Esquecimento: três mulheres atrás de respostas",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma vala comum dos anos 1970 num cemitério de São Paulo, um massacre policial dos anos 2000 e um laboratório forense ameaçado de fechar se cruzam no documentário de Ricardo Martensen. É sobre o trabalho de dar nome a ossos.",
+  "confianca": "agenda",
+  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Internacional das Montanhas",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A água da torneira de muita gente começa num morro: é nas serras que a umidade sobe, esfria, vira chuva e alimenta as nascentes. A serra da Mantiqueira, por exemplo, abastece o sistema Cantareira. A ONU criou o dia para lembrar que proteger encosta é proteger rio.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/57/245; FAO, International Mountain Day"
+ },
+ {
+  "area": "historia",
+  "titulo": "O Protocolo de Kyoto é adotado (1997)",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Depois de uma negociação que virou a noite no Japão, os países aprovaram em 11 de dezembro de 1997 o primeiro acordo com metas obrigatórias de corte de gases de efeito estufa, voltado às nações industrializadas. A lógica era que quem mais tinha emitido desde a Revolução Industrial começasse primeiro. O acordo entrou em vigor em 2005 e abriu caminho para o de Paris, em 2015.",
+  "confianca": "agenda",
+  "fonte": "UNFCCC, secretaria da Convenção do Clima, histórico do Protocolo de Kyoto"
+ },
+ {
+  "area": "investidor",
+  "titulo": "IPCA de novembro",
+  "data": "2026-12-11",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "A inflação oficial sai às 9h e diz se o carrinho do mercado, a conta de luz e o combustível pesaram mais ou menos no mês. Em outubro, o acumulado em 12 meses estava em 4,63%, acima do teto de 4,5% da meta. O IBC-Br de outubro, prévia do PIB do Banco Central, sai no mesmo horário.",
+  "confianca": "agenda",
+  "fonte": "IBGE, IPCA e INPC; Banco Central, IBC-Br; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "Data prevista para parar o ferro-gusa da Vetorial em Ribas do Rio Pardo (MS)",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Cerca de 220 empregos diretos estão em jogo numa cidade onde o alto-forno movimenta a economia. A Vetorial indicou 11 de dezembro como data para encerrar a produção de ferro-gusa, por falta de carvão vegetal, e depois falou em suspensão por tempo indeterminado até o fim de 2026. No gusa a carvão, o carvão aquece o forno e também arranca o oxigênio do minério: sem ele, não há como produzir. Em Minas, Gerdau (Divinópolis) e Cisam (Pará de Minas) já tinham parado de fazer aço no começo de novembro.",
+  "confianca": "confirmar",
+  "fonte": "Sociedade Militar, 9 de novembro de 2026 (atualizado em 20 de novembro), com documento da Vetorial de 4 de novembro"
+ },
+ {
+  "area": "telas",
+  "titulo": "Série sobre Justin Timberlake na Apple TV",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quatro partes de arquivo e entrevistas repassam três décadas de carreira, do grupo de adolescentes aos palcos solo. A direção é de Fisher Stevens.",
+  "confianca": "agenda",
+  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia da Cobertura Universal de Saúde",
+  "data": "2026-12-12",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A fila da vacina no posto do bairro é um retrato do que a data defende: atendimento de saúde para todos sem que a conta empurre a família para a pobreza. Em 12 de dezembro de 2012, a Assembleia Geral aprovou a primeira resolução sobre o tema. No Brasil, esse princípio está no SUS desde a Constituição de 1988.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resoluções A/RES/67/81 e A/RES/72/138; Constituição Federal, art. 196"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Internacional da Neutralidade",
+  "data": "2026-12-12",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Alguns países prometem ficar fora das guerras dos outros e, por isso, costumam sediar conversas entre inimigos. A ONU marcou 12 de dezembro, data em que reconheceu em 1995 a neutralidade permanente do Turcomenistão, para falar de mediação e diplomacia preventiva.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/71/275"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Intercontinental: quem passar pega o Mamelodi Sundowns",
+  "data": "2026-12-12",
+  "hora": "14:00",
+  "duracao_min": 120,
+  "descricao": "O vencedor de Palmeiras x Toluca volta a campo no sábado, às 14h de Brasília, em Doha, contra o campeão africano. O prêmio é a vaga na final do dia 16, contra o PSG. O Palmeiras só joga se tiver vencido na quarta.",
+  "confianca": "confirmar",
+  "fonte": "O Imparcial, 1º de dezembro de 2026, tabela da Copa Intercontinental da FIFA"
+ },
+ {
+  "area": "historia",
+  "titulo": "Marconi ouve um sinal vindo do outro lado do Atlântico (1901)",
+  "data": "2026-12-12",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Três cliques curtos no fone, a letra S em código Morse: foi o que Guglielmo Marconi disse ter escutado em 12 de dezembro de 1901, em St. John's, no Canadá, com uma antena erguida por uma pipa. O sinal saíra da Cornualha, na Inglaterra. As ondas contornaram a curvatura da Terra porque se refletem em camadas eletrizadas da alta atmosfera, que na época ninguém conhecia.",
+  "confianca": "agenda",
+  "fonte": "IEEE History Center, Milestones: Reception of Transatlantic Radio Signals, 1901"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Nacional do Forró",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Sanfona, zabumba e triângulo: o 13 de dezembro celebra o forró no aniversário de Luiz Gonzaga, nascido em 1912 em Exu, no sertão de Pernambuco. Foi ele quem levou o baião do Nordeste às rádios do país inteiro e fez do chapéu de couro uma imagem nacional.",
+  "confianca": "agenda",
+  "fonte": "Lei nº 11.176, de 6 de setembro de 2005"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia do Marinheiro",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Formaturas e navios embandeirados nas bases navais marcam o aniversário do almirante Tamandaré, patrono da Marinha, nascido em Rio Grande (RS) em 13 de dezembro de 1807. A carreira dele atravessou as guerras da Independência e a do Paraguai.",
+  "confianca": "agenda",
+  "fonte": "Marinha do Brasil, biografia do Almirante Joaquim Marques Lisboa"
+ },
+ {
+  "area": "historia",
+  "titulo": "Tasman avista a Nova Zelândia (1642)",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Do convés, o que os marinheiros de Abel Tasman viram em 13 de dezembro de 1642 foi uma terra alta e montanhosa saindo do mar: a costa oeste da Ilha Sul. Foi o primeiro registro europeu da Nova Zelândia, onde os maoris já viviam havia séculos. O nome europeu veio depois, da província holandesa da Zelândia.",
+  "confianca": "agenda",
+  "fonte": "Te Ara, Encyclopedia of New Zealand, verbete European discovery of New Zealand"
  }
 ]
