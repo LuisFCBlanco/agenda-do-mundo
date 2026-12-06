@@ -1,332 +1,202 @@
 [
  {
   "area": "biologia",
-  "titulo": "Dois bugios novos para a ciência na Amazônia",
-  "data": "2026-11-17",
+  "titulo": "Robert Koch nasce em 1843, o homem que pôs nome no bacilo da tuberculose",
+  "data": "2026-12-11",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Quem acorda perto de mata na Amazônia conhece o ronco que atravessa quilômetros antes do sol: é o bugio (ou guariba) marcando território. Um estudo genômico acaba de mostrar que por trás desse ronco havia mais espécies do que se contava. Foram descritas Alouatta iroi, o bugio-vermelho do Pantepui, com populações nos dois lados do rio Branco, em Roraima, e Alouatta matogrossensis, do sul da Amazônia brasileira, em Mato Grosso, bem em cima do arco do desmatamento. A população de Trinidad e Tobago também foi proposta como espécie à parte (A. insulanus). A equipe juntou mais de dez anos de coletas de campo, peles de museu e mais de 2 terabytes de dados brutos de genoma. O bugio de Mato Grosso pode se enquadrar como criticamente ameaçado, mas a avaliação formal ainda precisa ser feita.",
+  "descricao": "Quem já tirou uma chapa do pulmão por causa de tosse comprida deve algo a um médico alemão de interior que olhava lâminas depois do expediente. Robert Koch nasceu em 11 de dezembro de 1843 e, em 1882, mostrou que a tuberculose é causada por uma bactéria, o Mycobacterium tuberculosis. O método dele virou regra: isolar o micróbio, cultivá-lo puro e reproduzir a doença num animal sadio, o que separa suspeita de prova. Recebeu o Nobel de Fisiologia ou Medicina em 1905.",
   "confianca": "agenda",
-  "fonte": "Batista, R., Boubli, J. e colaboradores, 2026, Communications Biology (nature.com/articles/s42003-026-11187-8); reportagem de Mongabay, 11/11/2026"
- },
- {
-  "area": "biologia",
-  "titulo": "Semana mundial contra a resistência aos antimicrobianos",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "De 18 a 24 de novembro, todo ano, hospitais, fazendas e escolas do mundo inteiro falam da mesma coisa: remédio que para de funcionar. Bactéria se multiplica depressa e erra ao copiar o próprio DNA. Quando um antibiótico mata quase todas, a que sobra por acaso com uma mutação protetora passa a ser a dona do lugar, e ainda pode entregar o gene de resistência a vizinhas de outra espécie. Por isso o uso sem necessidade em gente, em criação animal e em lavoura acelera o problema. O tema de 2026 pede uma única ação em saúde humana, animal e ambiental para prevenir a resistência agora, e a semana coincide com o novo Plano de Ação Global 2026 a 2036, que fixa meta de reduzir as mortes humanas associadas a bactérias resistentes.",
-  "confianca": "agenda",
-  "fonte": "Organização Mundial da Saúde, campanha World AMR Awareness Week 2026 (who.int/campaigns/world-amr-awareness-week/world-amr-awareness-week-2026)"
- },
- {
-  "area": "biologia",
-  "titulo": "Parasita de cavalo e de gato aparece em golfinho da costa brasileira",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um boto-cinza encalhado numa praia brasileira carregava no corpo um protozoário que se conhece de pasto: Sarcocystis neurona, o causador de uma doença neurológica de cavalos. É o primeiro registro no mundo nessa espécie de golfinho. Pesquisadores da USP testaram 1.103 amostras de tecido de 159 cetáceos de 21 espécies, encalhados entre 2004 e 2022 do Ceará ao Rio Grande do Sul, e acharam protozoários em 14 animais. Nos bichos costeiros apareceu também o Toxoplasma gondii, o da toxoplasmose: a hipótese é que chuva e rio levem até o mar os oocistos, cápsulas muito resistentes eliminadas nas fezes de animais de terra. Já nas espécies de alto-mar, como a cachalote-anã e a baleia-bicuda-de-cuvier, surgiu uma linhagem de Sarcocystis ainda sem nome, que talvez circule por fezes de aves marinhas.",
-  "confianca": "agenda",
-  "fonte": "Soares, R. M., Faita, T., Keid, L. B., Catão-Dias, J. L. e colaboradores, 2026, Veterinary Research Communications; Agência FAPESP, 12/11/2026 (agencia.fapesp.br, notícia 59604)"
- },
- {
-  "area": "biologia",
-  "titulo": "Uma borboleta comum eram três",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A borboleta-zebra-de-mosaico pousa de cabeça para baixo em tronco de árvore do México ao sudeste do Brasil, e desde Lineu, em 1758, levava um nome só: Colobura dirce. Em 2001 se separou dela uma segunda espécie, e em 12 de novembro saiu a terceira, Colobura cryptica, que vive do sul do México ao pé dos Andes. Tudo começou com uma foto: lagartas sem as marcas creme de costume, comendo uma embaúba jovem na Venezuela. Os adultos são quase idênticos a olho nu, mas as asas refletem ultravioleta em comprimentos de onda diferentes (em média 376, 370 e 344 nanômetros), sinal que as borboletas enxergam e nós não. O DNA do núcleo não mostrou cruzamento entre as três, mesmo voando nas mesmas matas.",
-  "confianca": "agenda",
-  "fonte": "Sapkota, A., Orellana, A., Grishin, N. V., Janzen, D. H., Hallwachs, W., Willmott, K. R. e colaboradores, 2026, Zootaxa 5802(2), doi 10.11646/zootaxa.5802.2.4; Florida Museum of Natural History, 12/11/2026"
- },
- {
-  "area": "biologia",
-  "titulo": "Gralha decide em 235 milésimos de segundo",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Dois pontos de luz se mexem na tela e a gralha-preta já bicou a resposta. Neurobiólogos da Universidade de Tübingen, na Alemanha, mediram quanto tempo duas gralhas (Corvus corone) levam para dizer se uma nuvem de pontos anda para a esquerda ou para a direita: cerca de 235 milissegundos em média, o dobro da velocidade de humanos e de macacos na mesma tarefa, com acerto perto de 100% quando o sinal é claro. Os neurônios de uma região do cérebro da ave que faz papel parecido com o do nosso córtex pré-frontal já separavam as duas direções uns 70 milissegundos depois de os pontos aparecerem. Os autores suspeitam que voar e catar comida com o bico tenham cobrado essa pressa ao longo da evolução, mas o mecanismo ainda não está explicado.",
-  "confianca": "agenda",
-  "fonte": "Schmidbauer, P. e Nieder, A., 2026, Science 394(6822), p. 445, doi 10.1126/science.aed6459; Universidade de Tübingen, 12/11/2026"
- },
- {
-  "area": "biologia",
-  "titulo": "A Origem das Espécies chega às livrarias, 167 anos atrás",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 24 de novembro de 1859, uma quinta-feira, a editora de John Murray pôs à venda em Londres um livro de capa verde escrito por Charles Darwin. A tiragem era de 1.250 exemplares e os livreiros encomendaram tudo de saída. A ideia central cabe em poucas linhas: nascem mais indivíduos do que o ambiente sustenta, eles diferem entre si, parte dessa diferença é herdada, e os que por acaso se saem melhor deixam mais filhos. Repetido por um tempo imenso, isso muda as espécies. Darwin não sabia o que era um gene; a genética veio depois e encaixou. A data virou o Dia da Evolução, lembrado em museus e universidades de vários países.",
-  "confianca": "agenda",
-  "fonte": "Darwin, C., 1859, On the Origin of Species, John Murray, Londres; Darwin Online (darwin-online.org.uk), registro da primeira edição"
+  "fonte": "Nobel Prize Outreach, Robert Koch, biographical (nobelprize.org/prizes/medicine/1905/koch/biographical)"
  },
  {
   "area": "geociencias",
-  "titulo": "Kilauea pode voltar a jorrar lava entre 18 e 22 de novembro",
-  "data": "2026-11-18",
+  "titulo": "Dia Mundial do Solo",
+  "data": "2026-12-05",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No cume do Kilauea, no Havaí, as bocas da cratera Halemaumau soltam por enquanto só brilho e respingos. O vulcão está no intervalo entre dois episódios de uma erupção que vai e volta: o 56º terminou em 5 de novembro, com fontes de lava de cerca de 200 metros. Desde então o chão do cume voltou a inchar, uns 13 microrradianos de inclinação medidos pelos instrumentos, sinal de que o reservatório raso está se enchendo de magma outra vez. Quando a pressão passa do ponto, o gás dissolvido se expande e empurra a lava para o alto, como refrigerante sacudido. O Observatório de Vulcões do Havaí calcula que o episódio 57 venha entre 18 e 22 de novembro. Em 14 de novembro a emissão de dióxido de enxofre estava em torno de 2.000 toneladas por dia.",
-  "confianca": "confirmar",
-  "fonte": "USGS, Hawaiian Volcano Observatory, atualização diária do Kilauea de 15/11/2026 (usgs.gov/programs/VHP/volcano-updates)"
+  "descricao": "Pise num canteiro de terra escura depois da chuva e você está em cima de um sistema vivo que leva séculos para formar poucos centímetros. A FAO e a ONU marcam o 5 de dezembro como o dia de lembrar que o solo filtra água, guarda carbono e sustenta quase tudo o que se come, e que erosão e compactação o consomem bem mais depressa do que ele se refaz.",
+  "confianca": "agenda",
+  "fonte": "Organização das Nações Unidas para a Alimentação e a Agricultura, World Soil Day (fao.org/world-soil-day)"
  },
  {
   "area": "geociencias",
-  "titulo": "Um parente gigante do galo-do-mato na caverna do hobbit",
-  "data": "2026-11-19",
+  "titulo": "Apollo 17 decola de noite e fotografa a Terra inteira, 1972",
+  "data": "2026-12-07",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Metade de um osso da perna, escavado em 2009 na caverna de Liang Bua, na ilha de Flores, Indonésia, bastou para dar nome a uma ave extinta: Megapodius rokusi. É a mesma caverna do Homo floresiensis, o pequeno humano apelidado de hobbit. Megápodes são aves de chão que não chocam os ovos: enterram em montes de folhas ou em areia quente e deixam o calor do ambiente fazer o serviço. A nova espécie pesava cerca de 3,9 quilos, contra 0,5 a 1,2 quilo do único megápode que vive hoje em Flores, e o osso é maior que o de qualquer outro do gênero, vivo ou fóssil. Os sedimentos têm entre 190 mil e 120 mil anos. É o primeiro megápode fóssil descrito na Wallacea, a faixa de ilhas entre a Ásia e a Austrália. Ninguém sabe ainda se voava nem quando desapareceu.",
+  "descricao": "Quem vê hoje a foto da Terra como bola de gude azul, com a África no topo e a Antártida embaixo, está olhando para o que a tripulação da Apollo 17 registrou no caminho para a Lua. A nave partiu da Flórida em 7 de dezembro de 1972, o único lançamento noturno do programa, e o Sol ficava atrás dos astronautas, de modo que o planeta aparece todo iluminado. É a imagem conhecida como Blue Marble, e foi a última vez que humanos saíram da órbita da Terra.",
   "confianca": "agenda",
-  "fonte": "Meijer, H. J. M. e colaboradores (University Museum of Bergen), 2026, Alcheringa: An Australasian Journal of Palaeontology, publicado online em 22/10/2026"
+  "fonte": "NASA, Apollo 17 Mission (nasa.gov/mission/apollo-17) e NASA Image and Video Library, AS17-148-22727"
  },
  {
   "area": "geociencias",
-  "titulo": "O dia em que um lago inteiro desceu pelo ralo",
-  "data": "2026-11-20",
+  "titulo": "Dia Internacional das Montanhas",
+  "data": "2026-12-11",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na manhã de 20 de novembro de 1980, pescadores do lago Peigneur, na Louisiana (Estados Unidos), viram a água começar a girar. Uma sonda de petróleo tinha furado, por erro de posição, o teto de uma mina de sal que ficava debaixo do lago. A água doce entrou pelo furo, dissolveu o sal em volta e alargou a passagem até virar um redemoinho que engoliu a plataforma, barcaças e um pedaço da margem. O canal que ligava o lago ao golfo do México passou a correr ao contrário, puxando água salgada para dentro. Os 55 mineiros que estavam no subsolo saíram todos com vida. O lago, que era raso e doce, ficou fundo e salobro, e continua assim.",
+  "descricao": "Quem olha uma serra ao longe vê uma caixa d'água: neve e chuva que ficam presas nas altitudes alimentam rios dos quais depende boa parte da humanidade. A ONU dedica o 11 de dezembro às montanhas, onde o aquecimento do clima derrete geleiras e muda o ritmo da água que desce para os vales.",
   "confianca": "agenda",
-  "fonte": "Mine Safety and Health Administration (EUA), relatório de investigação da inundação da mina Jefferson Island, 1981"
+  "fonte": "Organização das Nações Unidas, International Mountain Day (fao.org/international-mountain-day)"
  },
  {
   "area": "geociencias",
-  "titulo": "Anfíbio de armadura vivia no mar há 237 milhões de anos",
-  "data": "2026-11-21",
+  "titulo": "Amundsen chega ao Polo Sul, 1911",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Sapo, rã e salamandra não aguentam água salgada: menos de 2% das espécies de anfíbios de hoje toleram sal. Por isso chamam atenção os dois esqueletos achados na província de Guizhou, na China, em rochas de um mar do Triássico que ficava a centenas de quilômetros de qualquer terra firme. O bicho, batizado Gerrothorax maritimus, tinha perto de 90 centímetros, corpo largo e chato e placas ósseas sob a pele. A proporção de isótopos de estrôncio nos ossos bate com a da água do mar daquela época, o que indica vida inteira no oceano. A proposta dos autores é que a armadura impedia a pele de absorver água salgada, e que o animal bebia pela boca e eliminava o sal pelas brânquias, parado no fundo à espera da presa.",
+  "descricao": "No fim do verão austral, com sol 24 horas por dia, cinco noruegueses com cachorros e esquis chegaram ao ponto mais ao sul da Terra em 14 de dezembro de 1911, mais de um mês antes da expedição britânica de Scott. Amundsen apostou em cães, esquis e depósitos de comida bem marcados, e cada escolha pesou na corrida pelo gelo.",
   "confianca": "agenda",
-  "fonte": "Diao, L., Motani, R., Jiang, D., Hao, J. e Wang, S., 2026, Nature Ecology & Evolution; Universidade da Califórnia em Davis, 10/11/2026"
- },
- {
-  "area": "geociencias",
-  "titulo": "Lucy sai da terra em Hadar, 1974",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um pedaço de osso de braço brilhando numa encosta seca da região de Afar, na Etiópia: foi o que Donald Johanson e Tom Gray viram em 24 de novembro de 1974. Em volta havia mais, e no fim das contas saiu dali cerca de 40% do esqueleto de uma fêmea de pouco mais de um metro de altura, catalogada como AL 288-1 e apelidada Lucy. As camadas de cinza vulcânica acima e abaixo permitiram datar o fóssil em torno de 3,2 milhões de anos. A bacia e o joelho mostram que ela andava ereta, com um cérebro ainda do tamanho do de um chimpanzé: o andar em dois pés veio antes da cabeça grande. A espécie recebeu o nome Australopithecus afarensis em 1978.",
-  "confianca": "agenda",
-  "fonte": "Johanson, D. C. e Taieb, M., 1976, Plio-Pleistocene hominid discoveries in Hadar, Ethiopia, Nature 260; Johanson, White e Coppens, 1978, Kirtlandia 28"
- },
- {
-  "area": "geociencias",
-  "titulo": "Superlua de novembro puxa a maré",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A lua cheia desta terça nasce perto do pôr do sol parecendo um pouco maior e mais clara que o normal. A órbita da Lua é uma elipse, e desta vez a fase cheia cai perto do ponto mais próximo da Terra: 360.768 quilômetros de distância. É a segunda das três superluas de 2026 (a de janeiro já passou, e a de 24 de dezembro chega mais perto ainda, a 356.740 quilômetros). No litoral, o efeito que importa é outro. Em lua cheia, Sol e Lua puxam a água do mar alinhados, e com a Lua mais perto o puxão cresce: a preamar sobe mais e a baixa-mar recua mais nos dias em volta. Quem pesca, navega ou mora em rua que alaga com maré alta deve olhar a tábua de marés do porto mais próximo.",
-  "confianca": "agenda",
-  "fonte": "Star Walk, Supermoon 2026, tabela de distâncias das luas cheias; BBC Sky at Night Magazine, Supermoons 2026"
+  "fonte": "Roald Amundsen, The South Pole, 1912 (Fram Museum, frammuseum.no)"
  },
  {
   "area": "ciencia",
-  "titulo": "CERN flagra o decaimento de uma partícula que quase nunca acontece",
-  "data": "2026-11-17",
+  "titulo": "A sonda Galileo mergulha em Júpiter, 1995",
+  "data": "2026-12-07",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Depois de 40 anos de busca, o experimento LHCb, no grande acelerador do CERN, na fronteira entre a Suíça e a França, encontrou sinal de um méson B que se desfaz em um múon e um antimúon. Acontece mais ou menos uma vez a cada 10 bilhões de decaimentos dessa partícula. O resultado, apresentado em 9 de novembro, tem significância de 3,0 sigmas com os dados de 2024 e 2025 e de 3,2 sigmas somando os de 2011 a 2018: passa da linha que os físicos chamam de evidência, mas ainda não dos 5 sigmas exigidos para dizer descoberta. Processos tão raros interessam porque qualquer partícula desconhecida que participasse deles mudaria a frequência. Por enquanto, a medida bate com o que o Modelo Padrão prevê.",
+  "descricao": "Em 7 de dezembro de 1995, uma cápsula do tamanho de uma panela entrou na atmosfera de Júpiter a cerca de 170 mil km/h e mediu o gigante por dentro durante quase uma hora, até ser esmagada pela pressão. Foi a primeira e até hoje a única sonda a entrar na atmosfera do planeta. Ela mostrou ventos muito fortes e menos água do que se previa.",
   "confianca": "agenda",
-  "fonte": "CERN, colaboração LHCb, comunicado e seminário de 09/11/2026 (home.cern)"
+  "fonte": "NASA Science, Galileo Mission to Jupiter (science.nasa.gov/mission/galileo)"
  },
  {
   "area": "ciencia",
-  "titulo": "Uma molécula que reorganiza o vidro por dentro",
-  "data": "2026-11-19",
-  "hora": null,
+  "titulo": "Cerimônia do Nobel em Estocolmo",
+  "data": "2026-12-10",
+  "hora": "15:00",
   "duracao_min": 30,
-  "descricao": "Vidro é um sólido com os átomos fora de ordem, congelados como estavam no líquido. Químicos de Dortmund, na Alemanha, trabalham com um tipo recente, feito de redes de metal e moléculas orgânicas, que costuma estragar antes de fundir. A saída que publicaram em novembro foi misturar 1,10-fenantrolina: a molécula age como fundente, baixando a temperatura em que o material derrete, e ao mesmo tempo se prende aos átomos de cobalto, desalojando parte das ligações antigas. Cada cobalto passa a ter mais vizinhos, e isso fica gravado no vidro quando ele esfria. Mudando a dose de fenantrolina, muda-se a estrutura, e com ela as propriedades. A confirmação veio por espectroscopia de absorção de raios X.",
+  "descricao": "No dia da morte de Alfred Nobel, em 1896, a Sala de Concertos de Estocolmo recebe os laureados em física, química, medicina, literatura e economia, que ouvem o rei da Suécia entregar a medalha. O Nobel da Paz é entregue no mesmo dia em Oslo, na Noruega. Os nomes de 2026 estão no site do prêmio.",
   "confianca": "agenda",
-  "fonte": "Weiß, J.-B., Henke, S. e colaboradores, 2026, Flux-mediated ligand exchange restructures metal-organic framework glasses, Nature Materials, doi 10.1038/s41563-026-02712-5; TU Dortmund, 05/11/2026"
+  "fonte": "Nobel Prize Outreach, programa da cerimônia 2026 (nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026)"
  },
  {
   "area": "ciencia",
-  "titulo": "E = mc² sai impresso, 121 anos atrás",
-  "data": "2026-11-21",
+  "titulo": "Geminidas: a chuva de meteoros mais generosa do ano",
+  "data": "2026-12-13",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Três páginas. Foi o que Albert Einstein, então funcionário do escritório de patentes de Berna, precisou para o artigo que a revista alemã Annalen der Physik publicou em 21 de novembro de 1905, com uma pergunta no título: a inércia de um corpo depende da energia que ele contém? A resposta era sim. Um corpo que emite luz perde massa, na proporção da energia dividida pelo quadrado da velocidade da luz. Como esse número é enorme, pouquíssima massa equivale a muita energia: é a conta por trás do brilho do Sol, que converte massa em luz o tempo todo, e das usinas nucleares. A forma famosa da equação, com a energia isolada do lado esquerdo, só apareceu depois.",
+  "descricao": "Quem sair de casa na noite de 13 para 14 de dezembro, longe das luzes, vai ver riscos de luz cruzando o céu a partir da constelação de Gêmeos. A origem é um asteroide, o 3200 Phaethon: a Terra atravessa a trilha de poeira e pedrinhas que ele deixa, e cada grão queima ao entrar na atmosfera a cerca de 35 km por segundo. O radiante fica mais alto por volta das 2h locais, e a Lua crescente de cerca de 16% se põe cedo e deixa o céu escuro. A atividade vai de 4 a 20 de dezembro.",
   "confianca": "agenda",
-  "fonte": "Einstein, A., 1905, Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?, Annalen der Physik 18, p. 639 a 641"
+  "fonte": "Space.com, matéria de 4/12/2026 sobre as Geminidas 2026 (space.com/stargazing/meteor-showers)"
  },
  {
   "area": "ciencia",
-  "titulo": "Dia de Fibonacci: 1, 1, 2, 3",
-  "data": "2026-11-23",
+  "titulo": "Planck apresenta a lei da radiação, 1900",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Conte as espirais de uma pinha ou do miolo de um girassol, num sentido e no outro: quase sempre dão dois números vizinhos da sequência em que cada termo é a soma dos dois anteriores (1, 1, 2, 3, 5, 8, 13, 21...). Escrito à moda americana, mês antes do dia, 23 de novembro vira 11/23, e por isso matemáticos e professores festejam hoje. A sequência entrou na Europa em 1202, no Liber Abaci de Leonardo de Pisa, o Fibonacci, num problema sobre casais de coelhos, embora matemáticos indianos já a conhecessem séculos antes, estudando métrica de poesia. A planta não sabe fazer conta: cada folha ou semente nova nasce no maior espaço livre deixado pelas anteriores, e essa regra simples de empacotamento gera os números.",
+  "descricao": "Um forno aquecido muda de cor do vermelho ao branco, e a física do século 19 não explicava a mistura de cores. Em 14 de dezembro de 1900, Max Planck apresentou à Sociedade Alemã de Física a fórmula que concordava com as medidas, ao custo de supor que a energia é trocada em pacotes. Esse dia é tratado como o nascimento da teoria quântica.",
   "confianca": "agenda",
-  "fonte": "Fibonacci (Leonardo de Pisa), 1202, Liber Abaci, cap. 12; Singh, P., 1985, The so-called Fibonacci numbers in ancient and medieval India, Historia Mathematica 12"
- },
- {
-  "area": "ciencia",
-  "titulo": "O jornal conta que o universo é maior que a Via Láctea, 1924",
-  "data": "2026-11-23",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 23 de novembro de 1924, o New York Times publicou uma nota curta: o astrônomo Edwin Hubble, no observatório do monte Wilson, na Califórnia, tinha confirmado que as nebulosas espirais são sistemas de estrelas como o nosso. Até ali se discutia se aquelas manchas no céu eram nuvens dentro da Via Láctea. Hubble achou em Andrômeda estrelas que pulsam, as cefeidas. Henrietta Leavitt tinha mostrado anos antes que, nesse tipo de estrela, o tempo de cada pulso entrega o brilho verdadeiro. Comparando com o brilho que chega aqui, sai a distância, e ela era grande demais para caber na nossa galáxia. O resultado formal foi lido numa reunião de astrônomos em 1º de janeiro de 1925.",
-  "confianca": "agenda",
-  "fonte": "The New York Times, 23/11/1924, Finds spiral nebulae are stellar systems; Hubble, E., 1925, Cepheids in spiral nebulae, Publications of the American Astronomical Society 5"
+  "fonte": "Nobel Prize Outreach, Max Planck, Nobel Lecture 1920 (nobelprize.org/prizes/physics/1918/planck/lecture)"
  },
  {
   "area": "tecnologia",
-  "titulo": "Xiaomi apresenta em Paris a linha 18 Pro",
-  "data": "2026-11-17",
-  "hora": "10:00",
-  "duracao_min": 60,
-  "descricao": "Às 14h de Paris (10h em Brasília), a Xiaomi faz o lançamento global dos celulares 18 Pro e 18 Pro Max, já vendidos na China. A data foi confirmada pela própria empresa. É o momento em que se ficam conhecendo preço e países de venda fora do mercado chinês. Um detalhe a observar: os registros de certificação das versões globais indicam baterias menores que as dos modelos chineses, diferença que costuma vir de regras de transporte e de homologação de cada região.",
+  "titulo": "A demonstração que mostrou mouse, janelas e links, 1968",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Numa tarde de 9 de dezembro de 1968, em San Francisco, Douglas Engelbart ficou 90 minutos mostrando ao vivo a uma plateia de engenheiros um mouse, janelas, hipertexto e edição de texto compartilhada com alguém a distância. A apresentação ficou conhecida como a mãe de todas as demonstrações.",
   "confianca": "agenda",
-  "fonte": "Xiaomi, anúncio oficial da data; The Tech Outlook, 10/11/2026; Beebom Gadgets, agenda de lançamentos de 16 a 22/11/2026"
+  "fonte": "SRI International e Stanford, The Mother of All Demos (dougengelbart.org/content/view/209)"
  },
  {
   "area": "tecnologia",
-  "titulo": "Semana dos supercomputadores em Chicago",
-  "data": "2026-11-18",
+  "titulo": "Ada Lovelace nasceu em 1815",
+  "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "De 15 a 20 de novembro, mais de 14 mil pessoas que constroem e usam as maiores máquinas de cálculo do planeta se reúnem no McCormick Place, em Chicago, para a SC26. É na SC de novembro que sai, todo ano, a segunda edição da lista TOP500, o ranking dos computadores mais rápidos do mundo, medido por um teste padrão de resolução de sistemas de equações. Na lista de junho, divulgada em Hamburgo, a liderança passou para o chinês LineShine, de Shenzhen, com 2,198 exaflops (mais de 2 quintilhões de operações por segundo), mais de 20% à frente do americano El Capitan. Previsão de tempo, projeto de remédio e treino de modelos de inteligência artificial rodam em máquinas desse porte.",
+  "descricao": "Quem escreve um programa hoje segue um raciocínio que Ada Lovelace publicou em 1843, ao anotar a máquina analítica de Babbage: ela descreveu um método passo a passo para calcular números de Bernoulli e notou que a máquina poderia manipular símbolos, não apenas números. Nasceu em 10 de dezembro de 1815.",
   "confianca": "agenda",
-  "fonte": "TOP500, 67ª lista, 23/06/2026 (top500.org); SC26, ACM/IEEE Supercomputing Conference, Chicago, 15 a 20/11/2026"
+  "fonte": "Computer History Museum, Ada Lovelace (computerhistory.org) e Science Museum Group, Ada Lovelace"
  },
  {
   "area": "tecnologia",
-  "titulo": "Windows 1.0 chega às lojas, 1985",
-  "data": "2026-11-20",
+  "titulo": "O primeiro sinal de rádio atravessa o Atlântico, 1901",
+  "data": "2026-12-12",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Em 20 de novembro de 1985 a Microsoft começou a vender um programa que rodava por cima do MS-DOS e trocava a tela preta de comandos por janelas, menus e um ponteiro de mouse. Custava 99 dólares e pedia 256 kilobytes de memória. As janelas ainda não podiam ficar umas sobre as outras, só lado a lado, e vinham junto uma calculadora, um bloco de notas, o Paint e o jogo Reversi. Vendeu pouco. A ideia de apontar e clicar em vez de decorar comandos, nascida nos laboratórios da Xerox e popularizada pelo Macintosh no ano anterior, só tomaria conta dos PCs com a versão 3.0, em 1990.",
+  "descricao": "Num barracão de Signal Hill, na Terra Nova, Marconi segurou um fone e ouviu três pontinhos em código Morse vindos da Inglaterra, a mais de 3 mil km. Era 12 de dezembro de 1901, e o sinal sem fio cruzou o oceano pela primeira vez. A antena era uma pipa a dezenas de metros de altura.",
   "confianca": "agenda",
-  "fonte": "Microsoft, comunicado de lançamento do Windows 1.0, 20/11/1985; Computer History Museum, Timeline of Computer History, 1985"
- },
- {
-  "area": "tecnologia",
-  "titulo": "Primeira ligação permanente da rede que virou a internet",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 21 de novembro de 1969 ficou no ar, de vez, a linha entre um computador da Universidade da Califórnia em Los Angeles e outro do Instituto de Pesquisa de Stanford. Era o primeiro enlace fixo da ARPANET, três semanas depois da primeira mensagem de teste. No começo de dezembro a rede tinha quatro pontos, com Santa Barbara e Utah. A novidade estava no jeito de mandar a informação: em vez de reservar um fio inteiro para cada conversa, como no telefone, a mensagem era picada em pacotes que viajavam cada um pelo caminho livre e se remontavam na chegada. A internet de hoje funciona pelo mesmo princípio.",
-  "confianca": "agenda",
-  "fonte": "Computer History Museum, Internet History 1962 to 1992; UCLA, registro do IMP de Leonard Kleinrock, 1969"
+  "fonte": "Nobel Prize Outreach, Guglielmo Marconi, biographical (nobelprize.org/prizes/physics/1909/marconi/biographical)"
  },
  {
   "area": "musica",
-  "titulo": "Villa-Lobos, 67 anos sem ele",
-  "data": "2026-11-17",
+  "titulo": "Sibelius nasce em 1865",
+  "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Heitor Villa-Lobos morreu no Rio de Janeiro em 17 de novembro de 1959, aos 72 anos. Deixou cerca de mil obras e um jeito de juntar o que parecia separado: aprendeu violão com os chorões das ruas do Rio, viajou pelo interior do Brasil ouvindo cantigas, e levou tudo para a orquestra. Nas nove Bachianas Brasileiras, pôs melodia brasileira sobre a arquitetura de Bach. O Trenzinho do Caipira, final da segunda, imita com cordas e percussão uma locomotiva pegando velocidade. Os Choros, a série para violão e os quartetos de cordas seguem no repertório de orquestras e violonistas do mundo todo. O museu que guarda seu acervo fica em Botafogo, no Rio.",
+  "descricao": "A Finlândia ouvida em Finlandia, com seus metais graves e a melodia que virou hino, foi escrita por Jean Sibelius, nascido em 8 de dezembro de 1865. A obra de 1899 serviu de símbolo de identidade quando o país ainda fazia parte do Império Russo.",
   "confianca": "agenda",
-  "fonte": "Museu Villa-Lobos (Ibram, Rio de Janeiro), cronologia e catálogo de obras"
+  "fonte": "Sibelius Museum, Turku, e Finnish Music Information Centre, Jean Sibelius (fimic.fi)"
  },
  {
   "area": "musica",
-  "titulo": "Tambores na véspera da Consciência Negra, no Rio",
-  "data": "2026-11-19",
+  "titulo": "Kid Cudi lança Visions in the Night",
+  "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "O Teatro Nelson Rodrigues, no centro do Rio de Janeiro, recebe nesta quinta o Festival Repique do Tambor, com a bateria da Estação Primeira de Mangueira, o bloco afro Ilê Aiyê, de Salvador, Bixiga 70, Majur, Virgínia Rodrigues, Afrojazz e Agnes Nunes. No dia seguinte, 20 de novembro, o Brasil lembra a morte de Zumbi dos Palmares, em 1695, feriado nacional desde 2024. O Ilê Aiyê, fundado em 1974 no bairro da Liberdade, foi o primeiro bloco afro do carnaval baiano, e abriu caminho para os que vieram depois.",
+  "descricao": "O álbum chega às plataformas nesta quinta, segundo a agenda de lançamentos de dezembro.",
   "confianca": "confirmar",
-  "fonte": "Mapa dos Festivais, 54 festivais para ir em novembro de 2026; Lei 14.759/2023 (feriado de 20 de novembro)"
+  "fonte": "InMusic Blog, December 2026 album releases (inmusicblog.com/new-music/december-2026-album-releases)"
  },
  {
   "area": "musica",
-  "titulo": "Eddie Vedder e Roger Daltrey no Ibirapuera",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 240,
-  "descricao": "De sexta a domingo, o Parque Ibirapuera, em São Paulo, vira palco do Best of Blues and Rock. Na sexta e no domingo fecha a noite Eddie Vedder, a voz do Pearl Jam, com Glen Hansard e Samuel Rosa na mesma escalação. No sábado é a vez de Roger Daltrey, do The Who, ao lado de Chris Isaak e de Christone Kingfish Ingram, guitarrista do Mississippi nascido em 1999 e criado em Clarksdale, a cidade onde o blues do delta tomou forma. A organização ainda atualiza horários e pode acrescentar nomes.",
-  "confianca": "confirmar",
-  "fonte": "Mapa dos Festivais, página do Best of Blues and Rock 2026, consultada em 16/11/2026"
- },
- {
-  "area": "musica",
-  "titulo": "Discos da sexta: Oxygène faz 50 anos",
-  "data": "2026-11-20",
+  "titulo": "Berlioz nasce em 1803",
+  "data": "2026-12-11",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Sexta é o dia em que o mundo inteiro recebe disco novo ao mesmo tempo, costume fixado pela indústria em 2015. Nesta, sai a edição de 50 anos de Oxygène, do francês Jean-Michel Jarre, gravado em 1976 num estúdio caseiro em Paris com sintetizadores analógicos e que mostrou que música eletrônica instrumental podia vender milhões. Também chegam Live in Mexico City, do Rammstein, Lucro Sucio; Unfinished Business, do The Mars Volta, Crown in the Grave, do Trivium, OTIS, do rapper Conway the Machine, e as edições de 25 anos de Reveal, do R.E.M., e de The Look of Love, de Diana Krall.",
-  "confianca": "confirmar",
-  "fonte": "Consequence, 2026 Albums: New and Upcoming Music Releases, calendário de 20/11/2026; IFPI, 2015, adoção da sexta como dia global de lançamentos"
- },
- {
-  "area": "musica",
-  "titulo": "Santa Cecília, o dia de quem toca",
-  "data": "2026-11-22",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Missa com coral e orquestra, banda na praça, roda de choro: 22 de novembro é o dia de Santa Cecília no calendário católico, e por causa dela é o Dia do Músico no Brasil e em boa parte do mundo. Cecília foi uma mártir romana dos primeiros séculos. A tradição conta que, durante a festa do próprio casamento, enquanto os instrumentos tocavam, ela cantava a Deus em silêncio, no coração. Daí veio o patronato, firmado no fim da Idade Média, quando ela passou a ser pintada com um pequeno órgão nas mãos. Purcell, Händel e Britten (que nasceu justamente num 22 de novembro, em 1913) escreveram obras para a data.",
+  "descricao": "Quem ouve a Sinfonia Fantástica ouve um compositor de 26 anos, nascido em 11 de dezembro de 1803, pondo uma orquestra grande a contar uma obsessão amorosa, com tema recorrente que muda de cara a cada movimento. Estreou em Paris em 1830.",
   "confianca": "agenda",
-  "fonte": "Martirológio Romano, 22 de novembro; Britten, B., 1942, Hymn to St Cecilia, op. 27"
+  "fonte": "Bibliothèque nationale de France, Hector Berlioz (data.bnf.fr)"
+ },
+ {
+  "area": "musica",
+  "titulo": "Trilha de Grand Theft Auto VI assinada pelo Justice",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A dupla francesa de música eletrônica aparece na agenda de lançamentos de dezembro com a trilha original do jogo, marcada para 11 de dezembro. A informação vem de uma agenda de imprensa e pode mudar.",
+  "confianca": "confirmar",
+  "fonte": "InMusic Blog, December 2026 album releases (inmusicblog.com/new-music/december-2026-album-releases)"
  },
  {
   "area": "letras",
-  "titulo": "Sheila Hicks abre mostra em Milão",
-  "data": "2026-11-17",
+  "titulo": "Emily Dickinson nasce em 1830",
+  "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Fios de lã, linho e algodão empilhados, trançados e pendurados do teto ocupam a partir de hoje o PAC, o Pavilhão de Arte Contemporânea de Milão, na Itália. A exposição In the Thread of Love, da americana Sheila Hicks, fica em cartaz até 14 de fevereiro de 2027. Hicks nasceu em 1934, estudou pintura em Yale e, numa viagem pela América do Sul nos anos 1950, aprendeu com tecelãs andinas as técnicas que levaram seu trabalho para o fio. Desde então trata o tecido como escultura, e mora em Paris há décadas.",
-  "confianca": "confirmar",
-  "fonte": "nss g-club, O que fazer em novembro de 2026, agenda de exposições; PAC Padiglione d'Arte Contemporanea, Milão"
+  "descricao": "Quase toda a obra dela veio a público só depois da morte: poemas curtos, pontuação própria e hífens, escritos em Amherst, Massachusetts, a partir de 10 de dezembro de 1830, data de nascimento.",
+  "confianca": "agenda",
+  "fonte": "Emily Dickinson Museum, Amherst (emilydickinsonmuseum.org)"
  },
  {
   "area": "letras",
-  "titulo": "Noite do National Book Award em Nova York",
-  "data": "2026-11-18",
-  "hora": "22:00",
-  "duracao_min": 120,
-  "descricao": "Às 20h de Nova York (22h em Brasília) começa a 77ª cerimônia do National Book Award, o principal prêmio literário dos Estados Unidos, com transmissão gratuita pelo site da fundação e pelo YouTube. São 25 finalistas, cinco em cada categoria: ficção, não ficção, poesia, literatura traduzida e literatura para jovens. Na ficção concorrem, entre outros, a mexicana Valeria Luiselli e a haitiano-americana Edwidge Danticat. Entre os traduzidos estão o norueguês Karl Ove Knausgaard, o senegalês Mohamed Mbougar Sarr e a indonésia Intan Paramaditha. Salman Rushdie recebe a medalha pelo conjunto da obra. O ator Kyle MacLachlan apresenta a noite.",
+  "titulo": "Solzhenitsyn nasce em 1918",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Autor de Um dia na vida de Ivan Deníssovitch, nasceu em 11 de dezembro de 1918 em Kislovodsk, e recebeu o Nobel de Literatura em 1970.",
   "confianca": "agenda",
-  "fonte": "National Book Foundation, 77th National Book Awards e lista de finalistas de 2026 (nationalbook.org)"
+  "fonte": "Nobel Prize Outreach, Aleksandr Solzhenitsyn, biographical (nobelprize.org/prizes/literature/1970/solzhenitsyn/biographical)"
  },
  {
   "area": "letras",
-  "titulo": "Tolstói morre numa estação de trem, 1910",
-  "data": "2026-11-20",
+  "titulo": "Flaubert nasce em 1821",
+  "data": "2026-12-12",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Aos 82 anos, Liev Tolstói saiu de casa de madrugada, escondido, decidido a largar a vida de proprietário rural que contradizia tudo o que pregava. Pegou um trem de terceira classe, adoeceu de pneumonia no caminho e foi parar na casa do chefe da pequena estação de Astápovo, no interior da Rússia. Morreu ali em 20 de novembro de 1910 (7 de novembro no calendário russo da época), com jornalistas do mundo inteiro acampados do lado de fora. O autor de Guerra e Paz e Anna Kariênina tinha passado as últimas décadas escrevendo sobre não violência, textos que Gandhi leu e com quem trocou cartas. A estação hoje se chama Liev Tolstói.",
+  "descricao": "Autor de Madame Bovary, que passou anos polindo frase por frase em Croisset, nasceu em Rouen em 12 de dezembro de 1821. O romance saiu em folhetim em 1856 e rendeu processo por ofensa à moral.",
   "confianca": "agenda",
-  "fonte": "Museu Estatal L. N. Tolstói (Moscou), filial memorial de Astápovo; Bartlett, R., 2010, Tolstoy: A Russian Life"
- },
- {
-  "area": "letras",
-  "titulo": "Nasce Cruz e Sousa, 1861",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 24 de novembro de 1861 nasceu em Desterro, a atual Florianópolis, João da Cruz e Sousa, filho de pais negros escravizados e depois alforriados. Criado e educado na casa do antigo senhor, aprendeu francês, latim e grego, e fez jornalismo abolicionista ainda em Santa Catarina. Em 1893 publicou no Rio de Janeiro dois livros, Missal e Broquéis, que abriram o simbolismo no Brasil: poesia feita de som, de sugestão e de uma insistência na cor branca que os críticos discutem até hoje. Morreu de tuberculose em 1898, aos 36 anos. O palácio que foi sede do governo catarinense, em Florianópolis, leva o seu nome e guarda seus restos mortais.",
-  "confianca": "agenda",
-  "fonte": "Academia Brasileira de Letras, biografia do patrono Cruz e Sousa; Fundação Catarinense de Cultura, Palácio Cruz e Sousa"
+  "fonte": "Bibliothèque nationale de France, Gustave Flaubert (data.bnf.fr)"
  },
  {
   "area": "gastronomia",
-  "titulo": "Beaujolais Nouveau: o vinho que tem dia para abrir",
-  "data": "2026-11-19",
-  "hora": null,
+  "titulo": "O banquete do Nobel, com cardápio guardado em segredo",
+  "data": "2026-12-10",
+  "hora": "19:00",
   "duracao_min": 30,
-  "descricao": "Na terceira quinta-feira de novembro, bares de Lyon a Tóquio abrem na mesma data as primeiras garrafas do ano: o Beaujolais Nouveau, tinto leve da uva gamay colhida há uns dois meses no leste da França. Dá para beber tão cedo porque os cachos fermentam inteiros num tanque fechado, cheio de gás carbônico. A fermentação começa dentro de cada bago, tira cor e fruta sem puxar o tanino da casca, e o vinho sai com cheiro de banana e frutas vermelhas, para tomar fresco e logo. A festa completa 75 anos em 2026. Em 2025 foram vendidos cerca de 104 mil hectolitros, perto de 13,8 milhões de garrafas, uns 21% do volume comercializado pela região, segundo a Inter Beaujolais.",
+  "descricao": "Depois da cerimônia, cerca de 1.300 convidados jantam no salão azul da prefeitura de Estocolmo. O cardápio é segredo até a noite, e a sobremesa é servida em desfile. O jantar acompanha o prêmio desde 1901.",
   "confianca": "agenda",
-  "fonte": "Inter Beaujolais, dados de comercialização de 2025, citados por Lyon Capitale, Beaujolais nouveaux: le millésime 2026 sera lancé le 19 novembre"
- },
- {
-  "area": "gastronomia",
-  "titulo": "Peixada de tilápia no sertão dos Inhamuns",
-  "data": "2026-11-20",
-  "hora": "16:00",
-  "duracao_min": 60,
-  "descricao": "Às 16h desta sexta, no Parque de Exposições de Tauá, no sertão do Ceará, dois cozinheiros preparam diante do público a peixada de tilápia à moda da cidade. No sábado, às 18h, é a vez da buchada de tilápia, releitura de um prato que no sertão se faz com bucho de bode. A cozinha faz parte do FestBerro, feira de caprinos e ovinos que vai até 22 de novembro, com oficina de queijo artesanal, concurso de queijeiros e doce feito de queijo coalho de leite de cabra. A tilápia entra no cardápio de uma terra de bode porque os açudes do semiárido viraram criatório de peixe em tanque-rede.",
-  "confianca": "agenda",
-  "fonte": "Gastronominho, FestBerro 2026 terá festival gastronômico com peixada e buchada de tilápia em Tauá, novembro de 2026; Prefeitura de Tauá e Sebrae Ceará, programação"
- },
- {
-  "area": "gastronomia",
-  "titulo": "Cana-de-açúcar na mesa da serra da Meruoca",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Garapa moída na hora, rapadura, melado, cachaça de alambique: o Festival Gastronômico da Serra da Meruoca, na região de Sobral, no Ceará, escolheu a cana-de-açúcar como tema deste ano e vai de 19 a 21 de novembro. A serra é uma ilha úmida e fresca no meio do sertão, por isso guarda engenhos pequenos que seguem moendo. Rapadura é só caldo de cana fervido até o ponto e posto para endurecer na forma, sem refino, e assim conserva os minerais que o açúcar branco perde. À noite há shows de Waldonys, The Fevers e Sandamí.",
-  "confianca": "confirmar",
-  "fonte": "Sobral em Revista, Festival Gastronômico da Serra da Meruoca anuncia atrações musicais, 12/11/2026"
+  "fonte": "Nobel Prize Outreach, programa da cerimônia 2026 (nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026)"
  }
 ]
