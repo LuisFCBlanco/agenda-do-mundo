@@ -1,242 +1,202 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Maçaricos do Ártico nas Reentrâncias Maranhenses",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na maré baixa, nos lamaçais e praias das Reentrâncias Maranhenses, milhares de passarinhos cinzentos correm em bando pela beira d'água, enfiando o bico curto na lama em ritmo de máquina de costura. São maçaricos-rasteirinhos (Calidris pusilla), que se reproduzem na tundra do Ártico canadense e chegam ao litoral norte do Brasil para passar os meses do inverno boreal. Pesam pouco mais de 25 gramas e fazem a viagem em poucas etapas longas, por isso precisam engordar rápido comendo pequenos vermes, moluscos e crustáceos da lama. O litoral entre o Maranhão e o Amapá é uma das principais áreas de invernada da espécie no continente, e a população dela vem diminuindo.",
-  "confianca": "sazonal",
-  "fonte": "Morrison, R. I. G.; Ross, R. K. (1989), Atlas of Nearctic Shorebirds on the Coast of South America, Canadian Wildlife Service; WikiAves, página da espécie Calidris pusilla (https://www.wikiaves.com.br/wiki/macarico-rasteirinho). Gravações no xeno-canto: https://xeno-canto.org/species/Calidris-pusilla (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "A asa-branca deixa o sertão seco",
-  "data": "2026-11-18",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "No sertão de Pernambuco e da Paraíba, com a Caatinga cinzenta e sem folhas, fica difícil ouvir o arrulho grave da asa-branca (Patagioenas picazuro), a pomba grande de mancha branca na asa que só aparece quando ela voa. Na seca, as sementes e frutos que ela come escasseiam, e muitas se deslocam para áreas mais úmidas, voltando quando as chuvas trazem alimento. Esse vaivém é exatamente o que a música Asa Branca, de Luiz Gonzaga e Humberto Teixeira (1947), transformou em símbolo do sertanejo que parte e espera voltar. Quem mora perto de açudes e matas ciliares ainda a escuta nas primeiras horas, quando os bandos vão beber.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Patagioenas picazuro (https://www.wikiaves.com.br/wiki/asa-branca). Gravações no xeno-canto: https://xeno-canto.org/species/Patagioenas-picazuro (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Galo-de-campina canta na Caatinga",
-  "data": "2026-11-19",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "Nos terreiros e nas cercas do interior do Ceará e do Rio Grande do Norte, um passarinho de cabeça vermelha viva e corpo cinza e branco solta um canto curto e alegre, repetido do alto de uma estaca. É o galo-de-campina (Paroaria dominicana), ave que só existe no Brasil e é típica da Caatinga. Ele come sementes no chão e consegue atravessar a estação seca bebendo pouco, tirando parte da água do próprio alimento. Por causa do canto e da cor, é um dos pássaros mais capturados para gaiola no Nordeste, o que é crime ambiental; solto, é visto com facilidade aos pares perto das casas.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Paroaria dominicana (https://www.wikiaves.com.br/wiki/galo-de-campina). Gravações no xeno-canto: https://xeno-canto.org/species/Paroaria-dominicana (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Araras-azuis-de-lear deixam os paredões do Raso da Catarina",
-  "data": "2026-11-20",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "No Raso da Catarina, no nordeste da Bahia, os paredões de arenito ficam barulhentos ao amanhecer: araras de um azul cobalto, com uma pele amarela na base do bico, saem em bandos das fendas da rocha onde dormem e fazem ninho. É a arara-azul-de-lear (Anodorhynchus leari), que só existe nessa parte da Caatinga baiana. Elas voam dezenas de quilômetros por dia para comer o coco do licuri, palmeira que dá cachos o ano todo e sustenta a espécie na seca. Durante décadas a ave foi conhecida só por exemplares de cativeiro, até que a população selvagem foi encontrada em 1978; hoje ela é protegida por um plano de ação do ICMBio.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Anodorhynchus leari (https://www.wikiaves.com.br/wiki/arara-azul-de-lear); ICMBio, Plano de Ação Nacional para a Conservação das Araras-azuis. Gravações no xeno-canto: https://xeno-canto.org/species/Anodorhynchus-leari (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Soldadinho-do-araripe nas nascentes da chapada",
-  "data": "2026-11-21",
+  "titulo": "Vira-pedras catam comida na maré baixa do Ceará",
+  "data": "2026-12-06",
   "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "Na encosta úmida da Chapada do Araripe, no sul do Ceará, perto das nascentes que descem para o Crato e Barbalha, um passarinho branco com o topo da cabeça vermelho e cauda e asas pretas pula entre os galhos sobre a água. É o soldadinho-do-araripe (Antilophia bokermanni), descrito pela ciência só em 1998 e que vive apenas numa faixa estreita de mata ao longo dessas fontes. A fêmea, verde, constrói um ninho em forma de cestinha pendurado em galhos baixos sobre os riachos. Como depende da água que brota da chapada, a ave virou símbolo da proteção das nascentes da região.",
+  "descricao": "Na praia que a maré acabou de deixar, em Icapuí e arredores, passarinhos de perna laranja viram conchas e algas com o bico, uma por uma, atrás do que se esconde embaixo. O vira-pedras (Arenaria interpres) nasce na tundra do Ártico e passa o nosso verão no litoral brasileiro, comendo para repor o que gastou na viagem. O peito preto e vistoso da época de reprodução some aqui, e ele fica pardacento, quase igual à areia suja de alga.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Antilophia bokermanni (https://www.wikiaves.com.br/wiki/soldadinho-do-araripe); Aquasis, Plano de Ação Nacional do soldadinho-do-araripe (ICMBio). Gravações no xeno-canto: https://xeno-canto.org/species/Antilophia-bokermanni (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "WikiAves, página da espécie Arenaria interpres. Gravações no xeno-canto: https://xeno-canto.org/species/Arenaria-interpres (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "O sofrê canta nos ninhos dos outros",
-  "data": "2026-11-22",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Num pé de umbuzeiro ou de jurema no interior da Bahia e de Pernambuco, um pássaro laranja vivo, de cabeça e asas pretas, solta frases melodiosas e longas. É o sofrê, ou corrupião (Icterus jamacaii), uma das vozes mais bonitas da Caatinga. Ele tem um hábito curioso: em vez de construir, costuma ocupar ninhos fechados de gravetos feitos por outras aves, como o casaca-de-couro, às vezes expulsando os donos. O macho canta durante boa parte do dia, e a cor viva aparece de longe no cinza da mata seca.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Icterus jamacaii (https://www.wikiaves.com.br/wiki/corrupiao). Gravações no xeno-canto: https://xeno-canto.org/species/Icterus-jamacaii (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Bandos de jandaia nos babaçuais",
-  "data": "2026-11-23",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nos babaçuais do Maranhão e do Piauí, bandos de periquitos amarelo-alaranjados com asas verdes passam gritando em voo rápido e pousam juntos nas palmeiras e nas árvores frutíferas. É a jandaia-verdadeira (Aratinga jandaya), que só existe no Nordeste brasileiro. Ela se alimenta de frutos e sementes e circula entre a mata, o Cerrado e as roças conforme o que está maduro, por isso aparece em cajueiros e mangueiras nesta época. O nome jandaia vem do tupi e está no romance Iracema, de José de Alencar, onde a ave acompanha a heroína.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Aratinga jandaya (https://www.wikiaves.com.br/wiki/jandaia-verdadeira). Gravações no xeno-canto: https://xeno-canto.org/species/Aratinga-jandaya (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Batuíras-de-bando nas coroas de areia de Pernambuco",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nas coroas de areia que a maré baixa descobre no litoral norte de Pernambuco, como a Coroa do Avião, em Igarassu, pequenas aves de dorso pardo e um colar preto no peito correm, param de repente e bicam a areia. É a batuíra-de-bando (Charadrius semipalmatus), que cria os filhotes no Ártico da América do Norte e passa estes meses no litoral brasileiro. O jeito de caçar, correndo e parando, é diferente do dos maçaricos: ela enxerga a presa, um verme ou crustáceo, antes de bicar. Os bandos se concentram na maré baixa e se juntam nos pontos mais altos da coroa quando a água sobe.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Charadrius semipalmatus (https://www.wikiaves.com.br/wiki/batuira-de-bando). Gravações no xeno-canto: https://xeno-canto.org/species/Charadrius-semipalmatus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "botanica",
-  "titulo": "Safra de caju no Ceará, maior que a do ano passado",
-  "data": "2026-11-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nas estradas do interior do Ceará, barracas vendem caju vermelho e amarelo em caixas, e o cheiro doce da fruta madura toma os cajueirais. A safra vai de setembro a dezembro: o cajueiro (Anacardium occidentale) floresce na estação seca, quando quase não chove, e as abelhas que polinizam suas flores pequenas, sobretudo abelhas nativas do gênero Centris, trabalham sem a chuva atrapalhar. O que se come é o pedúnculo inchado; a fruta verdadeira é a castanha. Pela estimativa do IBGE de setembro, o Ceará deve colher 90,7 mil toneladas de castanha em 2026, alta de 20,5% sobre 2025, ainda abaixo das 102 mil toneladas de 2024.",
-  "confianca": "sazonal",
-  "fonte": "IBGE, Levantamento Sistemático da Produção Agrícola, estimativa de setembro de 2026, citado em Diário do Nordeste (23/10/2026); Freitas, B. M.; Paxton, R. J. (1998), A comparison of two pollinators: the introduced honey bee Apis mellifera and an indigenous bee Centris tarsata on cashew, Journal of Applied Ecology"
- },
- {
-  "area": "botanica",
-  "titulo": "Umbuzeiro com fruto verde à espera da chuva",
-  "data": "2026-11-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Caatinga do sertão baiano e pernambucano, o umbuzeiro (Spondias tuberosa) já perdeu as flores brancas e perfumadas e tem os galhos carregados de frutinhos verdes, enquanto as primeiras folhas novas aparecem. A árvore perde as folhas entre julho e agosto, floresce de agosto a outubro em plena seca e usa a água e os nutrientes guardados nas batatas das raízes, as xilopódias, para dar flor e fruto sem chuva. As primeiras chuvas costumam chegar em novembro, com os frutos já formados. Do fruto pegar até amadurecer são cerca de 125 dias, e a maior parte dos umbus fica maduro em janeiro e fevereiro.",
-  "confianca": "sazonal",
-  "fonte": "Cavalcanti, N. B.; Lima, J. L. S.; Resende, G. M.; Brito, L. T. L. (2000), Ciclo reprodutivo do imbuzeiro (Spondias tuberosa) no semi-árido do Nordeste brasileiro, Revista Ceres 47"
- },
- {
-  "area": "botanica",
-  "titulo": "Começa a safra de verão da mangaba em Sergipe",
-  "data": "2026-11-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nos tabuleiros e restingas do litoral de Sergipe, as catadoras de mangaba recolhem do chão as frutinhas amarelas pintadas de vermelho que caem maduras da mangabeira (Hancornia speciosa). Em Sergipe a frutificação vai de novembro a julho, com uma safra de verão de novembro a abril e outra de inverno, de maio a julho. A flor branca, em tubo longo e perfumado, só é bem polinizada por insetos de língua comprida, como abelhas do gênero Centris e mariposas, e por isso a mangaba depende das restingas preservadas ao redor. A fruta não amadurece no pé: precisa cair ou ser colhida de vez e descansar um dia.",
-  "confianca": "sazonal",
-  "fonte": "Souza, J. L.; Lédo, A. S.; Silva Junior, J. F.; Silva, A. V. C. (2024), Polinização manual entre acessos de mangabeira, Boletim de Pesquisa e Desenvolvimento 188, Embrapa Tabuleiros Costeiros; Darrault, R. O.; Schlindwein, C. (2005), Biotropica"
- },
- {
-  "area": "botanica",
-  "titulo": "Flor de mandacaru abre na noite",
-  "data": "2026-11-20",
-  "hora": "21:00",
-  "duracao_min": 30,
-  "descricao": "Na Caatinga, ao anoitecer, um botão comprido na lateral de um mandacaru (Cereus jamacaru) se abre numa flor branca enorme, perfumada, que vai murchar antes do meio da manhã seguinte. Essa flor noturna é visitada por mariposas-esfinge, de língua longa, que buscam o néctar no fundo do tubo e levam o pólen de um cacto para outro. Os frutos, vermelhos por fora e de polpa branca com sementes pretas, são comidos por aves e outros animais que espalham as sementes. No sertão, o mandacaru florido é lido como sinal de chuva, mas ele floresce em vários momentos do ano.",
-  "confianca": "sazonal",
-  "fonte": "Taylor, N. P.; Zappi, D. C. (2004), Cacti of Eastern Brazil, Royal Botanic Gardens, Kew; Flora e Funga do Brasil, Cereus jamacaru DC., Jardim Botânico do Rio de Janeiro"
- },
- {
-  "area": "botanica",
-  "titulo": "Licuri, o coco que segura a Caatinga baiana na seca",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No norte da Bahia, enquanto a Caatinga está cinzenta, as palmeiras de licuri (Syagrus coronata) seguem verdes, com cachos de cocos alaranjados pendendo das folhas. O licuri frutifica ao longo de todo o ano, o que faz dele uma das poucas fontes de alimento garantidas no auge da seca. Os cocos alimentam a arara-azul-de-lear, que depende quase só dele, além de cutias, mocós e o gado. As famílias do sertão quebram o coco para comer a amêndoa, fazer óleo, cocada e artesanato com a palha. A flor é polinizada principalmente por abelhas.",
-  "confianca": "sazonal",
-  "fonte": "Flora e Funga do Brasil, Syagrus coronata (Mart.) Becc., Jardim Botânico do Rio de Janeiro; ICMBio, Plano de Ação Nacional para a Conservação das Araras-azuis"
- },
- {
-  "area": "botanica",
-  "titulo": "Frutos rosados da coroa-de-frade",
-  "data": "2026-11-22",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nos lajedos da Caatinga, cactos redondos e baixos, os coroas-de-frade (Melocactus), exibem no topo um gorro de pelos avermelhados de onde brotam frutinhos rosados e brilhantes. Esse gorro, chamado cefálio, só aparece quando a planta fica adulta e é onde nascem as flores e os frutos. Os frutos são comidos por lagartos, que engolem as sementes inteiras e as deixam em outros pontos da rocha, um tipo de dispersão raro chamado saurocoria. Algumas espécies de coroa-de-frade estão ameaçadas por coleta para ornamentação.",
-  "confianca": "sazonal",
-  "fonte": "Figueira, J. E. C.; Vasconcellos-Neto, J.; Garcia, M. A.; Souza, A. L. T. (1994), Saurocory in Melocactus violaceus (Cactaceae), Biotropica; Taylor, N. P.; Zappi, D. C. (2004), Cacti of Eastern Brazil, Royal Botanic Gardens, Kew"
- },
- {
-  "area": "botanica",
-  "titulo": "Mulungu vermelho na mata sem folhas",
-  "data": "2026-11-23",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na beira dos riachos secos da Caatinga, uma árvore sem nenhuma folha está coberta de flores vermelho-alaranjadas: é o mulungu (Erythrina velutina). Florescer sem folhas, no auge da seca, deixa as flores à vista de longe para quem as poliniza: beija-flores e outras aves que bebem o néctar abundante e carregam o pólen na cabeça. As sementes, vermelhas com um ponto preto, são usadas em artesanato. A casca é conhecida na medicina popular do sertão, e a madeira leve já foi usada para fazer jangadas e tamancos.",
-  "confianca": "sazonal",
-  "fonte": "Flora e Funga do Brasil, Erythrina velutina Willd., Jardim Botânico do Rio de Janeiro; Lorenzi, H. (2002), Árvores Brasileiras vol. 1, Instituto Plantarum"
- },
- {
-  "area": "botanica",
-  "titulo": "Pequizeiros do Araripe em flor",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na chapada do Araripe, entre Ceará, Pernambuco e Piauí, os pequizeiros (Caryocar coriaceum) terminam a florada que vai do fim da seca ao começo das chuvas, com flores grandes, de estames longos amarelados, que abrem à noite. Morcegos que bebem néctar, e também mariposas, visitam essas flores e fazem a polinização. Os frutos que se formam agora amadurecem no começo do ano, quando famílias de cidades como Barbalha e Jardim sobem a chapada para a apanha do pequi, que movimenta a economia local nos meses de safra.",
-  "confianca": "sazonal",
-  "fonte": "Flora e Funga do Brasil, Caryocar coriaceum Wittm., Jardim Botânico do Rio de Janeiro"
- },
- {
-  "area": "entomologia",
-  "titulo": "A abelha que faz o caju",
-  "data": "2026-11-17",
+  "titulo": "Rabo-de-palha desfila sobre Abrolhos",
+  "data": "2026-12-07",
   "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Nos cajueirais do Ceará e do Piauí, abelhas peludas de tamanho médio, de voo rápido e zumbido grave, visitam as flores pequenas e rosadas do cajueiro de manhã cedo. São abelhas do gênero Centris, como Centris tarsata, que nidificam em buracos no solo ou em madeira. Num estudo em pomares do Ceará, a Centris tarsata se mostrou polinizadora mais eficiente do caju do que a abelha-europeia, porque toca as partes da flor do jeito certo. Ninhos-armadilha, blocos de madeira furados pendurados no pomar, são usados para atrair essas abelhas e aumentar a produção.",
+  "descricao": "Uma ave branca passa por cima do barco arrastando duas penas finas mais compridas que o corpo, o bico vermelho aceso contra o céu. É o rabo-de-palha-de-bico-vermelho (Phaethon aethereus), que tem no arquipélago de Abrolhos, no sul da Bahia, um dos seus principais ninhais no Brasil. Ele põe um único ovo em fendas de rocha, pesca mergulhando do alto e mal consegue andar em terra, porque as pernas ficam muito para trás. Há ninhos ocupados em várias épocas do ano.",
   "confianca": "sazonal",
-  "fonte": "Freitas, B. M.; Paxton, R. J. (1998), A comparison of two pollinators: the introduced honey bee Apis mellifera and an indigenous bee Centris tarsata on cashew Anacardium occidentale in its native range of NE Brazil, Journal of Applied Ecology 35"
+  "fonte": "ICMBio, Plano de Ação Nacional para a Conservação das Aves Marinhas, Protocolo de monitoramento de aves marinhas do Parque Nacional Marinho dos Abrolhos (2020). Gravações no xeno-canto: https://xeno-canto.org/species/Phaethon-aethereus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "entomologia",
-  "titulo": "Jandaíra atravessa a seca na Caatinga",
-  "data": "2026-11-18",
+  "area": "avifauna",
+  "titulo": "Sete cores na mata de Alagoas e Pernambuco",
+  "data": "2026-12-08",
+  "hora": "06:30",
+  "duracao_min": 30,
+  "descricao": "Um bando pequeno se mexe depressa na copa carregada de frutinhos, e cada virada mostra uma cor: cabeça verde-água, dorso preto, laranja vivo, azul. É o pintor-verdadeiro (Tangara fastuosa), que só existe nos remanescentes de Mata Atlântica do Nordeste, do Rio Grande do Norte a Alagoas. A perda de floresta e a captura para gaiola o deixaram ameaçado. A época quente e de fruta farta coincide com parte da sua reprodução nesses fragmentos.",
+  "confianca": "sazonal",
+  "fonte": "Silveira, L. F.; Olmos, F.; Long, A. J. (2003), Birds in Atlantic Forest fragments in north-east Brazil, Cotinga 20; BirdLife International, ficha de Tangara fastuosa. Gravações no xeno-canto: https://xeno-canto.org/species/Tangara-fastuosa (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Cancão dá o alarme na Caatinga cinzenta",
+  "data": "2026-12-09",
+  "hora": "06:00",
+  "duracao_min": 30,
+  "descricao": "Entre galhos sem folha, um pássaro de capa escura, barriga branca e olho amarelo grita alto e logo aparecem outros, curiosos, olhando quem chegou. O cancão (Cyanocorax cyanopogon) anda em grupo, come de tudo (fruto, inseto, ovo, grão) e funciona como sentinela: quando ele berra, bicho e caçador ficam sabendo que há gente ou cobra por perto. Na seca, essa dieta sem frescura é o que o mantém no sertão enquanto aves mais especializadas saem.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, página da espécie Cyanocorax cyanopogon. Gravações no xeno-canto: https://xeno-canto.org/species/Cyanocorax-cyanopogon (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Casaca-de-couro canta em dupla no ninho de gravetos",
+  "data": "2026-12-10",
+  "hora": "05:45",
+  "duracao_min": 30,
+  "descricao": "Numa árvore do sertão há um amontoado de gravetos do tamanho de um balaio, e de cima dele duas aves ruivas gritam ao mesmo tempo, num dueto estridente de asas tremendo. É o casaca-de-couro (Pseudoseisura cristata), de topete e olho claro. O ninhão, reformado e ampliado pelo casal, protege do sol e de predadores, e o canto a dois avisa os vizinhos que a casa está ocupada. Outras aves às vezes aproveitam construções abandonadas.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, página da espécie Pseudoseisura cristata. Gravações no xeno-canto: https://xeno-canto.org/species/Pseudoseisura-cristata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "O brilho de rubi do beija-flor-vermelho",
+  "data": "2026-12-11",
+  "hora": "07:00",
+  "duracao_min": 30,
+  "descricao": "Parece um pontinho escuro na flor, até virar de frente: o alto da cabeça acende em vermelho e a garganta em ouro. O beija-flor-vermelho (Chrysolampis mosquitus) aparece na Caatinga e em áreas abertas do Nordeste e se desloca conforme as floradas, sumindo de um lugar e surgindo em outro. A cor vem de estruturas microscópicas das penas, que só devolvem a luz num ângulo certo. Quem tem flor no quintal nesta época seca vira parada de reabastecimento.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, página da espécie Chrysolampis mosquitus. Gravações no xeno-canto: https://xeno-canto.org/species/Chrysolampis-mosquitus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Maçarico-branco corre atrás da espuma",
+  "data": "2026-12-12",
+  "hora": "16:00",
+  "duracao_min": 30,
+  "descricao": "Um grupo de aves quase brancas avança atrás da onda que recua, belisca a areia e foge correndo antes da próxima, com as perninhas girando. É o maçarico-branco (Calidris alba), criado no alto Ártico e hóspede das praias abertas do Nordeste nesta metade do ano. A cada onda, pequenos crustáceos ficam expostos por segundos, e é nesse intervalo que ele come. Cachorro solto e carro na areia o obrigam a gastar energia que vai fazer falta na volta.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, página da espécie Calidris alba. Gravações no xeno-canto: https://xeno-canto.org/species/Calidris-alba (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Oiticica verde carrega fruto na beira do rio seco",
+  "data": "2026-12-06",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Nos quintais do sertão do Rio Grande do Norte e do Ceará, caixas de madeira guardam colônias de jandaíra (Melipona subnitida), abelha sem ferrão da Caatinga. Nesta época quase não há flor, e o movimento na entrada do ninho é pequeno: a colônia reduz o ritmo e vive do mel e do pólen estocados nos potes de cera. Os criadores dão um xarope complementar, de 15 a 20 mililitros por colônia, às que estão fracas, para que cheguem fortes à florada que vem com as chuvas, e devem parar pelo menos 15 dias antes das flores aparecerem. A jandaíra é uma das principais polinizadoras das plantas nativas da Caatinga.",
+  "descricao": "No meio do sertão pardo, uma copa larga e fechada continua verde junto ao leito sem água, e debaixo dela faz sombra para gente e rebanho. A oiticica (Licania rigida) alcança com as raízes a umidade guardada nas várzeas, por isso floresce e frutifica no auge da estiagem. Os frutos amadurecem por volta do verão e a semente é tão rica em óleo que já sustentou uma indústria de tintas e vernizes. Morcegos ajudam a carregar os frutos.",
   "confianca": "sazonal",
-  "fonte": "Pereira, F. M.; Meirelles, R. N.; Sobreira, R. S., Alimentação complementar, em Drumond, P. M. et al. (eds.) (2024), Meliponicultura: o produtor pergunta, a Embrapa responde, Embrapa"
+  "fonte": "Carvalho, P. E. R. (2010), Oiticica, em Espécies Arbóreas Brasileiras vol. 4, Embrapa"
  },
  {
-  "area": "entomologia",
-  "titulo": "Moscas-das-frutas nas mangas do São Francisco",
-  "data": "2026-11-19",
+  "area": "botanica",
+  "titulo": "Juazeiro verde enche de flor miúda",
+  "data": "2026-12-07",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Nos pomares de Petrolina e Juazeiro, no Vale do São Francisco, armadilhas de plástico com isca penduradas nas mangueiras são checadas toda semana, em plena colheita da manga para exportação. Elas contam moscas-das-frutas, como a mosca-do-mediterrâneo (Ceratitis capitata) e espécies de Anastrepha, cujas fêmeas furam a casca da fruta para pôr os ovos; as larvas comem a polpa e a fruta cai. Com o calor e a fruta madura no pé, a população cresce, e a contagem semanal define se o pomar pode exportar para países que exigem controle da praga. No ambiente natural, essas moscas também se criam em frutos silvestres.",
+  "descricao": "Quando quase tudo está sem folha, o juazeiro segue verde, coberto de florzinhas amarelo-esverdeadas que zumbem de vespa e mosca. O juazeiro (Sarcomphalus joazeiro, antes Ziziphus joazeiro) tem raiz funda e consegue florir na seca, quando oferece néctar a visitantes que têm pouca escolha. Os frutos redondos e amarelos que vêm depois alimentam cabras, aves e gente. A raspa da casca, que faz espuma, é usada há gerações para lavar cabelo e dentes.",
   "confianca": "sazonal",
-  "fonte": "Malavasi, A.; Zucchi, R. A. (eds.) (2000), Moscas-das-frutas de importância econômica no Brasil: conhecimento básico e aplicado, Holos Editora"
+  "fonte": "Nadia, T. L.; Machado, I. C.; Lopes, A. V. (2007), Partilha de polinizadores e sucesso reprodutivo de Spondias tuberosa e Ziziphus joazeiro, Revista Brasileira de Botânica; Flora e Funga do Brasil, Jardim Botânico do Rio de Janeiro"
  },
  {
-  "area": "entomologia",
-  "titulo": "Revoada de saúva no Cerrado do Piauí",
-  "data": "2026-11-20",
+  "area": "botanica",
+  "titulo": "Seriguela amadurece no quintal",
+  "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No Cerrado do sul do Piauí, onde as chuvas começam em outubro e novembro, os formigueiros de saúva (Atta) se abrem depois das primeiras chuvas fortes e soltam nuvens de formigas aladas, as içás e os bitus. Cada rainha fecundada cai, perde as asas e cava sozinha um buraco, levando na boca um pedaço do fungo que a colônia cultiva para começar uma nova roça subterrânea. A chuva amolece a terra e sincroniza a saída de vários ninhos ao mesmo tempo, o que aumenta o encontro de machos e fêmeas de colônias diferentes. Para os agricultores que plantam soja nesta época, é o momento em que nascem os formigueiros novos.",
+  "descricao": "Galhos quase pelados, cheios de frutinhas que passam do verde ao laranja e ao vermelho, e menino com a mão suja de terra e caroço. A seriguela (Spondias purpurea), vinda da América Central, solta as folhas na seca e amadurece os frutos usando reservas do tronco e dos galhos grossos. Como quase não produz semente viável, é plantada por estaca: o galho fincado na cerca vira árvore, e por isso tantas são cópias umas das outras.",
   "confianca": "sazonal",
-  "fonte": "Della Lucia, T. M. C. (org.) (2011), Formigas-cortadeiras: da bioecologia ao manejo, Editora UFV"
+  "fonte": "Souza, F. X. de (1998), Spondias agroindustriais e os seus métodos de propagação, Documentos 27, Embrapa Agroindústria Tropical"
  },
  {
-  "area": "entomologia",
-  "titulo": "Trilhas noturnas de cupim nos galhos da Caatinga",
-  "data": "2026-11-21",
-  "hora": "21:00",
-  "duracao_min": 30,
-  "descricao": "Nas árvores da Caatinga paraibana, bolas escuras de terra e saliva grudadas nos galhos são ninhos de cupim, e à noite colunas de operários saem em fila pelos troncos e pelo chão, a céu aberto, guardados por soldados de cabeça em forma de seringa. É o Constrictotermes cyphergaster, cupim que raspa líquens e matéria morta da casca das árvores. Os soldados borrifam uma cola pegajosa nos inimigos. O ritmo de forrageamento muda com as estações, e o hábito noturno protege os operários do calor e da desidratação no dia seco. Esses ninhos também servem de abrigo para outros insetos e lagartos.",
-  "confianca": "sazonal",
-  "fonte": "Moura, F. M. S.; Vasconcellos, A.; Araújo, V. F. P.; Bandeira, A. G. (2006), Seasonality in foraging behaviour of Constrictotermes cyphergaster (Termitidae, Nasutitermitinae) in the Caatinga of northeastern Brazil, Insectes Sociaux 53"
- },
- {
-  "area": "entomologia",
-  "titulo": "Mandaçaia, a abelha dos ocos da Caatinga",
-  "data": "2026-11-22",
+  "area": "botanica",
+  "titulo": "Carnaubais em tempo de tirar o pó",
+  "data": "2026-12-09",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No Vale do São Francisco, na Bahia, um tubo de barro raiado na casca de uma árvore velha marca a entrada de um ninho de mandaçaia (Melipona mandacaia), abelha sem ferrão do semiárido. Ela faz ninho em ocos de troncos de árvores da Caatinga, como o umbuzeiro, e por isso o corte dessas árvores ameaça as colônias silvestres. Na seca a colônia reduz a atividade e vive dos estoques; quando o umbuzeiro e outras árvores florescem, as operárias voltam a buscar néctar e pólen e polinizam essas plantas. Criada em caixas, produz um mel apreciado na região.",
+  "descricao": "Nas várzeas do Ceará e do Piauí, palhas abertas em leque secam estendidas no chão, e uma poeira clara se solta quando são batidas. É o pó da carnaúba (Copernicia prunifera), a cera que a palmeira produz sobre as folhas para perder menos água no sol forte. O corte se faz no segundo semestre, com o tempo seco que permite secar a palha sem mofo. Dali saem a cera de polir, de revestir fruta e comprimido, e a renda de muita família na entressafra da roça.",
   "confianca": "sazonal",
-  "fonte": "Silveira, F. A.; Melo, G. A. R.; Almeida, E. A. B. (2002), Abelhas brasileiras: sistemática e identificação, Belo Horizonte"
+  "fonte": "Ministério do Meio Ambiente, Boas práticas para o manejo da carnaúba, Caderno 5; IPECE (2025), Enfoque Econômico 304, sobre a cadeia da carnaúba no Ceará"
  },
  {
-  "area": "entomologia",
-  "titulo": "Lagarta-do-cartucho nas lavouras novas do oeste baiano",
-  "data": "2026-11-23",
+  "area": "botanica",
+  "titulo": "Craibeira solta sementes de asa",
+  "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No oeste da Bahia, onde o plantio de soja e milho avança com as chuvas de novembro, agrônomos andam pelas lavouras recém-nascidas procurando folhas raspadas e furos no cartucho das plantinhas. É a marca da lagarta-do-cartucho (Spodoptera frugiperda), lagarta de uma mariposa noturna que põe centenas de ovos nas folhas. Na lavoura jovem os danos são maiores, porque a planta tem pouca folha para perder. No ambiente, a mariposa adulta é alimento de morcegos e as lagartas são atacadas por vespas parasitoides, inimigos naturais usados no controle biológico.",
+  "descricao": "Debaixo de uma árvore de casca grossa e clara, lâminas finas como papel de seda descem rodando e se espalham pelo chão rachado. São as sementes da craibeira (Tabebuia aurea), um ipê de flor amarela que enfeita as margens dos rios intermitentes na estiagem e depois abre as vagens. A asa transparente faz a semente planar com o vento seco, e quem cai perto de onde a água vai chegar tem chance de brotar com as primeiras chuvas.",
   "confianca": "sazonal",
-  "fonte": "Cruz, I. (1995), A lagarta-do-cartucho na cultura do milho, Circular Técnica 21, Embrapa Milho e Sorgo"
+  "fonte": "Cabral, E. L.; Barbosa, D. C. A.; Simabukuro, E. A. (2003), Armazenamento e germinação de sementes de Tabebuia aurea, Acta Botanica Brasilica 17; Flora e Funga do Brasil, Jardim Botânico do Rio de Janeiro"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Flamboyant pinta as praças de vermelho",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A copa em guarda-chuva fica tão vermelha que quase não se vê folha, e a calçada embaixo vira tapete. O flamboyant (Delonix regia), nativo de Madagascar e plantado em cidades de todo o Nordeste, costuma abrir a grande florada no fim do ano, depois de uma temporada seca em que perde folhas. Uma das pétalas, diferente das outras, branca e rajada, serve de sinal para os polinizadores. As vagens escuras e compridas que vêm depois ficam meses penduradas.",
+  "confianca": "sazonal",
+  "fonte": "Lorenzi, H. et al. (2003), Árvores exóticas no Brasil, Instituto Plantarum"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Mangas-rosa amadurecem nos quintais",
+  "data": "2026-12-12",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Mangas de casca avermelhada pesam nos galhos baixos e o cheiro doce chega antes da vista, com sabiá bicando as que racharam. A mangueira (Mangifera indica), trazida da Ásia, floresceu nos meses secos, quando a falta de chuva e as noites um pouco mais frescas empurram a árvore a parar de crescer e soltar flores. Moscas, abelhas e outros insetos pequenos fazem a polinização. Agora o açúcar se concentra no fruto sob sol firme.",
+  "confianca": "sazonal",
+  "fonte": "Mouco, M. A. C. (ed.) (2015), Cultivo da mangueira, Sistema de Produção, Embrapa Semiárido"
  },
  {
   "area": "entomologia",
-  "titulo": "Mamangavas na flor do maracujá",
-  "data": "2026-11-24",
-  "hora": "13:00",
+  "titulo": "Uruçu guarda mel na Zona da Mata",
+  "data": "2026-12-06",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Nos maracujazais do sul e do sudoeste da Bahia, as flores roxas e brancas abrem por volta do meio-dia e logo recebem abelhas pretas enormes, de voo pesado e zumbido grave. São as mamangavas (Xylocopa), as únicas abelhas comuns grandes o bastante para encostar o dorso nas anteras e no estigma do maracujá-amarelo, que não se poliniza sozinho. Elas fazem ninho cavando túneis em madeira seca, e por isso troncos mortos deixados perto da roça aumentam a produção. Onde faltam mamangavas, o produtor tem que polinizar à mão, flor por flor.",
+  "descricao": "Num cortiço pendurado na varanda, abelhas grandes e ruivas entram por uma boca de barro cheia de estrias, e uma delas fica de porteira. A uruçu-nordestina (Melipona scutellaris), sem ferrão, é criada há séculos da Bahia ao Rio Grande do Norte. A estação seca no litoral traz floradas de árvores da mata, e é quando a colônia enche os potes de cera com mel. Visitando essas flores, ela ajuda a mata fragmentada a continuar dando semente.",
   "confianca": "sazonal",
-  "fonte": "Freitas, B. M.; Oliveira-Filho, J. H. (2003), Ninhos racionais para mamangava (Xylocopa frontalis) na polinização do maracujá-amarelo (Passiflora edulis), Ciência Rural 33"
+  "fonte": "Kerr, W. E.; Carvalho, G. A.; Nascimento, V. A. (orgs.) (1996), Abelha uruçu: biologia, manejo e conservação, Fundação Acangaú"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Algodão branco na palma é bicho",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A raquete verde da palma aparece salpicada de tufos brancos, e quem esmaga um deles fica com o dedo vermelho-escuro. Embaixo da cera está a cochonilha-do-carmim (Dactylopius opuntiae), inseto que suga a planta parado no mesmo ponto. O tempo quente e seco, sem chuva para lavar os filhotes, favorece a infestação, que pode derrubar a principal reserva de forragem do sertão na estiagem. Joaninhas comem a praga, e plantar variedades resistentes é a defesa mais segura.",
+  "confianca": "sazonal",
+  "fonte": "Chiacchio, F. P. B. (2008), Incidência da cochonilha-do-carmim em palma forrageira, Bahia Agrícola 8(2), Seagri Bahia, https://www.ba.gov.br/seagri/sites/site-seagri/files/migracao_2024/arquivos/files/3_comunicacao01v8n2.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Arapuá se enrosca no cabelo",
+  "data": "2026-12-08",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Perto de uma árvore florida, uma abelhinha preta brilhante vem direto na cabeça, se enrola nos fios e não solta. É a arapuá (Trigona spinipes), que não tem ferrão e se defende mordiscando e grudando resina. Constrói um ninho grande e escuro, de barro, resina e fibras, no alto das árvores. Visita uma enormidade de flores e poliniza várias, mas também fura botões e rói brotos para colher material, o que irrita quem planta fruta.",
+  "confianca": "sazonal",
+  "fonte": "Nogueira-Neto, P. (1997), Vida e criação de abelhas indígenas sem ferrão, Nogueirapis; Silveira, F. A.; Melo, G. A. R.; Almeida, E. A. B. (2002), Abelhas brasileiras"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Libélulas alaranjadas em bando sobre o terreiro",
+  "data": "2026-12-09",
+  "hora": "17:00",
+  "duracao_min": 30,
+  "descricao": "Dezenas de libélulas cor de palha vão e voltam à altura da cabeça, sem pousar, apanhando mosquitos no ar. A Pantala flavescens é a libélula viajante do mundo: acompanha frentes de chuva e põe ovos em poças recentes, até em água empoçada que vai durar pouco. As larvas crescem em poucas semanas, a tempo de sair antes que a poça seque. Quando surgem muitas de uma vez, costuma haver água nova ou mudança de vento por perto.",
+  "confianca": "sazonal",
+  "fonte": "Corbet, P. S. (1999), Dragonflies: behaviour and ecology of Odonata, Harley Books; Anderson, R. C. (2009), Do dragonflies migrate across the western Indian Ocean?, Journal of Tropical Ecology 25"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Mariposa-bruxa dorme na parede da cozinha",
+  "data": "2026-12-10",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "De manhã há uma mariposa enorme, parda, do tamanho da mão, colada no canto da parede e imóvel. É a Ascalapha odorata, chamada de bruxa, que voa à noite, se alimenta de sumo de fruta madura e passa o dia escondida em lugar escuro. As linhas e manchas das asas a confundem com casca de árvore. Apesar da fama de mau agouro, não pica nem morde, e as lagartas comem folhas de leguminosas como ingá e algaroba. Abrir a janela à noite resolve.",
+  "confianca": "sazonal",
+  "fonte": "Holland, W. J. (1903), The Moth Book, Doubleday; Janzen, D. H.; Hallwachs, W., Dynamic database of Lepidoptera of Area de Conservación Guanacaste"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Galho cortado em anel é obra de serra-pau",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No chão há um galho grosso e verde, com a ponta cortada tão redonda que parece serviço de serrote. Quem fez foi um besouro serra-pau do gênero Oncideres: a fêmea rói a casca e a madeira em círculo, põe os ovos na parte que vai morrer e espera o vento derrubar. A larva precisa de madeira sem seiva correndo para se desenvolver. Leguminosas estão entre as vítimas frequentes, e recolher e destruir os galhos caídos interrompe o ciclo.",
+  "confianca": "sazonal",
+  "fonte": "Paro, C. M.; Arab, A.; Vasconcellos-Neto, J. (2012), Population dynamics, seasonality and sex ratio of twig-girdling beetles (Oncideres) of an Atlantic rain forest, Journal of Natural History 46"
  }
 ]
