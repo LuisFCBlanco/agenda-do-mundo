@@ -1,72 +1,72 @@
 [
  {
   "area": "campo",
-  "titulo": "Colheitadeiras no trigo gaúcho, com grão desigual",
-  "data": "2026-11-17",
+  "titulo": "Trigo gaúcho termina a colheita com qualidade abaixo da prevista",
+  "data": "2026-12-07",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "As colheitadeiras tomaram as lavouras de trigo do Rio Grande do Sul, onde a colheita avançou bastante nas últimas semanas. O grão, porém, sai desigual: chuva, geada e muitos dias nublados durante o enchimento prejudicaram o rendimento e a qualidade, segundo a Conab. No Paraná a colheita está quase encerrada, com qualidade e produtividade baixas; em Santa Catarina chegava a 82,6% no Oeste e no Extremo Oeste, com perdas por chuva forte e granizo. No país, 78,4% do trigo estava colhido em 9 de novembro. Trigo que toma chuva já maduro pode germinar na espiga, e esse grão perde valor para a moagem.",
+  "descricao": "No Rio Grande do Sul a colheita do trigo terminou nas principais regiões produtoras, e a Conab diz que produtividade e qualidade seguem abaixo das projeções iniciais. A Campanha e a região sul, de semeadura mais tardia, ainda tinham grão por colher. No país, a colheita estava em 97,0%.",
   "confianca": "sazonal",
-  "fonte": "Conab, Progresso de Safra e Monitoramento das Condições das Lavouras, boletim de 09/11/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Arroz irrigado com 77% da área semeada no Rio Grande do Sul",
-  "data": "2026-11-19",
+  "titulo": "Trigo catarinense no fim da colheita, com medo de giberela",
+  "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Nas várzeas da Fronteira Oeste, da Campanha e do Litoral gaúcho, as quadras de arroz já estão alagadas e verdes. O Rio Grande do Sul, maior produtor do país, tinha semeado cerca de 77% da área prevista no começo de novembro, com boas condições gerais, segundo a Conab. Santa Catarina está perto do fim da semeadura, com algum replantio, e no Paraná houve dano por enchente. O calendário importa porque o arroz semeado até novembro floresce no calor e na luz de janeiro, quando a planta forma mais grãos; semeadura tardia empurra o florescimento para dias mais curtos e frios.",
+  "descricao": "Em Santa Catarina o oeste e o extremo oeste estão perto do fim da colheita do trigo, mas no Planalto Norte, Planalto Sul e Serra a colheita depende de maturação e tempo seco. Com o solo úmido, o produtor teme giberela, doença de fungo que mancha a espiga, além de acamamento e grãos brotando na espiga.",
   "confianca": "sazonal",
-  "fonte": "Conab, Progresso de Safra e Monitoramento das Condições das Lavouras, boletim de 09/11/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Cebola catarinense assume o abastecimento, com safra menor",
-  "data": "2026-11-21",
+  "titulo": "Arroz gaúcho com semeadura fechada no sul e na fronteira oeste",
+  "data": "2026-12-09",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A cebola que chega às feiras do país até o fim do ano passa a vir de Santa Catarina, principalmente do Alto Vale do Itajaí, em torno de Ituporanga. Este ano, porém, a safra catarinense deve ser menor: a Epagri estima a colheita de 2026/27 cerca de 21% abaixo da anterior. O preço vinha subindo: em outubro a cebola ficou 16% mais cara na Ceasa de Curitiba, 17% na Ceagesp e 18% na Ceasa do Rio, embora tenha recuado na maioria das centrais nos últimos dias do mês.",
+  "descricao": "No Rio Grande do Sul a semeadura do arroz está concluída na região sul e na fronteira oeste e segue na região central, com condição boa. No Brasil, 80,4% da área de arroz estava semeada. Em Santa Catarina as lavouras perfilham, mas as semeadas tarde ou ressemeadas ficaram desuniformes.",
   "confianca": "sazonal",
-  "fonte": "Conab, Prohort, Resumo Executivo Semanal nº 41 (04/11/2026), com estimativa da Epagri/SC"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Soja gaúcha acelera entre granizo e erosão",
-  "data": "2026-11-23",
+  "titulo": "Temporais de até 100 mm ameaçam lavouras do Sul",
+  "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Depois do trigo, a soja: no Rio Grande do Sul o plantio acelerou, mas a Conab registra erosão em lavouras recém-semeadas e perda de plântulas por granizo, o que obriga a replantar. Em Santa Catarina a semeadura é limitada pelo solo molhado e pela colheita atrasada do trigo, que ainda ocupa as áreas; no Paraná o plantio avança bem, também com pontos de encharcamento e erosão. Em terra recém-revolvida e sem palha, a chuva forte de primavera leva solo e semente morro abaixo.",
+  "descricao": "A previsão da Conab para 1 a 8 de dezembro dava chuva na semana toda no Sul, com tempestades de até 100 mm e pontualmente 200 mm e possíveis danos às lavouras, e até 80 mm no oeste de Santa Catarina e sudoeste do Paraná. No Rio Grande do Sul, temporais já tinham atingido lavouras em Tupanciretã e Tuparendi.",
   "confianca": "sazonal",
-  "fonte": "Conab, Progresso de Safra e Monitoramento das Condições das Lavouras, boletim de 09/11/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Batata do Paraná abastece o país até o fim do ano",
-  "data": "2026-11-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A batata que vai para a mesa do brasileiro em dezembro sai principalmente do Sul, com o Paraná à frente, conforme a colheita da safra das águas avança no estado. A Conab, porém, aponta previsão de produção paranaense abaixo da safra 2025/26. Em outubro o preço da batata caiu 12% na Ceasa de Curitiba e mais de 20% na Ceagesp, com melhor oferta no Sudeste.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Prohort, Resumo Executivo Semanal nº 41 (04/11/2026), dados de 27 Ceasas"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Porto Alegre, onde nasceu o 20 de Novembro, faz sua Semana da Consciência Negra",
-  "data": "2026-11-20",
-  "hora": null,
-  "duracao_min": 600,
-  "descricao": "O Largo Zumbi dos Palmares, na Cidade Baixa, é o palco tradicional da Semana Municipal da Consciência Negra de Porto Alegre, que termina no dia 20 com desfile de moda afro, samba, hip hop e shows até a noite. A cidade tem um laço especial com a data: foi em Porto Alegre, em 1971, que o Grupo Palmares, do poeta Oliveira Silveira, propôs lembrar a morte de Zumbi em 20 de novembro no lugar do 13 de maio, ideia que o movimento negro levou ao país inteiro. Em 2025 a semana chegou à 35ª edição; a programação de 2026 ainda pode mudar.",
-  "confianca": "confirmar",
-  "fonte": "Prefeitura de Porto Alegre (SMIDH), 35ª Semana Municipal da Consciência Negra (13/11/2025)"
- },
- {
-  "area": "cultura",
-  "titulo": "Natal Luz em cartaz em Gramado",
-  "data": "2026-11-21",
-  "hora": null,
-  "duracao_min": 180,
-  "descricao": "Gramado, na Serra Gaúcha, está iluminada para o Natal Luz, que neste ano tem 41ª edição e 88 dias de programação, de 22 de outubro de 2026 a 17 de janeiro de 2027. O Grande Desfile de Natal, com carros alegóricos e personagens, é apresentado no pavilhão coberto da Expogramado, e o Nativitaten, espetáculo tradicional, passou para o Serra Park, com palco novo. As novidades são O Brilho do Natal e o Natal Luz in Concert, com a Orquestra Sinfônica de Gramado, no Palácio dos Festivais. Os dias de cada espetáculo seguem o calendário oficial do evento.",
+  "titulo": "Natal do Palácio Avenida volta à Rua XV em Curitiba",
+  "data": "2026-12-11",
+  "hora": "20:15",
+  "duracao_min": 60,
+  "descricao": "Na 36ª edição, o Natal do Palácio Avenida, na Rua XV de Novembro, 11, tem apresentação às 20h15 nos dias 11, 12 e 13.",
   "confianca": "agenda",
-  "fonte": "Pontos pra Voar, Natal Luz de Gramado: novas atrações em edição de 88 dias (08/10/2026)"
+  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Lanternefest ilumina o Bosque Alemão em Curitiba",
+  "data": "2026-12-12",
+  "hora": "19:30",
+  "duracao_min": 120,
+  "descricao": "No Bosque Alemão, na Rua Schubert, 175, a Festa das Lanternas tem procissão iluminada e oficina de bolachas às 19h30, neste sábado e domingo.",
+  "confianca": "agenda",
+  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cantata de Natal do Cajuru, em Curitiba",
+  "data": "2026-12-09",
+  "hora": "20:00",
+  "duracao_min": 90,
+  "descricao": "Na Rua da Cidadania do Cajuru, Av. Prefeito Maurício Fruet, 2.150, o bairro faz sua cantata de Natal às 20h, com entrada gratuita.",
+  "confianca": "agenda",
+  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
  }
 ]
