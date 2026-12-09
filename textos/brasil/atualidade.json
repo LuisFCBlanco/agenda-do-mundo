@@ -1,92 +1,82 @@
 [
  {
   "area": "economia",
-  "titulo": "Dólar sobe a R$ 5,568 e a bolsa fecha novembro com alta de 6,2%",
-  "data": "2026-11-30",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem olhou o painel de cotações na segunda viu o dólar subir cerca de 1%, a R$ 5,568, enquanto o Ibovespa avançava 1,01%, a 178.348 pontos, e fechava novembro com ganho de 6,2%, a segunda maior alta mensal do ano. Os juros futuros recuaram na maior parte dos vencimentos. O mercado reagiu ao Caged de outubro, que mostrou só 3.271 vagas formais criadas, uma freada forte que reforça a aposta de juros menos pressionados, ao superávit primário de R$ 49,1 bilhões do governo central no mês e à indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, que melhorou a percepção sobre a política fiscal. O Boletim Focus da semana, por outro lado, elevou a projeção de inflação de 2026 para 5,17%.",
-  "confianca": "agenda",
-  "fonte": "Exame, fechamento de 30 de novembro de 2026 (atualizado às 18h45); OReporter, fechamento de 30 de novembro de 2026"
- },
- {
-  "area": "economia",
-  "titulo": "Ibovespa cai 2,08% e dólar vai a R$ 5,5865 no primeiro pregão de dezembro",
-  "data": "2026-12-01",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A terça abriu dezembro no vermelho: o Ibovespa recuou 2,08% e o dólar subiu para R$ 5,5865. As coberturas do dia ligam o movimento aos dados dos Estados Unidos e à expectativa de juros mais altos por lá, que puxam capital de países emergentes de volta para o dólar e pesam sobre as ações brasileiras. A queda devolve boa parte da alta de novembro, e o recuo do dia se somou à cautela com a decisão do Copom de 9 de dezembro, com a Selic em 13,75% ao ano.",
-  "confianca": "agenda",
-  "fonte": "OReporter, fechamento de 1º de dezembro de 2026; TV Sim Brasil, 1º de dezembro de 2026; Rankia Brasil, próxima reunião do Copom"
- },
- {
-  "area": "economia",
-  "titulo": "PIB cai 0,4% no terceiro trimestre, a primeira queda desde 2021",
-  "data": "2026-12-02",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "A economia brasileira encolheu 0,4% entre julho e setembro na comparação com o trimestre anterior, a primeira queda trimestral desde o segundo trimestre de 2021, e ficou abaixo das projeções do mercado, que iam de queda de 0,1% a 0,3%. Foram os serviços que puxaram para baixo (menos 0,4%, com comércio caindo 1,3% e informação e comunicação 2,3%), junto com o consumo das famílias (menos 0,1%, segundo recuo seguido) e os investimentos (menos 0,7%). A indústria cresceu 1,0% e a agropecuária 0,6%, com café 20,1% acima do ano passado. Sobre o terceiro trimestre de 2025, a alta foi de 1,1%, e o acumulado em quatro trimestres caiu de 2,3% para 2,0%. Um novo recuo no quarto trimestre configuraria recessão técnica, e analistas veem a Selic parada em 13,75% até pelo menos meados de 2027.",
-  "confianca": "agenda",
-  "fonte": "IBGE, Contas Nacionais Trimestrais, divulgação de 2 de dezembro de 2026, via InfoMoney (Élida Oliveira), 2 de dezembro de 2026"
- },
- {
-  "area": "agro",
-  "titulo": "Arroba do boi chega a R$ 398,20 e escalas dos frigoríficos seguem longas",
-  "data": "2026-11-27",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A carne continua pesando no açougue porque o boi pronto está raro: o indicador do boi gordo Cepea/Esalq, em São Paulo, fechou sexta, 27 de novembro, a R$ 398,20 por arroba, alta de 0,76% na semana (R$ 3) e de 0,38% sobre a quinta. Os frigoríficos paulistas têm escalas de abate de cerca de 9 dias, o que mostra pouca oferta de animais, sobretudo fêmeas. Para dezembro, o 13º salário e as festas podem aquecer o consumo, mas o atacado de novembro mostrou cautela por falta de poder de compra, e a reposição de estoques de supermercados e açougues vai decidir o preço.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicador do boi gordo de 27 de novembro de 2026, via Folha Agrícola, 30 de novembro de 2026 (escalas: Scot Consultoria; demanda: Safras & Mercado)"
- },
- {
-  "area": "agro",
-  "titulo": "Diesel S10 fecha novembro a R$ 7,25 e gasolina fica em R$ 6,47",
-  "data": "2026-11-28",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na bomba, a semana foi de pouca mudança: segundo a ANP, na semana de 22 a 28 de novembro o diesel S10 custou em média R$ 7,25 o litro (um centavo a menos que na anterior), a gasolina ficou estável em R$ 6,47 e o etanol subiu 0,7%, a R$ 4,32. Com isso o etanol representa 66,8% do preço da gasolina, abaixo dos 70% em que costuma compensar, então vale a conta em estados onde a diferença é maior. No mês, o diesel S10 recuou 0,8% depois de subir cerca de 2% em outubro, e a gasolina caiu 0,15%. O botijão de gás de 13 kg subiu 0,39% no mês, a R$ 115,58. O diesel pesa no frete e chega ao preço da comida.",
-  "confianca": "agenda",
-  "fonte": "ANP, Levantamento de Preços, semana de 22 a 28 de novembro de 2026, via Melhor Investimento (1º de dezembro de 2026) e Canal Rural/Estadão Conteúdo (27 de novembro de 2026)"
- },
- {
-  "area": "investidor",
-  "titulo": "Produção industrial de outubro e PMIs do Brasil saem na quinta",
-  "data": "2026-12-03",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "O IBGE divulga às 9h a produção industrial de outubro. Em setembro ela recuou 0,8% sobre agosto, e a projeção reunida pelo InfoMoney é de alta de 0,5% no mês. Às 10h a S&P Global publica os PMIs de novembro: em outubro, o índice composto estava em 44,4 e o de serviços em 44,5, ambos abaixo de 50, que separa contração de expansão. A indústria é onde o PIB do terceiro trimestre mostrou força, mas a de transformação já acumulava quatro quedas trimestrais seguidas.",
-  "confianca": "agenda",
-  "fonte": "IBGE, calendário de divulgações; S&P Global, calendário de PMIs; Boletim Nacional e InfoMoney (Erick Souza), agenda econômica de 30 de novembro a 4 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "ISM de serviços dos EUA e pedidos de seguro-desemprego",
-  "data": "2026-12-03",
-  "hora": "12:00",
-  "duracao_min": 30,
-  "descricao": "Às 12h (Brasília) sai o ISM de serviços dos Estados Unidos para novembro, com projeção de estabilidade em 54,5, o mesmo de outubro, quando o subíndice de preços estava em 73,0. Às 10h30 saem os pedidos semanais de seguro-desemprego, com projeção de 195 mil contra 189 mil da semana anterior. São os últimos dados americanos antes do relatório de emprego de sexta, e o mercado os usa para decidir quanto apostar em juros mais altos nos EUA, que vêm pressionando os emergentes.",
-  "confianca": "agenda",
-  "fonte": "ISM, calendário de divulgações; Boletim Nacional, agenda econômica de 30 de novembro a 4 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Payroll americano e balança comercial brasileira na sexta",
+  "titulo": "Dólar fecha a R$ 5,70 e Ibovespa cai 0,25% em pregão de pouca liquidez",
   "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem olhou o painel na sexta viu o dólar subir e fechar em R$ 5,70, enquanto o Ibovespa recuou 0,25%, a 170.284 pontos, perto da mínima do dia (170.158). O pregão teve liquidez reduzida, com menos negócios no mercado, e nesses dias qualquer ordem grande mexe mais no preço, o que aumenta a oscilação.",
+  "confianca": "agenda",
+  "fonte": "Itaú Investimentos, fechamento de 4 de dezembro de 2026 (publicado às 19h28)"
+ },
+ {
+  "area": "economia",
+  "titulo": "Ibovespa cede 0,83% a 168.867 pontos no dia da segunda rodada de medidas fiscais",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A segunda caiu num dia de notícia fiscal: o governo apresentou a segunda rodada de medidas de ajuste, e o Ibovespa oscilou bastante antes de fechar em queda de 0,83%, aos 168.867 pontos. O dólar fechou em queda sobre a sexta, quando tinha encerrado a R$ 5,70. O mercado olha esses pacotes para saber quanto de corte de gasto e de receita eles de fato trazem, porque isso pesa nos juros futuros e no câmbio.",
+  "confianca": "agenda",
+  "fonte": "Itaú Investimentos, fechamento de 7 de dezembro de 2026 (publicado às 19h08)"
+ },
+ {
+  "area": "economia",
+  "titulo": "Copom mantém a Selic em 13,75% por unanimidade e não dá data para retomar cortes",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem tem financiamento ou aplicação atrelada à Selic não vê mudança: na quarta, os sete integrantes do Copom mantiveram a taxa em 13,75% ao ano, na última reunião de 2026, depois de cinco cortes de 0,25 ponto interrompidos em 4 de novembro. O comunicado diz que a inflação segue acima do teto da meta (projeção do BC de 5,5% para 2026, ante 5,6% antes) e que a projeção para o horizonte de segundo trimestre de 2028 subiu de 3,5% para 3,6%. Pesaram choques de oferta (petróleo, clima, câmbio), juros altos nas economias avançadas e a atividade em desaceleração. Segundo o Boletim Focus citado pela SpaceMoney, o mercado espera a Selic em 13,75% até agosto de 2027. A ata sai na terça, dia 15.",
+  "confianca": "agenda",
+  "fonte": "Money Times, 9 de dezembro de 2026 (19h07); ND Mais, 9 de dezembro de 2026 (19h19); SpaceMoney, 9 de dezembro de 2026 (19h02); Banco Central, comunicado do Copom"
+ },
+ {
+  "area": "agro",
+  "titulo": "Arroba do boi fecha a R$ 397,50 e a carne segue cara com pouco boi pronto",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O boi gordo ficou praticamente parado na primeira semana de dezembro: o indicador Cepea/Esalq de São Paulo fechou sexta, dia 4, a R$ 397,50 por arroba, queda de 0,05% no dia e de 0,15% no mês até ali. Na média das 28 regiões acompanhadas a arroba subiu 0,64% na semana, com 20 em alta e os maiores avanços em Campo Grande (MS, 2,79%) e Sorriso (MT, 1,90%). O contrato de dezembro na B3 fechou a R$ 399,10, 2,37% abaixo do fim de novembro. O preço do boi chega ao açougue com semanas de atraso, por isso o corte na prateleira ainda não apareceu.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicador do boi gordo de 4 de dezembro de 2026, via Canal Rural (Hildeberto Jr.), 7 de dezembro de 2026"
+ },
+ {
+  "area": "agro",
+  "titulo": "Café arábica cai pela terceira vez seguida e fecha a R$ 1.616,84 a saca",
+  "data": "2026-12-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A saca de 60 kg de arábica fechou sexta, dia 4, a R$ 1.616,84 no indicador Cepea/Esalq, queda de 0,52% no dia, a terceira seguida, e de 2,33% em dezembro até ali. O robusta ficou em R$ 871,58 (menos 0,35%). O preço do pó na prateleira costuma demorar meses para refletir o do grão: o recuo atual alivia o produtor comprador de insumos antes de aliviar o consumidor. A StoneX projeta redução de 13,7% na safra brasileira de arábica e recorde de conilon.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, indicadores do café de 4 de dezembro de 2026, via Brasil 61 (Sophia Maria Duarte Muniz), 4 de dezembro de 2026; StoneX, projeção de safra citada na mesma matéria"
+ },
+ {
+  "area": "agro",
+  "titulo": "Diesel S10 cai para R$ 7,19 e botijão de gás baixa para R$ 115,11 na semana da ANP",
+  "data": "2026-12-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na bomba, o alívio foi pequeno: na semana de 29 de novembro a 5 de dezembro, a ANP mediu o diesel S10 a R$ 7,19 o litro em média (queda de 0,4%), a gasolina estável em R$ 6,47 e o botijão de 13 kg a R$ 115,11 (menos 0,8%). O diesel move o frete de tudo o que vai ao mercado, então é ele que mais pesa nos alimentos. A pesquisa também mostra a distância entre regiões: o diesel S10 chegou a R$ 9,99 no Sudeste, a gasolina a R$ 8,99 no Norte e o botijão a R$ 161 no Sul.",
+  "confianca": "agenda",
+  "fonte": "ANP, Levantamento de Preços de Combustíveis e GLP, semana de 29 de novembro a 5 de dezembro de 2026, via Times Brasil/Estadão Conteúdo (Nicholas Siqueira), 4 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Inflação ao consumidor dos EUA (CPI de novembro) sai na quinta",
+  "data": "2026-12-10",
   "hora": "10:30",
   "duracao_min": 30,
-  "descricao": "O relatório de emprego dos Estados Unidos (payroll) de novembro sai às 10h30, com projeção de 90 mil vagas não agrícolas contra 165 mil no mês anterior, desemprego estável em 4,1% e ganho médio por hora de 0,3% no mês. É o dado que mais mexe com dólar e juros na semana, e um número fraco ou forte demais muda a aposta sobre o Fed. Às 15h o Brasil divulga a balança comercial de novembro; em outubro o superávit foi de US$ 9,32 bilhões.",
+  "descricao": "Às 10h30 (Brasília) o Bureau of Labor Statistics divulga o CPI de novembro, o índice de preços ao consumidor americano, no mesmo horário dos pedidos semanais de seguro-desemprego. Em outubro o índice cheio subiu 0,4% e o núcleo (sem alimentos e energia) 0,3%. É o dado que mais pesa nas apostas sobre os juros dos EUA, e juros americanos altos puxam dinheiro dos emergentes e pressionam o real.",
   "confianca": "agenda",
-  "fonte": "Bureau of Labor Statistics, calendário do relatório de emprego; Ministério do Desenvolvimento, Indústria, Comércio e Serviços, balança comercial; Boletim Nacional e InfoMoney, agenda de 30 de novembro a 4 de dezembro de 2026"
+  "fonte": "Bureau of Labor Statistics, calendário de divulgações; Rio Times, agenda da semana de 7 a 11 de dezembro de 2026; BPMoney, agenda de 6 de dezembro de 2026"
  },
  {
-  "area": "energia",
-  "titulo": "Aneel mantém a bandeira verde nas contas de luz de dezembro",
-  "data": "2026-11-27",
-  "hora": null,
+  "area": "investidor",
+  "titulo": "IPCA de novembro e IBC-Br de outubro saem na sexta às 9h",
+  "data": "2026-12-11",
+  "hora": "09:00",
   "duracao_min": 30,
-  "descricao": "Quem abrir a conta de luz de dezembro não vai encontrar cobrança extra: a Aneel decidiu manter a bandeira tarifária verde, a mesma de novembro. A bandeira muda de cor quando o custo de gerar energia sobe, por exemplo com térmicas acionadas por falta de água nos reservatórios; verde significa que esse custo adicional não precisou ser repassado.",
+  "descricao": "O IBGE divulga às 9h o IPCA de novembro, a inflação oficial. Em outubro o índice foi de 0,14% no mês e 4,63% em 12 meses; a prévia de novembro (IPCA-15) subiu 0,22%, com 4,64% em 12 meses, puxada por alimentos. No mesmo horário o Banco Central publica o IBC-Br de outubro, considerado uma prévia do PIB mensal, que mostra se a economia que encolheu 0,4% no terceiro trimestre continuou esfriando.",
   "confianca": "agenda",
-  "fonte": "Aneel, decisão sobre a bandeira tarifária de dezembro de 2026, via NC News, 27 de novembro de 2026; SBT News, 2026"
+  "fonte": "IBGE, calendário do IPCA; Banco Central, calendário do IBC-Br; BPMoney, agenda de 6 de dezembro de 2026 (atualizada às 19h20); Safras & Mercado, agenda de 4 de dezembro de 2026; Rio Times, 6 de dezembro de 2026; IPCA-15 novembro: IBGE via Jornal do Comércio, novembro de 2026"
  }
 ]
