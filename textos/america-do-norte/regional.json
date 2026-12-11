@@ -1,0 +1,32 @@
+[
+ {
+  "area": "cultura",
+  "titulo": "Kwanzaa começa nos Estados Unidos",
+  "data": "2026-12-26",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A partir de 26 de dezembro, famílias afro-americanas acendem uma vela por noite num candelabro de sete braços, o kinara, até 1º de janeiro, cada dia dedicado a um princípio como unidade, autodeterminação e criatividade. A festa foi criada em 1966 pelo professor Maulana Karenga, inspirada nas celebrações de colheita africanas, como afirmação de identidade depois do movimento pelos direitos civis.",
+  "confianca": "agenda",
+  "fonte": "Site oficial do Kwanzaa, de Maulana Karenga"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Bola de cristal desce na Times Square",
+  "data": "2027-01-01",
+  "hora": "01:59",
+  "duracao_min": 5,
+  "descricao": "Um minuto antes da meia-noite em Nova York (01h59 em Brasília), a bola de cristal desce do mastro do One Times Square enquanto a multidão conta os últimos segundos do ano. O costume vem de 1907, quando a cidade proibiu fogos e o jornal New York Times, dono do prédio, trocou a queima de fogos por uma bola iluminada.",
+  "confianca": "agenda",
+  "fonte": "Times Square Alliance, história da descida da bola"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Dia da Marmota em Punxsutawney",
+  "data": "2027-02-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "De madrugada, em Gobbler's Knob, na Pensilvânia, homens de cartola tiram a marmota Phil da toca diante de milhares de pessoas: se ela \"vir a sombra\", diz a brincadeira, o inverno dura mais seis semanas. A previsão anual é feita ali desde 1887 e herda um costume alemão ligado à Candelária, em que o texugo fazia o papel da marmota.",
+  "confianca": "agenda",
+  "fonte": "Punxsutawney Groundhog Club"
+ }
+]

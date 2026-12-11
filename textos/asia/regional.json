@@ -1,0 +1,32 @@
+[
+ {
+  "area": "cultura",
+  "titulo": "Hatsumode lota os santuários do Japão",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nos primeiros dias do ano, filas imensas se formam no santuário Meiji Jingu, em Tóquio, e em templos de todo o Japão: é o hatsumode, a primeira visita do ano, em que se joga uma moeda, se bate palmas e se compra um amuleto novo, queimando o do ano anterior. O Ano Novo é o feriado mais importante do país, e janeiro é quando o santuário mais recebe gente.",
+  "confianca": "agenda",
+  "fonte": "Meiji Jingu, hatsumode"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Festival de Gelo e Neve de Harbin",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em Harbin, no nordeste da China, castelos e templos inteiros de blocos de gelo cortados do rio Songhua acendem em cores à noite, com temperaturas que ficam muito abaixo de zero. O festival existe desde 1985 e é um dos maiores do mundo no gênero; a abertura oficial costuma ser em 5 de janeiro, mas os parques abrem antes.",
+  "confianca": "confirmar",
+  "fonte": "Governo Municipal de Harbin, Harbin International Ice and Snow Festival"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Makar Sankranti e as pipas de Gujarat",
+  "data": "2027-01-15",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nos telhados de Ahmedabad, no estado de Gujarat, o céu se enche de pipas no Uttarayan, e no resto da Índia se come doce de gergelim com açúcar mascavo. A festa marca a entrada do Sol em Capricórnio no zodíaco sideral; em 2027 esse momento cai às 21h06 de 14 de janeiro, hora de Ujjain, depois do pôr do sol, por isso a celebração fica para o dia 15.",
+  "confianca": "confirmar",
+  "fonte": "Prokerala e Drik Panchang, Makar Sankranti 2027"
+ }
+]

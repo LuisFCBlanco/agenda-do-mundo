@@ -1,0 +1,52 @@
+[
+ {
+  "area": "cultura",
+  "titulo": "Virgem de Guadalupe reúne peregrinos na Cidade do México",
+  "data": "2026-12-12",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na noite de 11 para 12 de dezembro, a praça da Basílica de Guadalupe, no norte da Cidade do México, fica tomada por peregrinos que chegaram a pé, de bicicleta ou de joelhos, e à meia-noite se cantam as mañanitas à Virgem. A data marca a última das aparições que a tradição situa em 1531, no monte Tepeyac, e a imagem é o símbolo religioso mais presente na vida mexicana, de altares de casa a tatuagens.",
+  "confianca": "agenda",
+  "fonte": "Insigne y Nacional Basílica de Santa María de Guadalupe, calendário litúrgico (12 de dezembro)"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Posadas começam nas ruas do México",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "De 16 a 24 de dezembro, vizinhos do México saem em procissão à noite com velas, encenando José e Maria pedindo pousada de porta em porta, até uma casa \"aceitar\" e a festa começar com ponche e piñata. São nove noites, uma por mês de gestação, costume que frades agostinianos usaram no século XVI para ensinar o Natal juntando-o a festas indígenas da mesma época.",
+  "confianca": "agenda",
+  "fonte": "Secretaría de Cultura do México, tradição das posadas"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Dia de Reis com rosca na América hispânica",
+  "data": "2027-01-06",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No México, na Argentina e em boa parte da América hispânica, 6 de janeiro é o dia em que as crianças acordam com os presentes deixados pelos Reis Magos e as famílias cortam a rosca de reyes. Quem encontra o bonequinho escondido na massa fica devendo os tamales do Dia da Candelária, em 2 de fevereiro, o que amarra uma festa à outra.",
+  "confianca": "agenda",
+  "fonte": "Secretaría de Cultura do México, Día de Reyes"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Leitura do Bando abre o Carnaval de Barranquilla",
+  "data": "2027-01-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Estádio Romelio Martínez, em Barranquilla, na Colômbia, a rainha do carnaval Salwa Maloof lê o Bando, o decreto bem-humorado que \"ordena\" a cidade a cair na festa. Começa ali a temporada que vai até 9 de fevereiro, com cumbia, congos e marimondas; o carnaval é Obra-Prima do Patrimônio Oral e Imaterial da UNESCO desde 2003, e a edição de 2027 homenageia Gabriel García Márquez.",
+  "confianca": "agenda",
+  "fonte": "Blu Radio, \"Carnaval de Barranquilla 2027 rendirá homenaje a Gabriel García Márquez\", 07/12/2026; UNESCO, 2003"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Alasitas e o Ekeko em La Paz",
+  "data": "2027-01-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Ao meio-dia de 24 de janeiro, os moradores de La Paz, na Bolívia, compram miniaturas do que desejam para o ano (casinhas, carrinhos, diplomas, notas de dinheiro em tamanho de brinquedo) e as levam para benzer, oferecendo-as ao Ekeko, o deus aimará da fartura. A feira dura semanas e é Patrimônio Imaterial da UNESCO desde 2017.",
+  "confianca": "agenda",
+  "fonte": "UNESCO, \"Ritual journeys in La Paz during Alasita\", Lista Representativa, 2017"
+ }
+]

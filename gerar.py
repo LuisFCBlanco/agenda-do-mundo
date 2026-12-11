@@ -398,11 +398,36 @@ def area_feriados(reg):
     sub = reg.get("uf") if pais == "BR" and reg.get("uf") else None
     est = holidays.country_holidays(pais, subdiv=sub, years=anos, **kw)
     nac = holidays.country_holidays(pais, years=anos)
+    mun = feriados_municipais(reg, anos)
+    aviso = "" if mun else " Os feriados municipais desta cidade ainda não entram nesta agenda."
     out = []
     for d, nome in sorted(est.items()):
         if INI <= d <= FIM_ANO:
             tipo = f"Feriado nacional ({reg.get('pais_nome', pais)})" if d in nac else f"Feriado estadual ({sub})"
-            out.append(ev(f"feriado-{d:%Y%m%d}", nome, d, descricao=f"{tipo}. Feriados municipais ainda não entram nesta agenda.\n\nBase: biblioteca holidays (python-holidays).", dia_todo=True))
+            out.append(ev(f"feriado-{d:%Y%m%d}", nome, d, descricao=f"{tipo}.{aviso}\n\nBase: biblioteca holidays (python-holidays).", dia_todo=True))
+    for d, nome, fonte in mun:
+        if INI <= d <= FIM_ANO and d not in est:
+            out.append(ev(f"feriado-mun-{d:%Y%m%d}", nome, d, descricao=f"Feriado municipal ({reg['nome']}).\n\nFonte: {fonte}.", dia_todo=True))
+    return out
+
+
+def feriados_municipais(reg, anos):
+    """Feriados da própria cidade, listados em config.json como "MM-DD" (data fixa) ou "pascoa+N" (móvel, ex.: Corpus Christi = pascoa+60)."""
+    from dateutil.easter import easter
+    out = []
+    for f in reg.get("feriados_municipais", []):
+        for ano in anos:
+            try:
+                regra = str(f["data"])
+                if regra.startswith("pascoa"):
+                    d = easter(ano) + timedelta(days=int(regra[6:] or 0))
+                else:
+                    mes, dia = regra.split("-")
+                    d = date(ano, int(mes), int(dia))
+            except (ValueError, KeyError) as ex:
+                log(f"[{reg['id']}/feriados] feriado municipal ignorado {f!r}: {ex}")
+                break
+            out.append((d, f.get("nome", "Feriado municipal"), f.get("fonte", "prefeitura")))
     return out
 
 
@@ -1332,6 +1357,48 @@ def main():
     falhas = [a for a in catalogo["avisos"] if "sem EBIRD_KEY" not in a]
     (RAIZ / "falhas.txt").write_text("\n".join(falhas), encoding="utf-8")
     (RAIZ / "docs" / "catalogo.json").write_text(json.dumps(catalogo, ensure_ascii=False, indent=1), encoding="utf-8")
+    pauta_da_semana(por_lugar)
+
+
+PAUTA_EXTRA = {"nestedia", "lancamentos"}  # áreas calculadas que também rendem assunto de vídeo
+
+
+def pauta_da_semana(por_lugar, dias=8):
+    """Junta o que tem fonte nos próximos dias (textos pesquisados, efemérides, lançamentos) num arquivo para roteiro.
+
+    Sai em docs/pauta-da-semana.md (para ler ou colar num pedido de roteiro) e .json (para outra ferramenta ler).
+    Nada aqui é novo: é o mesmo conteúdo dos calendários, reorganizado por área e dia.
+    """
+    nomes = {a["id"]: a for a in CFG["areas"]}
+    lugares = {"brasil": "Brasil", **CFG["macros"]}
+    ate = (HOJE + timedelta(days=dias)).isoformat()
+    itens = []
+    for lugar, areas in por_lugar.items():
+        for aid, evs in areas.items():
+            if aid in CALC and aid not in PAUTA_EXTRA:
+                continue
+            for e in evs:
+                if HOJE.isoformat() <= e["inicio"][:10] <= ate:
+                    itens.append({"area": aid, "area_nome": nomes[aid]["nome"], "emoji": nomes[aid].get("emoji", ""),
+                                  "lugar": lugares.get(lugar, lugar), "data": e["inicio"][:10],
+                                  "titulo": e["titulo"], "texto": e["descricao"]})
+    ordem = {a["id"]: i for i, a in enumerate(CFG["areas"])}
+    itens.sort(key=lambda x: (ordem[x["area"]], x["data"], x["lugar"]))
+    (RAIZ / "docs" / "pauta-da-semana.json").write_text(json.dumps({"de": HOJE.isoformat(), "ate": ate, "itens": itens},
+                                                                    ensure_ascii=False, indent=1), encoding="utf-8")
+    linhas = [f"# Pauta da semana: {HOJE:%d/%m} a {date.fromisoformat(ate):%d/%m}", "",
+              "Assuntos com data e fonte dos próximos dias, tirados da Agenda do Mundo. Cada um já traz a cena, "
+              "o porquê e a fonte: é ponto de partida para roteiro, não roteiro pronto.", ""]
+    atual = None
+    for x in itens:
+        if x["area"] != atual:
+            atual = x["area"]
+            linhas += [f"## {x['emoji']} {x['area_nome']}", ""]
+        d = date.fromisoformat(x["data"])
+        corpo = x["texto"].replace("\n\n", "\n").strip().replace("\n", "\n  ")
+        linhas += [f"- **{d:%d/%m} · {x['lugar']} · {x['titulo']}**", f"  {corpo}", ""]
+    (RAIZ / "docs" / "pauta-da-semana.md").write_text("\n".join(linhas), encoding="utf-8")
+    log(f"[pauta] {len(itens)} assuntos de {HOJE} a {ate}")
 
 
 if __name__ == "__main__":

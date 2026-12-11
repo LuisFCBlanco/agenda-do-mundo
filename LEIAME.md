@@ -11,11 +11,19 @@ Calendários assináveis com o que acontece no mundo ao redor de cada região: o
 
 ## Link pessoal (opcional)
 
-`servico/worker.js` é um serviço pequeno para o Cloudflare Workers (plano gratuito). Com ele, a pessoa marca as áreas no site e recebe um link só dela; quando muda as marcações, o mesmo link passa a entregar o novo conjunto, sem assinar de novo e sem duplicar. Para ligar: criar o Worker e um KV chamado `AGENDA` (`npx wrangler kv namespace create AGENDA`, colar o id em `servico/wrangler.toml`, `npx wrangler deploy`) e pôr o endereço em `servico_url` no `config.json`. Sem ele, o site oferece tudo num calendário, um por grupo, ou área por área.
+`servico/worker.js` é um serviço pequeno para o Cloudflare Workers (plano gratuito). Com ele, a pessoa marca as áreas no site e recebe um link só dela; quando muda as marcações, o mesmo link passa a entregar o novo conjunto, sem assinar de novo e sem duplicar. No mesmo link entram a rotina da pessoa (compromissos por dia da semana, com hora e duração), os hábitos, a densidade (leve, até 3 eventos do mundo por dia; média, até 6; cheia, tudo; quando corta, ficam as áreas marcadas primeiro), o resumo da manhã (um evento por dia na hora escolhida, listando o dia) e as metas, que sugerem áreas por palavras (`/sugerir`, sem IA paga). `node servico/teste.mjs` testa tudo isso sem Cloudflare. Para ligar: criar o Worker e um KV chamado `AGENDA` (`npx wrangler kv namespace create AGENDA`, colar o id em `servico/wrangler.toml`, `npx wrangler deploy`) e pôr o endereço em `servico_url` no `config.json`. Sem ele, o site oferece tudo num calendário, um por grupo, ou área por área.
 
 ## Mudar regiões e áreas
 
 `config.json` lista as regiões (nome, coordenadas, estado) e as áreas. Uma região nova é uma linha nova com latitude e longitude.
+
+## Feriados municipais
+
+Entram pela lista `feriados_municipais` da cidade em `config.json`: `"data": "MM-DD"` para data fixa ou `"pascoa+N"` para móvel (Corpus Christi é `pascoa+60`), com `nome` e `fonte`. Cidade sem a lista continua só com os nacionais e estaduais, e o evento avisa isso.
+
+## Pauta da semana
+
+A cada geração sai `docs/pauta-da-semana.md` (e `.json`): os assuntos com data e fonte dos próximos 8 dias (textos pesquisados, efemérides, lançamentos), por área, para servir de ponto de partida de roteiro de vídeo. O site tem o link.
 
 ## Pontos em aberto
 
@@ -30,5 +38,5 @@ As áreas de natureza, safra, cultura regional, história, materiais, esporte, t
 ## Escopos
 
 - **local** (cada cidade de `config.json`): Lua, céu, sol, estações, clima, qualidade do ar, aves do eBird, feriados, calendário védico, Ayurveda.
-- **regional** (Norte, Nordeste, Centro-Oeste, Sudeste, Sul): natureza, safra, cultura.
+- **regional**: as cinco regiões do Brasil e sete do mundo (América Latina, América do Norte, Europa, Oriente Médio e Norte da África, África Subsaariana, Ásia, Oceania), pelo campo `macro` de cada cidade: natureza, safra, cultura. As do mundo seguem `tarefas/mundo.md`.
 - **nacional** (`brasil`): economia, investidor, agro, energia, culturas do mundo, saúde pública, história, materiais, datas, esporte, telas.

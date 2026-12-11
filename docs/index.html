@@ -47,6 +47,17 @@ input[type=radio],input[type=checkbox]{accent-color:var(--accent);width:18px;hei
 .note{font-size:13px;padding:10px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn)}
 .how{color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:8px}.how b{color:var(--fg)}
 footer{color:var(--muted);font-size:13px}
+.rot{display:flex;flex-direction:column;gap:12px}
+.caixa{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.caixa h3{margin:0;font:600 15px var(--f-body)}.caixa .r{color:var(--muted);font-size:13px}
+.item{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;border-top:1px solid var(--line);padding-top:8px}
+.item input[type=text]{flex:1 1 180px}
+.rot input[type=text],.rot input[type=time],.rot input[type=number],.rot textarea{font:400 14px var(--f-body);padding:7px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.rot textarea{width:100%;min-height:64px;resize:vertical}
+.rot input[type=number]{width:72px}
+.dias{display:flex;gap:3px}.dias label{font:500 12px var(--f-mono);border:1px solid var(--line);border-radius:6px;padding:3px 6px;cursor:pointer}
+.dias label:has(input:checked){background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.dias input{display:none}
+.linha{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
 a{color:var(--accent)}
 </style>
 </head>
@@ -73,12 +84,15 @@ a{color:var(--accent)}
 
   <section><h2><span class="n">4</span>Assinar</h2><div class="saida" id="saida"></div></section>
 
+  <section id="secRotina" hidden><h2><span class="n">5</span>Sua rotina no mesmo link</h2><div class="rot" id="rotina"></div></section>
+
   <section class="how">
     <h2>Como se atualiza</h2>
     <p><b>Toda semana</b> entram os textos novos: descobertas, lançamentos, a natureza e a safra da estação, os jogos e as festas.</p>
     <p><b>Todo dia de manhã</b> tudo é refeito com os cálculos do céu e os números do dia: sol, Lua, clima, qualidade do ar, câmbio, terremotos, foguetes.</p>
     <p><b>Na sua agenda</b> uma mudança pode levar até um dia para aparecer. Quem decide quando reler o link é o Google (ou a Apple, ou o Outlook), em geral a cada 12 a 24 horas.</p>
     <p><b>Para sair</b> remova a agenda nas configurações do seu aplicativo: todos os eventos dela somem de uma vez. Um calendário assinado é só para leitura, então não dá para apagar um evento sozinho.</p>
+    <p><b>Para quem faz vídeo:</b> a <a href="pauta-da-semana.md" target="_blank" rel="noopener">pauta da semana</a> junta os assuntos com data e fonte dos próximos dias, prontos para virar roteiro.</p>
     <p><b>iPhone, Outlook e outros:</b> use "Copiar link" e cole em "assinar calendário" ou "adicionar pela URL".</p>
     <p><b>Falta uma cultura?</b> <a href="https://github.com/LuisFCBlanco/agenda-do-mundo/issues/new?template=sugerir-cultura.yml" target="_blank" rel="noopener">Sugira aqui</a>. E quem entende de um assunto pode escrever a agenda dele: veja <a href="https://github.com/LuisFCBlanco/agenda-do-mundo/blob/main/CONTRIBUINDO.md" target="_blank" rel="noopener">como contribuir</a>.</p>
   </section>
@@ -91,6 +105,11 @@ a{color:var(--accent)}
   const mem={get(k,d){try{const v=localStorage.getItem('adm_'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('adm_'+k,JSON.stringify(v));}catch(e){}}};
   const TAG={local:'sua cidade',regional:'sua região',brasil:'Brasil',mundo:'mundo'};
   let cat=null, cid=null, modo=mem.get('modo','tudo'), marcadas=new Set(mem.get('areas',[])), pessoal=mem.get('pessoal',null);
+  const meu=Object.assign({rotina:[],habitos:[],metas:[],densidade:'cheia',resumo:null},mem.get('meu',{}));
+  // o servidor recusa item sem título ou sem dia: esses ficam só na tela até serem completados
+  const prontos=l=>l.filter(x=>x.titulo.trim()&&x.dias.length).map(x=>Object.assign({},x,{titulo:x.titulo.trim()}));
+  const corpoPessoal=()=>JSON.stringify({cidade:cid,areas:[...marcadas],rotina:prontos(meu.rotina),habitos:prontos(meu.habitos),metas:meu.metas,densidade:meu.densidade,resumo:meu.resumo});
+  function salvaMeu(){mem.set('meu',meu);renderSaida();}
 
   const sub=h=>({https:h,google:'https://www.google.com/calendar/render?cid='+h.replace(/^https?:/,'webcal:')});
   const feed=c=>sub(new URL('feeds/'+c,base).href);
@@ -126,7 +145,7 @@ a{color:var(--accent)}
   function salvaMarcas(){mem.set('areas',[...marcadas]);}
 
   async function salvarPessoal(btn){
-    const corpo=JSON.stringify({cidade:cid,areas:[...marcadas]});btn.disabled=true;
+    const corpo=corpoPessoal();btn.disabled=true;
     try{
       if(pessoal&&pessoal.id){const r=await fetch(cat.servico+'/c/'+pessoal.id,{method:'PUT',headers:{'Content-Type':'application/json','Authorization':pessoal.token},body:corpo});if(!r.ok)throw 0;}
       else{const r=await fetch(cat.servico+'/novo',{method:'POST',headers:{'Content-Type':'application/json'},body:corpo});if(!r.ok)throw 0;pessoal=await r.json();mem.set('pessoal',pessoal);}
@@ -142,13 +161,14 @@ a{color:var(--accent)}
     const sel=cat.areas.filter(a=>marcadas.has(a.id)&&existe(a));
     if(!sel.length){s.appendChild(nota('Marque pelo menos uma área na lista acima.'));return;}
     if(cat.servico){
-      const corpo=JSON.stringify({cidade:cid,areas:[...marcadas]}), mudou=!pessoal||pessoal.salvo!==corpo;
+      const corpo=corpoPessoal(), mudou=!pessoal||pessoal.salvo!==corpo;
       const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=pessoal&&pessoal.id?(mudou?'Salvar mudanças no meu link':'Seu link está em dia'):'Gerar meu link';b.disabled=!mudou;b.addEventListener('click',()=>salvarPessoal(b));
       const d=document.createElement('div');d.className='link';d.appendChild(b);s.appendChild(d);
       if(pessoal&&pessoal.id){
         s.appendChild(linha('Meu calendário ('+sel.length+' áreas)',sub(cat.servico+'/c/'+pessoal.id+'.ics')));
         const p=document.createElement('p');p.className='how';p.textContent='O link é sempre o mesmo. Quando você muda as marcações e salva, a agenda passa a mostrar o novo conjunto sozinha, sem assinar de novo e sem duplicar nada. Prefere cores? Assine por grupo:';s.appendChild(p);
         cat.grupos.forEach(g=>{if(sel.some(a=>a.grupo===g))s.appendChild(linha(g,sub(cat.servico+'/c/'+pessoal.id+'/'+cat.grupos_id[g]+'.ics')));});
+        if(meu.rotina.length||meu.habitos.length)s.appendChild(linha('Minha rotina (só ela, para dar outra cor)',sub(cat.servico+'/c/'+pessoal.id+'/minha-rotina.ics')));
       }
       return;
     }
@@ -156,7 +176,33 @@ a{color:var(--accent)}
     if(sel.length>3)s.appendChild(nota('Aqui cada área é uma assinatura separada. Se forem muitas, "Um calendário por grupo" resolve com menos toques.'));
   }
 
-  function tudo(){document.querySelectorAll('input[name=modo]').forEach(i=>i.checked=i.value===modo);renderAreas();renderSaida();}
+  const SEM=['D','S','T','Q','Q','S','S'];
+  function el(tag,attrs,html){const e=document.createElement(tag);Object.assign(e,attrs||{});if(html!=null)e.innerHTML=html;return e;}
+  function caixa(titulo,resumo){const c=el('div',{className:'caixa'});c.appendChild(el('h3',{},esc(titulo)));if(resumo)c.appendChild(el('p',{className:'r'},esc(resumo)));return c;}
+  function linhaItem(lista,x,i,comDuracao){
+    const d=el('div',{className:'item'});
+    const t=el('input',{type:'text',value:x.titulo,placeholder:comDuracao?'Ex.: Aula na EEL':'Ex.: Ler 20 páginas',maxLength:80});t.addEventListener('input',()=>{x.titulo=t.value;salvaMeu();});d.appendChild(t);
+    const ds=el('div',{className:'dias'});SEM.forEach((n,k)=>{const l=el('label',{title:['domingo','segunda','terça','quarta','quinta','sexta','sábado'][k]},'<input type="checkbox"'+(x.dias.includes(k)?' checked':'')+'>'+n);l.querySelector('input').addEventListener('change',e=>{x.dias=e.target.checked?[...x.dias,k].sort():x.dias.filter(v=>v!==k);salvaMeu();});ds.appendChild(l);});d.appendChild(ds);
+    const h=el('input',{type:'time',value:x.hora||''});h.addEventListener('change',()=>{x.hora=h.value||null;salvaMeu();});d.appendChild(h);
+    if(comDuracao){const m=el('input',{type:'number',min:5,max:720,step:5,value:x.duracao||60,title:'minutos'});m.addEventListener('change',()=>{x.duracao=Math.max(5,Math.min(720,parseInt(m.value)||60));salvaMeu();});d.appendChild(m);d.appendChild(el('span',{className:'r'},'min'));}
+    const b=el('button',{type:'button',className:'mini'},'Tirar');b.addEventListener('click',()=>{lista.splice(i,1);salvaMeu();renderRotina();});d.appendChild(b);
+    return d;
+  }
+  function renderRotina(){
+    const sec=$('secRotina'),box=$('rotina');sec.hidden=!(cat.servico&&modo==='areas');if(sec.hidden)return;box.innerHTML='';
+    const m=caixa('Suas metas','Uma por linha. O botão marca acima as áreas que combinam com elas; você confere antes de salvar.');
+    const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
+    const bs=el('button',{type:'button',className:'btn ghost'},'Sugerir áreas pelas metas');bs.addEventListener('click',async()=>{bs.disabled=true;try{const r=await fetch(cat.servico+'/sugerir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({metas:meu.metas})});const j=await r.json();const novas=(j.areas||[]).filter(a=>cat.areas.some(x=>x.id===a&&existe(x))&&!marcadas.has(a));novas.forEach(a=>marcadas.add(a));salvaMarcas();renderAreas();renderSaida();bs.textContent=novas.length?novas.length+' áreas marcadas acima':'Nenhuma área nova combinou';}catch(e){bs.textContent='Não deu agora, tente de novo';}bs.disabled=false;});m.appendChild(bs);box.appendChild(m);
+    const den=caixa('Quanto do mundo por dia','Quando passa do limite, ficam as áreas que você marcou primeiro. Sua rotina nunca é cortada.');const dl=el('div',{className:'linha'});
+    [['leve','Leve, até 3'],['media','Média, até 6'],['cheia','Tudo']].forEach(([v,t])=>{const l=el('label',{className:'linha'},'<input type="radio" name="dens"'+(meu.densidade===v?' checked':'')+'> '+esc(t));l.querySelector('input').addEventListener('change',()=>{meu.densidade=v;salvaMeu();});dl.appendChild(l);});den.appendChild(dl);box.appendChild(den);
+    const rs=caixa('Resumo da manhã','Um evento por dia, na hora que você escolher, com tudo o que vem naquele dia.');const rl=el('label',{className:'linha'},'<input type="checkbox"'+(meu.resumo?' checked':'')+'> Quero o resumo às ');
+    const rh=el('input',{type:'time',value:meu.resumo?meu.resumo.hora:'06:30'});rl.appendChild(rh);
+    const upd=()=>{meu.resumo=rl.querySelector('input').checked?{hora:rh.value||'06:30'}:null;salvaMeu();};rl.querySelector('input').addEventListener('change',upd);rh.addEventListener('change',upd);rs.appendChild(rl);box.appendChild(rs);
+    [['rotina','Compromissos que se repetem','Aula, trabalho, academia: dias da semana, hora e quanto dura.',true,30],['habitos','Hábitos','O que você quer lembrar de fazer. Sem hora, aparece como lembrete do dia.',false,20]].forEach(([k,t,r,dur,max])=>{
+      const c=caixa(t,r);meu[k].forEach((x,i)=>c.appendChild(linhaItem(meu[k],x,i,dur)));
+      const add=el('button',{type:'button',className:'mini'},'+ Adicionar');add.disabled=meu[k].length>=max;add.addEventListener('click',()=>{meu[k].push(dur?{titulo:'',dias:[1,2,3,4,5],hora:'08:00',duracao:60}:{titulo:'',dias:[0,1,2,3,4,5,6],hora:null});salvaMeu();renderRotina();});c.appendChild(add);box.appendChild(c);});
+  }
+  function tudo(){document.querySelectorAll('input[name=modo]').forEach(i=>i.checked=i.value===modo);renderAreas();renderSaida();renderRotina();}
   fetch('catalogo.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
     cat=j;const sel=$('cidade'),grupos={};
     cat.regioes.forEach(r=>{const k=r.pais==='BR'?'Brasil · '+r.uf:r.pais_nome;(grupos[k]=grupos[k]||[]).push(r);});

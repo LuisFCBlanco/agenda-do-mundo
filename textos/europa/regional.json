@@ -1,0 +1,52 @@
+[
+ {
+  "area": "cultura",
+  "titulo": "Santa Luzia ilumina a noite no norte da Europa",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em escolas e igrejas da Suécia e da Noruega, uma menina de vestido branco e coroa de velas puxa um cortejo que canta na penumbra da manhã, e em Siracusa, na Itália, a cidade leva a padroeira em procissão. No antigo calendário juliano, 13 de dezembro caía perto do solstício, a noite mais longa do ano, e a santa cujo nome vem de lux, luz, virou a festa da volta da claridade.",
+  "confianca": "agenda",
+  "fonte": "Svenska kyrkan (Igreja da Suécia), Lucia; Arquidiocese de Siracusa, festa de Santa Lucia"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cavalgata de Reis em Madri e Barcelona",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na tarde de 5 de janeiro, carros alegóricos com Melchior, Gaspar e Baltasar atravessam o centro de Madri e de Barcelona jogando balas para as crianças, que naquela noite deixam os sapatos na janela. Na Espanha os presentes chegam em 6 de janeiro, não no Natal, e a cavalgata é a véspera dessa entrega.",
+  "confianca": "agenda",
+  "fonte": "Ayuntamiento de Madrid, Cabalgata de Reyes; Ajuntament de Barcelona, Cavalcada de Reis"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Befana deixa doces e carvão na Itália",
+  "data": "2027-01-06",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na manhã de Epifania, crianças italianas acham a meia pendurada cheia de doces, ou de carvão (hoje feito de açúcar), deixados pela Befana, a velha que voa de vassoura. O nome vem de epiphania, a festa que fecha o ciclo do Natal, e em Roma a Piazza Navona tem feira de Befana até este dia.",
+  "confianca": "agenda",
+  "fonte": "Comune di Roma, Festa della Befana a Piazza Navona"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Noite de Burns na Escócia",
+  "data": "2027-01-25",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em jantares por toda a Escócia, alguém recita o poema \"Address to a Haggis\" antes de cortar o haggis trazido ao som de gaita de foles, e a noite segue com uísque e versos. É o aniversário de Robert Burns, nascido em 25 de janeiro de 1759 em Alloway, o poeta que escreveu em escocês e é autor da letra de Auld Lang Syne.",
+  "confianca": "agenda",
+  "fonte": "National Trust for Scotland, Robert Burns Birthplace Museum"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Candelária com crepes na França",
+  "data": "2027-02-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em 2 de fevereiro os franceses fazem crepes em casa, e manda o costume virar a primeira na frigideira segurando uma moeda na outra mão, para ter dinheiro o ano todo. A Chandeleur, 40 dias depois do Natal, é a festa cristã da apresentação de Jesus no templo, com velas; a crepe redonda e dourada costuma ser lida como herança de ritos de volta do sol no fim do inverno.",
+  "confianca": "agenda",
+  "fonte": "Conférence des évêques de France, Chandeleur"
+ }
+]
