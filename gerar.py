@@ -755,7 +755,10 @@ def busca_json(url, headers=None, texto=False):
     host = urllib.parse.urlsplit(url).netloc
     if os.environ.get("SEM_REDE") or FALHAS_HOST.get(host, 0) >= 3:
         raise ConnectionError(f"{host} fora do ar nesta execução")
-    req = urllib.request.Request(url, headers={"User-Agent": "agenda-do-mundo/1.0", **(headers or {})})
+    # "no-cache" pede a resposta inteira e atual. Sem ele, o Banco Central às vezes responde 304 (Not Modified),
+    # que não traz dado nenhum e fazia a área de economia ficar com os números da véspera.
+    req = urllib.request.Request(url, headers={"User-Agent": "agenda-do-mundo/1.0", "Cache-Control": "no-cache",
+                                               "Pragma": "no-cache", **(headers or {})})
     for tentativa in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -764,7 +767,8 @@ def busca_json(url, headers=None, texto=False):
             FALHAS_HOST[host] = 0
             return dados
         except (urllib.error.URLError, TimeoutError, ConnectionError) as ex:
-            definitivo = isinstance(ex, urllib.error.HTTPError) and ex.code < 500 and ex.code != 429
+            # 304 e 429 são passageiros: vale esperar e tentar de novo. Os outros erros 4xx não mudam com nova tentativa.
+            definitivo = isinstance(ex, urllib.error.HTTPError) and ex.code < 500 and ex.code not in (304, 429)
             if definitivo:
                 raise
             if tentativa == 2:
