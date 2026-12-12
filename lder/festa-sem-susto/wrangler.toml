@@ -1,0 +1,6 @@
+name = "festa-sem-susto"
+compatibility_date = "2026-01-01"
+
+# Site estático: a Cloudflare serve os arquivos da pasta public, sem código de servidor.
+[assets]
+directory = "./public"

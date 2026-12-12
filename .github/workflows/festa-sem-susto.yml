@@ -1,0 +1,49 @@
+name: Página do Festa sem Susto
+
+# Publica a página de vendas (lder/festa-sem-susto/public) no Cloudflare Workers, plano gratuito.
+# Usa o mesmo segredo CLOUDFLARE_API_TOKEN do link pessoal. Só roda no botão "Run workflow":
+# a página vai ao ar quando você decide, nunca sozinha.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: festa-sem-susto
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    defaults:
+      run:
+        working-directory: lder/festa-sem-susto
+    steps:
+      - uses: actions/checkout@v4
+
+      # Trava de segurança: não publica página com marcador vazio ou botão de compra sem destino.
+      - name: Conferir se a página está completa
+        run: |
+          falta=""
+          grep -rqF "[autor]" public && falta="$falta autor;"
+          grep -rqF "[seu @ ou link]" public && falta="$falta @;"
+          grep -rqF "[e-mail de contato]" public && falta="$falta e-mail;"
+          grep -qE 'checkout: *""' public/config.js && falta="$falta link do checkout;"
+          if [ -n "$falta" ]; then echo "::error::Página ainda incompleta, nada foi publicado. Falta:$falta"; exit 1; fi
+          grep -qE 'pixel: *""' public/config.js && echo "::warning::Sem ID do Pixel: a página sobe, mas os anúncios não vão medir nada."
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Falta o segredo CLOUDFLARE_API_TOKEN."; exit 1; fi
+          echo ok
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Publicar
+        run: |
+          npx --yes wrangler@4 deploy 2>&1 | tee saida.txt
+          url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' saida.txt | head -n 1 || true)
+          if [ -z "$url" ]; then echo "::error::A publicação não devolveu o endereço."; exit 1; fi
+          echo "### Página no ar: $url" >> "$GITHUB_STEP_SUMMARY"
