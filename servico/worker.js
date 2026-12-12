@@ -17,6 +17,19 @@ const JANELA = { passado: 7, futuro: 60, resumo: 21 };   // dias
 // para não gastar a cota de gravação do plano gratuito a cada vez que o Google relê o calendário.
 const VALIDADE = 365 * 86400, RENOVA = 30 * 86400 * 1000;
 const grava = (env, id, dados) => env.AGENDA.put(id, JSON.stringify({ ...dados, renovado: Date.now() }), { expirationTtl: VALIDADE });
+// Contador anônimo: só números somados, numa chave à parte que nunca expira. Não guarda código de link,
+// cidade, área nem nada de quem criou. Serve para saber se alguém usa o link pessoal.
+// "em uso" conta, por mês, os links que o calendário de alguém ainda relê depois de um mês (a renovação acima).
+// Duas gravações no mesmo instante podem perder uma unidade: é uma medida aproximada, de propósito barata.
+const CONTADOR = "_contador";
+async function conta(env, campo) {
+  const c = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}"), mes = new Date().toISOString().slice(0, 7);
+  c[campo] = (c[campo] || 0) + 1;
+  c.por_mes = c.por_mes || {};
+  c.por_mes[mes] = c.por_mes[mes] || {};
+  c.por_mes[mes][campo] = (c.por_mes[mes][campo] || 0) + 1;
+  await env.AGENDA.put(CONTADOR, JSON.stringify(c));
+}
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "Content-Type": "application/json", ...CORS } });
 const aleatorio = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
 const texto = (s, max) => String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, max);
@@ -248,12 +261,17 @@ export default {
       if (!sel) return json({ erro: "pedido inválido" }, 400);
       const id = aleatorio(10), token = aleatorio(16);
       await grava(env, id, { ...sel, token });
+      ctx.waitUntil(conta(env, "criados"));
       return json({ id, token });
     }
     if (req.method === "POST" && p === "/sugerir") {
       const b = await req.json().catch(() => null), metas = lista(b && b.metas, 10, (x) => texto(x, 120) || null);
       if (!metas) return json({ erro: "pedido inválido" }, 400);
       return json({ areas: await sugerir(metas, ctx) });
+    }
+    if (req.method === "GET" && p === "/contador") {
+      const { criados = 0, apagados = 0, em_uso = 0, por_mes = {} } = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}");
+      return json({ criados, apagados, existem: criados - apagados, em_uso, por_mes });
     }
     const m = p.match(/^\/c\/([a-f0-9]{20})(?:\/([a-z0-9-]+))?(\.ics)?$/);
     if (!m) return new Response("não encontrado", { status: 404 });
@@ -269,9 +287,10 @@ export default {
     if (req.method === "DELETE" && !m[3]) { // apagar o link e tudo o que ele guarda, na hora
       if (req.headers.get("Authorization") !== salvo.token) return json({ erro: "sem permissão" }, 403);
       await env.AGENDA.delete(m[1]);
+      ctx.waitUntil(conta(env, "apagados"));
       return json({ ok: true });
     }
-    if (req.method === "GET" && Date.now() - (salvo.renovado || 0) > RENOVA) ctx.waitUntil(grava(env, m[1], salvo));
+    if (req.method === "GET" && Date.now() - (salvo.renovado || 0) > RENOVA) ctx.waitUntil(grava(env, m[1], salvo).then(() => conta(env, "em_uso")));
     if (req.method === "GET" && m[3]) return calendario(salvo, m[2], ctx);
     if (req.method === "GET") { const { token, renovado, ...publico } = salvo; return json(publico); }
     return new Response("método não aceito", { status: 405 });
