@@ -968,6 +968,12 @@ def area_ar(reg):
     return out
 
 
+def lugar_ave(x):
+    # Ponto particular do eBird costuma ser a casa de quem observou (rua, número, coordenadas).
+    # O site é público, então só os pontos públicos aparecem pelo nome.
+    return "local particular" if x.get("locationPrivate") else x.get("locName", "")
+
+
 def area_aves(reg):
     chave = os.environ.get("EBIRD_KEY")
     if not chave:
@@ -980,7 +986,7 @@ def area_aves(reg):
     seg = HOJE - timedelta(days=HOJE.weekday())
     t = datetime(seg.year, seg.month, seg.day, 6, tzinfo=TZ)
     obs.sort(key=lambda x: x.get("obsDt", ""), reverse=True)
-    linhas = [f"{x['comName']} ({x.get('locName','')}, {x.get('obsDt','')[8:10]}/{x.get('obsDt','')[5:7]})" for x in obs[:40]]
+    linhas = [f"{x['comName']} ({lugar_ave(x)}, {x.get('obsDt','')[8:10]}/{x.get('obsDt','')[5:7]})" for x in obs[:40]]
     out = [ev(f"aves-semana-{seg:%Y%m%d}", f"Aves por perto: {len(obs)} espécie{'s' if len(obs) != 1 else ''} na última semana", t, t + timedelta(minutes=30),
               f"Espécies registradas por observadores num raio de 25 km de {reg['nome']} nos últimos 7 dias:\n\n" + "\n".join(linhas) +
               ("\n..." if len(obs) > 40 else "") + "\n\nLugar sem observador não aparece, mesmo cheio de aves.\n\nBase: eBird, Cornell Lab of Ornithology.")]
@@ -992,7 +998,7 @@ def area_aves(reg):
         vistos.add(k)
         d = date.fromisoformat(x["obsDt"][:10])
         out.append(ev(f"aves-raro-{x['speciesCode']}-{d:%Y%m%d}", f"Registro incomum: {x['comName']}", d, dia_todo=True, descricao=
-                      f"{x['comName']} ({x.get('sciName','')}) registrado em {x.get('locName','')} em {d:%d/%m}. "
+                      f"{x['comName']} ({x.get('sciName','')}) registrado em {lugar_ave(x)} em {d:%d/%m}. "
                       "O eBird marca como incomum o que foge do esperado para a região ou a época.\n\nBase: eBird, Cornell Lab of Ornithology."))
     return out
 
