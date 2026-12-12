@@ -22,12 +22,24 @@ const grava = (env, id, dados) => env.AGENDA.put(id, JSON.stringify({ ...dados, 
 // "em uso" conta, por mês, os links que o calendário de alguém ainda relê depois de um mês (a renovação acima).
 // Duas gravações no mesmo instante podem perder uma unidade: é uma medida aproximada, de propósito barata.
 const CONTADOR = "_contador";
-async function conta(env, campo) {
+// Soma 1 numa chave de um grupo, com teto de chaves para ninguém encher o contador com nomes inventados.
+function soma(g, k, teto) {
+  if (!(k in g) && Object.keys(g).length >= teto) k = "outras";
+  g[k] = (g[k] || 0) + 1;
+}
+// extra (só ao criar): áreas marcadas e de qual post a pessoa veio. Nada liga esses números a um link.
+async function conta(env, campo, extra) {
   const c = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}"), mes = new Date().toISOString().slice(0, 7);
   c[campo] = (c[campo] || 0) + 1;
   c.por_mes = c.por_mes || {};
   c.por_mes[mes] = c.por_mes[mes] || {};
   c.por_mes[mes][campo] = (c.por_mes[mes][campo] || 0) + 1;
+  if (extra) {
+    c.areas = c.areas || {};
+    c.origens = c.origens || {};
+    for (const a of extra.areas || []) soma(c.areas, a, 300);
+    soma(c.origens, extra.origem || "direto", 100);
+  }
   await env.AGENDA.put(CONTADOR, JSON.stringify(c));
 }
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "Content-Type": "application/json", ...CORS } });
@@ -257,11 +269,13 @@ export default {
     const u = new URL(req.url), p = u.pathname;
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     if (req.method === "POST" && p === "/novo") {
-      const sel = valida(await req.json().catch(() => null), true);
+      const b = await req.json().catch(() => null), sel = valida(b, true);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
+      // A origem só entra na contagem, nunca no link guardado.
+      const origem = b && typeof b.origem === "string" && ID.test(b.origem) ? b.origem : "direto";
       const id = aleatorio(10), token = aleatorio(16);
       await grava(env, id, { ...sel, token });
-      ctx.waitUntil(conta(env, "criados"));
+      ctx.waitUntil(conta(env, "criados", { areas: sel.areas, origem }));
       return json({ id, token });
     }
     if (req.method === "POST" && p === "/sugerir") {
@@ -270,8 +284,9 @@ export default {
       return json({ areas: await sugerir(metas, ctx) });
     }
     if (req.method === "GET" && p === "/contador") {
-      const { criados = 0, apagados = 0, em_uso = 0, por_mes = {} } = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}");
-      return json({ criados, apagados, existem: criados - apagados, em_uso, por_mes });
+      const { criados = 0, apagados = 0, em_uso = 0, por_mes = {}, areas = {}, origens = {} } = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}");
+      const ordena = (g) => Object.fromEntries(Object.entries(g).sort((x, y) => y[1] - x[1]));
+      return json({ criados, apagados, existem: criados - apagados, em_uso, origens: ordena(origens), areas: ordena(areas), por_mes });
     }
     const m = p.match(/^\/c\/([a-f0-9]{20})(?:\/([a-z0-9-]+))?(\.ics)?$/);
     if (!m) return new Response("não encontrado", { status: 404 });
