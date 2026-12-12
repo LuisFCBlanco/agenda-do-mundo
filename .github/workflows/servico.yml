@@ -57,6 +57,23 @@ jobs:
           sed -i "s/COLE_AQUI_O_ID_DO_KV/$id/" servico/wrangler.toml
           echo "CLOUDFLARE_ACCOUNT_ID=$conta" >> "$GITHUB_ENV"
 
+      # O endereço gratuito (algo.workers.dev) precisa de um nome de conta registrado uma vez.
+      # Se a conta ainda não tem, registra "luisfcblanco"; se esse nome estiver ocupado, um com final aleatório.
+      # Dá para trocar depois no painel da Cloudflare (Workers e Pages > Your subdomain > Change).
+      - name: Garantir o endereço workers.dev
+        if: steps.token.outputs.ok == 'sim'
+        run: |
+          api=https://api.cloudflare.com/client/v4
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          sub=$(curl -sS -H "$auth" "$api/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -n "$sub" ]; then echo "Endereço da conta já existia: $sub.workers.dev"; exit 0; fi
+          for nome in luisfcblanco "agenda-do-mundo-$(openssl rand -hex 3)"; do
+            ok=$(curl -sS -H "$auth" -H "Content-Type: application/json" -X PUT -d "{\"subdomain\":\"$nome\"}" \
+                 "$api/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.success')
+            if [ "$ok" = "true" ]; then echo "Endereço da conta registrado: $nome.workers.dev"; exit 0; fi
+          done
+          echo "::error::Não consegui registrar o endereço workers.dev."; exit 1
+
       - uses: actions/setup-node@v4
         if: steps.token.outputs.ok == 'sim'
         with:
@@ -68,7 +85,6 @@ jobs:
         run: |
           npx --yes wrangler@4 deploy 2>&1 | tee saida.txt
           url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' saida.txt | head -n 1 || true)
-          if [ -n "$url" ]; then
-            echo "Endereço do servidor: $url"
-            echo "### Endereço do servidor: $url" >> "$GITHUB_STEP_SUMMARY"
-          fi
+          if [ -z "$url" ]; then echo "::error::A publicação não devolveu o endereço do servidor."; exit 1; fi
+          echo "Endereço do servidor: $url"
+          echo "### Endereço do servidor: $url" >> "$GITHUB_STEP_SUMMARY"
