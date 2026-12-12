@@ -169,6 +169,7 @@ a{color:var(--accent)}
         const p=document.createElement('p');p.className='how';p.textContent='O link é sempre o mesmo. Quando você muda as marcações e salva, a agenda passa a mostrar o novo conjunto sozinha, sem assinar de novo e sem duplicar nada. Prefere cores? Assine por grupo:';s.appendChild(p);
         cat.grupos.forEach(g=>{if(sel.some(a=>a.grupo===g))s.appendChild(linha(g,sub(cat.servico+'/c/'+pessoal.id+'/'+cat.grupos_id[g]+'.ics')));});
         if(meu.rotina.length||meu.habitos.length)s.appendChild(linha('Minha rotina (só ela, para dar outra cor)',sub(cat.servico+'/c/'+pessoal.id+'/minha-rotina.ics')));
+        const ap=el('button',{type:'button',className:'mini'},'Apagar meu link e meus dados');ap.addEventListener('click',async()=>{if(!confirm('Apagar o link e tudo o que ele guarda? As agendas que assinam esse link ficam vazias.'))return;ap.disabled=true;try{const r=await fetch(cat.servico+'/c/'+pessoal.id,{method:'DELETE',headers:{'Authorization':pessoal.token}});if(!r.ok&&r.status!==404)throw 0;pessoal=null;mem.set('pessoal',null);renderSaida();s.appendChild(nota('Pronto: o link e os dados foram apagados do servidor.'));}catch(e){ap.disabled=false;s.appendChild(nota('Não foi possível apagar agora. Tente de novo em instantes.'));}});s.appendChild(ap);
       }
       return;
     }
@@ -190,6 +191,7 @@ a{color:var(--accent)}
   }
   function renderRotina(){
     const sec=$('secRotina'),box=$('rotina');sec.hidden=!(cat.servico&&modo==='areas');if(sec.hidden)return;box.innerHTML='';
+    box.appendChild(caixa('Seus dados','O que fica guardado: a cidade, as áreas e o que você escrever aqui, sob um código sem seu nome nem e-mail, num servidor da Cloudflare, só para montar o seu calendário. Quem tiver o seu link vê esse calendário, então guarde-o como guarda uma senha. Evite escrever dados de saúde, religião ou outros dados sensíveis. Você apaga tudo quando quiser no botão "Apagar meu link", e um link sem uso por um ano é apagado sozinho.'));
     const m=caixa('Suas metas','Uma por linha. O botão marca acima as áreas que combinam com elas; você confere antes de salvar.');
     const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
     const bs=el('button',{type:'button',className:'btn ghost'},'Sugerir áreas pelas metas');bs.addEventListener('click',async()=>{bs.disabled=true;try{const r=await fetch(cat.servico+'/sugerir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({metas:meu.metas})});const j=await r.json();const novas=(j.areas||[]).filter(a=>cat.areas.some(x=>x.id===a&&existe(x))&&!marcadas.has(a));novas.forEach(a=>marcadas.add(a));salvaMarcas();renderAreas();renderSaida();bs.textContent=novas.length?novas.length+' áreas marcadas acima':'Nenhuma área nova combinou';}catch(e){bs.textContent='Não deu agora, tente de novo';}bs.disabled=false;});m.appendChild(bs);box.appendChild(m);

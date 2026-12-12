@@ -1,17 +1,22 @@
 // Agenda do Mundo: link pessoal. Guarda o que cada pessoa escolheu e entrega um calendário só dela.
 // Roda no Cloudflare Workers (plano gratuito) com um KV chamado AGENDA. Não guarda nome, e-mail nem nada que
-// identifique a pessoa: só a cidade, as áreas, a rotina e os hábitos que ela mesma escreveu, sob um código aleatório.
+// identifique a pessoa: só a cidade, as áreas, a rotina e os hábitos que ela mesma escreveu, sob um código aleatório. A pessoa apaga tudo
+// quando quiser (DELETE com a senha do link), e um link parado por um ano é apagado sozinho.
 //
 // O que o link pessoal junta, num calendário só:
 // - as áreas marcadas, cortadas pela densidade escolhida (leve, média ou cheia), na ordem de prioridade da pessoa;
 // - a rotina (compromissos que se repetem por dia da semana) e os hábitos;
 // - o resumo da manhã: um evento por dia, na hora escolhida, listando o que vem naquele dia.
 const SITE = "https://luisfcblanco.github.io/agenda-do-mundo";
-const CORS = { "Access-Control-Allow-Origin": "https://luisfcblanco.github.io", "Access-Control-Allow-Methods": "GET,POST,PUT,OPTIONS", "Access-Control-Allow-Headers": "Content-Type,Authorization" };
+const CORS = { "Access-Control-Allow-Origin": "https://luisfcblanco.github.io", "Access-Control-Allow-Methods": "GET,POST,PUT,DELETE,OPTIONS", "Access-Control-Allow-Headers": "Content-Type,Authorization" };
 const ID = /^[a-z0-9-]{1,40}$/;
 const HORA = /^([01]\d|2[0-3]):[0-5]\d$/;
 const DENSIDADE = { leve: 3, media: 6, cheia: Infinity }; // máximo de eventos das áreas por dia
 const JANELA = { passado: 7, futuro: 60, resumo: 21 };   // dias
+// Um link que ninguém abre por um ano some sozinho (o KV apaga). Cada uso renova o prazo, no máximo uma vez por mês,
+// para não gastar a cota de gravação do plano gratuito a cada vez que o Google relê o calendário.
+const VALIDADE = 365 * 86400, RENOVA = 30 * 86400 * 1000;
+const grava = (env, id, dados) => env.AGENDA.put(id, JSON.stringify({ ...dados, renovado: Date.now() }), { expirationTtl: VALIDADE });
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "Content-Type": "application/json", ...CORS } });
 const aleatorio = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
 const texto = (s, max) => String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, max);
@@ -242,7 +247,7 @@ export default {
       const sel = valida(await req.json().catch(() => null), true);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
       const id = aleatorio(10), token = aleatorio(16);
-      await env.AGENDA.put(id, JSON.stringify({ ...sel, token }));
+      await grava(env, id, { ...sel, token });
       return json({ id, token });
     }
     if (req.method === "POST" && p === "/sugerir") {
@@ -258,11 +263,17 @@ export default {
       if (req.headers.get("Authorization") !== salvo.token) return json({ erro: "sem permissão" }, 403);
       const sel = valida(await req.json().catch(() => null), false);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
-      await env.AGENDA.put(m[1], JSON.stringify({ ...salvo, ...sel, token: salvo.token })); // o que não veio fica como estava
+      await grava(env, m[1], { ...salvo, ...sel, token: salvo.token }); // o que não veio fica como estava
       return json({ ok: true });
     }
+    if (req.method === "DELETE" && !m[3]) { // apagar o link e tudo o que ele guarda, na hora
+      if (req.headers.get("Authorization") !== salvo.token) return json({ erro: "sem permissão" }, 403);
+      await env.AGENDA.delete(m[1]);
+      return json({ ok: true });
+    }
+    if (req.method === "GET" && Date.now() - (salvo.renovado || 0) > RENOVA) ctx.waitUntil(grava(env, m[1], salvo));
     if (req.method === "GET" && m[3]) return calendario(salvo, m[2], ctx);
-    if (req.method === "GET") { const { token, ...publico } = salvo; return json(publico); }
+    if (req.method === "GET") { const { token, renovado, ...publico } = salvo; return json(publico); }
     return new Response("método não aceito", { status: 405 });
   },
 };

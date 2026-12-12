@@ -22,7 +22,7 @@ const site = {
 };
 globalThis.fetch = async (url) => (site[url] ? new Response(site[url]) : new Response("", { status: 404 }));
 globalThis.caches = { default: { match: async () => undefined, put: async () => {} } };
-const kv = new Map(), env = { AGENDA: { get: async (k) => kv.get(k) ?? null, put: async (k, v) => kv.set(k, v) } };
+const kv = new Map(), ttl = new Map(), env = { AGENDA: { get: async (k) => kv.get(k) ?? null, put: async (k, v, o) => { kv.set(k, v); ttl.set(k, o && o.expirationTtl); }, delete: async (k) => { kv.delete(k); } } };
 const ctx = { waitUntil() {} };
 const pede = (metodo, caminho, corpo, token) => worker.fetch(new Request(`https://x.workers.dev${caminho}`, {
   method: metodo, headers: { "Content-Type": "application/json", ...(token ? { Authorization: token } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined }), env, ctx);
@@ -65,4 +65,10 @@ r = await (await pede("POST", "/sugerir", { metas: ["Quero entender as plantas d
 assert.deepEqual(r.areas.slice(0, 2).sort(), ["botanica", "lua"]);
 // 9. a leitura pública não mostra a senha do link
 assert.equal((await (await pede("GET", `/c/${id}`)).json()).token, undefined);
+// 10. todo link gravado tem prazo de validade, e apagar remove na hora
+assert.equal(ttl.get(id), 365 * 86400);
+assert.equal((await pede("DELETE", `/c/${id}`, null, "errado")).status, 403);
+assert.equal((await pede("DELETE", `/c/${id}`, null, token)).status, 200);
+assert.equal(kv.has(id), false);
+assert.equal((await pede("GET", `/c/${id}.ics`)).status, 404);
 console.log(`ok (${doDia} eventos em ${amanha} com densidade leve)`);
