@@ -1380,7 +1380,8 @@ def pauta_da_semana(por_lugar, dias=8):
             for e in evs:
                 if HOJE.isoformat() <= e["inicio"][:10] <= ate:
                     itens.append({"area": aid, "area_nome": nomes[aid]["nome"], "emoji": nomes[aid].get("emoji", ""),
-                                  "lugar": lugares.get(lugar, lugar), "data": e["inicio"][:10],
+                                  "lugar": "Mundo" if lugar == "brasil" and nomes[aid].get("alcance") == "mundo" else lugares.get(lugar, lugar),
+                                  "data": e["inicio"][:10],
                                   "titulo": e["titulo"], "texto": e["descricao"]})
     ordem = {a["id"]: i for i, a in enumerate(CFG["areas"])}
     itens.sort(key=lambda x: (ordem[x["area"]], x["data"], x["lugar"]))
