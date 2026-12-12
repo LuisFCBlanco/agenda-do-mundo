@@ -52,7 +52,7 @@ footer{color:var(--muted);font-size:13px}
 .caixa h3{margin:0;font:600 15px var(--f-body)}.caixa .r{color:var(--muted);font-size:13px}
 .item{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;border-top:1px solid var(--line);padding-top:8px}
 .item input[type=text]{flex:1 1 180px}
-.rot input[type=text],.rot input[type=time],.rot input[type=number],.rot textarea{font:400 14px var(--f-body);padding:7px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.rot input[type=text],.rot input[type=date],.rot input[type=time],.rot input[type=number],.rot textarea{font:400 14px var(--f-body);padding:7px 9px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
 .rot textarea{width:100%;min-height:64px;resize:vertical}
 .rot input[type=number]{width:72px}
 .dias{display:flex;gap:3px}.dias label{font:500 12px var(--f-mono);border:1px solid var(--line);border-radius:6px;padding:3px 6px;cursor:pointer}
@@ -85,6 +85,8 @@ a{color:var(--accent)}
   <section><h2><span class="n">4</span>Assinar</h2><div class="saida" id="saida"></div></section>
 
   <section id="secRotina" hidden><h2><span class="n">5</span>Sua rotina no mesmo link</h2><div class="rot" id="rotina"></div></section>
+
+  <section id="secDasha"><h2><span class="n">🪐</span>Suas daśās (Jyotish)</h2><div class="rot"></div></section>
 
   <section class="how">
     <h2>Como se atualiza</h2>
@@ -219,5 +221,6 @@ a{color:var(--accent)}
   }).catch(()=>{$('areas').innerHTML='<p class="note">Não foi possível carregar a lista de calendários. Recarregue a página.</p>';});
 })();
 </script>
+<script src="js/dasha.js"></script>
 </body>
 </html>

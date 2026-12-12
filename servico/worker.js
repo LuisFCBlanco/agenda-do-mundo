@@ -242,6 +242,9 @@ async function calendario(sel, grupo, ctx) {
 const SINONIMOS = {
   dinheiro: ["economia", "investidor"], investir: ["investidor", "economia"], investimento: ["investidor"], financas: ["economia", "investidor"],
   saude: ["saude", "ayurveda"], corpo: ["ayurveda", "saude"], meditar: ["vedico", "ayurveda"], yoga: ["vedico", "ayurveda"],
+  astrologia: ["jyotish", "vedico"], horoscopo: ["jyotish"], signos: ["jyotish"], budismo: ["budista"], buda: ["budista"],
+  japao: ["japones"], maias: ["maia"], persia: ["persa"], ira: ["persa"], celta: ["rodadoano"], wicca: ["rodadoano"], paganismo: ["rodadoano"],
+  culturas: ["vedico", "chines", "maia", "persa", "japones", "budista", "rodadoano"], estacoes: ["japones", "chines", "rodadoano"],
   estrelas: ["ceu", "lua"], astronomia: ["ceu", "lua", "lancamentos"], espaco: ["lancamentos", "ceu"],
   plantas: ["botanica", "campo"], jardim: ["botanica"], horta: ["campo", "botanica"], agricultura: ["agro", "campo"], agronomia: ["agro", "campo", "botanica"],
   passaros: ["aves", "avifauna"], insetos: ["entomologia"], natureza: ["avifauna", "botanica", "entomologia"],

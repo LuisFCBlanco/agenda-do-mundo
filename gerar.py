@@ -743,6 +743,307 @@ def area_ayurveda(reg):
 
 
 # ---------------------------------------------------------------- Saúde pública
+# ---------------------------------------------------------------- Jyotish (trânsitos védicos)
+GRAHAS = [("Budha", "Mercúrio", ephem.Mercury, "Budha vem de budh, despertar, conhecer: na tradição é o graha do intelecto, da fala e do comércio."),
+          ("Shukra", "Vênus", ephem.Venus, "Shukra quer dizer brilhante, claro: na tradição é o graha do prazer, da arte e das relações."),
+          ("Mangala", "Marte", ephem.Mars, "Mangala quer dizer auspicioso, um nome que suaviza o graha da força, da coragem e do conflito."),
+          ("Guru", "Júpiter", ephem.Jupiter, "Guru quer dizer pesado, venerável, e daí mestre: na tradição é o graha da sabedoria e da expansão."),
+          ("Shani", "Saturno", ephem.Saturn, "Shani vem de shanaishchara, o que anda devagar: na tradição é o graha da disciplina, do esforço e do tempo.")]
+JYO_BASE = ("\n\nNo Jyotish (de jyotis, luz, astro), a astrologia védica, os grahas (de grah, agarrar: os que agarram a vida) passam pelos 12 rashis, "
+            "os signos siderais, contados a partir das estrelas fixas. O zodíaco ocidental é contado a partir do equinócio e hoje está cerca de 24° à frente, "
+            "por isso o mesmo planeta costuma estar um signo atrás no mapa védico. Os astrólogos leem cada trânsito (gochara) a partir do signo da Lua de cada pessoa.\n\n"
+            "O que a ciência diz: testes controlados, como o de Narlikar com 27 astrólogos indianos (Current Science, 2009), não encontraram acerto acima do acaso. "
+            "O valor que fica é o de calendário: saber onde cada planeta está no céu.")
+
+
+def lon_sid(corpo, t):
+    corpo.compute(ephem.Date(t))
+    return (math.degrees(ephem.Ecliptic(corpo, epoch=ephem.Date(t)).lon) - ayanamsa(t)) % 360
+
+
+def rahu_sid(t):
+    """Nodo lunar ascendente médio (Meeus), no zodíaco sideral."""
+    T = (ephem.julian_date(ephem.Date(t)) - 2451545.0) / 36525
+    return (125.0445479 - 1934.1362891 * T + 0.0020754 * T * T - ayanamsa(t)) % 360
+
+
+def _bissecao(f, a, b, n=30):
+    """f(a) e f(b) com sinais diferentes (como booleanos): devolve o instante da troca."""
+    fa = f(a)
+    for _ in range(n):
+        m = (a + b) / 2
+        if f(m) == fa:
+            a = m
+        else:
+            b = m
+    return ephem.Date(b)
+
+
+def area_jyotish(reg):
+    out = []
+    t0, fim = float(ephem.Date(datetime.combine(INI, datetime.min.time()))), float(ephem.Date(datetime.combine(FIM_ANO, datetime.min.time())))
+    for nome, pt, cls, sentido in GRAHAS:
+        corpo = cls()
+        lam = lambda t: lon_sid(corpo, t)
+        def anda(t):  # True quando o planeta avança no zodíaco
+            return ((lam(t + 0.01) - lam(t - 0.01) + 180) % 360 - 180) > 0
+        t, l_ant, a_ant, estacoes = t0, lam(t0), anda(t0), []
+        while t < fim:
+            t2 = t + 0.5
+            l2, a2 = lam(t2), anda(t2)
+            if int(l2 // 30) != int(l_ant // 30):
+                k_ant = int(l_ant // 30)
+                q_t = _bissecao(lambda x: int(lam(x) // 30) == k_ant, t, t2)
+                k = int(lam(q_t + 1e-4) // 30)
+                q = local(q_t)
+                volta = not a2
+                out.append(ev(f"jyo-{pt[:3].lower()}-{q:%Y%m%d%H%M}", f"{nome} ({pt}) {'volta para' if volta else 'entra em'} {RASHIS[k]}", q, q + timedelta(minutes=30), descricao=
+                              f"{pt}, que no Jyotish se chama {nome}, {'recua, em movimento retrógrado, e volta' if volta else 'passa'} para o rashi {RASHIS[k]}. "
+                              f"{sentido}\nMomento exato: {q:%d/%m/%Y} às {hm(q)}." + JYO_BASE +
+                              "\n\nBase: posição do planeta calculada com PyEphem; zodíaco sideral com ayanamsa de Lahiri aproximado."))
+            if a2 != a_ant:
+                q_t = _bissecao(anda, t, t2)
+                q = local(q_t)
+                if a2:
+                    tit, txt = f"{nome} ({pt}) volta a andar direto (margi)", "Margi, de marga, caminho: o planeta retoma o sentido normal diante das estrelas."
+                else:
+                    tit, txt = f"{nome} ({pt}) fica retrógrado (vakri)", "Vakri quer dizer curvo, torto: o planeta parece parar e andar para trás diante das estrelas por algumas semanas. Na tradição, um graha vakri age de modo mais intenso e voltado para dentro."
+                if estacoes and float(q_t) - float(estacoes[-1][0]) < 5:  # oscilação numérica perto da parada: as duas trocas se anulam
+                    out.remove(estacoes.pop()[1])
+                    t, l_ant, a_ant = t2, l2, a2
+                    continue
+                out.append(ev(f"jyo-est-{pt[:3].lower()}-{q:%Y%m%d}", tit, q, q + timedelta(minutes=30), descricao=
+                              f"{txt}\nMomento exato: {q:%d/%m/%Y} às {hm(q)}, em {RASHIS[int(lam(q_t) // 30)]}.\n\n"
+                              "O que acontece no céu: a Terra e o planeta giram em volta do Sol com velocidades diferentes. Quando um ultrapassa o outro, "
+                              "o planeta parece recuar diante das estrelas, como um carro mais lento visto de outro que o ultrapassa. O planeta nunca anda para trás de verdade." + JYO_BASE +
+                              "\n\nBase: posição do planeta calculada com PyEphem; zodíaco sideral com ayanamsa de Lahiri aproximado."))
+                estacoes.append((q_t, out[-1]))
+            t, l_ant, a_ant = t2, l2, a2
+    t, k_ant = t0, int(rahu_sid(t0) // 30)
+    while t < fim:
+        t2 = t + 1
+        if int(rahu_sid(t2) // 30) != k_ant:
+            q_t = _bissecao(lambda x: int(rahu_sid(x) // 30) == k_ant, t, t2)
+            k = int(rahu_sid(q_t + 1e-4) // 30)
+            q = local(q_t)
+            out.append(ev(f"jyo-rahu-{q:%Y%m%d}", f"Rahu entra em {RASHIS[k]} e Ketu em {RASHIS[(k + 6) % 12]}", q, q + timedelta(minutes=30), descricao=
+                          "Rahu e Ketu não são astros: são os dois pontos onde a órbita da Lua cruza o caminho do Sol, os nodos lunares. "
+                          "Eclipses só acontecem quando Sol e Lua estão perto deles, e daí vem o mito: Rahu é a cabeça de um asura que bebeu o néctar da imortalidade, "
+                          "teve a cabeça cortada por Vishnu e, desde então, persegue e engole o Sol e a Lua; Ketu é o corpo. "
+                          "Os nodos andam para trás e trocam de rashi a cada cerca de um ano e meio, fechando a volta em 18,6 anos.\n"
+                          f"Momento: {q:%d/%m/%Y} (nodo médio, o mais usado nos mapas)." + JYO_BASE +
+                          "\n\nBase: fórmula do nodo médio da Lua (Meeus); zodíaco sideral com ayanamsa de Lahiri aproximado."))
+            k_ant = k
+        t = t2
+    return out
+
+
+# ---------------------------------------------------------------- Roda do Ano
+RODA = [  # na ordem do hemisfério norte, a partir do equinócio de março (Sol em 0°, depois a cada 45°)
+    ("Ostara", "equinócio da primavera", "Nome tirado de Eostre, deusa anglo-saxã da primavera citada pelo monge Beda no século VIII, a mesma raiz da palavra inglesa Easter (Páscoa). Ovos e lebres são símbolos de fertilidade."),
+    ("Beltane", "começo do verão", "Uma das quatro festas do fogo dos celtas irlandeses: o gado passava entre duas fogueiras para ser protegido antes de ir aos pastos de verão. O nome é discutido, talvez fogo brilhante."),
+    ("Litha", "solstício de verão", "Nome tirado do mês anglo-saxão do meio do verão, citado por Beda. Fogueiras no dia mais longo do ano, como nas festas de São João europeias."),
+    ("Lughnasadh", "começo da colheita", "A assembleia de Lugh, deus irlandês: festa do primeiro trigo, com jogos, feiras e casamentos. Uma das quatro festas do fogo celtas."),
+    ("Mabon", "equinócio de outono", "A festa da colheita completa e do agradecimento. O nome é o mais recente da roda: foi dado nos anos 1970, a partir de uma figura da mitologia galesa."),
+    ("Samhain", "começo do inverno e do ano celta", "O fim das colheitas e a noite em que, para os irlandeses, o mundo dos mortos ficava perto do nosso. É a raiz do Halloween. Uma das quatro festas do fogo celtas."),
+    ("Yule", "solstício de inverno", "De Jól, a festa germânica e nórdica do meio do inverno: a noite mais longa e a volta da luz. Daí vêm o tronco de Natal e várias tradições natalinas do norte da Europa."),
+    ("Imbolc", "começo da primavera", "Festa irlandesa de Brigid, deusa e depois santa do fogo, da poesia e das fontes. O nome é discutido, talvez no ventre, pelas ovelhas prenhes. Uma das quatro festas do fogo celtas."),
+]
+
+
+def area_rodadoano(reg):
+    out = []
+    sul = reg.get("lat", -1) < 0
+    for t, k in cruzamentos(45, ate=FIM_ANO):
+        nome, marco, texto = RODA[(k + 4) % 8 if sul else k]
+        q = local(t)
+        astro = "solstício ou equinócio" if k % 2 == 0 else "ponto do meio entre um solstício e um equinócio, quando a tradição marca o dia 1º do mês"
+        out.append(ev(f"roda-{q:%Y%m%d}", f"{nome} ({marco})", q, q + timedelta(minutes=30), descricao=
+                      f"{texto}\nMomento astronômico: {q:%d/%m/%Y} às {hm(q)} ({astro}).\n"
+                      + ("No hemisfério sul a maioria dos grupos neopagãos inverte a roda para seguir as estações daqui, e é essa a versão mostrada.\n" if sul else "")
+                      + "\nA Roda do Ano junta as quatro festas do fogo celtas, citadas em textos irlandeses medievais, com solstícios e equinócios de origem germânica. "
+                      "Essa roda de oito festas foi montada no Reino Unido nos anos 1950 pela Wicca e pelo druidismo moderno. "
+                      "Historiadores como Ronald Hutton mostram que boa parte é reconstrução moderna, não uma tradição contínua.\n\nBase: longitude do Sol calculada com PyEphem."))
+    return out
+
+
+# ---------------------------------------------------------------- Calendário maia
+TZOLKIN = [("Imix", "crocodilo, a terra"), ("Ik'", "vento, sopro"), ("Ak'b'al", "noite, escuridão"), ("K'an", "semente, milho maduro"),
+           ("Chikchan", "serpente"), ("Kimi", "morte"), ("Manik'", "veado"), ("Lamat", "estrela, Vênus"), ("Muluk", "água, chuva"),
+           ("Ok", "cão"), ("Chuwen", "macaco, o artesão"), ("Eb'", "estrada, dente"), ("B'en", "junco, milho verde"), ("Ix", "onça"),
+           ("Men", "águia"), ("Kib'", "cera, vela"), ("Kab'an", "terra, terremoto"), ("Etz'nab'", "pederneira, sílex"), ("Kawak", "tempestade"),
+           ("Ajaw", "senhor, sol")]
+HAAB = ["Pop", "Wo'", "Sip", "Sotz'", "Sek", "Xul", "Yaxk'in", "Mol", "Ch'en", "Yax", "Sak'", "Keh", "Mak", "K'ank'in", "Muwan", "Pax", "K'ayab'", "Kumk'u", "Wayeb'"]
+GMT = 584283  # correlação Goodman-Martinez-Thompson: dia juliano de 0.0.0.0.0 (4 Ajaw 8 Kumk'u)
+
+
+def maia(d):
+    n = d.toordinal() + 1721425 - GMT
+    num, nome = (3 + n) % 13 + 1, (19 + n) % 20
+    h = (348 + n) % 365
+    conta = ".".join(str(x) for x in (n // 144000, n // 7200 % 20, n // 360 % 20, n // 20 % 18, n % 20))
+    return num, nome, h % 20, h // 20, conta
+
+
+def area_maia(reg):
+    out = []
+    for d in dias():
+        num, nome, hd, hm_, conta = maia(d)
+        extra = ""
+        if hm_ == 18:
+            extra = f"Dia {hd + 1} do Wayeb', os cinco dias sem nome que fecham o ano: tempo perigoso, de ficar em casa e não começar nada.\n"
+        elif hm_ == 0 and hd == 0:
+            extra = "Primeiro dia do ano Haab'.\n"
+        if num == 1 and nome == 0:
+            extra += "Recomeça o Tzolk'in: o ciclo de 260 dias volta ao primeiro dia.\n"
+        out.append(ev(f"maia-{d:%Y%m%d}", f"{num} {TZOLKIN[nome][0]} · {hd} {HAAB[hm_]}", d, dia_todo=True, descricao=
+                      f"{extra}Tzolk'in: {num} {TZOLKIN[nome][0]} ({TZOLKIN[nome][1]}). Haab': {hd} {HAAB[hm_]}. Conta Longa: {conta}.\n\n"
+                      "O Tzolk'in, a contagem de 260 dias, junta 13 números com 20 nomes de dia e ainda guia os aj q'ij, os guardiões do dia maias da Guatemala. "
+                      "O Haab' tem 18 meses de 20 dias mais os 5 do Wayeb'. Os dois giram juntos e só repetem a mesma combinação a cada 52 anos, a Roda Calendárica. "
+                      "A Conta Longa soma os dias desde 11 de agosto de 3114 a.C.; em 21/12/2012 ela fechou o 13º b'ak'tun, lido por muitos como fim do mundo, "
+                      "mas para os maias era só a virada de um ciclo.\n\n"
+                      "Os significados dos nomes são os mais citados, em maia iucateque, e variam entre povos e estudiosos. "
+                      "A ligação com o nosso calendário é a correlação GMT, a mais aceita; a outra mais usada desloca tudo em dois dias.\n\nBase: cálculo aritmético."))
+    return out
+
+
+# ---------------------------------------------------------------- Calendário persa
+TEERA = timezone(timedelta(hours=3, minutes=30))
+
+
+def nowruz(ano):
+    """Instante do equinócio de março e o dia do Nowruz (equinócio antes do meio-dia em Teerã: no mesmo dia; depois: no dia seguinte)."""
+    t = ephem.next_vernal_equinox(ephem.Date(f"{ano}/1/1"))
+    q = ephem.Date(t).datetime().replace(tzinfo=timezone.utc).astimezone(TEERA)
+    return t, q.date() + timedelta(days=0 if q.hour < 12 else 1)
+
+
+def area_persa(reg):
+    out = []
+    for ano in range(INI.year - 1, FIM_ANO.year + 1):
+        t, d0 = nowruz(ano)
+        q = local(t)
+        sh = ano - 621
+        fim_ano_ant = d0 - timedelta(days=1)
+        quarta = fim_ano_ant - timedelta(days=(fim_ano_ant.weekday() - 2) % 7)
+        marcos = [
+            (quarta - timedelta(days=1), "Chaharshanbe Suri (noite de fogueiras)",
+             "Na noite de terça para a última quarta-feira do ano (chahar-shanbe), as pessoas pulam fogueiras pedindo que o fogo leve a palidez e o doente e devolva vigor. "
+             "Costume de raiz zoroastriana, em que o fogo é sagrado."),
+            (d0 + timedelta(days=12), "Sizdah Be-dar (13º dia do ano)",
+             "Sizdah be-dar quer dizer o treze porta afora: no 13º dia do ano as famílias passam o dia no campo e jogam na água o broto (sabzeh) da mesa do Nowruz, "
+             "levando embora o azar do ano."),
+            (d0 + timedelta(days=105), "Tirgan (festa da água)",
+             "No dia 13 do mês de Tir, festa antiga ligada a Tishtrya, a estrela Sirius, que na mitologia persa traz a chuva. Joga-se água uns nos outros e amarram-se fitas coloridas no pulso."),
+            (d0 + timedelta(days=201), "Mehregan (festa de Mehr)",
+             "No dia 16 do mês de Mehr, festa de outono dedicada a Mithra, deus da amizade, dos pactos e da luz. Era a segunda maior festa do Irã antigo, depois do Nowruz."),
+            (d0 + timedelta(days=275), "Shab-e Yalda (noite mais longa do ano)",
+             "Yalda vem do siríaco e quer dizer nascimento: a noite mais longa do ano no hemisfério norte, depois da qual a luz volta a crescer. "
+             "As famílias ficam acordadas comendo romã e melancia e lendo poemas de Hafez como oráculo (fal-e Hafez)."),
+        ]
+        if INI <= q.date() <= FIM_ANO:
+            out.append(ev(f"persa-nowruz-{ano}", f"Nowruz: ano-novo persa {sh}", q, q + timedelta(minutes=30), descricao=
+                          f"Nowruz quer dizer novo dia (no, novo; ruz, dia). O ano {sh} do calendário persa começa no instante exato do equinócio de março: "
+                          f"{q:%d/%m/%Y} às {hm(q)} (horário daqui); no Irã, o primeiro dia é {d0:%d/%m}. "
+                          "As famílias montam a haft-sin, a mesa com sete coisas que começam com a letra s em persa, como broto, maçã e alho. "
+                          "Festa de raiz zoroastriana com mais de 3 mil anos, celebrada no Irã, no Afeganistão, na Ásia Central e pelos curdos; patrimônio imaterial da UNESCO desde 2009.\n\n"
+                          "O calendário persa, oficial no Irã e no Afeganistão, é o único em uso que começa o ano por observação astronômica, por isso não precisa de regra de ano bissexto fixa.\n\n"
+                          "Base: equinócio calculado com PyEphem; regra do meio-dia de Teerã."))
+        for d, titulo, texto in marcos:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"persa-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
+                              f"{texto}\n\nData contada a partir do Nowruz do ano {sh} do calendário persa ({d0:%d/%m/%Y}).\n\nBase: equinócio calculado com PyEphem e meses do calendário persa."))
+    return out
+
+
+# ---------------------------------------------------------------- Micro-estações japonesas
+KO = [("Harukaze kōri o toku", "o vento da primavera derrete o gelo"), ("Kōō kenkan su", "os rouxinóis começam a cantar nas montanhas"),
+      ("Uo kōri o izuru", "os peixes sobem pelo gelo"), ("Tsuchi no shō uruoi okoru", "a chuva amolece a terra"),
+      ("Kasumi hajimete tanabiku", "a névoa começa a se espalhar"), ("Sōmoku mebae izuru", "as plantas brotam"),
+      ("Sugomori mushito o hiraku", "os insetos saem da hibernação"), ("Momo hajimete saku", "os primeiros pessegueiros florescem"),
+      ("Namushi chō to naru", "as lagartas viram borboletas"), ("Suzume hajimete sukū", "os pardais começam a fazer ninho"),
+      ("Sakura hajimete saku", "as primeiras cerejeiras florescem"), ("Kaminari sunawachi koe o hassu", "trovões distantes"),
+      ("Tsubame kitaru", "as andorinhas voltam"), ("Kōgan kaeru", "os gansos selvagens voam para o norte"),
+      ("Niji hajimete arawaru", "os primeiros arco-íris"), ("Ashi hajimete shōzu", "os primeiros juncos brotam"),
+      ("Shimo yamite nae izuru", "acaba a geada e as mudas de arroz crescem"), ("Botan hana saku", "as peônias florescem"),
+      ("Kawazu hajimete naku", "os sapos começam a coaxar"), ("Mimizu izuru", "as minhocas sobem à superfície"),
+      ("Takenoko shōzu", "os brotos de bambu aparecem"), ("Kaiko okite kuwa o hamu", "os bichos-da-seda começam a comer amoreira"),
+      ("Benibana sakau", "o cártamo floresce"), ("Mugi no toki itaru", "o trigo amadurece e é colhido"),
+      ("Kamakiri shōzu", "os louva-a-deus nascem"), ("Kusaretaru kusa hotaru to naru", "a grama apodrecida vira vaga-lume"),
+      ("Ume no mi kibamu", "as ameixas amarelam"), ("Natsukarekusa karuru", "a erva prunela murcha"),
+      ("Ayame hana saku", "os íris florescem"), ("Hange shōzu", "a erva hange brota"),
+      ("Atsukaze itaru", "chegam os ventos quentes"), ("Hasu hajimete hiraku", "os primeiros lótus abrem"),
+      ("Taka sunawachi waza o narau", "os falcões aprendem a voar"), ("Kiri hajimete hana o musubu", "as paulównias dão frutos"),
+      ("Tsuchi uruōte mushi atsushi", "terra úmida, ar abafado"), ("Taiu tokidoki furu", "chuvas fortes de vez em quando"),
+      ("Suzukaze itaru", "chegam os ventos frescos"), ("Higurashi naku", "as cigarras da tarde cantam"),
+      ("Fukaki kiri matō", "desce uma névoa espessa"), ("Wata no hana shibe hiraku", "as flores do algodão abrem"),
+      ("Tenchi hajimete samushi", "o calor começa a ceder"), ("Kokumono sunawachi minoru", "o arroz amadurece"),
+      ("Kusa no tsuyu shiroshi", "o orvalho brilha branco na grama"), ("Sekirei naku", "as alvéolas cantam"),
+      ("Tsubame saru", "as andorinhas partem"), ("Kaminari sunawachi koe o osamu", "os trovões param"),
+      ("Mushi kakurete to o fusagu", "os insetos se enterram e fecham a porta"), ("Mizu hajimete karuru", "os campos de arroz são drenados"),
+      ("Kōgan kitaru", "os gansos selvagens voltam"), ("Kiku no hana hiraku", "os crisântemos florescem"),
+      ("Kirigirisu to ni ari", "os grilos cantam junto à porta"), ("Shimo hajimete furu", "a primeira geada"),
+      ("Kosame tokidoki furu", "chuvas leves de vez em quando"), ("Momiji tsuta kibamu", "bordos e heras amarelam"),
+      ("Tsubaki hajimete hiraku", "as camélias florescem"), ("Chi hajimete kōru", "a terra começa a congelar"),
+      ("Kinsenka saku", "os narcisos florescem"), ("Niji kakurete miezu", "os arco-íris se escondem"),
+      ("Kitakaze konoha o harau", "o vento norte arranca as folhas"), ("Tachibana hajimete kibamu", "as folhas da tangerineira tachibana amarelam"),
+      ("Sora samuku fuyu to naru", "o frio se instala, começa o inverno"), ("Kuma ana ni komoru", "os ursos se recolhem para hibernar"),
+      ("Sake no uo muragaru", "os salmões se juntam e sobem os rios"), ("Natsukarekusa shōzu", "a erva prunela brota"),
+      ("Sawashika no tsuno otsuru", "os cervos perdem os chifres"), ("Yuki watarite mugi nobiru", "o trigo brota sob a neve"),
+      ("Seri sunawachi sakau", "o agrião-japonês viceja"), ("Shimizu atataka o fukumu", "as fontes degelam"),
+      ("Kiji hajimete naku", "os faisões começam a cantar"), ("Fuki no hana saku", "o petasites solta botões"),
+      ("Sawamizu kōri tsumeru", "o gelo engrossa nos riachos"), ("Niwatori hajimete toya ni tsuku", "as galinhas começam a botar")]
+
+
+def area_japones(reg):
+    out = []
+    for t, k in cruzamentos(5, ate=FIM_ANO):
+        i = (k - 63) % 72  # a 1ª micro-estação começa com o Sol em 315° (Risshun, início da primavera)
+        q = local(t)
+        nome, sentido = KO[i]
+        out.append(ev(f"ko-{q:%Y%m%d}", f"Micro-estação {i + 1}: {sentido}", q, q + timedelta(minutes=30), descricao=
+                      f"Em japonês, {nome}. Dura cerca de cinco dias, até a próxima.\nComeça em {q:%d/%m/%Y} às {hm(q)} (Sol em {k * 5}° na eclíptica).\n\n"
+                      "O Japão divide o ano em 24 estações solares e cada uma em três kō, as 72 micro-estações, cada uma batizada por um sinal da natureza. "
+                      "A lista veio da China e foi reescrita em 1685 pelo astrônomo da corte Shibukawa Shunkai para combinar com o clima japonês. "
+                      "Ela descreve o hemisfério norte: aqui no Brasil a natureza está na estação oposta.\n\nBase: longitude do Sol calculada com PyEphem."))
+    return out
+
+
+# ---------------------------------------------------------------- Calendário budista
+UPO = [(ephem.next_new_moon, "Lua nova", True), (ephem.next_first_quarter_moon, "quarto crescente", False),
+       (ephem.next_full_moon, "Lua cheia", True), (ephem.next_last_quarter_moon, "quarto minguante", False)]
+
+
+def area_budista(reg):
+    out, vesak = [], set()
+    for fn, fase, maior in UPO:
+        t = ephem.Date(datetime.combine(INI - timedelta(days=1), datetime.min.time()))
+        while True:
+            t = fn(t)
+            q = local(t)
+            if q.date() > FIM_ANO:
+                break
+            if q.date() < INI:
+                continue
+            if fase == "Lua cheia" and q.month == 5 and q.year not in vesak:
+                vesak.add(q.year)
+                out.append(ev(f"bud-vesak-{q.year}", "Vesak (dia de Buda)", q.date(), dia_todo=True, descricao=
+                              "Na Lua cheia de maio, budistas lembram o nascimento, a iluminação e a morte do Buda, que para a tradição Theravada aconteceram no mesmo dia do ano. "
+                              "Templos se enchem de lanternas e oferendas, e muitos fazem caridade e soltam animais. "
+                              "A ONU reconhece o Dia do Vesak desde 1999; alguns países asiáticos calculam a data pelo próprio calendário lunar e podem celebrar em outro dia.\n\n"
+                              f"Lua cheia às {hm(q)} (horário daqui).\n\nBase: fases da Lua calculadas com PyEphem."))
+                continue
+            if q.date() > FIM:
+                continue
+            out.append(ev(f"bud-upo-{q:%Y%m%d}", f"Uposatha ({fase})", q.date(), dia_todo=True, descricao=
+                          "Uposatha vem do sânscrito upavasatha, observância, dia de jejum: nos dias de Lua nova, cheia e dos quartos, "
+                          "budistas leigos vão ao templo, ouvem ensinamentos e muitos assumem oito preceitos, como não comer depois do meio-dia. "
+                          + ("Nas luas nova e cheia, os monges se reúnem para recitar o Patimokkha, as regras da comunidade. " if maior else "")
+                          + "O costume é anterior ao Buda: vinha de dias de jejum védicos ligados às fases da Lua.\n\n"
+                          f"{fase.capitalize()} às {hm(q)} (horário daqui).\n\nBase: fases da Lua calculadas com PyEphem."))
+    return out
+
+
 MESES = {1: ("Janeiro Branco", "saúde mental"), 2: ("Fevereiro Roxo e Laranja", "lúpus, fibromialgia e Alzheimer; leucemia e doação de medula"),
          3: ("Março Lilás", "prevenção do câncer do colo do útero"), 4: ("Abril Azul", "conscientização sobre o autismo"),
          5: ("Maio Amarelo", "segurança no trânsito"), 6: ("Junho Vermelho", "doação de sangue"), 7: ("Julho Amarelo", "hepatites virais"),
@@ -1204,7 +1505,7 @@ def textos(escopo, aid):
 
 CALC = {"lua": area_lua, "ceu": area_ceu, "sol": area_sol, "estacoes": area_estacoes, "feriados": area_feriados,
         "judaico": area_judaico, "islamico": area_islamico, "chines": area_chines, "hindu": area_hindu,
-        "vedico": area_vedico, "ayurveda": area_ayurveda, "saude": area_saude,
+        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "saude": area_saude,
         "economia": area_economia, "investidor": area_investidor, "clima": area_clima, "ar": area_ar, "aves": area_aves,
         "liturgia": area_liturgia, "terremotos": area_terremotos, "lancamentos": area_lancamentos,
         "nestedia": area_nestedia, "naturais": area_naturais, "reservatorios": area_reservatorios}
