@@ -1,0 +1,74 @@
+name: Servidor do link pessoal
+
+# Publica o servico/worker.js no Cloudflare Workers (plano gratuito).
+# Precisa de um único segredo no repositório: CLOUDFLARE_API_TOKEN (modelo "Edit Cloudflare Workers").
+# Cria sozinho o KV onde ficam as caixinhas de cada link, então ninguém precisa colar id nenhum.
+on:
+  workflow_dispatch:        # botão "Run workflow"
+  push:
+    branches: [main]
+    paths: ["servico/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: servico
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Conferir o token
+        id: token
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::Falta o segredo CLOUDFLARE_API_TOKEN. Nada foi publicado."
+            echo "ok=nao" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=sim" >> "$GITHUB_OUTPUT"
+          fi
+
+      # O Worker guarda as caixinhas num KV. Se o KV ainda não existe, cria; se existe, reaproveita
+      # (assim os links já distribuídos continuam valendo depois de cada nova publicação).
+      - name: Achar ou criar o KV
+        if: steps.token.outputs.ok == 'sim'
+        run: |
+          api=https://api.cloudflare.com/client/v4
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          conta=$(curl -fsS -H "$auth" "$api/accounts" | jq -r '.result[0].id // empty')
+          if [ -z "$conta" ]; then echo "::error::O token não enxerga nenhuma conta da Cloudflare."; exit 1; fi
+          titulo=agenda-do-mundo-AGENDA
+          id=$(curl -fsS -H "$auth" "$api/accounts/$conta/storage/kv/namespaces?per_page=100" \
+               | jq -r --arg t "$titulo" '.result[] | select(.title == $t) | .id' | head -n 1)
+          if [ -z "$id" ]; then
+            id=$(curl -fsS -H "$auth" -H "Content-Type: application/json" -X POST \
+                 -d "{\"title\":\"$titulo\"}" "$api/accounts/$conta/storage/kv/namespaces" | jq -r '.result.id // empty')
+            echo "KV criado: $id"
+          else
+            echo "KV já existia: $id"
+          fi
+          if [ -z "$id" ]; then echo "::error::Não consegui criar o KV."; exit 1; fi
+          sed -i "s/COLE_AQUI_O_ID_DO_KV/$id/" servico/wrangler.toml
+          echo "CLOUDFLARE_ACCOUNT_ID=$conta" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        if: steps.token.outputs.ok == 'sim'
+        with:
+          node-version: "22"
+
+      - name: Publicar o Worker
+        if: steps.token.outputs.ok == 'sim'
+        working-directory: servico
+        run: |
+          npx --yes wrangler@4 deploy 2>&1 | tee saida.txt
+          url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' saida.txt | head -n 1 || true)
+          if [ -n "$url" ]; then
+            echo "Endereço do servidor: $url"
+            echo "### Endereço do servidor: $url" >> "$GITHUB_STEP_SUMMARY"
+          fi
