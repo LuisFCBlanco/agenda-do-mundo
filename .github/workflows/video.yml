@@ -5,15 +5,15 @@ name: Montar vídeo
 on:
   workflow_dispatch:
     inputs:
-      episodio:
-        description: "Arquivo do episódio"
-        default: "video/episodios/ceu-01.json"
+      episodios:
+        description: "Arquivos dos episódios, separados por espaço"
+        default: "video/episodios/festas-01.json video/episodios/economia-01.json"
       vozes:
         description: "Vozes do Piper (padrão: Faber, escolhida em 13/12/2026)"
         default: "faber/medium"
   push:
     branches: ["claude/**"]
-    paths: ["video/montar.py", "video/conferir.py", "video/episodios/**", ".github/workflows/video.yml"]
+    paths: ["video/montar.py", "video/serie.py", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
   montar:
     runs-on: ubuntu-latest
     env:
-      EPISODIO: ${{ github.event.inputs.episodio || 'video/episodios/ceu-01.json' }}
+      EPISODIOS: ${{ github.event.inputs.episodios || 'video/episodios/festas-01.json video/episodios/economia-01.json' }}
       VOZES: ${{ github.event.inputs.vozes || 'faber/medium' }}
     steps:
       - uses: actions/checkout@v4
@@ -31,6 +31,7 @@ jobs:
           python-version: "3.12"
       - run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          sudo apt-get install -y -q fonts-inter || echo "sem Inter, fica a DejaVu"
           pip install -q piper-tts ephem numpy pillow faster-whisper num2words
       - name: Baixar vozes abertas em português (Piper)
         run: |
@@ -46,15 +47,23 @@ jobs:
           ls -la vozes
       - name: Montar uma versão por voz
         run: |
-          id=$(python -c "import json,sys;print(json.load(open('$EPISODIO'))['id'])")
           mkdir -p video/saida
-          for m in vozes/*.onnx; do
-            v=$(basename "$m" .onnx)
-            python video/montar.py "$EPISODIO" --modelo "$m" --nome "${id}_${v#pt_BR-}"
+          for ep in $EPISODIOS; do
+            id=$(python -c "import json;print(json.load(open('$ep'))['id'])")
+            case "$id" in ceu-*) prog=video/montar.py ;; *) prog=video/serie.py ;; esac
+            for m in vozes/*.onnx; do
+              v=$(basename "$m" .onnx)
+              python "$prog" "$ep" --modelo "$m" --nome "${id}_${v#pt_BR-}"
+            done
           done
           for c in vozes/*.MODEL_CARD; do cp "$c" "video/saida/licenca-$(basename "$c" .MODEL_CARD).txt"; done
       - name: Conferir a narração com o Whisper
-        run: python video/conferir.py "$EPISODIO" video/saida
+        run: |
+          for ep in $EPISODIOS; do python video/conferir.py "$ep" video/saida; done
+          # com uma voz só, o vídeo escolhido já está em <id>.mp4: não guarda duas cópias
+          if [ "$(ls vozes/*.onnx | wc -l)" = 1 ]; then
+            v=$(basename vozes/*.onnx .onnx); rm -f video/saida/*_"${v#pt_BR-}".mp4
+          fi
       - name: Guardar o resultado na branch
         run: |
           rm -f video/saida/*_voz.wav

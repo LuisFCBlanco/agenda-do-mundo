@@ -65,7 +65,7 @@ def main():
         melhor = notas[0][1]
         shutil.copy(os.path.join(pasta, f"{ep['id']}_{melhor}.mp4"), os.path.join(pasta, f"{ep['id']}.mp4"))
         linhas += ["", f"Escolhida: {melhor} (menos palavras trocadas)."]
-    open(os.path.join(pasta, "conferencia.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
+    open(os.path.join(pasta, f"conferencia-{ep['id']}.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
     print("\n".join(linhas))
 
 
