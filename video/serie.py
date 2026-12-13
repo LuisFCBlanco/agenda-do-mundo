@@ -619,6 +619,29 @@ def quadros(ep, cenas, total):
         yield img.convert("RGB").tobytes()
 
 
+def capa(ep, cenas):
+    """Capa: um quadro do vídeo apagado ao fundo e o título grande no centro (a grade do perfil
+    corta em 3:4, então tudo fica entre y=240 e y=1680)."""
+    cor = tuple(ep.get("cor", OURO))
+    c_info = ep.get("capa", {})
+    i = c_info.get("cena", 0)
+    c = cenas[i]
+    ctx = {"marcas": [f["ini"] - c["ini"] for f in c["falas_t"]] or [0.0]}
+    img = fundo()
+    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    VISUAIS[c["visual"]](camada, c, c_info.get("t", 30.0), 60.0, ctx)
+    arr = np.array(camada)
+    arr[..., 3] = (arr[..., 3] * 0.28).astype(np.uint8)
+    img.alpha_composite(Image.fromarray(arr, "RGBA"))
+    d = Draw(img)
+    selo(d, {**ep, "selo": ep["selo"]}, cor)
+    caixa_texto(d, c_info.get("titulo", ep["titulo"]), fonte(118), W / 2, 880, CLARO, (6, 9, 16, 170), 1.0, 900)
+    if c_info.get("sub"):
+        caixa_texto(d, c_info["sub"], fonte(52, False), W / 2, 1300, cor, (6, 9, 16, 190), 1.0, 900)
+    d.text((W / 2, 1560), "Agenda do Mundo", font=fonte(40), anchor="mm", fill=CLARO)
+    return img
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episodio")
@@ -626,6 +649,7 @@ def main():
     ap.add_argument("--escala", type=float)
     ap.add_argument("--saida", default="video/saida")
     ap.add_argument("--nome")
+    ap.add_argument("--capa", action="store_true", help="só desenha a capa (texto grande no centro)")
     ap.add_argument("--quadros", help="só salva PNGs nestes segundos, ex.: 1,10,30 (para conferir)")
     args = ap.parse_args()
 
@@ -634,6 +658,11 @@ def main():
     os.makedirs(args.saida, exist_ok=True)
     nome = args.nome or ep["id"]
     base = os.path.join(args.saida, nome)
+
+    if args.capa:
+        capa(ep, cenas).convert("RGB").save(base + "_capa.png")
+        print(base + "_capa.png")
+        return
 
     if args.quadros:
         alvos = {int(float(s) * FPS) for s in args.quadros.split(",")}
