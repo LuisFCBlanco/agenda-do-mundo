@@ -1,139 +1,139 @@
 1
-00:00:00,300 --> 00:00:02,608
+00:00:00,300 --> 00:00:02,613
 Dezembro é o mês em que meio mundo acende uma luz.
 
 2
-00:00:02,588 --> 00:00:03,626
+00:00:02,593 --> 00:00:03,620
 E não é por acaso.
 
 3
-00:00:03,856 --> 00:00:06,407
+00:00:03,850 --> 00:00:06,355
 Domingo foi Santa Luzia, e Luzia vem de luz.
 
 4
-00:00:06,387 --> 00:00:09,477
+00:00:06,335 --> 00:00:09,364
 Os romanos davam esse nome a quem nascia com a primeira luz do dia.
 
 5
-00:00:09,457 --> 00:00:13,766
+00:00:09,344 --> 00:00:13,715
 Ela morreu na Sicília por volta de 304, e o dia 13 era só o dia dela.
 
 6
-00:00:13,746 --> 00:00:18,086
+00:00:13,695 --> 00:00:17,938
 Hoje, na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça.
 
 7
-00:00:18,316 --> 00:00:19,441
+00:00:18,168 --> 00:00:19,220
 Por que dia 13?
 
 8
-00:00:19,421 --> 00:00:22,990
+00:00:19,200 --> 00:00:22,734
 O calendário antigo atrasava um dia a cada 128 anos.
 
 9
-00:00:22,970 --> 00:00:26,662
+00:00:22,714 --> 00:00:26,488
 Por volta de 1300, o dia da luz tinha virado a noite mais longa do ano.
 
 10
-00:00:26,642 --> 00:00:31,013
+00:00:26,468 --> 00:00:30,724
 No norte, essa noite dava medo: diziam que se abria a passagem para o mundo dos mortos.
 
 11
-00:00:30,993 --> 00:00:36,886
+00:00:30,704 --> 00:00:36,734
 Em 1753, a Suécia trocou de calendário, e a noite mais longa foi parar no dia 21.
 
 12
-00:00:36,866 --> 00:00:38,397
+00:00:36,714 --> 00:00:38,292
 A festa ficou onde estava.
 
 13
-00:00:38,377 --> 00:00:43,149
+00:00:38,272 --> 00:00:42,980
 Mas mudou de sentido: deixou de dizer que o escuro chegou ao máximo e passou a dizer que a luz vem aí.
 
 14
-00:00:43,379 --> 00:00:46,374
+00:00:43,210 --> 00:00:46,192
 Quarta, dia 16, o México começa as Posadas.
 
 15
-00:00:46,354 --> 00:00:50,382
+00:00:46,172 --> 00:00:50,173
 Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso.
 
 16
-00:00:50,362 --> 00:00:53,754
-Frades agostinianos começaram em 1586,
+00:00:50,153 --> 00:00:53,298
+Frades agostinianos começaram nos anos 1580,
 
 17
-00:00:53,734 --> 00:00:57,725
+00:00:53,278 --> 00:00:57,274
 num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.
 
 18
-00:00:57,955 --> 00:01:01,670
+00:00:57,504 --> 00:01:01,219
 E no dia 21, os iranianos passam a noite acordados no Shab-e Yalda,
 
 19
-00:01:01,650 --> 00:01:03,869
+00:01:01,199 --> 00:01:03,406
 com romã, melancia e poemas de Hafez.
 
 20
-00:01:03,849 --> 00:01:05,311
+00:01:03,386 --> 00:01:04,887
 Yalda quer dizer nascimento:
 
 21
-00:01:05,291 --> 00:01:07,682
+00:01:04,867 --> 00:01:07,241
 depois da noite mais longa, o sol volta a crescer.
 
 22
-00:01:07,912 --> 00:01:10,300
+00:01:07,471 --> 00:01:09,783
 Três povos, três religiões, a mesma conta:
 
 23
-00:01:10,280 --> 00:01:13,110
+00:01:09,763 --> 00:01:12,579
 no inverno do norte, acender luz na noite mais comprida.
 
 24
-00:01:13,340 --> 00:01:15,117
+00:01:12,809 --> 00:01:14,573
 E a gente com isso? Tudo.
 
 25
-00:01:15,097 --> 00:01:18,070
+00:01:14,553 --> 00:01:17,552
 A árvore de Natal veio da Alemanha, por volta de 1500.
 
 26
-00:01:18,050 --> 00:01:21,236
+00:01:17,532 --> 00:01:20,731
 O pinheiro verde no meio da neve prometia que a primavera ia voltar.
 
 27
-00:01:21,216 --> 00:01:25,360
+00:01:20,711 --> 00:01:24,725
 Por isso a sua sala tem pinheiro, neve de algodão e pisca-pisca, em pleno verão.
 
 28
-00:01:25,590 --> 00:01:31,361
+00:01:24,955 --> 00:01:30,776
 E Luzia também veio: em 1746, quem buscava ouro em Goiás fincou uma cruz em nome dela.
 
 29
-00:01:31,341 --> 00:01:36,444
+00:01:30,756 --> 00:01:35,863
 A cidade se chamou Santa Luzia até 1943. Hoje é Luziânia.
 
 30
-00:01:36,424 --> 00:01:40,615
+00:01:35,843 --> 00:01:39,978
 E aqui ela virou a santa dos olhos: quem tem problema de vista ainda pede a Santa Luzia.
 
 31
-00:01:40,595 --> 00:01:43,620
+00:01:39,958 --> 00:01:42,958
 Só que aqui, dia 21 é o dia mais longo do ano.
 
 32
-00:01:43,600 --> 00:01:45,820
+00:01:42,938 --> 00:01:45,093
 Como a mesma data é noite lá e sol aqui?
 
 33
-00:01:45,800 --> 00:01:47,043
+00:01:45,073 --> 00:01:46,271
 No próximo capítulo.
 
 34
-00:01:47,273 --> 00:01:49,908
+00:01:46,501 --> 00:01:49,286
 A história inteira de Luzia vai virar vídeo longo no YouTube.
 
 35
-00:01:49,888 --> 00:01:52,701
+00:01:49,266 --> 00:01:52,157
 E na sua casa, dezembro acende o quê? Conta aqui.
