@@ -590,11 +590,12 @@ def area_hindu(reg):
         h.update(holidays.India(years=anos, language="en_US", categories=("optional",)))
     except Exception:
         pass
+    h = {d: n for d, n in h.items() if not re.search(r"\((Saptami|Mahashtami|Mahanavami)\)", n)}  # Dussehra é o 10º dia
     return _primeiro_dia(h, HINDU, "O calendário hindu é lunissolar, com meses que seguem a Lua; por isso a data muda a cada ano no nosso calendário. "
                          "Data do calendário oficial de feriados da Índia.\n\nBase: python-holidays.", "hin")
 
 
-# ---------------------------------------------------------------- Festas da Ásia (lote 1: Leste e Sudeste)
+# ---------------------------------------------------------------- Festas da Ásia (lote 1: Leste e Sudeste; lote 2: Sul)
 # Datas: calendários oficiais de feriados de cada país, via python-holidays. Textos próprios, conferidos na UNESCO
 # (Songkran, Naadam, culto aos reis Hùng), no Instituto Nacional da Língua Coreana (Hangeul), no Ministério da Cultura
 # coreano (Chuseok), na autoridade de turismo da Tailândia (Loy Krathong) e em imprensa local (Nyepi, Tsagaan Sar).
@@ -643,6 +644,41 @@ ASIA = [
      "Na Lua cheia do 12º mês lunar tailandês, solta-se nos rios e lagos o krathong, barquinho de tronco de bananeira e folhas com vela, incenso e flores, "
      "em gratidão e respeito à água. As maiores festas são no parque histórico de Sukhothai, a antiga capital, e em Chiang Mai, "
      "onde o Yi Peng enche o céu de lanternas. Hoje muitos lugares pedem krathong de material que se desfaz na água."),
+
+    # lote 2: Sul da Ásia (Nepal, Butão, Sri Lanka, Bangladesh). Conferido no Nepal Tourism Board (Dashain, Tihar),
+    # no Rubin Museum (Losar), na UNESCO (Mangal Shobhajatra), na ONU (Dia da Língua Materna) e no Sunday Times do Sri Lanka (Poson).
+    ("NP", "Gyalpo Lhosar", "Losar, ano-novo tibetano no Nepal e no Butão",
+     "Losar vem do tibetano lo, ano, e sar, novo. O Gyalpo Losar, o Losar real, é o dos tibetanos e sherpas e o mais festejado no Nepal; o Butão também para. "
+     "Os mosteiros fazem retiros e danças cham para afastar obstáculos, as famílias oferecem agradecimento e pedem perdão pelo ano que passou, "
+     "joga-se tsampa, farinha de cevada torrada, para o alto e se trocam as bandeiras de oração. "
+     "Não existe um Losar só: tamangs e gurungs têm os seus, em outras datas, porque cada povo do Himalaia faz a conta do calendário tibetano do seu jeito. "
+     "O calendário mongol do Tsagaan Sar vem da mesma raiz."),
+    ("BD", "Martyrs' Day and International Mother Language Day", "Ekushey: Dia dos Mártires da Língua em Bangladesh",
+     "Em 21 de fevereiro de 1952, quando Bangladesh ainda era parte do Paquistão, estudantes da Universidade de Daca protestaram contra a ordem de fazer do urdu a única língua oficial. "
+     "A polícia atirou e houve mortos. O movimento venceu: em 1956 o bengali virou língua oficial. "
+     "A data, chamada Ekushey, vinte e um em bengali, é lembrada com flores no Shaheed Minar, o monumento aos mártires, e com a canção que pergunta se é possível esquecer o 21 de fevereiro. "
+     "Em 1999 Bangladesh levou a UNESCO a criar no mesmo dia o Dia Internacional da Língua Materna, que a ONU reconheceu em 2008."),
+    ("LK", "Sinhala and Tamil New Year", "Ano-novo do Sol em Áries no Sul da Ásia",
+     "Quando o Sol entra em Áries no zodíaco sideral, metade do Sul da Ásia vira o ano. No Sri Lanka, cingaleses e tâmeis festejam juntos o Aluth Avurudda e o Puthandu, "
+     "com horários de bom agouro marcados pelos astrólogos para acender o fogo, cozinhar o arroz de leite e fazer a primeira transação do ano. "
+     "Em Bangladesh é o Pohela Boishakh, primeiro dia do mês Boishakh; em Daca, alunos e professores da faculdade de Belas Artes saem com máscaras e carros alegóricos "
+     "no Mangal Shobhajatra, criado em 1989 contra o governo militar e inscrito pela UNESCO em 2016. No Nepal começa o ano do calendário Vikram Sambat. "
+     "Na véspera, a Tailândia e seus vizinhos já abriram o ano com o Songkran."),
+    ("LK", "Poson Full Moon Poya Day", "Poson: a chegada do budismo ao Sri Lanka",
+     "Na Lua cheia de Poson, o Sri Lanka lembra o dia em que o monge Mahinda, filho do imperador indiano Ashoka, chegou ao monte de Mihintale, perto de Anuradhapura, no século 3 antes de Cristo. "
+     "O rei Devanampiya Tissa caçava ali; Mahinda o testou com enigmas, pregou para ele e o rei se converteu. Com o budismo vieram a escrita de textos, a arte e a arquitetura dos estupas, "
+     "e depois a irmã de Mahinda, Sangamitta, trouxe uma muda da árvore sob a qual o Buda se iluminou. "
+     "Multidões sobem as escadarias de Mihintale, e pela ilha se montam dansal, barracas que servem comida e bebida de graça."),
+    ("NP", "Bijaya Dashami", "Dashain: o dia da tika no Nepal",
+     "Dashain é a festa mais longa do Nepal, uns quinze dias. Começa no Ghatasthapana, quando se planta cevada no escuro, dentro de casa, para brotar o jamara amarelo. "
+     "No décimo dia, Bijaya Dashami, a vitória da deusa Durga sobre o demônio búfalo Mahishasura, os mais velhos põem na testa dos mais novos a tika, "
+     "pasta de arroz, iogurte e vermelhão, com o jamara na orelha e uma bênção. Katmandu esvazia, porque todo mundo volta à terra da família; o céu se enche de pipas e as vilas armam balanços de bambu. "
+     "Na Índia, o mesmo dia é o Dussehra."),
+    ("NP", "Gai Tihar", "Tihar: as cinco noites de luz do Nepal",
+     "Tihar homenageia Yama, o deus da morte, e Lakshmi, a deusa da fartura, em cinco dias. No primeiro se alimentam os corvos, mensageiros de Yama; no segundo, o Kukur Tihar, "
+     "os cães, guardas de Yama, ganham guirlanda, tika e comida, e isso vale para os de rua também. No terceiro se honra a vaca e, à noite, Lakshmi: casas cheias de lamparinas, "
+     "portas abertas e pegadas desenhadas no chão para a deusa entrar. Depois vêm os bois e, para os newares, o Mha Puja, uma oferenda ao próprio corpo. "
+     "No último, o Bhai Tika, as irmãs pintam a tika dos irmãos e pedem a Yama vida longa para eles. A noite de Lakshmi é a mesma do Diwali indiano."),
 ]
 
 
@@ -1897,7 +1933,8 @@ def _sol():
 FASE_CHAVE = {"lua nova": "nova", "quarto crescente": "crescente", "lua cheia": "cheia", "quarto minguante": "minguante"}
 
 
-LUNISSOLAR = {"ano-novo-lunar": ("ano-novo chinês", "seollal", "tết nguyên"), "meio-outono": ("meio do outono", "chuseok")}
+LUNISSOLAR = {"ano-novo-lunar": ("ano-novo chinês", "seollal", "tết nguyên"), "meio-outono": ("meio do outono", "chuseok"),
+              "vijaya-dashami": ("dussehra", "dashain"), "noite-de-lakshmi": ("diwali", "tihar")}
 
 
 def fenomeno(e):
@@ -1979,9 +2016,9 @@ def anterior(lugar_id, aid):
 # porque o link pessoal junta os iguais. Entra só o que o texto do próprio evento já sustenta.
 ECOS = {
     "ceu": [("egito", "Sírius reaparece"), ("persa", "Tirgan")],
-    "historia": [("asia", "reis Hùng"), ("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
+    "historia": [("asia", "reis Hùng"), ("asia", "Ekushey"), ("asia", "Poson"), ("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
     "gastronomia": [("etiope", "Fasika"), ("persa", "Shab-e Yalda"), ("chines", "Barco-Dragão"), ("chines", "Meio do Outono"), ("asia", "Tết")],
-    "letras": [("asia", "Hangeul")],
+    "letras": [("asia", "Hangeul"), ("asia", "Ekushey")],
     "esporte": [("asia", "Naadam")],
     "campo": [("andina", "Pachamama")],
 }
