@@ -671,6 +671,74 @@ def area_asia(reg):
     return out
 
 
+# ---------------------------------------------------------------- Eventos de tecnologia (Agenda Tech Brasil)
+# A lista comunitária Agenda Tech Brasil (github.com/agenda-tech-brasil) traz data, nome, cidade, formato e site de
+# cada evento. Usamos só esses fatos, com texto nosso. Presenciais vão para a região do estado; online e híbridos,
+# para todo mundo. Quando a lista ainda não tem o ano seguinte, a área fica só com os textos da semana.
+ATB_URL = "https://raw.githubusercontent.com/agenda-tech-brasil/agenda-tech-brasil/main/README.md"
+MESES_PT = {m: i for i, m in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+                                        "setembro", "outubro", "novembro", "dezembro"], 1)}
+_ATB = None
+
+
+def slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+def agenda_tech():
+    global _ATB
+    if _ATB is None:
+        with urllib.request.urlopen(urllib.request.Request(ATB_URL, headers={"User-Agent": "agenda-do-mundo"}), timeout=30) as r:
+            _ATB = ler_agenda_tech(r.read().decode("utf-8"))
+    return _ATB
+
+
+def ler_agenda_tech(md):
+    linha_re = re.compile(r"^-\s*([\d ,e]+):\s*\[(.+?)\]\((https?://[^)\s]+)\)\s*(?:-\s*_([^_]+?)_)?\s*!\[(presencial|online|híbrido)\]", re.I)
+    ano = mes = None
+    out = []
+    for l in md.splitlines():
+        l = l.strip()
+        if m := re.match(r"##\s+Eventos em (\d{4})", l):
+            ano, mes = int(m.group(1)), None
+        elif l.startswith("## "):
+            ano = mes = None
+        elif l.startswith("### ") and ano:
+            mes = MESES_PT.get(l[4:].strip().lower())
+        elif ano and mes and (m := linha_re.match(l)):
+            dias_ = [int(x) for x in re.findall(r"\d+", m.group(1))]
+            try:
+                ini, fim = date(ano, mes, dias_[0]), date(ano, mes, max(dias_))
+            except ValueError:
+                continue
+            local_ = (m.group(4) or "").strip()
+            uf = local_.rsplit("/", 1)[-1].strip().upper() if "/" in local_ else ""
+            url = urllib.parse.urlsplit(m.group(3))
+            out.append({"inicio": ini, "fim": fim, "nome": m.group(2).strip(), "url": f"{url.scheme}://{url.netloc}{url.path}",
+                        "local": local_, "uf": uf, "modo": m.group(5).lower()})
+    return out
+
+
+def area_tecnologia(reg):
+    uf_macro = {r["uf"]: r["macro"] for r in CFG["regioes"] if r.get("uf")}
+    out = []
+    for x in agenda_tech():
+        if not (INI <= x["fim"] and x["inicio"] <= FIM_ANO):
+            continue
+        aberto = x["modo"] in ("online", "híbrido")
+        if reg["id"] != "brasil" and not aberto and uf_macro.get(x["uf"]) != reg["id"]:
+            continue
+        onde = {"online": "online", "híbrido": f"em {x['local']} e online"}.get(x["modo"], f"em {x['local']}" if x["local"] else "presencial")
+        titulo = f"{x['nome']} ({x['local'] or 'online'})" if x["modo"] != "online" else f"{x['nome']} (online)"
+        dias_txt = f"de {x['inicio']:%d/%m} a {x['fim']:%d/%m}" if x["fim"] != x["inicio"] else f"em {x['inicio']:%d/%m}"
+        e = ev(f"atb-{x['inicio']:%Y%m%d}-{slug(x['nome'])[:40]}", titulo, x["inicio"], dia_todo=True, descricao=
+               f"Evento de tecnologia {onde}, {dias_txt}. Programação, preço e inscrição no site do evento: {x['url']}\n\n"
+               "Base: lista comunitária Agenda Tech Brasil, conferida a cada geração.")
+        e["fim"] = (x["fim"] + timedelta(days=1)).isoformat()
+        out.append(e)
+    return out
+
+
 # ---------------------------------------------------------------- Védico e Ayurveda
 NAKSHATRAS = ["Ashvini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha",
               "Purva Phalguni", "Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshtha", "Mula",
@@ -1802,11 +1870,11 @@ def textos(escopo, aid):
 
 CALC = {"lua": area_lua, "ceu": area_ceu, "sol": area_sol, "estacoes": area_estacoes, "feriados": area_feriados,
         "judaico": area_judaico, "islamico": area_islamico, "chines": area_chines, "hindu": area_hindu,
-        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "etiope": area_etiope, "bahai": area_bahai, "andina": area_andina, "egito": area_egito, "asia": area_asia, "saude": area_saude,
+        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "etiope": area_etiope, "bahai": area_bahai, "andina": area_andina, "egito": area_egito, "asia": area_asia, "tecnologia": area_tecnologia, "saude": area_saude,
         "economia": area_economia, "investidor": area_investidor, "clima": area_clima, "ar": area_ar, "aves": area_aves,
         "liturgia": area_liturgia, "terremotos": area_terremotos, "lancamentos": area_lancamentos,
         "nestedia": area_nestedia, "naturais": area_naturais, "reservatorios": area_reservatorios}
-AO_VIVO = {"economia", "investidor", "clima", "ar", "aves", "terremotos", "lancamentos", "nestedia", "naturais", "reservatorios"}  # acumulam histórico e mantêm o anterior se a fonte cair
+AO_VIVO = {"tecnologia", "economia", "investidor", "clima", "ar", "aves", "terremotos", "lancamentos", "nestedia", "naturais", "reservatorios"}  # acumulam histórico e mantêm o anterior se a fonte cair
 
 
 # ---------------------------------------------------------------- saída
@@ -1976,6 +2044,8 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
             log(f"[{lugar['id']}/{aid}] não atualizou: {type(ex).__name__}: {ex}")
             catalogo["avisos"].append(f"{lugar['id']}/{aid}: {type(ex).__name__}: {ex}")
     extra = textos(escopo_textos, aid) if escopo_textos else []
+    if area.get("nacional_tambem") and escopo_textos and escopo_textos != "brasil":
+        extra = textos("brasil", aid) + extra  # área regional que também leva os textos do Brasil inteiro
     extra += ecos(aid, lugar, area["escopo"] == "local")
     if acumula(aid):
         limite = (HOJE - timedelta(days=30)).isoformat()
@@ -2007,7 +2077,7 @@ def main():
                 "servico": CFG.get("servico_url", ""), "feeds": {}, "avisos": []}
     brasil = {"id": "brasil", "nome": "Brasil", "tz": FUSO_BR, "lat": -15.7797, "lon": -47.9297, "uf": "DF"}
     por_lugar = {}
-    for area in [a for a in CFG["areas"] if a["escopo"] == "nacional"]:
+    for area in [a for a in CFG["areas"] if a["escopo"] == "nacional" or a.get("nacional_tambem")]:
         por_lugar.setdefault("brasil", {})[area["id"]] = gerar_area(area, brasil, "brasil", catalogo)
     for mid, mnome in CFG["macros"].items():
         lugar = {"id": mid, "nome": mnome, "tz": FUSO_BR}

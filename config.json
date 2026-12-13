@@ -1314,10 +1314,11 @@
       "id": "tecnologia",
       "nome": "Tecnologia",
       "grupo": "Ciência e tecnologia",
-      "escopo": "nacional",
+      "escopo": "regional",
+      "nacional_tambem": true,
       "emoji": "💻",
-      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
-      "resumo": "Lançamentos, marcos da computação e da inteligência artificial, e os eventos do setor.",
+      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento; eventos da lista Agenda Tech Brasil",
+      "resumo": "Lançamentos, marcos da computação e da inteligência artificial, e os eventos de tecnologia da sua região e online.",
       "alcance": "mundo"
     },
     {
