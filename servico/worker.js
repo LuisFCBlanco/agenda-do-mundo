@@ -240,7 +240,8 @@ function juntaFenomenos(porArea, areas, tz) {
     for (const x of lista) {
       const d = valorDe(x.e.bloco, "DESCRIPTION"), a = areas[x.ai];
       if (!porTexto.has(d)) porTexto.set(d, []);
-      porTexto.get(d).push(`${a.emoji || ""} ${a.nome}`.trim());
+      const nome = `${a.emoji || ""} ${a.nome}`.trim();
+      if (!porTexto.get(d).includes(nome)) porTexto.get(d).push(nome);
     }
     const desc = porTexto.size === 1 ? [...porTexto.keys()][0]
       : [...porTexto].map(([d, nomes]) => `${esc(nomes.join(" e "))}\\n${d}`).join("\\n\\n");

@@ -1551,6 +1551,16 @@
       "alcance": "mundo"
     },
     {
+      "id": "asia",
+      "nome": "Festas da Ásia",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "calendários oficiais de feriados (python-holidays), UNESCO e órgãos de cultura dos países",
+      "resumo": "Seollal, Tết, Tsagaan Sar, Nyepi, Songkran, Naadam, Chuseok, Hangeul, Loy Krathong e mais, com a história de cada festa.",
+      "emoji": "🎎",
+      "alcance": "mundo"
+    },
+    {
       "id": "egito",
       "nome": "Egito antigo e copta",
       "grupo": "Culturas e tradições",

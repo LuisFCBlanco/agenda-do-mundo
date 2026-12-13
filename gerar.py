@@ -4,7 +4,7 @@ Roda todo dia no GitHub Actions. Áreas calculadas (Lua, céu, sol, feriados) n�
 precisam de internet; áreas com dados ao vivo (economia, clima, aves) buscam a
 fonte e, se ela falhar, mantêm os eventos que já estavam publicados.
 """
-import json, math, os, sys, unicodedata, urllib.error, urllib.request, urllib.parse
+import json, math, os, re, sys, unicodedata, urllib.error, urllib.request, urllib.parse
 from datetime import datetime, date, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -444,7 +444,7 @@ def _primeiro_dia(h, nomes_pt, desc_extra, prefixo):
             continue
         if not (INI <= d <= FIM_ANO):
             continue
-        chave = next((k for k in nomes_pt if k.lower() in base.lower()), None)
+        chave = next((k for k in nomes_pt if re.search(rf"\b{re.escape(k.lower())}\b", base.lower())), None)
         if chave is None:
             continue
         titulo, texto = nomes_pt[chave]
@@ -592,6 +592,83 @@ def area_hindu(reg):
         pass
     return _primeiro_dia(h, HINDU, "O calendário hindu é lunissolar, com meses que seguem a Lua; por isso a data muda a cada ano no nosso calendário. "
                          "Data do calendário oficial de feriados da Índia.\n\nBase: python-holidays.", "hin")
+
+
+# ---------------------------------------------------------------- Festas da Ásia (lote 1: Leste e Sudeste)
+# Datas: calendários oficiais de feriados de cada país, via python-holidays. Textos próprios, conferidos na UNESCO
+# (Songkran, Naadam, culto aos reis Hùng), no Instituto Nacional da Língua Coreana (Hangeul), no Ministério da Cultura
+# coreano (Chuseok), na autoridade de turismo da Tailândia (Loy Krathong) e em imprensa local (Nyepi, Tsagaan Sar).
+ASIA_BASE = ("Estas festas seguem calendários lunissolares, de meses lunares acertados ao Sol, ou o Sol sideral, por isso mudam de data no nosso calendário. "
+             "A data aqui é a do calendário oficial de feriados do país.")
+ASIA = [
+    ("KR", "Korean New Year", "Seollal, ano-novo lunar na Coreia",
+     "Primeiro dia do ano lunar coreano. Famílias voltam à cidade de origem, fazem o charye, a mesa de oferendas aos antepassados, "
+     "e os mais novos se curvam diante dos mais velhos no sebae, recebendo bênçãos e dinheiro. Come-se tteokguk, sopa de bolinho de arroz: "
+     "terminar a tigela é ganhar um ano de idade. A data pode cair um dia depois do ano-novo chinês porque a Coreia conta a Lua nova pelo horário de Seul, uma hora à frente de Pequim."),
+    ("VN", "Lunar New Year", "Tết Nguyên Đán, ano-novo lunar no Vietnã",
+     "Tết Nguyên Đán quer dizer festa do primeiro amanhecer. É a maior festa do Vietnã: limpar a casa, pagar dívidas, visitar os túmulos e receber o ano em família. "
+     "Na mesa vai o bánh chưng, bolo quadrado de arroz glutinoso com feijão e porco embrulhado em folha. A lenda conta que o príncipe Lang Liêu o criou "
+     "para o rei Hùng: quadrado como a Terra, enquanto o bánh giầy, redondo, é o céu. O Vietnã conta a Lua nova pelo horário de Hanói, uma hora atrás de Pequim, "
+     "e em alguns anos o Tết cai num dia diferente do ano-novo chinês."),
+    ("MN", "Lunar New Year", "Tsagaan Sar, o mês branco da Mongólia",
+     "Tsagaan Sar, o mês branco, abre o ano no calendário mongol, de origem tibetana; por isso às vezes cai um mês longe do ano-novo chinês. "
+     "Nos dias antes, as famílias fazem centenas de buuz, bolinhos de carne no vapor. No primeiro dia, vestidos com roupa tradicional, "
+     "os mongóis visitam parentes e amigos, dos mais velhos para os mais novos. O branco é a cor do leite, da pureza e do recomeço."),
+    ("ID", "Day of Silence", "Nyepi, o dia do silêncio em Bali",
+     "Ano-novo do calendário Saka dos hindus de Bali. Na véspera, procissões queimam os ogoh-ogoh, bonecos gigantes de demônios, para limpar a ilha. "
+     "Depois vêm 24 horas, das 6h às 6h, sem fogo nem luz, sem trabalho, sem sair de casa e sem diversão. A regra vale também para turistas: "
+     "o aeroporto internacional de Bali fecha e as balsas param. Com as luzes apagadas, muita gente vê a Via Láctea pela primeira vez."),
+    ("TH", "Songkran Festival", "Songkran: ano-novo da Tailândia, Laos, Camboja e Mianmar",
+     "Songkran vem do sânscrito sankranti, a passagem do Sol para um novo signo: aqui, a entrada em Áries no zodíaco sideral, que abre o ano. "
+     "Na Tailândia se derrama água nas mãos dos mais velhos e nas imagens de Buda, e a rua vira guerra de água, num dos meses mais quentes do ano. "
+     "No mesmo meio de abril o Laos festeja o Pi Mai, o Camboja o Choul Chnam Thmey e Mianmar o Thingyan, todos com água e templos. "
+     "A UNESCO inscreveu o Songkran tailandês como patrimônio imaterial em 2023."),
+    ("VN", "Hung Kings' Commemoration Day", "Dia dos reis Hùng no Vietnã",
+     "No começo do 3º mês lunar, o Vietnã homenageia os reis Hùng, fundadores lendários do primeiro reino. A lenda diz que descendem do dragão Lạc Long Quân "
+     "e da fada Âu Cơ, cujo saco de cem ovos deu origem aos povos do país. A cerimônia maior é no templo do monte Nghĩa Lĩnh, em Phú Thọ, "
+     "e pede chuva na hora certa, boa colheita e saúde. A UNESCO inscreveu o culto como patrimônio imaterial em 2012."),
+    ("MN", "07-11", "Naadam, os três jogos da Mongólia",
+     "De 11 a 13 de julho a Mongólia inteira para para os três jogos: luta, corrida de cavalos e arco e flecha, heranças da vida na estepe. "
+     "Na corrida, os jóqueis são crianças e as provas atravessam dezenas de quilômetros de estepe; na luta, não há categoria de peso nem limite de tempo. "
+     "A data coincide com o aniversário da revolução de 1921. A UNESCO inscreveu o Naadam como patrimônio imaterial em 2010."),
+    ("KR", "Chuseok", "Chuseok, a colheita da Lua cheia na Coreia",
+     "Chuseok cai no 15º dia do 8º mês lunar, a Lua cheia da colheita. Famílias visitam e limpam os túmulos dos antepassados, fazem o charye "
+     "e moldam juntas o songpyeon, bolinho de arroz em forma de meia-lua cozido sobre folhas de pinheiro. À noite as mulheres dançavam o ganggangsullae, "
+     "de mãos dadas em roda, patrimônio da UNESCO desde 2009. É a mesma Lua do Meio do Outono chinês."),
+    ("KR", "Hangul Day", "Dia do Hangeul, o alfabeto coreano",
+     "Lembra o Hunminjeongeum, os sons corretos para instruir o povo: o alfabeto que o rei Sejong criou em 1443 para que gente comum pudesse ler e escrever, "
+     "num país que escrevia em caracteres chineses. As letras desenham a posição da boca e da língua ao falar. "
+     "O dia 9 de outubro vem do prefácio do texto que explica o alfabeto, concluído em setembro de 1446 no calendário lunar."),
+    ("TH", "Loy Krathong", "Loy Krathong, as luzes no rio na Tailândia",
+     "Na Lua cheia do 12º mês lunar tailandês, solta-se nos rios e lagos o krathong, barquinho de tronco de bananeira e folhas com vela, incenso e flores, "
+     "em gratidão e respeito à água. As maiores festas são no parque histórico de Sukhothai, a antiga capital, e em Chiang Mai, "
+     "onde o Yi Peng enche o céu de lanternas. Hoje muitos lugares pedem krathong de material que se desfaz na água."),
+]
+
+
+def area_asia(reg):
+    """Um evento no primeiro dia de cada festa; "MM-DD" na chave é data fixa (o Naadam, 11 de julho)."""
+    out, anos = [], list(range(INI.year, FIM_ANO.year + 1))
+    cal = {}
+    for pais in {p for p, *_ in ASIA}:
+        cls = holidays.country_holidays(pais).__class__
+        kw = {"language": "en_US"} if "en_US" in getattr(cls, "supported_languages", ()) else {}
+        cal[pais] = holidays.country_holidays(pais, years=anos, categories=getattr(cls, "supported_categories", ("public",)), **kw)
+
+    def tem(nome, chave):
+        return chave.lower() in [p.strip().lower() for p in (nome or "").split(";")]
+
+    for pais, chave, titulo, texto in ASIA:
+        if chave[:2].isdigit():
+            dias_festa = [date(a, int(chave[:2]), int(chave[3:])) for a in anos]
+        else:
+            h = cal[pais]
+            dias_festa = [d for d, nome in sorted(h.items()) if tem(nome, chave) and not tem(h.get(d - timedelta(days=1)), chave)]
+        for d in dias_festa:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"asia-{pais.lower()}-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
+                              f"{texto}\n\n{ASIA_BASE}\n\nBase: calendário oficial de feriados ({pais}), via python-holidays."))
+    return out
 
 
 # ---------------------------------------------------------------- Védico e Ayurveda
@@ -1725,7 +1802,7 @@ def textos(escopo, aid):
 
 CALC = {"lua": area_lua, "ceu": area_ceu, "sol": area_sol, "estacoes": area_estacoes, "feriados": area_feriados,
         "judaico": area_judaico, "islamico": area_islamico, "chines": area_chines, "hindu": area_hindu,
-        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "etiope": area_etiope, "bahai": area_bahai, "andina": area_andina, "egito": area_egito, "saude": area_saude,
+        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "etiope": area_etiope, "bahai": area_bahai, "andina": area_andina, "egito": area_egito, "asia": area_asia, "saude": area_saude,
         "economia": area_economia, "investidor": area_investidor, "clima": area_clima, "ar": area_ar, "aves": area_aves,
         "liturgia": area_liturgia, "terremotos": area_terremotos, "lancamentos": area_lancamentos,
         "nestedia": area_nestedia, "naturais": area_naturais, "reservatorios": area_reservatorios}
@@ -1752,11 +1829,17 @@ def _sol():
 FASE_CHAVE = {"lua nova": "nova", "quarto crescente": "crescente", "lua cheia": "cheia", "quarto minguante": "minguante"}
 
 
+LUNISSOLAR = {"ano-novo-lunar": ("ano-novo chinês", "seollal", "tết nguyên"), "meio-outono": ("meio do outono", "chuseok")}
+
+
 def fenomeno(e):
     uid, tit = e["uid"], e["titulo"].lower()
     if uid.startswith("lua-") or uid.startswith(("bud-upo-", "bud-vesak-")):  # fases da Lua: pelo dia local da fase
         fase = "cheia" if uid.startswith("bud-vesak-") else next((v for k, v in FASE_CHAVE.items() if k in tit), None)
         return f"lua-{fase}-{e['inicio'][:10].replace('-', '')}" if fase else None
+    for chave, nomes in LUNISSOLAR.items():  # o mesmo dia lunar em países vizinhos: ano-novo, Meio do Outono e Chuseok
+        if e["dia_todo"] and any(n in tit for n in nomes):
+            return f"{chave}-{e['inicio'][:10].replace('-', '')}"
     if not e["dia_todo"]:  # solstícios, equinócios e os pontos de 5 em 5 graus do Sol: pelo instante
         ini = datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc)
         for u, lon in _sol():
@@ -1828,11 +1911,13 @@ def anterior(lugar_id, aid):
 # porque o link pessoal junta os iguais. Entra só o que o texto do próprio evento já sustenta.
 ECOS = {
     "ceu": [("egito", "Sírius reaparece"), ("persa", "Tirgan")],
-    "historia": [("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
-    "gastronomia": [("etiope", "Fasika"), ("persa", "Shab-e Yalda"), ("chines", "Barco-Dragão"), ("chines", "Meio do Outono")],
+    "historia": [("asia", "reis Hùng"), ("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
+    "gastronomia": [("etiope", "Fasika"), ("persa", "Shab-e Yalda"), ("chines", "Barco-Dragão"), ("chines", "Meio do Outono"), ("asia", "Tết")],
+    "letras": [("asia", "Hangeul")],
+    "esporte": [("asia", "Naadam")],
     "campo": [("andina", "Pachamama")],
 }
-PREFIXOS_TRADICAO = ("eti", "andina", "egito", "persa", "chi-", "copta")
+PREFIXOS_TRADICAO = ("eti", "andina", "egito", "persa", "chi-", "copta", "asia-")
 _ECO_CACHE = {}
 BRASIL = {"id": "brasil", "nome": "Brasil", "tz": FUSO_BR, "lat": -15.7797, "lon": -47.9297, "uf": "DF"}
 
