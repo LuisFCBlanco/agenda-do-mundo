@@ -1,0 +1,9 @@
+# Conferência da narração
+
+Roteiro (180 palavras): Há mais de 2.600 anos, alguém já anotava o preço da comida. E anotava junto com o céu. Na Babilônia, os escribas do templo escreviam os Diários Astronômicos: a Lua e os planetas do mês, o nível do rio Eufrates, e o preço da cevada, das tâmaras, do gergelim e da lã. Céu e feira no mesmo registro. Hoje quem faz essa conta é o IBGE. A inflação de novembro foi de 0,36%, com o tomate na frente. E o juro? Na Mesopotâmia, emprestar prata custava cerca de 20% ao ano, e essa taxa durou mais de mil anos. Emprestar cevada custava um terço, porque a colheita dava retorno. Aqui, quem decide o juro básico é o Copom. Na quarta passada, ele manteve a Selic em 13,75%, todos de acordo. Hoje sai a ata, o texto que explica o porquê. Então, na sexta, a gente vê se o dólar acreditou. Ele fechou a semana passada em R$ 5,74. Capítulo 2 sai sexta, com o dólar da semana. Salva pra conferir.
+
+| Voz | Palavras diferentes | O que o Whisper ouviu |
+|---|---|---|
+| faber-medium | 8% | Há mais de 2.600 anos, alguém já anotava o preço da comida e anotava junto com o céu. Na Babilônia, os escridas do templo escreviam os diários astronômicos, a Lua e os planetas do Mês, o nível do rio Fratis, e o preço da Cevada, das Tâmaras, do Gegelim e da Lã, céu e feira no mesmo registro. Hoje quem faz essa conta é o Iagudo BGE, a inflação de novembro foi de 0,36% com tomate na frente. E o juro, na Mesopotâmia, emprestar prata custava cerca de 20% ao ano, e essa taxa durou mais de mil anos. E emprestar Cevada custava um terço, porque a colheita dava retorno. Aqui, quem decide o juro básico é o cupom. Na quarta passada, ele manteve a selic em 3,75% todos de acordo, o de Saiyata, o texto que explicou porquê. Então, na sexta, a gente vê se o dólar acreditou. Ele fechou a semana passada em R$ 5,74. Capítulo 2 sai sexta com o dólar da semana. Salva pra conferir. |
+
+Escolhida: faber-medium (menos palavras trocadas).
