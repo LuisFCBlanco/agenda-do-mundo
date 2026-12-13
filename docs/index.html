@@ -68,7 +68,7 @@ a{color:var(--accent)}
     <p class="lede">O mundo acontecendo, direto na sua agenda. Cada área é uma cultura, a de quem vive aquilo por profissão, por gosto ou por curiosidade: o que nela se repete todo ano e o que é novo nesta semana.</p>
   </header>
 
-  <section><h2><span class="n">1</span>Sua cidade</h2><select id="cidade" aria-label="Cidade"></select></section>
+  <section><h2><span class="n">1</span>Sua cidade</h2><select id="cidade" aria-label="Cidade"></select><div id="outras"></div></section>
 
   <section>
     <h2><span class="n">2</span>Como você quer receber</h2>
@@ -76,7 +76,6 @@ a{color:var(--accent)}
       <label class="modo"><input type="radio" name="modo" value="tudo"><div><b>Tudo num calendário só</b><span>Uma assinatura. Cada evento traz o emoji da área no título.</span></div></label>
       <label class="modo"><input type="radio" name="modo" value="grupo"><div><b>Um calendário por grupo</b><span>Até sete assinaturas. Você dá uma cor a cada grupo e esconde o que não quiser.</span></div></label>
       <label class="modo"><input type="radio" name="modo" value="areas"><div><b>Só as áreas que eu marcar</b><span>Você escolhe uma a uma na lista abaixo.</span></div></label>
-      <label class="modo"><input type="radio" name="modo" value="daqui"><div><b>É a minha segunda cidade</b><span>Para quem já assina outra cidade: só o que muda de lugar para lugar (sol, previsão do tempo, qualidade do ar, aves por perto), com o nome da cidade no título. Assim nada aparece em dobro.</span></div></label>
     </div>
   </section>
 
@@ -106,7 +105,7 @@ a{color:var(--accent)}
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const mem={get(k,d){try{const v=localStorage.getItem('adm_'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('adm_'+k,JSON.stringify(v));}catch(e){}}};
   const TAG={local:'sua cidade',regional:'sua região',brasil:'Brasil',mundo:'mundo'};
-  let cat=null, cid=null, modo=mem.get('modo','tudo'), marcadas=new Set(mem.get('areas',[])), pessoal=mem.get('pessoal',null);
+  let cat=null, cid=null, modo=(m=>m==='daqui'?'areas':m)(mem.get('modo','tudo')), marcadas=new Set(mem.get('areas',[])), pessoal=mem.get('pessoal',null);
   const meu=Object.assign({rotina:[],habitos:[],metas:[],densidade:'cheia',resumo:null,cidades:[]},mem.get('meu',{}));
   // o servidor recusa item sem título ou sem dia: esses ficam só na tela até serem completados
   const prontos=l=>l.filter(x=>x.titulo.trim()&&x.dias.length).map(x=>Object.assign({},x,{titulo:x.titulo.trim()}));
@@ -199,13 +198,6 @@ a{color:var(--accent)}
     const m=caixa('Suas metas','Uma por linha. O botão marca acima as áreas que combinam com elas; você confere antes de salvar.');
     const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
     const bs=el('button',{type:'button',className:'btn ghost'},'Sugerir áreas pelas metas');bs.addEventListener('click',async()=>{bs.disabled=true;try{const r=await fetch(cat.servico+'/sugerir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({metas:meu.metas})});const j=await r.json();const novas=(j.areas||[]).filter(a=>cat.areas.some(x=>x.id===a&&existe(x))&&!marcadas.has(a));novas.forEach(a=>marcadas.add(a));salvaMarcas();renderAreas();renderSaida();bs.textContent=novas.length?novas.length+' áreas marcadas acima':'Nenhuma área nova combinou';}catch(e){bs.textContent='Não deu agora, tente de novo';}bs.disabled=false;});m.appendChild(bs);box.appendChild(m);
-    const oc=caixa('Somar outras cidades','Para quem vive entre cidades: tudo vem num calendário só. O que é igual nas cidades aparece uma vez. O que muda, como o nascer do Sol e o tempo, vira um evento só, do horário mais cedo ao mais tarde, com cada cidade no título.');
-    const nomeDe=id=>(cat.regioes.find(r=>r.id===id)||{}).nome||id;
-    meu.cidades.filter(c=>c!==cid).forEach(c=>{const d=el('div',{className:'linha'},esc(nomeDe(c))+' ');const t=el('button',{type:'button',className:'mini'},'Tirar');t.addEventListener('click',()=>{meu.cidades=meu.cidades.filter(x=>x!==c);salvaMeu();renderRotina();});d.appendChild(t);oc.appendChild(d);});
-    if(meu.cidades.filter(c=>c!==cid).length<3){const so=el('select',{'aria-label':'Outra cidade'});so.appendChild(el('option',{value:''},'Escolha uma cidade'));
-      cat.regioes.filter(r=>r.id!==cid&&!meu.cidades.includes(r.id)).sort((a,b)=>a.nome.localeCompare(b.nome)).forEach(r=>so.appendChild(el('option',{value:r.id},esc(r.nome+(r.pais==='BR'?' ('+r.uf+')':' · '+r.pais_nome)))));
-      so.addEventListener('change',()=>{if(!so.value)return;meu.cidades=[...meu.cidades.filter(c=>c!==cid),so.value];salvaMeu();renderRotina();});oc.appendChild(so);}
-    box.appendChild(oc);
     const den=caixa('Quanto do mundo por dia','Quando passa do limite, ficam as áreas que você marcou primeiro. Sua rotina nunca é cortada.');const dl=el('div',{className:'linha'});
     [['leve','Leve, até 3'],['media','Média, até 6'],['cheia','Tudo']].forEach(([v,t])=>{const l=el('label',{className:'linha'},'<input type="radio" name="dens"'+(meu.densidade===v?' checked':'')+'> '+esc(t));l.querySelector('input').addEventListener('change',()=>{meu.densidade=v;salvaMeu();});dl.appendChild(l);});den.appendChild(dl);box.appendChild(den);
     const rs=caixa('Resumo da manhã','Um evento por dia, na hora que você escolher, com tudo o que vem naquele dia.');const rl=el('label',{className:'linha'},'<input type="checkbox"'+(meu.resumo?' checked':'')+'> Quero o resumo às ');
@@ -215,7 +207,18 @@ a{color:var(--accent)}
       const c=caixa(t,r);meu[k].forEach((x,i)=>c.appendChild(linhaItem(meu[k],x,i,dur)));
       const add=el('button',{type:'button',className:'mini'},'+ Adicionar');add.disabled=meu[k].length>=max;add.addEventListener('click',()=>{meu[k].push(dur?{titulo:'',dias:[1,2,3,4,5],hora:'08:00',duracao:60}:{titulo:'',dias:[0,1,2,3,4,5,6],hora:null});salvaMeu();renderRotina();});c.appendChild(add);box.appendChild(c);});
   }
-  function tudo(){document.querySelectorAll('input[name=modo]').forEach(i=>i.checked=i.value===modo);renderAreas();renderSaida();renderRotina();}
+  function renderOutras(){
+    const box=$('outras');box.innerHTML='';if(!cat.servico)return;
+    const oc=el('div',{className:'caixa'});oc.appendChild(el('h3',{},'Vive entre cidades? Some outras aqui'));
+    oc.appendChild(el('p',{className:'r'},esc('Tudo vem num calendário só. O que é igual nas cidades aparece uma vez; o que muda, como o nascer do Sol e o tempo, vira um evento só, do horário mais cedo ao mais tarde, com cada cidade no título. Somar cidades usa o seu link pessoal, então a opção 2 passa para "Só as áreas que eu marcar".')));
+    const nomeDe=id=>(cat.regioes.find(r=>r.id===id)||{}).nome||id;
+    meu.cidades.filter(c=>c!==cid).forEach(c=>{const d=el('div',{className:'linha'},esc(nomeDe(c))+' ');const t=el('button',{type:'button',className:'mini'},'Tirar');t.addEventListener('click',()=>{meu.cidades=meu.cidades.filter(x=>x!==c);salvaMeu();renderOutras();});d.appendChild(t);oc.appendChild(d);});
+    if(meu.cidades.filter(c=>c!==cid).length<3){const so=el('select',{'aria-label':'Outra cidade'});so.appendChild(el('option',{value:''},'Somar uma cidade'));
+      cat.regioes.filter(r=>r.id!==cid&&!meu.cidades.includes(r.id)).sort((a,b)=>a.nome.localeCompare(b.nome)).forEach(r=>so.appendChild(el('option',{value:r.id},esc(r.nome+(r.pais==='BR'?' ('+r.uf+')':' · '+r.pais_nome)))));
+      so.addEventListener('change',()=>{if(!so.value)return;meu.cidades=[...meu.cidades.filter(c=>c!==cid),so.value];salvaMeu();if(modo!=='areas'){modo='areas';mem.set('modo',modo);tudo();}else renderOutras();});oc.appendChild(so);}
+    box.appendChild(oc);
+  }
+  function tudo(){document.querySelectorAll('input[name=modo]').forEach(i=>i.checked=i.value===modo);renderOutras();renderAreas();renderSaida();renderRotina();}
   fetch('catalogo.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
     cat=j;const sel=$('cidade'),grupos={};
     cat.regioes.forEach(r=>{const k=r.pais==='BR'?'Brasil · '+r.uf:r.pais_nome;(grupos[k]=grupos[k]||[]).push(r);});
