@@ -146,7 +146,7 @@ def sprite_brilho(raio_nucleo, cor, intensidade):
     yy, xx = np.mgrid[0:tam, 0:tam]
     r = np.sqrt((xx - c) ** 2 + (yy - c) ** 2)
     a = np.exp(-(r / raio_nucleo) ** 2) + 0.35 * intensidade * np.exp(-(r / (raio_nucleo * 4.5)) ** 2)
-    a = np.clip(a, 0, 1)
+    a = np.clip(a, 0, 1) * np.clip(1 - r / c, 0, 1) ** 2  # some antes da borda do quadrado
     rgba = np.zeros((tam, tam, 4), np.uint8)
     rgba[..., :3] = cor
     rgba[..., 3] = (a * 255).astype(np.uint8)
@@ -194,6 +194,8 @@ def colar(base, sprite, x, y, opacidade=1.0):
 
 
 def caixa_texto(draw, texto, f, cx, cy, cor=CLARO, fundo=(0, 0, 0, 150), opac=1.0, larg_max=900):
+    if opac <= 0.01:
+        return  # desenhar transparente apagaria o que já está na camada
     palavras, linhas, atual = texto.split(), [], ""
     for p in palavras:
         teste = (atual + " " + p).strip()
