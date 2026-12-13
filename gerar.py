@@ -1736,6 +1736,35 @@ AO_VIVO = {"economia", "investidor", "clima", "ar", "aves", "terremotos", "lanca
 DTSTAMP = datetime(2026, 1, 1, tzinfo=timezone.utc)  # fixo: evita reescrever todos os arquivos todo dia
 
 
+# O mesmo fenômeno marcado por várias áreas (a Lua cheia na Lua e no Uposatha; o equinócio nas Estações, na Roda do Ano,
+# no Nowruz, nos termos chineses e nas micro-estações japonesas) recebe uma chave comum, X-AGENDA-FENOMENO.
+# O link pessoal junta os eventos com a mesma chave num só. A chave vem do instante astronômico, não do texto.
+_SOL = None
+
+
+def _sol():
+    global _SOL
+    if _SOL is None:
+        _SOL = [(ephem.Date(t).datetime().replace(tzinfo=timezone.utc), k * 5) for t, k in cruzamentos(5, ate=FIM_ANO + timedelta(days=40))]
+    return _SOL
+
+
+FASE_CHAVE = {"lua nova": "nova", "quarto crescente": "crescente", "lua cheia": "cheia", "quarto minguante": "minguante"}
+
+
+def fenomeno(e):
+    uid, tit = e["uid"], e["titulo"].lower()
+    if uid.startswith("lua-") or uid.startswith(("bud-upo-", "bud-vesak-")):  # fases da Lua: pelo dia local da fase
+        fase = "cheia" if uid.startswith("bud-vesak-") else next((v for k, v in FASE_CHAVE.items() if k in tit), None)
+        return f"lua-{fase}-{e['inicio'][:10].replace('-', '')}" if fase else None
+    if not e["dia_todo"]:  # solstícios, equinócios e os pontos de 5 em 5 graus do Sol: pelo instante
+        ini = datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc)
+        for u, lon in _sol():
+            if abs((u - ini).total_seconds()) <= 600:  # o equinócio do PyEphem e o cruzamento calculado aqui diferem uns 4 minutos
+                return f"sol{lon:03d}-{u:%Y%m%d}"
+    return None
+
+
 def para_ics(eventos, nome_cal, descricao):
     cal = Calendar()
     cal.add("prodid", "-//Agenda do Mundo//PT-BR")
@@ -1760,6 +1789,9 @@ def para_ics(eventos, nome_cal, descricao):
             v.add("dtstart", datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc))
             v.add("dtend", datetime.fromisoformat(e["fim"]).astimezone(timezone.utc))
         v.add("transp", "TRANSPARENT")
+        fen = fenomeno(e)
+        if fen:
+            v.add("x-agenda-fenomeno", fen)
         cal.add_component(v)
     return cal.to_ical()
 

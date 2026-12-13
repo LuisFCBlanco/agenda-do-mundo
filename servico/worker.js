@@ -215,6 +215,43 @@ function juntaCidades(versoes, tz) {
   return out.filter(Boolean).sort((a, b) => (a.dia + a.ordem).localeCompare(b.dia + b.ordem));
 }
 
+// Junta o mesmo fenômeno marcado por várias áreas (a Lua cheia na Lua e no Uposatha; o solstício nas Estações, na Roda
+// do Ano, nos termos chineses, nas micro-estações e no Inti Raymi) num evento só. A chave X-AGENDA-FENOMENO vem do
+// gerador, pelo instante astronômico. O evento fica no lugar da área que a pessoa pôs primeiro, com todos os títulos
+// e o texto de cada área; o horário vai do mais cedo ao mais tarde, e um evento com hora vence um de dia inteiro.
+function juntaFenomenos(porArea, areas, tz) {
+  const grupos = new Map();
+  porArea.forEach((evs, ai) => evs.forEach((e, ei) => {
+    const f = valorDe(e.bloco, "X-AGENDA-FENOMENO");
+    if (!f) return;
+    if (!grupos.has(f)) grupos.set(f, []);
+    grupos.get(f).push({ e, ai, ei });
+  }));
+  const tirar = new Set(), troca = new Map();
+  for (const lista of grupos.values()) {
+    if (new Set(lista.map((x) => x.ai)).size < 2) continue;
+    const comHora = lista.filter((x) => !/VALUE=DATE/.test(linhaDe(x.e.bloco, "DTSTART") || ""));
+    const base = comHora.length ? comHora : lista;
+    const ini = base.map((x) => valorDe(x.e.bloco, "DTSTART")).sort()[0];
+    const fins = base.map((x) => valorDe(x.e.bloco, "DTEND")).filter(Boolean).sort(), fim = fins[fins.length - 1];
+    const titulos = [...new Set(lista.map((x) => valorDe(x.e.bloco, "SUMMARY")))];
+    const desc = lista.map((x) => { const a = areas[x.ai], d = valorDe(x.e.bloco, "DESCRIPTION");
+      return `${esc(`${a.emoji || ""} ${a.nome}`.trim())}\\n${d}`; }).join("\\n\\n");
+    const molde = base[0].e.bloco, primeiro = lista[0];
+    const linhas = desdobra(molde).split(/\r?\n/).filter(Boolean).map((l) => {
+      if (l.startsWith("UID:")) return linhaDe(primeiro.e.bloco, "UID");
+      if (l.startsWith("SUMMARY:")) return `SUMMARY:${titulos.join(" · ")}`;
+      if (l.startsWith("DTSTART")) return l.slice(0, l.indexOf(":") + 1) + ini;
+      if (l.startsWith("DTEND") && fim) return l.slice(0, l.indexOf(":") + 1) + fim;
+      if (l.startsWith("DESCRIPTION")) return `DESCRIPTION:${desc}`;
+      return l;
+    });
+    troca.set(`${primeiro.ai}-${primeiro.ei}`, leEvento(linhas.map(dobra).join("\r\n") + "\r\n", tz));
+    lista.slice(1).forEach((x) => tirar.add(`${x.ai}-${x.ei}`));
+  }
+  return porArea.map((evs, ai) => evs.map((e, ei) => troca.get(`${ai}-${ei}`) || (tirar.has(`${ai}-${ei}`) ? null : e)).filter(Boolean));
+}
+
 // ---------------------------------------------------------------- montagem
 async function busca(url, ctx) {
   const cache = caches.default;
@@ -304,7 +341,7 @@ async function calendario(sel, grupo, ctx) {
     const ok = versoes.filter(Boolean);
     return ok.length ? juntaCidades(ok, tz) : [];
   }));
-  const doMundo = corta(porArea, sel.densidade);
+  const doMundo = corta(juntaFenomenos(porArea, areas, tz), sel.densidade);
   const seus = grupo && !soRotina ? [] : rotinaEHabitos(sel, tz);
   const todos = [...doMundo, ...seus];
   const resumo = grupo ? [] : resumos(todos, sel, tz);
