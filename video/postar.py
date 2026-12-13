@@ -71,7 +71,7 @@ def instagram(post, ensaio):
     cfg = post["instagram"]
     if ensaio:
         return "ensaio"
-    video = ler(post["video"])
+    video = ler(cfg.get("video") or post["video"])
     dados = {"media_type": "REELS", "upload_type": "resumable", "caption": cfg["legenda"],
              "share_to_feed": "true", "access_token": tok}
     if post.get("capa"):
@@ -111,7 +111,7 @@ def facebook(post, ensaio):
     cfg = post["facebook"]
     if ensaio:
         return "ensaio"
-    video = ler(post["video"])
+    video = ler(cfg.get("video") or post["video"])
     ini, _ = http("POST", f"{GRAPH}/{pg}/video_reels", {"upload_phase": "start", "access_token": tok})
     vid = ini["video_id"]
     http("POST", f"{RUPLOAD}/video-upload/v26.0/{vid}",
@@ -147,7 +147,7 @@ def youtube(post, ensaio):
         return "ensaio"
     tok = yt_token()
     aut = {"Authorization": f"Bearer {tok}"}
-    video = ler(post["video"])
+    video = ler(cfg.get("video") or post["video"])
     meta = {"snippet": {"title": cfg["titulo"][:100], "description": cfg["descricao"],
                         "categoryId": "27", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,

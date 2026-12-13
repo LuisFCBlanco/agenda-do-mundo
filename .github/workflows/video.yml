@@ -7,7 +7,7 @@ on:
     inputs:
       episodios:
         description: "Arquivos dos episódios, separados por espaço"
-        default: "video/episodios/festas-01.json video/episodios/economia-01.json"
+        default: "video/episodios/festas-01.json video/episodios/festas-01-fb.json video/episodios/economia-01.json"
       vozes:
         description: "Vozes do Piper (padrão: Faber, escolhida em 13/12/2026)"
         default: "faber/medium"
@@ -22,7 +22,7 @@ jobs:
   montar:
     runs-on: ubuntu-latest
     env:
-      EPISODIOS: ${{ github.event.inputs.episodios || 'video/episodios/festas-01.json video/episodios/economia-01.json' }}
+      EPISODIOS: ${{ github.event.inputs.episodios || 'video/episodios/festas-01.json video/episodios/festas-01-fb.json video/episodios/economia-01.json' }}
       VOZES: ${{ github.event.inputs.vozes || 'faber/medium' }}
     steps:
       - uses: actions/checkout@v4

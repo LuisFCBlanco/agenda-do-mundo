@@ -13,7 +13,7 @@
   90
  ],
  "acorde": "quente",
- "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas desde 1586 e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público). Árvore de Natal na Alemanha por volta de 1500: History. Cruz em nome de Santa Luzia em 1746 e nome Luziânia desde 1943: IBGE, histórico do município.",
+ "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas desde 1586 e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público). Árvore de Natal na Alemanha por volta de 1500: History. Cruz em nome de Santa Luzia em 1746 e nome Luziânia desde 1943: IBGE, histórico do município. Nome Lucius dado a quem nascia ao amanhecer: De Praenominibus, Varrão e Festo (via verbete Lucius). Atraso do calendário juliano: um dia a cada 128 anos, cálculo da Agenda. Noite de 13/12 como solstício no calendário juliano e passagem para o mundo dos mortos no folclore nórdico: Liv Helene Willumsen, ScienceNorway. Santa Luzia, padroeira dos olhos: tradição católica.",
  "cenas": [
   {
    "visual": "vela",
@@ -42,14 +42,14 @@
       "lat": 59.33,
       "lon": 18.07,
       "lado": 1,
-      "na_fala": 1
+      "na_fala": 3
      },
      {
       "nome": "Oslo",
       "lat": 59.91,
       "lon": 10.75,
       "lado": -1,
-      "na_fala": 1
+      "na_fala": 3
      },
      {
       "nome": "Siracusa, terra de Luzia",
@@ -65,19 +65,26 @@
      "texto": "Domingo foi Santa Luzia, e Luzia vem de luz."
     },
     {
-     "texto": "Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça."
+     "texto": "Os romanos davam esse nome a quem nascia com a primeira luz do dia."
+    },
+    {
+     "texto": "Ela morreu na Sicília por volta de 304, e o dia 13 era só o dia dela.",
+     "voz": "Ela morreu na Sicília por volta de trezentos e quatro, e o dia treze era só o dia dela."
+    },
+    {
+     "texto": "Hoje, na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça."
     }
    ]
   },
   {
    "visual": "calendario",
-   "troca_na_fala": 2,
+   "troca_na_fala": 4,
    "chip": "a festa ficou no 13",
-   "chip_na_fala": 3,
+   "chip_na_fala": 5,
    "antes": [
     "13",
     "a noite mais longa",
-    "calendário antigo (Suécia, até 1753)"
+    "calendário antigo (por volta de 1300 a 1753)"
    ],
    "depois": [
     "21",
@@ -90,15 +97,25 @@
      "voz": "Por que dia treze?"
     },
     {
-     "texto": "No calendário antigo, que a Suécia usou até 1753, a noite de Luzia era a mais longa do ano.",
-     "voz": "No calendário antigo, que a Suécia usou até mil setecentos e cinquenta e três, a noite de Luzia era a mais longa do ano."
+     "texto": "O calendário antigo atrasava um dia a cada 128 anos.",
+     "voz": "O calendário antigo atrasava um dia a cada cento e vinte e oito anos."
     },
     {
-     "texto": "O calendário mudou, e a noite mais longa foi parar no dia 21.",
-     "voz": "O calendário mudou, e a noite mais longa foi parar no dia vinte e um."
+     "texto": "Por volta de 1300, o dia da luz tinha virado a noite mais longa do ano.",
+     "voz": "Por volta de mil e trezentos, o dia da luz tinha virado a noite mais longa do ano."
+    },
+    {
+     "texto": "No norte, essa noite dava medo: diziam que se abria a passagem para o mundo dos mortos."
+    },
+    {
+     "texto": "Em 1753, a Suécia trocou de calendário, e a noite mais longa foi parar no dia 21.",
+     "voz": "Em mil setecentos e cinquenta e três, a Suécia trocou de calendário, e a noite mais longa foi parar no dia vinte e um."
     },
     {
      "texto": "A festa ficou onde estava."
+    },
+    {
+     "texto": "Mas mudou de sentido: deixou de dizer que o escuro chegou ao máximo e passou a dizer que a luz vem aí."
     }
    ]
   },
@@ -263,7 +280,7 @@
       "lon": -63.0,
       "lado": -1,
       "dy": -170,
-      "na_fala": 2
+      "na_fala": 3
      }
     ]
    },
@@ -275,6 +292,9 @@
     {
      "texto": "A cidade se chamou Santa Luzia até 1943. Hoje é Luziânia.",
      "voz": "A cidade se chamou Santa Luzia até mil novecentos e quarenta e três. Hoje é Luziânia."
+    },
+    {
+     "texto": "E aqui ela virou a santa dos olhos: quem tem problema de vista ainda pede a Santa Luzia."
     },
     {
      "texto": "Só que aqui, dia 21 é o dia mais longo do ano.",
@@ -295,10 +315,13 @@
     "quando": "segunda, 21/12",
     "sobre": "a noite de lá, o sol daqui",
     "pedido": "comentar",
-    "pedido_na_fala": 0,
+    "pedido_na_fala": 1,
     "pedido_texto": "E na sua casa, dezembro acende o quê?"
    },
    "falas": [
+    {
+     "texto": "A história inteira de Luzia vai virar vídeo longo no YouTube."
+    },
     {
      "texto": "E na sua casa, dezembro acende o quê? Conta aqui."
     }
