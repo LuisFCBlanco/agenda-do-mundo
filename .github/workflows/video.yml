@@ -8,6 +8,9 @@ on:
       episodio:
         description: "Arquivo do episódio"
         default: "video/episodios/ceu-01.json"
+      vozes:
+        description: "Vozes do Piper (padrão: Faber, escolhida em 13/12/2026)"
+        default: "faber/medium"
   push:
     branches: ["claude/**"]
     paths: ["video/montar.py", "video/conferir.py", "video/episodios/**", ".github/workflows/video.yml"]
@@ -20,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       EPISODIO: ${{ github.event.inputs.episodio || 'video/episodios/ceu-01.json' }}
+      VOZES: ${{ github.event.inputs.vozes || 'faber/medium' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,7 +36,7 @@ jobs:
         run: |
           mkdir -p vozes
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR
-          for v in faber/medium cadu/medium jeff/medium edresson/low; do
+          for v in $VOZES; do
             nome="pt_BR-${v%/*}-${v#*/}"
             curl -fsSL "$base/$v/$nome.onnx" -o "vozes/$nome.onnx" \
               && curl -fsSL "$base/$v/$nome.onnx.json" -o "vozes/$nome.onnx.json" \
