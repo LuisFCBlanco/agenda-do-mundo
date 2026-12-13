@@ -1,0 +1,56 @@
+name: Postar nas redes
+
+# Robô de postagem da Agenda do Mundo.
+# De hora em hora, publica os posts de video/postagens/ que chegaram na hora marcada,
+# só das semanas aprovadas no botão "Aprovar a semana".
+# Para parar tudo: Actions > Postar nas redes > ... > Disable workflow.
+on:
+  schedule:
+    - cron: "7 * * * *"      # todo hora, aos 7 minutos (só roda no main)
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]  # fora do main é só ensaio: nada sai
+    paths: ["video/postar.py", "video/postagens/**", ".github/workflows/postar.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar-redes
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: O que vem pela frente
+        run: python video/postar.py listar
+      - name: Ensaio (fora do main nada é publicado)
+        if: github.ref != 'refs/heads/main'
+        run: python video/postar.py postar --ensaio
+      - name: Publicar o que está na hora
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 80
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python video/postar.py postar
+      - name: Anotar o que saiu
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video/postagens
+          git diff --cached --quiet && exit 0
+          git commit -m "Postagem: anota o que saiu"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push && exit 0; sleep $((i*5)); done
+          exit 1

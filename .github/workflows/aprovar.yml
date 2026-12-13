@@ -1,0 +1,52 @@
+name: Aprovar a semana
+
+# O botão semanal. Todo domingo às 9h (Brasília) este workflow mostra o que vai sair
+# e espera a sua aprovação no ambiente "postagem". Ao aprovar, a semana fica liberada
+# para o robô "Postar nas redes". Também dá para rodar na mão (Run workflow).
+on:
+  schedule:
+    - cron: "0 12 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mostrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python video/postar.py listar
+
+  aprovar:
+    needs: mostrar
+    runs-on: ubuntu-latest
+    environment: postagem
+    steps:
+      - name: Conferir que o ambiente pede a sua aprovação
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/environments/postagem" \
+                --jq '[.protection_rules[]? | select(.type=="required_reviewers")] | length' || echo 0)
+          if [ "$n" -lt 1 ]; then
+            echo "::error::O ambiente 'postagem' não pede aprovação de ninguém. Configure em Settings > Environments > postagem > Required reviewers. Nada foi aprovado."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python video/postar.py aprovar
+      - name: Guardar a aprovação
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video/postagens
+          git diff --cached --quiet && exit 0
+          git commit -m "Semana aprovada para postar"
+          for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep $((i*5)); done
+          exit 1

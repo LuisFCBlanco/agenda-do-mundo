@@ -1,0 +1,43 @@
+name: Segurar um post
+
+# Segura (ou solta de novo) um post antes da hora. O id está na lista do
+# "Aprovar a semana", por exemplo economia-01.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id do post (ex.: economia-01)"
+        required: true
+      soltar:
+        description: "Marque para soltar um post que estava segurado"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  segurar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Segurar ou soltar
+        env:
+          ID: ${{ inputs.id }}
+          SOLTAR: ${{ inputs.soltar }}
+        run: |
+          if [ "$SOLTAR" = "true" ]; then python video/postar.py segurar "$ID" --soltar; else python video/postar.py segurar "$ID"; fi
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video/postagens
+          git diff --cached --quiet && exit 0
+          git commit -m "Post segurado ou solto: $ID"
+          for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep $((i*5)); done
+          exit 1
+        env:
+          ID: ${{ inputs.id }}
