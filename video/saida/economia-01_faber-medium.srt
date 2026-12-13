@@ -1,107 +1,107 @@
 1
-00:00:00,300 --> 00:00:03,724
+00:00:00,300 --> 00:00:03,732
 Há mais de 2.600 anos, alguém já anotava o preço da comida.
 
 2
-00:00:03,704 --> 00:00:05,194
+00:00:03,712 --> 00:00:05,229
 E anotava junto com o céu.
 
 3
-00:00:05,424 --> 00:00:08,957
+00:00:05,459 --> 00:00:08,946
 Na Babilônia, os escribas do templo escreviam os Diários Astronômicos:
 
 4
-00:00:08,937 --> 00:00:11,816
+00:00:08,926 --> 00:00:11,785
 a Lua e os planetas do mês, o nível do rio Eufrates,
 
 5
-00:00:11,796 --> 00:00:14,812
+00:00:11,765 --> 00:00:14,734
 e o preço da cevada, das tâmaras, do gergelim e da lã.
 
 6
-00:00:14,792 --> 00:00:16,660
+00:00:14,714 --> 00:00:16,496
 Céu e feira no mesmo registro.
 
 7
-00:00:16,890 --> 00:00:19,575
+00:00:16,726 --> 00:00:19,388
 Hoje quem faz essa conta é o IBGE.
 
 8
-00:00:19,555 --> 00:00:24,123
+00:00:19,368 --> 00:00:23,860
 A inflação de novembro foi de 0,36%, com o tomate na frente.
 
 9
-00:00:24,353 --> 00:00:27,339
+00:00:24,090 --> 00:00:27,022
 Só o tomate subiu 43% em novembro.
 
 10
-00:00:27,319 --> 00:00:29,643
+00:00:27,002 --> 00:00:29,335
 No ano, ele já quase triplicou de preço.
 
 11
-00:00:29,623 --> 00:00:34,277
+00:00:29,315 --> 00:00:34,052
 Segundo o IBGE, o clima atrasou o amadurecimento e faltou tomate na feira.
 
 12
-00:00:34,507 --> 00:00:35,285
+00:00:34,282 --> 00:00:35,037
 E o juro?
 
 13
-00:00:35,265 --> 00:00:38,849
+00:00:35,017 --> 00:00:38,636
 Na Mesopotâmia, emprestar prata custava cerca de 20% ao ano,
 
 14
-00:00:38,829 --> 00:00:40,841
+00:00:38,616 --> 00:00:40,652
 e essa taxa durou mais de mil anos.
 
 15
-00:00:40,821 --> 00:00:43,982
+00:00:40,632 --> 00:00:43,758
 Emprestar cevada custava um terço, porque a colheita dava retorno.
 
 16
-00:00:44,212 --> 00:00:46,439
+00:00:43,988 --> 00:00:46,206
 Aqui, quem decide o juro básico é o Copom.
 
 17
-00:00:46,419 --> 00:00:51,971
+00:00:46,186 --> 00:00:51,735
 Na quarta passada, ele manteve a Selic em 13,75%, todos de acordo.
 
 18
-00:00:51,951 --> 00:00:54,319
+00:00:51,715 --> 00:00:54,055
 Hoje sai a ata do Copom, que explica o porquê.
 
 19
-00:00:54,549 --> 00:00:55,932
+00:00:54,285 --> 00:00:55,693
 E o que isso muda pra você?
 
 20
-00:00:55,912 --> 00:01:01,216
+00:00:55,673 --> 00:01:00,866
 Com a Selic acima de 8,5%, a poupança fica em meio por cento ao mês, mais a TR.
 
 21
-00:01:01,196 --> 00:01:04,422
+00:01:00,846 --> 00:01:04,069
 Já o Tesouro Selic acompanha os 13,75%.
 
 22
-00:01:04,402 --> 00:01:08,353
+00:01:04,049 --> 00:01:07,961
 Mas quem deve paga caro: cartão e cheque especial cobram bem acima da Selic.
 
 23
-00:01:08,333 --> 00:01:13,420
+00:01:07,941 --> 00:01:13,057
 Uma proteção: desde 2024, os juros do rotativo não podem passar do valor da dívida.
 
 24
-00:01:13,400 --> 00:01:16,037
+00:01:13,037 --> 00:01:15,685
 Cem reais devidos viram, no máximo, duzentos.
 
 25
-00:01:16,267 --> 00:01:18,737
+00:01:15,915 --> 00:01:18,363
 Então, na sexta, a gente vê se o dólar acreditou.
 
 26
-00:01:18,717 --> 00:01:22,875
+00:01:18,343 --> 00:01:22,459
 Ele fechou a semana passada em R$ 5,75.
 
 27
-00:01:23,105 --> 00:01:24,277
+00:01:22,689 --> 00:01:23,847
 Salva pra conferir.
