@@ -1,0 +1,17 @@
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1D2B4F}
+a{color:#1D2B4F}a:hover{color:#0F1A33}
+h1,h2,h3{font-family:Nunito,system-ui,sans-serif;margin:0}
+p{margin:0;line-height:1.6}
+/* trecho do e-book em "Veja por dentro" */
+.eb h1,.eb h2,.eb h3{font-family:Nunito,system-ui,sans-serif;color:#1D2B4F;margin:0;text-wrap:balance}
+.eb p,.eb li{font-size:16px;line-height:1.55;margin:0;text-wrap:pretty}
+.eb ul,.eb ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+/* celular: título do topo menor */
+@media (max-width:600px){section h1{font-size:34px !important}section h2{font-size:28px !important}}
+/* aviso de cookies */
+.aviso{position:fixed;left:16px;right:16px;bottom:16px;max-width:640px;margin:0 auto;background:#FFFFFF;color:#1D2B4F;border:1px solid #C9D0DE;border-radius:14px;box-shadow:0 12px 32px rgba(29,43,79,.25);padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;z-index:10}
+.aviso[hidden]{display:none}
+.aviso p{flex:1 1 300px;font-size:15px;line-height:1.5}
+.aviso-botoes{display:flex;gap:10px}
+.aviso button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #1D2B4F;background:#FFFFFF;color:#1D2B4F;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.aviso button.forte{background:#1D2B4F;color:#FFFFFF}
