@@ -1,95 +1,95 @@
 1
-00:00:00,300 --> 00:00:02,659
+00:00:00,300 --> 00:00:02,639
 Dezembro é o mês em que meio mundo acende uma luz.
 
 2
-00:00:02,639 --> 00:00:03,678
+00:00:02,619 --> 00:00:03,681
 E não é por acaso.
 
 3
-00:00:03,908 --> 00:00:06,403
+00:00:03,911 --> 00:00:06,382
 Domingo foi Santa Luzia, e Luzia vem de luz.
 
 4
-00:00:06,383 --> 00:00:10,308
+00:00:06,362 --> 00:00:10,359
 Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça.
 
 5
-00:00:10,288 --> 00:00:12,482
+00:00:10,339 --> 00:00:12,562
 No Rio, teve missa desde as cinco da manhã.
 
 6
-00:00:12,712 --> 00:00:13,804
+00:00:12,792 --> 00:00:13,908
 Por que dia 13?
 
 7
-00:00:13,784 --> 00:00:19,727
+00:00:13,888 --> 00:00:19,969
 No calendário antigo, que a Suécia usou até 1753, a noite de Luzia era a mais longa do ano.
 
 8
-00:00:19,707 --> 00:00:23,208
+00:00:19,949 --> 00:00:23,336
 O calendário mudou, e a noite mais longa foi parar no dia 21.
 
 9
-00:00:23,188 --> 00:00:24,790
+00:00:23,316 --> 00:00:24,911
 A festa ficou onde estava.
 
 10
-00:00:25,020 --> 00:00:28,061
+00:00:25,141 --> 00:00:28,158
 Quarta, dia 16, o México começa as Posadas.
 
 11
-00:00:28,041 --> 00:00:32,169
+00:00:28,138 --> 00:00:32,162
 Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso.
 
 12
-00:00:32,149 --> 00:00:35,604
+00:00:32,142 --> 00:00:35,594
 Frades agostinianos começaram em 1586,
 
 13
-00:00:35,584 --> 00:00:39,543
+00:00:35,574 --> 00:00:39,631
 num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.
 
 14
-00:00:39,773 --> 00:00:43,550
+00:00:39,861 --> 00:00:43,557
 E no dia 21, os iranianos passam a noite acordados no Shab-e Yalda,
 
 15
-00:00:43,530 --> 00:00:45,852
+00:00:43,537 --> 00:00:45,790
 com romã, melancia e poemas de Hafez.
 
 16
-00:00:45,832 --> 00:00:47,297
+00:00:45,770 --> 00:00:47,247
 Yalda quer dizer nascimento:
 
 17
-00:00:47,277 --> 00:00:49,799
+00:00:47,227 --> 00:00:49,651
 depois da noite mais longa, o sol volta a crescer.
 
 18
-00:00:50,029 --> 00:00:52,392
+00:00:49,881 --> 00:00:52,207
 Três povos, três religiões, a mesma conta:
 
 19
-00:00:52,372 --> 00:00:55,246
+00:00:52,187 --> 00:00:55,122
 no inverno do norte, acender luz na noite mais comprida.
 
 20
-00:00:55,476 --> 00:00:58,477
+00:00:55,352 --> 00:00:58,390
 Só que aqui, dia 21 é o dia mais longo do ano.
 
 21
-00:00:58,457 --> 00:01:00,655
+00:00:58,370 --> 00:01:00,524
 Como a mesma data é noite lá e sol aqui?
 
 22
-00:01:00,635 --> 00:01:01,857
+00:01:00,504 --> 00:01:01,772
 No próximo capítulo.
 
 23
-00:01:02,087 --> 00:01:04,476
+00:01:02,002 --> 00:01:04,354
 Capítulo 2 sai segunda, dia 21.
 
 24
-00:01:04,456 --> 00:01:07,373
+00:01:04,334 --> 00:01:07,252
 E na sua casa, dezembro acende o quê? Conta aqui.
