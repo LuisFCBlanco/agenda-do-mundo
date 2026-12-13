@@ -13,7 +13,7 @@
   90
  ],
  "acorde": "quente",
- "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas desde 1586 e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público). Árvore de Natal na Alemanha por volta de 1500: History. Cruz em nome de Santa Luzia em 1746 e nome Luziânia desde 1943: IBGE, histórico do município.",
+ "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas a partir da licença de Sisto V a frei Diego de Soria, em 1586 (Wikipedia) ou 1587 (ACI/CNA), e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público). Árvore de Natal na Alemanha por volta de 1500: History. Cruz em nome de Santa Luzia em 1746 e nome Luziânia desde 1943: IBGE, histórico do município.",
  "cenas": [
   {
    "visual": "vela",
@@ -135,8 +135,8 @@
      "texto": "Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso."
     },
     {
-     "texto": "Frades agostinianos começaram em 1586,",
-     "voz": "Frades agostinianos começaram em mil quinhentos e oitenta e seis,"
+     "texto": "Frades agostinianos começaram nos anos 1580,",
+     "voz": "Frades agostinianos começaram nos anos mil quinhentos e oitenta,"
     },
     {
      "texto": "num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.",
