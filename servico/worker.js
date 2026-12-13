@@ -17,6 +17,31 @@ const JANELA = { passado: 7, futuro: 60, resumo: 21 };   // dias
 // para não gastar a cota de gravação do plano gratuito a cada vez que o Google relê o calendário.
 const VALIDADE = 365 * 86400, RENOVA = 30 * 86400 * 1000;
 const grava = (env, id, dados) => env.AGENDA.put(id, JSON.stringify({ ...dados, renovado: Date.now() }), { expirationTtl: VALIDADE });
+// Contador anônimo: só números somados, numa chave à parte que nunca expira. Não guarda código de link,
+// cidade, área nem nada de quem criou. Serve para saber se alguém usa o link pessoal.
+// "em uso" conta, por mês, os links que o calendário de alguém ainda relê depois de um mês (a renovação acima).
+// Duas gravações no mesmo instante podem perder uma unidade: é uma medida aproximada, de propósito barata.
+const CONTADOR = "_contador";
+// Soma 1 numa chave de um grupo, com teto de chaves para ninguém encher o contador com nomes inventados.
+function soma(g, k, teto) {
+  if (!(k in g) && Object.keys(g).length >= teto) k = "outras";
+  g[k] = (g[k] || 0) + 1;
+}
+// extra (só ao criar): áreas marcadas e de qual post a pessoa veio. Nada liga esses números a um link.
+async function conta(env, campo, extra) {
+  const c = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}"), mes = new Date().toISOString().slice(0, 7);
+  c[campo] = (c[campo] || 0) + 1;
+  c.por_mes = c.por_mes || {};
+  c.por_mes[mes] = c.por_mes[mes] || {};
+  c.por_mes[mes][campo] = (c.por_mes[mes][campo] || 0) + 1;
+  if (extra) {
+    c.areas = c.areas || {};
+    c.origens = c.origens || {};
+    for (const a of extra.areas || []) soma(c.areas, a, 300);
+    soma(c.origens, extra.origem || "direto", 100);
+  }
+  await env.AGENDA.put(CONTADOR, JSON.stringify(c));
+}
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "Content-Type": "application/json", ...CORS } });
 const aleatorio = (n) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
 const texto = (s, max) => String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, max);
@@ -217,6 +242,11 @@ async function calendario(sel, grupo, ctx) {
 const SINONIMOS = {
   dinheiro: ["economia", "investidor"], investir: ["investidor", "economia"], investimento: ["investidor"], financas: ["economia", "investidor"],
   saude: ["saude", "ayurveda"], corpo: ["ayurveda", "saude"], meditar: ["vedico", "ayurveda"], yoga: ["vedico", "ayurveda"],
+  astrologia: ["jyotish", "vedico"], horoscopo: ["jyotish"], signos: ["jyotish"], budismo: ["budista"], buda: ["budista"],
+  japao: ["japones"], maias: ["maia"], persia: ["persa"], ira: ["persa"], celta: ["rodadoano"], wicca: ["rodadoano"], paganismo: ["rodadoano"],
+  etiopia: ["etiope"], africa: ["etiope", "egito"], bahai: ["bahai"], andes: ["andina"], incas: ["andina"], inca: ["andina"], peru: ["andina"], bolivia: ["andina"],
+  egito: ["egito"], egipcio: ["egito"], copta: ["egito", "etiope"], ortodoxo: ["etiope"],
+  culturas: ["vedico", "chines", "maia", "persa", "japones", "budista", "rodadoano", "etiope", "bahai", "andina", "egito"], estacoes: ["japones", "chines", "rodadoano"],
   estrelas: ["ceu", "lua"], astronomia: ["ceu", "lua", "lancamentos"], espaco: ["lancamentos", "ceu"],
   plantas: ["botanica", "campo"], jardim: ["botanica"], horta: ["campo", "botanica"], agricultura: ["agro", "campo"], agronomia: ["agro", "campo", "botanica"],
   passaros: ["aves", "avifauna"], insetos: ["entomologia"], natureza: ["avifauna", "botanica", "entomologia"],
@@ -244,16 +274,24 @@ export default {
     const u = new URL(req.url), p = u.pathname;
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     if (req.method === "POST" && p === "/novo") {
-      const sel = valida(await req.json().catch(() => null), true);
+      const b = await req.json().catch(() => null), sel = valida(b, true);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
+      // A origem só entra na contagem, nunca no link guardado.
+      const origem = b && typeof b.origem === "string" && ID.test(b.origem) ? b.origem : "direto";
       const id = aleatorio(10), token = aleatorio(16);
       await grava(env, id, { ...sel, token });
+      ctx.waitUntil(conta(env, "criados", { areas: sel.areas, origem }));
       return json({ id, token });
     }
     if (req.method === "POST" && p === "/sugerir") {
       const b = await req.json().catch(() => null), metas = lista(b && b.metas, 10, (x) => texto(x, 120) || null);
       if (!metas) return json({ erro: "pedido inválido" }, 400);
       return json({ areas: await sugerir(metas, ctx) });
+    }
+    if (req.method === "GET" && p === "/contador") {
+      const { criados = 0, apagados = 0, em_uso = 0, por_mes = {}, areas = {}, origens = {} } = JSON.parse((await env.AGENDA.get(CONTADOR)) || "{}");
+      const ordena = (g) => Object.fromEntries(Object.entries(g).sort((x, y) => y[1] - x[1]));
+      return json({ criados, apagados, existem: criados - apagados, em_uso, origens: ordena(origens), areas: ordena(areas), por_mes });
     }
     const m = p.match(/^\/c\/([a-f0-9]{20})(?:\/([a-z0-9-]+))?(\.ics)?$/);
     if (!m) return new Response("não encontrado", { status: 404 });
@@ -269,9 +307,10 @@ export default {
     if (req.method === "DELETE" && !m[3]) { // apagar o link e tudo o que ele guarda, na hora
       if (req.headers.get("Authorization") !== salvo.token) return json({ erro: "sem permissão" }, 403);
       await env.AGENDA.delete(m[1]);
+      ctx.waitUntil(conta(env, "apagados"));
       return json({ ok: true });
     }
-    if (req.method === "GET" && Date.now() - (salvo.renovado || 0) > RENOVA) ctx.waitUntil(grava(env, m[1], salvo));
+    if (req.method === "GET" && Date.now() - (salvo.renovado || 0) > RENOVA) ctx.waitUntil(grava(env, m[1], salvo).then(() => conta(env, "em_uso")));
     if (req.method === "GET" && m[3]) return calendario(salvo, m[2], ctx);
     if (req.method === "GET") { const { token, renovado, ...publico } = salvo; return json(publico); }
     return new Response("método não aceito", { status: 405 });

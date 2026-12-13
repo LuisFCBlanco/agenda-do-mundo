@@ -1461,6 +1461,106 @@
       "alcance": "mundo"
     },
     {
+      "id": "jyotish",
+      "nome": "Jyotish: trânsitos védicos",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Quando cada planeta muda de signo sideral, os retrógrados e Rahu e Ketu, com o que a tradição e a ciência dizem.",
+      "emoji": "🪐",
+      "alcance": "mundo"
+    },
+    {
+      "id": "rodadoano",
+      "nome": "Roda do Ano neopagã",
+      "grupo": "Culturas e tradições",
+      "escopo": "local",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "As oito festas de Samhain a Yule no momento astronômico, invertidas no hemisfério sul.",
+      "emoji": "🌾",
+      "alcance": "local"
+    },
+    {
+      "id": "maia",
+      "nome": "Calendário maia",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo aritmético (correlação GMT)",
+      "resumo": "O dia no Tzolk'in e no Haab' e a Conta Longa, com o sentido de cada nome.",
+      "emoji": "🌽",
+      "alcance": "mundo"
+    },
+    {
+      "id": "persa",
+      "nome": "Calendário persa",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Nowruz no instante do equinócio, Yalda, Chaharshanbe Suri e as outras festas iranianas.",
+      "emoji": "🔥",
+      "alcance": "mundo"
+    },
+    {
+      "id": "japones",
+      "nome": "Micro-estações japonesas",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "As 72 micro-estações de cinco dias, cada uma com um sinal da natureza.",
+      "emoji": "🎐",
+      "alcance": "mundo"
+    },
+    {
+      "id": "budista",
+      "nome": "Calendário budista",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Os dias de uposatha nas fases da Lua e o Vesak, o dia de Buda.",
+      "emoji": "☸️",
+      "alcance": "mundo"
+    },
+    {
+      "id": "etiope",
+      "nome": "Calendário etíope",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo aritmético",
+      "resumo": "Os 13 meses do ano etíope, o ano-novo, Meskel, o Natal, a Epifania e a Páscoa da Igreja Tewahedo.",
+      "emoji": "🇪🇹",
+      "alcance": "mundo"
+    },
+    {
+      "id": "bahai",
+      "nome": "Calendário bahá'í",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Os 19 meses de 19 dias, os nove dias santos, os dias intercalares e o jejum.",
+      "emoji": "🌟",
+      "alcance": "mundo"
+    },
+    {
+      "id": "andina",
+      "nome": "Festas andinas",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem) e datas fixas",
+      "resumo": "Inti Raymi e Willkakuti no solstício, Pachamama, Alasita e as festas incas dos cronistas.",
+      "emoji": "🏔️",
+      "alcance": "mundo"
+    },
+    {
+      "id": "egito",
+      "nome": "Egito antigo e copta",
+      "grupo": "Culturas e tradições",
+      "escopo": "local",
+      "fonte": "cálculo astronômico (PyEphem) e aritmético",
+      "resumo": "O dia em que Sírius reaparece antes do amanhecer na sua cidade e os meses do calendário copta, herdeiro do egípcio.",
+      "emoji": "☥",
+      "alcance": "mundo"
+    },
+    {
       "id": "ayurveda",
       "nome": "Ayurveda e yoga",
       "grupo": "Corpo e saúde",
