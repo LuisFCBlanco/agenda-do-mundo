@@ -1521,6 +1521,46 @@
       "alcance": "mundo"
     },
     {
+      "id": "etiope",
+      "nome": "Calendário etíope",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo aritmético",
+      "resumo": "Os 13 meses do ano etíope, o ano-novo, Meskel, o Natal, a Epifania e a Páscoa da Igreja Tewahedo.",
+      "emoji": "🇪🇹",
+      "alcance": "mundo"
+    },
+    {
+      "id": "bahai",
+      "nome": "Calendário bahá'í",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Os 19 meses de 19 dias, os nove dias santos, os dias intercalares e o jejum.",
+      "emoji": "🌟",
+      "alcance": "mundo"
+    },
+    {
+      "id": "andina",
+      "nome": "Festas andinas",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem) e datas fixas",
+      "resumo": "Inti Raymi e Willkakuti no solstício, Pachamama, Alasita e as festas incas dos cronistas.",
+      "emoji": "🏔️",
+      "alcance": "mundo"
+    },
+    {
+      "id": "egito",
+      "nome": "Egito antigo e copta",
+      "grupo": "Culturas e tradições",
+      "escopo": "local",
+      "fonte": "cálculo astronômico (PyEphem) e aritmético",
+      "resumo": "O dia em que Sírius reaparece antes do amanhecer na sua cidade e os meses do calendário copta, herdeiro do egípcio.",
+      "emoji": "☥",
+      "alcance": "mundo"
+    },
+    {
       "id": "ayurveda",
       "nome": "Ayurveda e yoga",
       "grupo": "Corpo e saúde",
