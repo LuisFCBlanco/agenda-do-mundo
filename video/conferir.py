@@ -10,9 +10,11 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 
+import numpy as np
 from faster_whisper import WhisperModel
 from num2words import num2words
 
@@ -22,6 +24,13 @@ def normalizar(texto):
     texto = unicodedata.normalize("NFKD", texto.lower())
     texto = "".join(c for c in texto if not unicodedata.combining(c))
     return re.findall(r"[a-z]+", texto)
+
+
+def audio_16k(caminho):
+    # entrega o áudio pronto ao Whisper, sem depender da versão do PyAV
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", caminho, "-ac", "1", "-ar", "16000",
+                          "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    return np.frombuffer(pcm, np.float32).copy()
 
 
 def distancia(a, b):
@@ -46,7 +55,7 @@ def main():
     notas = []
     for wav in sorted(glob.glob(os.path.join(pasta, f"{ep['id']}_*_voz.wav"))):
         voz = os.path.basename(wav)[len(ep["id"]) + 1:-len("_voz.wav")]
-        segs, _ = modelo.transcribe(wav, language="pt", beam_size=5)
+        segs, _ = modelo.transcribe(audio_16k(wav), language="pt", beam_size=5)
         ouvido = " ".join(s.text.strip() for s in segs)
         erro = distancia(ref, normalizar(ouvido)) / len(ref)
         notas.append((erro, voz))
