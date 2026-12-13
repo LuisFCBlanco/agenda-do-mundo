@@ -245,7 +245,7 @@ def suave(t, a, b):
 
 def sintetizar(texto, modelo, escala):
     if not modelo:
-        dur = len(texto.split()) / 2.6 + 0.2
+        dur = len(texto.split()) / (2.6 / escala) + 0.2
         return np.zeros(int(dur * SR), np.float32)
     with tempfile.TemporaryDirectory() as tmp:
         bruto = os.path.join(tmp, "v.wav")
@@ -312,18 +312,21 @@ def linha_do_tempo(ep, modelo, escala):
     cenas, t = [], 0.0
     for i, cena in enumerate(ep["cenas"]):
         inicio = t
-        cursor = t + (0.35 if i == 0 else 0.45)
+        cursor = t + (0.3 if i == 0 else 0.15)
         falas = []
         for fala in cena["falas"]:
             cursor += fala.get("pausa_antes_s", 0)
             audio = sintetizar(fala.get("voz", fala["texto"]), modelo, escala)
             d = len(audio) / SR
             falas.append({"texto": fala["texto"], "ini": cursor, "fim": cursor + d, "audio": audio})
-            cursor += d + 0.3
-        fim = max(inicio + cena["min_s"], cursor + 0.35)
+            cursor += d + 0.18
+        fim = max(inicio + cena.get("min_s", 0), cursor + 0.1)
         cenas.append({**cena, "ini": inicio, "fim": fim, "falas_t": falas})
         t = fim
     return cenas, t + 1.2
+
+
+GANHO_GRILO = {"grilos": 1.0, "grilos_baixando": 0.35, "sintetizador": 0.1, "silencio_no_fim": 0.0}
 
 
 def trilha(cenas, total, seed=11):
@@ -338,18 +341,22 @@ def trilha(cenas, total, seed=11):
     if pico > 0:
         voz *= 0.8 / pico
 
-    c1, c2, c3, c4 = cenas[0], cenas[1], cenas[2], cenas[3]
-    cama = grilos(total + 1, rng)[:n] * envelope(n, [(0, 0.0), (0.4, 1.0), (c2["ini"], 1.0),
-                                                     (c2["fim"], 0.25), (c3["fim"], 0.15),
-                                                     (c4["ini"] + 2, 0.0), (total + 1, 0.0)])
-    ultima = c4["falas_t"][-1]
+    pontos = [(0, 0.0), (0.4, GANHO_GRILO.get(cenas[0]["som"], 0))]
+    for c in cenas[1:]:
+        g = GANHO_GRILO.get(c["som"], 0)
+        pontos += [(c["ini"], pontos[-1][1]), (c["ini"] + 1.5, g)]
+    pontos.append((total + 1, pontos[-1][1]))
+    cama = grilos(total + 1, rng)[:n] * envelope(n, pontos)
+
+    ultima = cenas[-1]["falas_t"][-1]
     sint = np.zeros(n)
-    s = sintetizador(total - c3["ini"] + 1)
-    i = int(c3["ini"] * SR)
-    sint[i:i + len(s)] = s[: n - i]
-    sint *= envelope(n, [(0, 1), (ultima["ini"] - 1.0, 1.0), (ultima["ini"] - 0.55, 0.0), (total + 1, 0.0)])
+    comeco = next((c["ini"] for c in cenas if c["som"] == "sintetizador"), None)
+    if comeco is not None:
+        s = sintetizador(total - comeco + 1)
+        i = int(comeco * SR)
+        sint[i:i + len(s)] = s[: n - i]
+        sint *= envelope(n, [(0, 1), (ultima["ini"] - 1.0, 1.0), (ultima["ini"] - 0.45, 0.0), (total + 1, 0.0)])
     musica = cama + sint
-    # abaixa a música quando a voz fala
     fala_on = (np.convolve(np.abs(voz) > 0.01, np.ones(SR // 5) / (SR // 5), "same") > 0).astype(float)
     duck = 1 - 0.45 * np.convolve(fala_on, np.ones(SR // 10) / (SR // 10), "same")
     mix = voz + musica * duck
@@ -358,6 +365,21 @@ def trilha(cenas, total, seed=11):
 
 
 # ---------------------------------------------------------------- quadros
+
+def painel(draw, linhas, cx, cy, opac, f_tit, f_lin):
+    if opac <= 0.01:
+        return
+    larg = max([draw.textlength(linhas[0], font=f_tit)] + [draw.textlength(l, font=f_lin) for l in linhas[1:]])
+    alt = f_tit.size * 1.3 + f_lin.size * 1.35 * (len(linhas) - 1)
+    pad = 30
+    draw.rounded_rectangle((cx - larg / 2 - pad, cy - pad, cx + larg / 2 + pad, cy + alt + pad), 30,
+                           fill=(10, 14, 22, int(215 * opac)), outline=OURO + (int(160 * opac),), width=2)
+    draw.text((cx, cy + f_tit.size * 0.65), linhas[0], font=f_tit, anchor="mm", fill=OURO + (int(255 * opac),))
+    y = cy + f_tit.size * 1.3
+    for l in linhas[1:]:
+        draw.text((cx, y + f_lin.size * 0.65), l, font=f_lin, anchor="mm", fill=CLARO + (int(255 * opac),))
+        y += f_lin.size * 1.35
+
 
 def quadros(ep, cenas, total):
     pos = posicoes(ep, ep["ceu_hora"])
@@ -377,110 +399,163 @@ def quadros(ep, cenas, total):
     for v, p in visitas:
         x, y = tela(p["Lua"][0], p["Lua"][1])
         sx, sy = tela(sol[0], sol[1])
-        ang = math.atan2(sy - y, sx - x)
-        lua_alvos.append((x, y, p["Lua"][2], ang, v))
+        lua_alvos.append((x, y, p["Lua"][2], math.atan2(sy - y, sx - x), v))
     lx0, ly0 = tela(antes["Lua"][0], antes["Lua"][1])
     lx0 = min(lx0, -60)
+    R_LUA = 40
+    sp_lua = {}
 
-    f_leg = fonte(56)
-    f_peq = fonte(34, False)
-    f_serie = fonte(36)
-    f_grande = fonte(260)
-    f_eti = fonte(48)
-    c1, c2, c3, c4 = cenas
-    lado = {"Vênus": -1, "Júpiter": 1, "Marte": 1}
+    def lua(k, a):
+        chave = (round(k, 2), round(a, 2))
+        if chave not in sp_lua:
+            sp_lua[chave] = sprite_lua(R_LUA, k, a)
+        return sp_lua[chave]
+
+    f_leg, f_peq, f_serie = fonte(54), fonte(34, False), fonte(36)
+    f_grande, f_eti = fonte(260), fonte(46)
+    f_tit, f_lin = fonte(56), fonte(44, False)
+    lado = {"Vênus": -1, "Júpiter": -1, "Marte": 1}
+    tipo = [c["visual"] for c in cenas]
+
+    def cena(nome, alvo=None):
+        for c in cenas:
+            if c["visual"] == nome and (alvo is None or c.get("alvo") == alvo):
+                return c
+        return None
+
+    c_vis, c_passo, c_fim = cena("visita"), cena("passo_lua"), cena("despedida")
+    focados_ini = {c["alvo"]: c["ini"] for c in cenas if c["visual"] == "foco"}
 
     n = int(total * FPS)
     for q in range(n):
         t = q / FPS
-        escuro = suave(t, c4["ini"] + 0.5, c4["ini"] + 3.5)
+        atual = next((c for c in cenas if c["ini"] <= t < c["fim"]), cenas[-1])
+        escuro = suave(t, c_fim["ini"] + 0.5, c_fim["ini"] + 3.5)
         img = Image.blend(ceu_aurora[0], ceu_aurora[1], escuro * 0.8)
         camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(camada)
-        entrada = suave(t, 0, 1.2)
+        entrada = suave(t, 0, 1.0)
+        em_cint = atual["visual"] == "cintilacao"
         for (x, y, k) in fracas:
             a = k * (0.75 + 0.25 * math.sin(t * 3 + x)) * entrada
             d.point((x, y), fill=(230, 235, 255, int(255 * a)))
         for (x, y, m) in estrelas:
             r = max(1.2, 3.6 - m)
-            a = min(1, 0.95 - 0.12 * m) * (0.8 + 0.2 * math.sin(t * 5 + y)) * entrada
-            d.ellipse((x - r, y - r, x + r, y + r), fill=(235, 240, 255, int(255 * max(a, 0.2))))
+            pisca = (0.45 + 0.55 * abs(math.sin(t * 11 + y * 3))) if em_cint else (0.8 + 0.2 * math.sin(t * 5 + y))
+            a = min(1, 0.95 - 0.12 * m) * pisca * entrada
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(235, 240, 255, int(255 * max(a, 0.15))))
         img.alpha_composite(camada)
 
-        # os três planetas acendem um a um na abertura
         for i, nome in enumerate(("Vênus", "Júpiter", "Marte")):
             x, y = planeta_xy[nome]
-            o = suave(t, 0.2 + i * 0.45, 1.0 + i * 0.45)
-            colar(img, sprites[nome], x, y, o)
+            colar(img, sprites[nome], x, y, suave(t, 0.2 + i * 0.35, 0.8 + i * 0.35))
 
         # lua
-        if t >= c3["ini"]:
-            f1, f2 = c3["falas_t"][0], c3["falas_t"][-1]
-            (jx, jy, jk, ja, jv), (mx, my, mk, ma, mv) = lua_alvos
+        if c_vis and t >= c_vis["ini"]:
+            f1, f2 = c_vis["falas_t"][0], c_vis["falas_t"][-1]
+            (jx, jy, jk, ja, _), (mx, my, mk, ma, _) = lua_alvos
             if t < f1["fim"]:
-                u = suave(t, c3["ini"] + 0.2, f1["ini"] + (f1["fim"] - f1["ini"]) * 0.75)
-                x, y = lx0 + (jx - lx0) * u, ly0 + (jy - ly0) * u
-                k, a = jk, ja
+                u = suave(t, c_vis["ini"] + 0.1, f1["ini"] + (f1["fim"] - f1["ini"]) * 0.8)
+                x, y, k, a = lx0 + (jx - lx0) * u, ly0 + (jy - ly0) * u, jk, ja
             else:
                 u = suave(t, f2["ini"], f2["ini"] + (f2["fim"] - f2["ini"]) * 0.8)
                 x, y = jx + (mx - jx) * u, jy + (my - jy) * u
                 k, a = jk + (mk - jk) * u, ja + (ma - ja) * u
-            sai = suave(t, c4["ini"] + 0.2, c4["ini"] + 2.6)
-            x += sai * 420
-            y -= sai * 40
-            colar(img, sprite_lua(40, k, a), x, y, 1 - sai)
+            # o passo da Lua: fantasmas do caminho, cada um um diâmetro atrás
+            if c_passo and c_passo["ini"] <= t < c_fim["ini"] + 0.6:
+                dx, dy = jx - mx, jy - my
+                dn = math.hypot(dx, dy)
+                ux, uy = dx / dn, dy / dn
+                some = 1 - suave(t, c_fim["ini"], c_fim["ini"] + 0.6)
+                for g in range(1, 5):
+                    og = suave(t, c_passo["ini"] + 0.35 * g, c_passo["ini"] + 0.35 * g + 0.3) * some
+                    gx, gy = mx + ux * 2 * R_LUA * g, my + uy * 2 * R_LUA * g
+                    colar(img, lua(mk, ma), gx, gy, 0.28 * og)
+                    camada2 = ImageDraw.Draw(img)
+                    camada2.text((gx - ux * R_LUA, gy - uy * R_LUA + 70), "1 h", font=fonte(30),
+                                 anchor="mm", fill=OURO + (int(220 * og),))
+            sai = suave(t, c_fim["ini"] + 0.2, c_fim["ini"] + 2.6)
+            colar(img, lua(k, a), x + sai * 420, y - sai * 40, 1 - sai)
 
         camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(camada)
-        # etiquetas dos planetas
-        if t >= c2["ini"]:
-            ate = 1 - suave(t, c3["fim"] - 0.3, c3["fim"] + 0.5)
-            for i, nome in enumerate(("Vênus", "Júpiter", "Marte")):
-                f = c2["falas_t"][0]
-                o = suave(t, f["ini"] + 0.5 + i * 0.55, f["ini"] + 0.9 + i * 0.55) * ate
-                x, y = planeta_xy[nome]
-                etiqueta(d, nome, x, y, o, lado[nome], f_eti)
-        # etiquetas das visitas
-        if c3["ini"] <= t < c4["ini"] + 0.6:
-            f1, f2 = c3["falas_t"][0], c3["falas_t"][-1]
+        apaga = 1 - suave(t, c_fim["ini"], c_fim["ini"] + 0.5)
+        for nome, ini in focados_ini.items():
+            x, y = planeta_xy[nome]
+            c = cena("foco", nome)
+            # anel e painel enquanto o planeta é o assunto
+            if c["ini"] <= t < c["fim"] + 0.2:
+                o = suave(t, c["ini"], c["ini"] + 0.35) * (1 - suave(t, c["fim"] - 0.1, c["fim"] + 0.2))
+                r = 46 + 6 * math.sin(t * 4)
+                d.ellipse((x - r, y - r, x + r, y + r), outline=OURO + (int(230 * o),), width=4)
+                linhas = list(c["painel"])
+                u = 0
+                if c.get("luz_min") and len(c["falas_t"]) > 1:
+                    f2 = c["falas_t"][1]
+                    u = suave(t, f2["ini"], f2["fim"])
+                    if u > 0:
+                        linhas[-1] = f"a luz leva {int(round(c['luz_min'] * u))} minutos"
+                painel(d, linhas, 440, 780, o, f_tit, f_lin)
+                if c.get("luz_min") and u > 0:
+                    ox, oy = 110, 1160
+                    d.line((x, y, ox, oy), fill=OURO + (int(70 * o),), width=2)
+                    px, py = x + (ox - x) * u, y + (oy - y) * u
+                    d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=(255, 240, 200, int(255 * o * (u > 0))))
+                    d.text((ox, oy + 30), "você", font=fonte(32, False), anchor="mm", fill=CLARO + (int(200 * o),))
+            # depois de apresentado, o nome fica
+            if t >= ini + 0.2:
+                o = suave(t, ini + 0.2, ini + 0.6) * apaga
+                if not (c["ini"] <= t < c["fim"]) and not (c_passo and c_passo["ini"] <= t):
+                    etiqueta(d, nome, x, y, o * 0.85, lado[nome], f_eti)
+
+        if em_cint:
+            o = suave(t, atual["falas_t"][-1]["ini"], atual["falas_t"][-1]["ini"] + 0.4) * \
+                (1 - suave(t, atual["fim"] - 0.2, atual["fim"] + 0.1))
+            if o > 0.01:
+                d.rounded_rectangle((120, 760, W - 120, 1070), 30, fill=(10, 14, 22, int(215 * o)),
+                                    outline=OURO + (int(160 * o),), width=2)
+                b = 0.3 + 0.7 * abs(math.sin(t * 9))
+                r = 4 + 4 * b
+                d.ellipse((330 - r, 890 - r, 330 + r, 890 + r), fill=(235, 240, 255, int(255 * o * b)))
+                d.ellipse((750 - 26, 890 - 26, 750 + 26, 890 + 26), fill=(255, 236, 200, int(255 * o)))
+                d.text((330, 1005), "estrela: ponto, pisca", font=fonte(36, False), anchor="mm", fill=CLARO + (int(255 * o),))
+                d.text((750, 1005), "planeta: disco, firme", font=fonte(36, False), anchor="mm", fill=CLARO + (int(255 * o),))
+
+        if c_vis and c_vis["ini"] <= t < c_fim["ini"] + 0.6:
+            f1, f2 = c_vis["falas_t"][0], c_vis["falas_t"][-1]
             o1 = suave(t, f1["ini"] + (f1["fim"] - f1["ini"]) * 0.7, f1["fim"]) * (1 - suave(t, f2["ini"], f2["ini"] + 0.4))
-            o2 = suave(t, f2["ini"] + (f2["fim"] - f2["ini"]) * 0.8, f2["fim"] + 0.2) * (1 - suave(t, c4["ini"], c4["ini"] + 0.6))
+            o2 = suave(t, f2["ini"] + (f2["fim"] - f2["ini"]) * 0.7, f2["fim"]) * (1 - suave(t, c_passo["ini"], c_passo["ini"] + 0.4) if c_passo else apaga)
             for (ax, ay, _, _, v), o in zip(lua_alvos, (o1, o2)):
-                caixa_texto(d, v["etiqueta"], f_eti, max(170, min(W - 170, ax)), ay + 105, OURO,
+                caixa_texto(d, v["etiqueta"], f_eti, max(170, min(W - 170, ax)), ay + 110, OURO,
                             (10, 14, 22, 210), o)
-        # 6/2
-        if t >= c4["ini"]:
-            f = c4["falas_t"][0]
-            o = suave(t, f["ini"] + 0.6, f["ini"] + 1.4)
-            d.text((W / 2, 800), c4.get("texto_grande", ""), font=f_grande, anchor="mm",
-                   fill=OURO + (int(255 * o),))
-            fim = suave(t, c4["falas_t"][-1]["ini"], c4["falas_t"][-1]["ini"] + 0.6)
-            d.text((W / 2, 1010), "Agenda do Mundo", font=fonte(50), anchor="mm", fill=CLARO + (int(255 * fim),))
-            d.text((W / 2, 1075), "@Agenda.Mundo", font=f_peq, anchor="mm", fill=VERDE + (int(255 * fim),))
-        # topo: série e capítulo
+
+        if t >= c_fim["ini"]:
+            f = c_fim["falas_t"][0]
+            o = suave(t, f["ini"] + 0.4, f["ini"] + 1.2)
+            d.text((W / 2, 760), c_fim.get("texto_grande", ""), font=f_grande, anchor="mm", fill=OURO + (int(255 * o),))
+            o2 = suave(t, f["ini"] + (f["fim"] - f["ini"]) * 0.6, f["fim"])
+            d.text((W / 2, 930), c_fim.get("texto_sub", ""), font=fonte(44, False), anchor="mm", fill=CLARO + (int(255 * o2),))
+            fim = suave(t, c_fim["falas_t"][-1]["ini"], c_fim["falas_t"][-1]["ini"] + 0.5)
+            d.text((W / 2, 1050), "Agenda do Mundo", font=fonte(50), anchor="mm", fill=CLARO + (int(255 * fim),))
+            d.text((W / 2, 1112), "@Agenda.Mundo", font=f_peq, anchor="mm", fill=VERDE + (int(255 * fim),))
+
         d.text((W / 2, 250), ep["serie"].split(":")[-1].strip().strip('"').upper(), font=f_serie,
                anchor="mm", fill=OURO + (int(230 * entrada),))
-        d.text((W / 2, 300), "capítulo 1: " + ep["titulo"].lower(), font=f_peq, anchor="mm",
+        d.text((W / 2, 298), f"capítulo {ep.get('capitulo', 1)}: " + ep["titulo"].lower(), font=f_peq, anchor="mm",
                fill=CLARO + (int(200 * entrada),))
-        # rodapé honesto: de onde é o céu
-        if c2["ini"] - 0.5 < t < c4["ini"] + 0.5:
-            o = suave(t, c2["ini"] - 0.5, c2["ini"] + 0.3) * (1 - suave(t, c4["ini"], c4["ini"] + 0.5))
-            hh, mm = ep["ceu_hora"][-5:].split(":")
-            hora = f"{int(hh)}h{mm}"
-            d.text((W / 2, HORIZONTE_Y + 55), f"céu de {ep['local']['nome']}, {hora}, olhando para o norte",
-                   font=fonte(30, False), anchor="mm", fill=(151, 166, 157, int(255 * o)))
         img.alpha_composite(morro)
-        # pontos cardeais no chão
+        o = entrada * apaga
+        d.text((W / 2, HORIZONTE_Y + 55), ep.get("rodape", ""), font=fonte(30, False), anchor="mm",
+               fill=(151, 166, 157, int(255 * o)))
         for az, rot in ((315, "NO"), (0, "N"), (45, "NE"), (90, "L")):
             x, _ = tela(0, az)
             d.text((x, HORIZONTE_Y + 110), rot, font=fonte(32), anchor="mm",
                    fill=(151, 166, 157, int(180 * entrada * (1 - escuro))))
-        # legenda da fala
         for c in cenas:
             for f in c["falas_t"]:
-                if f["ini"] - 0.1 <= t <= f["fim"] + 0.25:
-                    o = suave(t, f["ini"] - 0.1, f["ini"] + 0.12) * (1 - suave(t, f["fim"] + 0.05, f["fim"] + 0.25))
-                    caixa_texto(d, f["texto"], f_leg, W / 2, 1290, CLARO, (0, 0, 0, 160), o)
+                if f["ini"] - 0.08 <= t <= f["fim"] + 0.15:
+                    o = suave(t, f["ini"] - 0.08, f["ini"] + 0.08) * (1 - suave(t, f["fim"] + 0.02, f["fim"] + 0.15))
+                    caixa_texto(d, f["texto"], f_leg, W / 2, 1290, CLARO, (0, 0, 0, 165), o)
         img.alpha_composite(camada)
         yield img.convert("RGB").tobytes()
 
@@ -501,13 +576,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episodio")
     ap.add_argument("--modelo", default=os.environ.get("VOZ_MODELO"))
-    ap.add_argument("--escala", type=float, default=1.05, help="ritmo da voz (maior = mais devagar)")
+    ap.add_argument("--escala", type=float, help="ritmo da voz (maior = mais devagar); padrão vem do episódio")
     ap.add_argument("--saida", default="video/saida")
     ap.add_argument("--nome")
     args = ap.parse_args()
 
     ep = json.load(open(args.episodio, encoding="utf-8"))
-    cenas, total = linha_do_tempo(ep, args.modelo, args.escala)
+    cenas, total = linha_do_tempo(ep, args.modelo, args.escala or ep.get("ritmo", 1.0))
     mix, voz = trilha(cenas, total)
     os.makedirs(args.saida, exist_ok=True)
     nome = args.nome or ep["id"]
