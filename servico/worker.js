@@ -235,8 +235,15 @@ function juntaFenomenos(porArea, areas, tz) {
     const ini = base.map((x) => valorDe(x.e.bloco, "DTSTART")).sort()[0];
     const fins = base.map((x) => valorDe(x.e.bloco, "DTEND")).filter(Boolean).sort(), fim = fins[fins.length - 1];
     const titulos = [...new Set(lista.map((x) => valorDe(x.e.bloco, "SUMMARY")))];
-    const desc = lista.map((x) => { const a = areas[x.ai], d = valorDe(x.e.bloco, "DESCRIPTION");
-      return `${esc(`${a.emoji || ""} ${a.nome}`.trim())}\\n${d}`; }).join("\\n\\n");
+    // Texto igual (um eco da tradição numa área de tema) entra uma vez, com o nome das áreas que o trazem.
+    const porTexto = new Map();
+    for (const x of lista) {
+      const d = valorDe(x.e.bloco, "DESCRIPTION"), a = areas[x.ai];
+      if (!porTexto.has(d)) porTexto.set(d, []);
+      porTexto.get(d).push(`${a.emoji || ""} ${a.nome}`.trim());
+    }
+    const desc = porTexto.size === 1 ? [...porTexto.keys()][0]
+      : [...porTexto].map(([d, nomes]) => `${esc(nomes.join(" e "))}\\n${d}`).join("\\n\\n");
     const molde = base[0].e.bloco, primeiro = lista[0];
     const linhas = desdobra(molde).split(/\r?\n/).filter(Boolean).map((l) => {
       if (l.startsWith("UID:")) return linhaDe(primeiro.e.bloco, "UID");

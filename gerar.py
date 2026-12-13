@@ -1762,6 +1762,8 @@ def fenomeno(e):
         for u, lon in _sol():
             if abs((u - ini).total_seconds()) <= 600:  # o equinócio do PyEphem e o cruzamento calculado aqui diferem uns 4 minutos
                 return f"sol{lon:03d}-{u:%Y%m%d}"
+    if eh_eco(e):  # o mesmo evento na tradição e na área de tema
+        return f"eco-{e['uid']}"
     return None
 
 
@@ -1821,8 +1823,54 @@ def anterior(lugar_id, aid):
         return []
 
 
+# Ecos: um evento de tradição que também é assunto de uma área de tema aparece lá, com o mesmo UID e o emoji da
+# tradição. Quem marcou só Céu recebe o retorno de Sírius dos egípcios; quem marcou as duas áreas vê um evento só,
+# porque o link pessoal junta os iguais. Entra só o que o texto do próprio evento já sustenta.
+ECOS = {
+    "ceu": [("egito", "Sírius reaparece"), ("persa", "Tirgan")],
+    "historia": [("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
+    "gastronomia": [("etiope", "Fasika"), ("persa", "Shab-e Yalda"), ("chines", "Barco-Dragão"), ("chines", "Meio do Outono")],
+    "campo": [("andina", "Pachamama")],
+}
+PREFIXOS_TRADICAO = ("eti", "andina", "egito", "persa", "chi-", "copta")
+_ECO_CACHE = {}
+BRASIL = {"id": "brasil", "nome": "Brasil", "tz": FUSO_BR, "lat": -15.7797, "lon": -47.9297, "uf": "DF"}
+
+
+def eh_eco(e):
+    return e["uid"].startswith(PREFIXOS_TRADICAO) and any(t in e["titulo"] for lst in ECOS.values() for _, t in lst)
+
+
+def ecos(aid, lugar, local):
+    out = []
+    areas = {a["id"]: a for a in CFG["areas"]}
+    for trad, trecho in ECOS.get(aid, []):
+        ta = areas[trad]
+        if ta["escopo"] == "local" and not local:
+            continue  # tradição calculada por cidade só ecoa numa área de tema também por cidade
+        fonte = lugar if ta["escopo"] == "local" else BRASIL
+        chave = (trad, fonte["id"])
+        if chave not in _ECO_CACHE:
+            try:
+                _ECO_CACHE[chave] = CALC[trad](fonte)
+            except Exception as ex:
+                log(f"[{fonte['id']}/{aid}] eco de {trad} não saiu: {type(ex).__name__}: {ex}")
+                _ECO_CACHE[chave] = []
+        out += [dict(e, titulo=f"{ta['emoji']} {e['titulo']}", eco=trad) for e in _ECO_CACHE[chave] if trecho in e["titulo"]]
+    return out
+
+
+def sem_repetir(eventos):
+    vistos, out = set(), []
+    for e in eventos:
+        if e["uid"] not in vistos:
+            vistos.add(e["uid"])
+            out.append(e)
+    return out
+
+
 def com_emoji(eventos, emoji):
-    return [dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
+    return [e if e.get("eco") else dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
 
 
 def gerar_area(area, lugar, escopo_textos, catalogo):
@@ -1843,11 +1891,12 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
             log(f"[{lugar['id']}/{aid}] não atualizou: {type(ex).__name__}: {ex}")
             catalogo["avisos"].append(f"{lugar['id']}/{aid}: {type(ex).__name__}: {ex}")
     extra = textos(escopo_textos, aid) if escopo_textos else []
+    extra += ecos(aid, lugar, area["escopo"] == "local")
     if acumula(aid):
         limite = (HOJE - timedelta(days=30)).isoformat()
         # Um texto reescrito (a prévia de um jogo que virou resultado, uma notícia atualizada) muda de título e, com ele,
         # de UID. Por isso, num dia que os textos atuais já cobrem, a versão antiga sai em vez de ficar duplicada.
-        reescritos = {e["inicio"][:10] for e in extra}
+        reescritos = {e["inicio"][:10] for e in extra if not e.get("eco")}
         junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite
                  and not (e["uid"].startswith("txt-") and e["inicio"][:10] in reescritos)}
         junto.update({e["uid"]: e for e in novos + extra})
@@ -1899,6 +1948,8 @@ def main():
             grupos.setdefault(area["grupo"], []).extend(evs)
             if area["id"] in SO_DAQUI:
                 daqui += [dict(e, uid=f"{reg['id']}-{e['uid']}") for e in evs]
+        tudo = sem_repetir(tudo)  # um eco e o evento da tradição têm o mesmo UID: no arquivo de tudo, fica um
+        grupos = {g: sem_repetir(evs) for g, evs in grupos.items()}
         tudo.sort(key=chave_ordem)
         pasta = SAIDA / reg["id"]
         pasta.mkdir(parents=True, exist_ok=True)
