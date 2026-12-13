@@ -107,12 +107,12 @@ a{color:var(--accent)}
   const mem={get(k,d){try{const v=localStorage.getItem('adm_'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('adm_'+k,JSON.stringify(v));}catch(e){}}};
   const TAG={local:'sua cidade',regional:'sua região',brasil:'Brasil',mundo:'mundo'};
   let cat=null, cid=null, modo=mem.get('modo','tudo'), marcadas=new Set(mem.get('areas',[])), pessoal=mem.get('pessoal',null);
-  const meu=Object.assign({rotina:[],habitos:[],metas:[],densidade:'cheia',resumo:null},mem.get('meu',{}));
+  const meu=Object.assign({rotina:[],habitos:[],metas:[],densidade:'cheia',resumo:null,cidades:[]},mem.get('meu',{}));
   // o servidor recusa item sem título ou sem dia: esses ficam só na tela até serem completados
   const prontos=l=>l.filter(x=>x.titulo.trim()&&x.dias.length).map(x=>Object.assign({},x,{titulo:x.titulo.trim()}));
   // De qual post a pessoa veio (?origem=insta-festas). Fica guardado no aparelho até ela criar o link, e só vai para a contagem anônima.
   {const o=new URLSearchParams(location.search).get('origem');if(o&&/^[a-z0-9-]{1,40}$/.test(o))mem.set('origem',o);}
-  const corpoPessoal=()=>JSON.stringify({cidade:cid,areas:[...marcadas],rotina:prontos(meu.rotina),habitos:prontos(meu.habitos),metas:meu.metas,densidade:meu.densidade,resumo:meu.resumo});
+  const corpoPessoal=()=>JSON.stringify({cidade:cid,cidades:meu.cidades.filter(c=>c!==cid),areas:[...marcadas],rotina:prontos(meu.rotina),habitos:prontos(meu.habitos),metas:meu.metas,densidade:meu.densidade,resumo:meu.resumo});
   function salvaMeu(){mem.set('meu',meu);renderSaida();}
 
   const sub=h=>({https:h,google:'https://www.google.com/calendar/render?cid='+h.replace(/^https?:/,'webcal:')});
@@ -199,6 +199,13 @@ a{color:var(--accent)}
     const m=caixa('Suas metas','Uma por linha. O botão marca acima as áreas que combinam com elas; você confere antes de salvar.');
     const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
     const bs=el('button',{type:'button',className:'btn ghost'},'Sugerir áreas pelas metas');bs.addEventListener('click',async()=>{bs.disabled=true;try{const r=await fetch(cat.servico+'/sugerir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({metas:meu.metas})});const j=await r.json();const novas=(j.areas||[]).filter(a=>cat.areas.some(x=>x.id===a&&existe(x))&&!marcadas.has(a));novas.forEach(a=>marcadas.add(a));salvaMarcas();renderAreas();renderSaida();bs.textContent=novas.length?novas.length+' áreas marcadas acima':'Nenhuma área nova combinou';}catch(e){bs.textContent='Não deu agora, tente de novo';}bs.disabled=false;});m.appendChild(bs);box.appendChild(m);
+    const oc=caixa('Somar outras cidades','Para quem vive entre cidades: tudo vem num calendário só. O que é igual nas cidades aparece uma vez. O que muda, como o nascer do Sol e o tempo, vira um evento só, do horário mais cedo ao mais tarde, com cada cidade no título.');
+    const nomeDe=id=>(cat.regioes.find(r=>r.id===id)||{}).nome||id;
+    meu.cidades.filter(c=>c!==cid).forEach(c=>{const d=el('div',{className:'linha'},esc(nomeDe(c))+' ');const t=el('button',{type:'button',className:'mini'},'Tirar');t.addEventListener('click',()=>{meu.cidades=meu.cidades.filter(x=>x!==c);salvaMeu();renderRotina();});d.appendChild(t);oc.appendChild(d);});
+    if(meu.cidades.filter(c=>c!==cid).length<3){const so=el('select',{'aria-label':'Outra cidade'});so.appendChild(el('option',{value:''},'Escolha uma cidade'));
+      cat.regioes.filter(r=>r.id!==cid&&!meu.cidades.includes(r.id)).sort((a,b)=>a.nome.localeCompare(b.nome)).forEach(r=>so.appendChild(el('option',{value:r.id},esc(r.nome+(r.pais==='BR'?' ('+r.uf+')':' · '+r.pais_nome)))));
+      so.addEventListener('change',()=>{if(!so.value)return;meu.cidades=[...meu.cidades.filter(c=>c!==cid),so.value];salvaMeu();renderRotina();});oc.appendChild(so);}
+    box.appendChild(oc);
     const den=caixa('Quanto do mundo por dia','Quando passa do limite, ficam as áreas que você marcou primeiro. Sua rotina nunca é cortada.');const dl=el('div',{className:'linha'});
     [['leve','Leve, até 3'],['media','Média, até 6'],['cheia','Tudo']].forEach(([v,t])=>{const l=el('label',{className:'linha'},'<input type="radio" name="dens"'+(meu.densidade===v?' checked':'')+'> '+esc(t));l.querySelector('input').addEventListener('change',()=>{meu.densidade=v;salvaMeu();});dl.appendChild(l);});den.appendChild(dl);box.appendChild(den);
     const rs=caixa('Resumo da manhã','Um evento por dia, na hora que você escolher, com tudo o que vem naquele dia.');const rl=el('label',{className:'linha'},'<input type="checkbox"'+(meu.resumo?' checked':'')+'> Quero o resumo às ');

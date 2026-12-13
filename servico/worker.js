@@ -73,6 +73,10 @@ function valida(b, completo) {
   if (!b || typeof b !== "object") return null;
   const sel = {};
   if (b.cidade !== undefined || completo) { if (!ID.test(b.cidade || "")) return null; sel.cidade = b.cidade; }
+  if (b.cidades !== undefined) { // outras cidades somadas à principal, no mesmo calendário
+    if (!Array.isArray(b.cidades) || b.cidades.length > 3 || !b.cidades.every((c) => ID.test(c))) return null;
+    sel.cidades = [...new Set(b.cidades)];
+  }
   if (b.areas !== undefined || completo) {
     if (!Array.isArray(b.areas) || b.areas.length > 80 || !b.areas.every((a) => ID.test(a))) return null;
     sel.areas = [...new Set(b.areas)]; // a ordem é a prioridade
@@ -148,6 +152,69 @@ function leEvento(bloco, tz) {
   return { bloco, titulo, dia: ymd(t, tz), hora: hhmm(t, tz), ordem: hhmm(t, tz) };
 }
 
+// Põe o nome da cidade no título e, se pedido, muda o UID, para o mesmo evento de duas cidades não colidir na agenda.
+function daCidade(e, nome, sufixoUid) {
+  const linhas = desdobra(e.bloco).split(/\r?\n/).filter(Boolean).map((l) => {
+    if (l.startsWith("SUMMARY:")) return `SUMMARY:${esc(nome)}: ${l.slice(8)}`;
+    if (sufixoUid && l.startsWith("UID:")) return l.replace(/^UID:([^@]*)/, `UID:$1-${sufixoUid}`);
+    return l;
+  });
+  return { ...e, titulo: `${nome}: ${e.titulo}`, bloco: linhas.map(dobra).join("\r\n") + "\r\n" };
+}
+const uidDe = (b) => (desdobra(b).match(/^UID:(.*)$/m) || [])[1];
+const inicioDe = (b) => (desdobra(b).match(/^DTSTART[^:]*:(.*)$/m) || [])[1];
+
+// Junta uma área de várias cidades num evento só por acontecimento. Se for igual em todas, entra como está.
+// Se mudar de uma para outra (nascer do Sol, tempo), vira um evento que começa no horário mais cedo e termina no mais
+// tarde, com o título mostrando cada cidade. O que só existe numa cidade entra com o nome dela na frente.
+const linhaDe = (b, campo) => (desdobra(b).match(new RegExp(`^${campo}[:;].*$`, "m")) || [])[0];
+const valorDe = (b, campo) => { const l = linhaDe(b, campo); return l ? l.slice(l.indexOf(":") + 1) : ""; };
+function titulosJuntos(itens) { // itens: [{nome, titulo}] com o texto já escapado do ICS
+  const ts = itens.map((x) => x.titulo);
+  let n = 0;
+  while (ts.every((t) => t[n] !== undefined && t[n] === ts[0][n])) n++;
+  let base = ts[0].slice(0, n);
+  base = /\s/.test(ts[0][n] || " ") ? base : base.replace(/\S*$/, ""); // corta numa palavra inteira
+  base = base.replace(/[\s:,·(-]+$/, "");
+  base = base.replace(/\s+(às|as|de|da|do|em|no|na|a|o|e)$/i, ""); // não termina em preposição solta
+  if ([...base].length >= 6) return `${base}: ` + itens.map((x) => `${x.nome} ${x.titulo.slice(base.length).replace(/^[\s:,·(-]+/, "")}`.trim()).join(" · ");
+  return itens.map((x) => `${x.nome}: ${x.titulo}`).join(" · ");
+}
+function juntaEvento(lista, tz) {
+  const b = lista.map((x) => x.e.bloco), tipo = (x) => /VALUE=DATE/.test(linhaDe(x, "DTSTART") || "");
+  if (!b.every((x) => tipo(x) === tipo(b[0]))) return lista.map((x) => daCidade(x.e, x.v.nome, x.v.lugar));
+  const ini = b.map((x) => valorDe(x, "DTSTART")).sort()[0];
+  const fins = b.map((x) => valorDe(x, "DTEND")).filter(Boolean).sort(), fim = fins[fins.length - 1];
+  const tits = lista.map((x) => ({ nome: x.v.nome, titulo: valorDe(x.e.bloco, "SUMMARY") }));
+  const titulo = tits.every((t) => t.titulo === tits[0].titulo) ? tits[0].titulo : titulosJuntos(tits);
+  const descs = lista.map((x) => ({ nome: x.v.nome, d: valorDe(x.e.bloco, "DESCRIPTION") }));
+  const desc = descs.every((d) => d.d === descs[0].d) ? descs[0].d : descs.filter((d) => d.d).map((d) => `${esc(d.nome)}: ${d.d}`).join("\\n\\n");
+  const linhas = desdobra(b[0]).split(/\r?\n/).filter(Boolean).map((l) => {
+    if (l.startsWith("SUMMARY:")) return `SUMMARY:${titulo}`;
+    if (l.startsWith("DTSTART")) return l.slice(0, l.indexOf(":") + 1) + ini;
+    if (l.startsWith("DTEND") && fim) return l.slice(0, l.indexOf(":") + 1) + fim;
+    if (l.startsWith("DESCRIPTION")) return `DESCRIPTION:${desc}`;
+    return l;
+  });
+  return [leEvento(linhas.map(dobra).join("\r\n") + "\r\n", tz)];
+}
+function juntaCidades(versoes, tz) {
+  if (versoes.length === 1) return versoes[0].evs;
+  const porUid = new Map();
+  versoes.forEach((v, i) => v.evs.forEach((e) => {
+    const k = uidDe(e.bloco) || `sem-uid-${i}-${porUid.size}`;
+    if (!porUid.has(k)) porUid.set(k, []);
+    porUid.get(k).push({ e, v });
+  }));
+  const out = [];
+  for (const lista of porUid.values()) {
+    if (lista.length === 1) out.push(versoes.length > 1 ? daCidade(lista[0].e, lista[0].v.nome, "") : lista[0].e);
+    else if (lista.every((x) => desdobra(x.e.bloco) === desdobra(lista[0].e.bloco))) out.push(lista[0].e);
+    else out.push(...juntaEvento(lista, tz));
+  }
+  return out.filter(Boolean).sort((a, b) => (a.dia + a.ordem).localeCompare(b.dia + b.ordem));
+}
+
 // ---------------------------------------------------------------- montagem
 async function busca(url, ctx) {
   const cache = caches.default;
@@ -215,15 +282,27 @@ async function calendario(sel, grupo, ctx) {
   const cat = await (await busca(`${SITE}/catalogo.json`, ctx)).json();
   const cidade = cat.regioes.find((r) => r.id === sel.cidade);
   if (!cidade) return new Response("cidade desconhecida", { status: 404 });
+  const cidades = [cidade, ...(sel.cidades || []).map((id) => cat.regioes.find((r) => r.id === id)).filter((r) => r && r.id !== cidade.id)];
   const tz = cidade.tz || "America/Sao_Paulo", soRotina = grupo === "minha-rotina";
   const ordem = new Map(sel.areas.map((a, i) => [a, i]));
   const areas = soRotina ? [] : cat.areas.filter((a) => ordem.has(a.id) && (!grupo || cat.grupos_id[a.grupo] === grupo)).sort((a, b) => ordem.get(a.id) - ordem.get(b.id));
   const porArea = await Promise.all(areas.map(async (a) => {
-    const lugar = a.escopo === "local" ? cidade.id : a.escopo === "regional" ? cidade.macro : "brasil";
-    if (!lugar || !(cat.feeds[lugar] || {})[a.id]) return [];
-    const r = await busca(`${SITE}/feeds/${lugar}/${a.id}.ics`, ctx);
-    if (!r.ok) return [];
-    return ((await r.text()).match(/BEGIN:VEVENT[\s\S]*?END:VEVENT\r?\n/g) || []).map((b) => leEvento(b, tz)).filter(Boolean);
+    // Cada cidade aponta para um lugar publicado; duas cidades no mesmo lugar (o Brasil, a mesma macrorregião) leem um arquivo só.
+    const lugares = new Map();
+    for (const c of cidades) {
+      const lugar = a.escopo === "local" ? c.id : a.escopo === "regional" ? c.macro : "brasil";
+      if (!lugar || !(cat.feeds[lugar] || {})[a.id]) continue;
+      if (!lugares.has(lugar)) lugares.set(lugar, []);
+      lugares.get(lugar).push(c.nome);
+    }
+    const versoes = await Promise.all([...lugares].map(async ([lugar, nomes]) => {
+      const r = await busca(`${SITE}/feeds/${lugar}/${a.id}.ics`, ctx);
+      if (!r.ok) return null;
+      const evs = ((await r.text()).match(/BEGIN:VEVENT[\s\S]*?END:VEVENT\r?\n/g) || []).map((b) => leEvento(b, tz)).filter(Boolean);
+      return { lugar, nome: nomes.join(" e "), evs };
+    }));
+    const ok = versoes.filter(Boolean);
+    return ok.length ? juntaCidades(ok, tz) : [];
   }));
   const doMundo = corta(porArea, sel.densidade);
   const seus = grupo && !soRotina ? [] : rotinaEHabitos(sel, tz);
@@ -231,7 +310,7 @@ async function calendario(sel, grupo, ctx) {
   const resumo = grupo ? [] : resumos(todos, sel, tz);
   const nome = soRotina ? "Minha rotina" : grupo ? Object.keys(cat.grupos_id).find((g) => cat.grupos_id[g] === grupo) : "Agenda do Mundo";
   const corpo = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Agenda do Mundo//PT-BR\r\nCALSCALE:GREGORIAN\r\n" +
-    dobra(`X-WR-CALNAME:${esc(nome)} · ${esc(cidade.nome)}`) + "\r\nX-PUBLISHED-TTL:PT12H\r\n" +
+    dobra(`X-WR-CALNAME:${esc(nome)} · ${esc(cidades.map((c) => c.nome).join(", "))}`) + "\r\nX-PUBLISHED-TTL:PT12H\r\n" +
     [...todos, ...resumo].map((e) => e.bloco).join("") + "END:VCALENDAR\r\n";
   return new Response(corpo, { headers: { "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "max-age=3600" } });
 }
