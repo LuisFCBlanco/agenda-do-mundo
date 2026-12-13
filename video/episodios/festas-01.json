@@ -1,279 +1,314 @@
 {
-  "id": "festas-01",
-  "serie": "Festas: A volta ao mundo em festas",
-  "selo": "FESTAS · capítulo 1 de 8",
-  "capitulo": 1,
-  "titulo": "Dezembro acende",
-  "postar_em": "2026-12-15",
-  "proximo": "2026-12-21",
-  "ritmo": 0.85,
-  "cor": [
-    239,
-    193,
-    90
-  ],
-  "acorde": "quente",
-  "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas desde 1586 e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público).",
-  "cenas": [
+ "id": "festas-01",
+ "serie": "Festas: A volta ao mundo em festas",
+ "selo": "FESTAS · capítulo 1 de 8",
+ "capitulo": 1,
+ "titulo": "Dezembro acende",
+ "postar_em": "2026-12-15",
+ "proximo": "2026-12-21",
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "quente",
+ "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping. Posadas desde 1586 e o mês de Huitzilopochtli: verbete das Posadas. Yalda como nascimento, romã, Hafez, Unesco 2022: Unesco. Dia e noite no globo calculados com ephem; mapa Natural Earth (domínio público). Árvore de Natal na Alemanha por volta de 1500: History. Cruz em nome de Santa Luzia em 1746 e nome Luziânia desde 1943: IBGE, histórico do município.",
+ "cenas": [
+  {
+   "visual": "vela",
+   "falas": [
     {
-      "visual": "vela",
-      "falas": [
-        {
-          "texto": "Dezembro é o mês em que meio mundo acende uma luz."
-        },
-        {
-          "texto": "E não é por acaso."
-        }
-      ]
+     "texto": "Dezembro é o mês em que meio mundo acende uma luz."
     },
     {
-      "visual": "globo",
-      "globo": {
-        "centro": [
-          28,
-          -8
-        ],
-        "quando": "2026-12-13 18:00",
-        "giro_s": 0.1,
-        "nota": "13/12 · dia e noite calculados para as 18h de Brasília",
-        "pinos": [
-          {
-            "nome": "Estocolmo",
-            "lat": 59.33,
-            "lon": 18.07,
-            "lado": 1,
-            "na_fala": 1
-          },
-          {
-            "nome": "Oslo",
-            "lat": 59.91,
-            "lon": 10.75,
-            "lado": -1,
-            "na_fala": 1
-          },
-          {
-            "nome": "Siracusa, terra de Luzia",
-            "lat": 37.08,
-            "lon": 15.29,
-            "lado": 1,
-            "na_fala": 0
-          },
-          {
-            "nome": "Rio",
-            "lat": -22.91,
-            "lon": -43.17,
-            "lado": 1,
-            "na_fala": 2
-          }
-        ]
-      },
-      "falas": [
-        {
-          "texto": "Domingo foi Santa Luzia, e Luzia vem de luz."
-        },
-        {
-          "texto": "Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça."
-        },
-        {
-          "texto": "No Rio, teve missa desde as cinco da manhã."
-        }
-      ]
-    },
-    {
-      "visual": "calendario",
-      "troca_na_fala": 2,
-      "chip": "a festa ficou no 13",
-      "chip_na_fala": 3,
-      "antes": [
-        "13",
-        "a noite mais longa",
-        "calendário antigo (Suécia, até 1753)"
-      ],
-      "depois": [
-        "21",
-        "a noite mais longa hoje",
-        "calendário de agora"
-      ],
-      "falas": [
-        {
-          "texto": "Por que dia 13?",
-          "voz": "Por que dia treze?"
-        },
-        {
-          "texto": "No calendário antigo, que a Suécia usou até 1753, a noite de Luzia era a mais longa do ano.",
-          "voz": "No calendário antigo, que a Suécia usou até mil setecentos e cinquenta e três, a noite de Luzia era a mais longa do ano."
-        },
-        {
-          "texto": "O calendário mudou, e a noite mais longa foi parar no dia 21.",
-          "voz": "O calendário mudou, e a noite mais longa foi parar no dia vinte e um."
-        },
-        {
-          "texto": "A festa ficou onde estava."
-        }
-      ]
-    },
-    {
-      "visual": "globo",
-      "globo": {
-        "centro": [
-          20,
-          -95
-        ],
-        "de": [
-          28,
-          -8
-        ],
-        "quando": "2026-12-21 13:30",
-        "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
-        "pinos": [
-          {
-            "nome": "Cidade do México · 16 a 24/12",
-            "lat": 19.43,
-            "lon": -99.13,
-            "lado": 1,
-            "dy": -90,
-            "na_fala": 0
-          }
-        ]
-      },
-      "falas": [
-        {
-          "texto": "Quarta, dia 16, o México começa as Posadas.",
-          "voz": "Quarta, dia dezesseis, o México começa as Posadas."
-        },
-        {
-          "texto": "Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso."
-        },
-        {
-          "texto": "Frades agostinianos começaram em 1586,",
-          "voz": "Frades agostinianos começaram em mil quinhentos e oitenta e seis,"
-        },
-        {
-          "texto": "num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.",
-          "voz": "num mês em que os astecas já festejavam o nascimento do deus sol, Uitzilopóchtli."
-        }
-      ]
-    },
-    {
-      "visual": "globo",
-      "roma": 1,
-      "globo": {
-        "centro": [
-          30,
-          50
-        ],
-        "quando": "2026-12-21 13:30",
-        "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
-        "pinos": [
-          {
-            "nome": "Teerã · Shab-e Yalda, 21/12",
-            "lat": 35.69,
-            "lon": 51.39,
-            "lado": -1,
-            "dy": -110,
-            "na_fala": 0
-          }
-        ]
-      },
-      "falas": [
-        {
-          "texto": "E no dia 21, os iranianos passam a noite acordados no Shab-e Yalda,",
-          "voz": "E no dia vinte e um, os iranianos passam a noite acordados no Chabe Ialdá,"
-        },
-        {
-          "texto": "com romã, melancia e poemas de Hafez.",
-          "voz": "com romã, melancia e poemas de Háfez."
-        },
-        {
-          "texto": "Yalda quer dizer nascimento:",
-          "voz": "Ialdá quer dizer nascimento:"
-        },
-        {
-          "texto": "depois da noite mais longa, o sol volta a crescer."
-        }
-      ]
-    },
-    {
-      "visual": "tres_velas",
-      "frase": "a mesma conta",
-      "frase_na_fala": 0,
-      "velas": [
-        "Suécia\n13/12",
-        "México\n16/12",
-        "Irã\n21/12"
-      ],
-      "falas": [
-        {
-          "texto": "Três povos, três religiões, a mesma conta:"
-        },
-        {
-          "texto": "no inverno do norte, acender luz na noite mais comprida."
-        }
-      ]
-    },
-    {
-      "visual": "globo",
-      "globo": {
-        "centro": [
-          -14,
-          -52
-        ],
-        "de": [
-          30,
-          50
-        ],
-        "quando": "2026-12-21 13:30",
-        "giro_s": 2.4,
-        "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
-        "pinos": [
-          {
-            "nome": "Brasil · 21/12, o dia mais longo",
-            "lat": -15.8,
-            "lon": -47.9,
-            "lado": -1,
-            "dy": -140,
-            "na_fala": 0
-          }
-        ]
-      },
-      "falas": [
-        {
-          "texto": "Só que aqui, dia 21 é o dia mais longo do ano.",
-          "voz": "Só que aqui, dia vinte e um é o dia mais longo do ano."
-        },
-        {
-          "texto": "Como a mesma data é noite lá e sol aqui?"
-        },
-        {
-          "texto": "No próximo capítulo."
-        }
-      ]
-    },
-    {
-      "visual": "fecho",
-      "fecho": {
-        "proximo": "Capítulo 2",
-        "quando": "segunda, 21/12",
-        "sobre": "a noite de lá, o sol daqui",
-        "pedido": "comentar",
-        "pedido_na_fala": 1,
-        "pedido_texto": "E na sua casa, dezembro acende o quê?"
-      },
-      "falas": [
-        {
-          "texto": "Capítulo 2 sai segunda, dia 21.",
-          "voz": "Capítulo dois sai segunda, dia vinte e um."
-        },
-        {
-          "texto": "E na sua casa, dezembro acende o quê? Conta aqui."
-        }
-      ]
+     "texto": "E não é por acaso."
     }
-  ],
-  "capa": {
-    "cena": 5,
-    "t": 30.0,
-    "titulo": "Por que dezembro acende velas?",
-    "sub": "Santa Luzia, Posadas e Yalda"
+   ]
+  },
+  {
+   "visual": "globo",
+   "globo": {
+    "centro": [
+     28,
+     -8
+    ],
+    "quando": "2026-12-13 18:00",
+    "giro_s": 0.1,
+    "nota": "13/12 · dia e noite calculados para as 18h de Brasília",
+    "pinos": [
+     {
+      "nome": "Estocolmo",
+      "lat": 59.33,
+      "lon": 18.07,
+      "lado": 1,
+      "na_fala": 1
+     },
+     {
+      "nome": "Oslo",
+      "lat": 59.91,
+      "lon": 10.75,
+      "lado": -1,
+      "na_fala": 1
+     },
+     {
+      "nome": "Siracusa, terra de Luzia",
+      "lat": 37.08,
+      "lon": 15.29,
+      "lado": 1,
+      "na_fala": 0
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Domingo foi Santa Luzia, e Luzia vem de luz."
+    },
+    {
+     "texto": "Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça."
+    }
+   ]
+  },
+  {
+   "visual": "calendario",
+   "troca_na_fala": 2,
+   "chip": "a festa ficou no 13",
+   "chip_na_fala": 3,
+   "antes": [
+    "13",
+    "a noite mais longa",
+    "calendário antigo (Suécia, até 1753)"
+   ],
+   "depois": [
+    "21",
+    "a noite mais longa hoje",
+    "calendário de agora"
+   ],
+   "falas": [
+    {
+     "texto": "Por que dia 13?",
+     "voz": "Por que dia treze?"
+    },
+    {
+     "texto": "No calendário antigo, que a Suécia usou até 1753, a noite de Luzia era a mais longa do ano.",
+     "voz": "No calendário antigo, que a Suécia usou até mil setecentos e cinquenta e três, a noite de Luzia era a mais longa do ano."
+    },
+    {
+     "texto": "O calendário mudou, e a noite mais longa foi parar no dia 21.",
+     "voz": "O calendário mudou, e a noite mais longa foi parar no dia vinte e um."
+    },
+    {
+     "texto": "A festa ficou onde estava."
+    }
+   ]
+  },
+  {
+   "visual": "globo",
+   "globo": {
+    "centro": [
+     20,
+     -95
+    ],
+    "de": [
+     28,
+     -8
+    ],
+    "quando": "2026-12-21 13:30",
+    "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
+    "pinos": [
+     {
+      "nome": "Cidade do México · 16 a 24/12",
+      "lat": 19.43,
+      "lon": -99.13,
+      "lado": 1,
+      "dy": -90,
+      "na_fala": 0
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Quarta, dia 16, o México começa as Posadas.",
+     "voz": "Quarta, dia dezesseis, o México começa as Posadas."
+    },
+    {
+     "texto": "Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso."
+    },
+    {
+     "texto": "Frades agostinianos começaram em 1586,",
+     "voz": "Frades agostinianos começaram em mil quinhentos e oitenta e seis,"
+    },
+    {
+     "texto": "num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.",
+     "voz": "num mês em que os astecas já festejavam o nascimento do deus sol, Uitzilopóchtli."
+    }
+   ]
+  },
+  {
+   "visual": "globo",
+   "roma": 1,
+   "globo": {
+    "centro": [
+     30,
+     50
+    ],
+    "quando": "2026-12-21 13:30",
+    "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
+    "pinos": [
+     {
+      "nome": "Teerã · Shab-e Yalda, 21/12",
+      "lat": 35.69,
+      "lon": 51.39,
+      "lado": -1,
+      "dy": -110,
+      "na_fala": 0
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "E no dia 21, os iranianos passam a noite acordados no Shab-e Yalda,",
+     "voz": "E no dia vinte e um, os iranianos passam a noite acordados no Chabe Ialdá,"
+    },
+    {
+     "texto": "com romã, melancia e poemas de Hafez.",
+     "voz": "com romã, melancia e poemas de Háfez."
+    },
+    {
+     "texto": "Yalda quer dizer nascimento:",
+     "voz": "Ialdá quer dizer nascimento:"
+    },
+    {
+     "texto": "depois da noite mais longa, o sol volta a crescer."
+    }
+   ]
+  },
+  {
+   "visual": "tres_velas",
+   "frase": "a mesma conta",
+   "frase_na_fala": 0,
+   "velas": [
+    "Suécia\n13/12",
+    "México\n16/12",
+    "Irã\n21/12"
+   ],
+   "falas": [
+    {
+     "texto": "Três povos, três religiões, a mesma conta:"
+    },
+    {
+     "texto": "no inverno do norte, acender luz na noite mais comprida."
+    }
+   ]
+  },
+  {
+   "visual": "globo",
+   "globo": {
+    "centro": [
+     48,
+     12
+    ],
+    "quando": "2026-12-21 13:30",
+    "giro_s": 2.4,
+    "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
+    "pinos": [
+     {
+      "nome": "Alemanha · árvore de Natal, por volta de 1500",
+      "lat": 51.0,
+      "lon": 10.4,
+      "lado": 1,
+      "dy": -120,
+      "na_fala": 1
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "E a gente com isso? Tudo."
+    },
+    {
+     "texto": "A árvore de Natal veio da Alemanha, por volta de 1500.",
+     "voz": "A árvore de Natal veio da Alemanha, por volta de mil e quinhentos."
+    },
+    {
+     "texto": "O pinheiro verde no meio da neve prometia que a primavera ia voltar."
+    },
+    {
+     "texto": "Por isso a sua sala tem pinheiro, neve de algodão e pisca-pisca, em pleno verão."
+    }
+   ]
+  },
+  {
+   "visual": "globo",
+   "globo": {
+    "centro": [
+     -14,
+     -52
+    ],
+    "quando": "2026-12-21 13:30",
+    "giro_s": 2.4,
+    "nota": "dia e noite calculados para 21/12, 13h30 de Brasília",
+    "pinos": [
+     {
+      "nome": "Luziânia (GO) · Santa Luzia até 1943",
+      "lat": -16.25,
+      "lon": -47.95,
+      "lado": -1,
+      "dy": -150,
+      "na_fala": 0
+     },
+     {
+      "nome": "Brasil · 21/12, o dia mais longo",
+      "lat": -5.0,
+      "lon": -63.0,
+      "lado": -1,
+      "dy": -170,
+      "na_fala": 2
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "E Luzia também veio: em 1746, quem buscava ouro em Goiás fincou uma cruz em nome dela.",
+     "voz": "E Luzia também veio: em mil setecentos e quarenta e seis, quem buscava ouro em Goiás fincou uma cruz em nome dela."
+    },
+    {
+     "texto": "A cidade se chamou Santa Luzia até 1943. Hoje é Luziânia.",
+     "voz": "A cidade se chamou Santa Luzia até mil novecentos e quarenta e três. Hoje é Luziânia."
+    },
+    {
+     "texto": "Só que aqui, dia 21 é o dia mais longo do ano.",
+     "voz": "Só que aqui, dia vinte e um é o dia mais longo do ano."
+    },
+    {
+     "texto": "Como a mesma data é noite lá e sol aqui?"
+    },
+    {
+     "texto": "No próximo capítulo."
+    }
+   ]
+  },
+  {
+   "visual": "fecho",
+   "fecho": {
+    "proximo": "Capítulo 2",
+    "quando": "segunda, 21/12",
+    "sobre": "a noite de lá, o sol daqui",
+    "pedido": "comentar",
+    "pedido_na_fala": 0,
+    "pedido_texto": "E na sua casa, dezembro acende o quê?"
+   },
+   "falas": [
+    {
+     "texto": "E na sua casa, dezembro acende o quê? Conta aqui."
+    }
+   ]
   }
+ ],
+ "capa": {
+  "cena": 5,
+  "t": 30.0,
+  "titulo": "Por que dezembro acende velas?",
+  "sub": "Santa Luzia, Posadas e Yalda"
+ }
 }

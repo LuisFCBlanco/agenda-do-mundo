@@ -417,7 +417,11 @@ def v_carta(camada, cena, tl, dur, ctx):
     d.rounded_rectangle((x0, y0, x1, y1), 40, fill=(10, 14, 22, int(235 * o)), outline=cor + (int(255 * o),),
                         width=4)
     d.text((x0 + 60, y0 + 80), c["titulo"], font=fonte(48, False), anchor="lm", fill=CLARO + (int(255 * o),))
-    d.text((x0 + 60, y0 + 220), num_parcial(c["valor"], k), font=fonte(150), anchor="lm",
+    livre = (x1 - x0 - 120) - (200 if c.get("icone") == "tomate" else 0)
+    tam = 150
+    while tam > 90 and d.textlength(c["valor"], font=fonte(tam)) > livre:
+        tam -= 6
+    d.text((x0 + 60, y0 + 220), num_parcial(c["valor"], k), font=fonte(tam), anchor="lm",
            fill=cor + (int(255 * o),))
     d.text((x0 + 60, y0 + 360), c.get("sub", ""), font=fonte(34, False), anchor="lm", fill=CINZA + (int(255 * o),))
     if c.get("icone") == "tomate":
@@ -434,6 +438,32 @@ def v_carta(camada, cena, tl, dur, ctx):
             d.text((W / 2, 1096), c["chip"], font=f, anchor="mm", fill=cor + (int(255 * oc),))
     if c.get("fonte"):
         d.text((W / 2, 1180), c["fonte"], font=fonte(28, False), anchor="mm", fill=CINZA + (int(200 * o),))
+
+
+def v_lista(camada, cena, tl, dur, ctx):
+    """Título e até quatro linhas que entram uma a uma, cada uma numa fala."""
+    c = cena["lista"]
+    cor = tuple(c.get("cor", OURO))
+    d = Draw(camada)
+    o = suave(tl, 0.1, 0.6)
+    d.text((W / 2, 470), c["titulo"], font=fonte(58), anchor="mm", fill=CLARO + (int(255 * o),))
+    itens = c["itens"]
+    y, alt, gap = 560, 170, 30
+    for i, it in enumerate(itens):
+        m = ctx["marcas"][min(it.get("na_fala", i), len(ctx["marcas"]) - 1)]
+        oi = suave(tl, m, m + 0.45)
+        if oi <= 0:
+            y += alt + gap
+            continue
+        dx = int(40 * (1 - oi))
+        cr = tuple(it.get("cor", cor))
+        d.rounded_rectangle((90 + dx, y, W - 90 + dx, y + alt), 30, fill=(10, 14, 22, int(230 * oi)),
+                            outline=cr + (int(255 * oi),), width=3)
+        d.text((130 + dx, y + 52), it["rotulo"], font=fonte(36, False), anchor="lm", fill=CINZA + (int(255 * oi),))
+        d.text((130 + dx, y + 116), it["valor"], font=fonte(52), anchor="lm", fill=cr + (int(255 * oi),))
+        y += alt + gap
+    if c.get("fonte"):
+        d.text((W / 2, y + 30), c["fonte"], font=fonte(28, False), anchor="mm", fill=CINZA + (int(200 * o),))
 
 
 def v_moedas(camada, cena, tl, dur, ctx):
@@ -568,7 +598,7 @@ def trilha(cenas, total, acorde):
 # ---------------------------------------------------------------- quadros
 
 VISUAIS = {"globo": v_globo, "vela": v_vela, "tres_velas": v_tres_velas, "calendario": v_calendario,
-           "tabua_tomate": v_tabua_tomate, "tabua_dividida": v_tabua_dividida, "carta": v_carta,
+           "tabua_tomate": v_tabua_tomate, "tabua_dividida": v_tabua_dividida, "carta": v_carta, "lista": v_lista,
            "moedas": v_moedas}
 
 

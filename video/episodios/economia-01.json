@@ -1,175 +1,260 @@
 {
-  "id": "economia-01",
-  "serie": "Economia: O preço da semana",
-  "selo": "ECONOMIA · capítulo 1",
-  "capitulo": 1,
-  "titulo": "O tomate e a Selic",
-  "postar_em": "2026-12-15",
-  "proximo": "2026-12-18",
-  "ritmo": 0.85,
-  "cor": [
-    239,
-    193,
-    90
-  ],
-  "acorde": "grave",
-  "fontes": "Diários Astronômicos da Babilônia, 652 a 61 a.C., com preços e nível do Eufrates: Livius. Juro de cerca de 20% na prata por mais de mil anos e um terço na cevada: Michael Hudson. IPCA de novembro: IBGE. Selic e ata: Banco Central. Dólar: fechamento da semana de 7 a 11/12.",
-  "cenas": [
+ "id": "economia-01",
+ "serie": "Economia: O preço da semana",
+ "selo": "ECONOMIA · capítulo 1",
+ "capitulo": 1,
+ "titulo": "O tomate e a Selic",
+ "postar_em": "2026-12-15",
+ "proximo": "2026-12-18",
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "grave",
+ "fontes": "Diários Astronômicos da Babilônia, 652 a 61 a.C., com preços e nível do Eufrates: Livius. Juro de cerca de 20% na prata por mais de mil anos e um terço na cevada: Michael Hudson. IPCA de novembro: IBGE. Selic e ata: Banco Central. Dólar: fechamento da semana de 7 a 11/12. Tomate 43,36% e 172% no ano: IBGE, IPCA de novembro de 2026. Poupança: Lei 12.703/2012. Rotativo limitado ao valor da dívida: Lei 14.690/2023, em vigor desde 2/1/2024. Dólar R$ 5,75 no fechamento de 11/12/2026: InfoMoney.",
+ "cenas": [
+  {
+   "visual": "tabua_tomate",
+   "tomate_na_fala": 1,
+   "rotulo_tabua": "Babilônia",
+   "rotulo_tomate": "hoje",
+   "falas": [
     {
-      "visual": "tabua_tomate",
-      "tomate_na_fala": 1,
-      "rotulo_tabua": "Babilônia",
-      "rotulo_tomate": "hoje",
-      "falas": [
-        {
-          "texto": "Há mais de 2.600 anos, alguém já anotava o preço da comida.",
-          "voz": "Há mais de dois mil e seiscentos anos, alguém já anotava o preço da comida."
-        },
-        {
-          "texto": "E anotava junto com o céu."
-        }
-      ]
+     "texto": "Há mais de 2.600 anos, alguém já anotava o preço da comida.",
+     "voz": "Há mais de dois mil e seiscentos anos, alguém já anotava o preço da comida."
     },
     {
-      "visual": "tabua_dividida",
-      "ceu_na_fala": 1,
-      "feira_na_fala": 2,
-      "rotulo_ceu": "céu: a Lua e os planetas do mês",
-      "rotulo_feira": "feira: cevada, tâmaras, gergelim, lã",
-      "nota": "Diários Astronômicos · Babilônia, de 652 a 61 a.C.",
-      "falas": [
-        {
-          "texto": "Na Babilônia, os escribas do templo escreviam os Diários Astronômicos:"
-        },
-        {
-          "texto": "a Lua e os planetas do mês, o nível do rio Eufrates,"
-        },
-        {
-          "texto": "e o preço da cevada, das tâmaras, do gergelim e da lã."
-        },
-        {
-          "texto": "Céu e feira no mesmo registro."
-        }
-      ]
-    },
-    {
-      "visual": "carta",
-      "carta": {
-        "titulo": "IPCA de novembro",
-        "valor": "0,36%",
-        "sub": "o tomate puxou a alta",
-        "cor": [
-          225,
-          90,
-          70
-        ],
-        "icone": "tomate",
-        "fonte": "fonte: IBGE"
-      },
-      "falas": [
-        {
-          "texto": "Hoje quem faz essa conta é o IBGE.",
-          "voz": "Hoje quem faz essa conta é o i, bê, gê, é."
-        },
-        {
-          "texto": "A inflação de novembro foi de 0,36%, com o tomate na frente.",
-          "voz": "A inflação de novembro foi de zero vírgula trinta e seis por cento, com o tomate na frente."
-        }
-      ]
-    },
-    {
-      "visual": "moedas",
-      "prata_na_fala": 1,
-      "tempo_na_fala": 2,
-      "cevada_na_fala": 3,
-      "rotulo_tempo": "mais de mil anos com a mesma taxa",
-      "nota": "Mesopotâmia, segundo o historiador Michael Hudson",
-      "falas": [
-        {
-          "texto": "E o juro?"
-        },
-        {
-          "texto": "Na Mesopotâmia, emprestar prata custava cerca de 20% ao ano,",
-          "voz": "Na Mesopotâmia, emprestar prata custava cerca de vinte por cento ao ano,"
-        },
-        {
-          "texto": "e essa taxa durou mais de mil anos."
-        },
-        {
-          "texto": "Emprestar cevada custava um terço, porque a colheita dava retorno."
-        }
-      ]
-    },
-    {
-      "visual": "carta",
-      "carta": {
-        "titulo": "Selic",
-        "valor": "13,75%",
-        "sub": "mantida pelo Copom em 9/12, por unanimidade",
-        "chip": "ata: hoje, 15/12",
-        "chip_na_fala": 2,
-        "fonte": "fonte: Banco Central"
-      },
-      "falas": [
-        {
-          "texto": "Aqui, quem decide o juro básico é o Copom."
-        },
-        {
-          "texto": "Na quarta passada, ele manteve a Selic em 13,75%, todos de acordo.",
-          "voz": "Na quarta passada, ele manteve a Sélic: treze vírgula setenta e cinco por cento. Todos de acordo."
-        },
-        {
-          "texto": "Hoje sai a ata do Copom, o texto que explica o porquê."
-        }
-      ]
-    },
-    {
-      "visual": "carta",
-      "carta": {
-        "titulo": "Dólar",
-        "valor": "R$ 5,74",
-        "sub": "fechamento da semana passada",
-        "cor": [
-          98,
-          194,
-          163
-        ]
-      },
-      "falas": [
-        {
-          "texto": "Então, na sexta, a gente vê se o dólar acreditou."
-        },
-        {
-          "texto": "Ele fechou a semana passada em R$ 5,74.",
-          "voz": "Ele fechou a semana passada em cinco reais e setenta e quatro centavos."
-        }
-      ]
-    },
-    {
-      "visual": "fecho",
-      "fecho": {
-        "proximo": "Capítulo 2",
-        "quando": "sexta, 18/12",
-        "sobre": "o dólar da semana",
-        "pedido": "salvar",
-        "pedido_na_fala": 1,
-        "pedido_texto": "Salva pra conferir na sexta."
-      },
-      "falas": [
-        {
-          "texto": "Capítulo 2 sai sexta, com o dólar da semana.",
-          "voz": "Capítulo dois sai sexta, com o dólar da semana."
-        },
-        {
-          "texto": "Salva pra conferir."
-        }
-      ]
+     "texto": "E anotava junto com o céu."
     }
-  ],
-  "capa": {
-    "cena": 1,
-    "t": 30.0,
-    "titulo": "Babilônia já anotava o preço da comida",
-    "sub": "e o juro da prata durou mil anos"
+   ]
+  },
+  {
+   "visual": "tabua_dividida",
+   "ceu_na_fala": 1,
+   "feira_na_fala": 2,
+   "rotulo_ceu": "céu: a Lua e os planetas do mês",
+   "rotulo_feira": "feira: cevada, tâmaras, gergelim, lã",
+   "nota": "Diários Astronômicos · Babilônia, de 652 a 61 a.C.",
+   "falas": [
+    {
+     "texto": "Na Babilônia, os escribas do templo escreviam os Diários Astronômicos:"
+    },
+    {
+     "texto": "a Lua e os planetas do mês, o nível do rio Eufrates,"
+    },
+    {
+     "texto": "e o preço da cevada, das tâmaras, do gergelim e da lã."
+    },
+    {
+     "texto": "Céu e feira no mesmo registro."
+    }
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {
+    "titulo": "IPCA de novembro",
+    "valor": "0,36%",
+    "sub": "o tomate puxou a alta",
+    "cor": [
+     225,
+     90,
+     70
+    ],
+    "icone": "tomate",
+    "fonte": "fonte: IBGE"
+   },
+   "falas": [
+    {
+     "texto": "Hoje quem faz essa conta é o IBGE.",
+     "voz": "Hoje quem faz essa conta é o i, bê, gê, é."
+    },
+    {
+     "texto": "A inflação de novembro foi de 0,36%, com o tomate na frente.",
+     "voz": "A inflação de novembro foi de zero vírgula trinta e seis por cento, com o tomate na frente."
+    }
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {
+    "titulo": "Tomate em novembro",
+    "valor": "43,36%",
+    "sub": "o clima atrasou o amadurecimento",
+    "cor": [
+     225,
+     90,
+     70
+    ],
+    "icone": "tomate",
+    "chip": "172% no ano",
+    "chip_na_fala": 1,
+    "fonte": "fonte: IBGE"
+   },
+   "falas": [
+    {
+     "texto": "Só o tomate subiu 43% em novembro.",
+     "voz": "Só o tomate subiu quarenta e três por cento em novembro."
+    },
+    {
+     "texto": "No ano, já são 172%.",
+     "voz": "No ano, já são cento e setenta e dois por cento."
+    },
+    {
+     "texto": "Segundo o IBGE, o clima atrasou o amadurecimento e faltou tomate na feira.",
+     "voz": "Segundo o i, bê, gê, é, o clima atrasou o amadurecimento e faltou tomate na feira."
+    }
+   ]
+  },
+  {
+   "visual": "moedas",
+   "prata_na_fala": 1,
+   "tempo_na_fala": 2,
+   "cevada_na_fala": 3,
+   "rotulo_tempo": "mais de mil anos com a mesma taxa",
+   "nota": "Mesopotâmia, segundo o historiador Michael Hudson",
+   "falas": [
+    {
+     "texto": "E o juro?"
+    },
+    {
+     "texto": "Na Mesopotâmia, emprestar prata custava cerca de 20% ao ano,",
+     "voz": "Na Mesopotâmia, emprestar prata custava cerca de vinte por cento ao ano,"
+    },
+    {
+     "texto": "e essa taxa durou mais de mil anos."
+    },
+    {
+     "texto": "Emprestar cevada custava um terço, porque a colheita dava retorno."
+    }
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {
+    "titulo": "Selic",
+    "valor": "13,75%",
+    "sub": "mantida pelo Copom em 9/12, por unanimidade",
+    "chip": "ata: hoje, 15/12",
+    "chip_na_fala": 2,
+    "fonte": "fonte: Banco Central"
+   },
+   "falas": [
+    {
+     "texto": "Aqui, quem decide o juro básico é o Copom."
+    },
+    {
+     "texto": "Na quarta passada, ele manteve a Selic em 13,75%, todos de acordo.",
+     "voz": "Na quarta passada, ele manteve a Sélic: treze vírgula setenta e cinco por cento. Todos de acordo."
+    },
+    {
+     "texto": "Hoje sai a ata do Copom, que explica o porquê."
+    }
+   ]
+  },
+  {
+   "visual": "lista",
+   "lista": {
+    "titulo": "E no seu bolso?",
+    "fonte": "fontes: Lei 12.703/2012, Lei 14.690/2023 (Desenrola), Banco Central",
+    "itens": [
+     {
+      "rotulo": "Poupança, com a Selic acima de 8,5%",
+      "valor": "0,5% ao mês + TR",
+      "na_fala": 1
+     },
+     {
+      "rotulo": "Tesouro Selic",
+      "valor": "acompanha os 13,75%",
+      "cor": [
+       98,
+       194,
+       163
+      ],
+      "na_fala": 2
+     },
+     {
+      "rotulo": "Rotativo do cartão, desde 2024",
+      "valor": "juros até o valor da dívida",
+      "cor": [
+       225,
+       90,
+       70
+      ],
+      "na_fala": 4
+     }
+    ]
+   },
+   "falas": [
+    {
+     "texto": "E o que isso muda pra você?"
+    },
+    {
+     "texto": "Com a Selic acima de 8,5%, a poupança fica em meio por cento ao mês, mais a TR.",
+     "voz": "Com a Sélic acima de oito e meio por cento, a poupança fica em meio por cento ao mês, mais a tê érre."
+    },
+    {
+     "texto": "Já o Tesouro Selic acompanha os 13,75%.",
+     "voz": "Já o Tesouro Sélic acompanha os treze e setenta e cinco."
+    },
+    {
+     "texto": "Já quem deve paga caro: cartão e cheque especial cobram bem acima da Selic.",
+     "voz": "Já quem deve paga caro: cartão e cheque especial cobram bem acima da Sélic."
+    },
+    {
+     "texto": "Uma proteção: desde 2024, os juros do rotativo não podem passar do valor da dívida.",
+     "voz": "Uma proteção: desde dois mil e vinte e quatro, os juros do rotativo não podem passar do valor da dívida."
+    },
+    {
+     "texto": "Cem reais devidos viram, no máximo, duzentos."
+    }
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {
+    "titulo": "Dólar",
+    "valor": "R$ 5,75",
+    "sub": "fechamento da semana passada",
+    "cor": [
+     98,
+     194,
+     163
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Então, na sexta, a gente vê se o dólar acreditou."
+    },
+    {
+     "texto": "Ele fechou a semana passada em R$ 5,75.",
+     "voz": "Ele fechou a semana passada em cinco reais e setenta e cinco centavos."
+    }
+   ]
+  },
+  {
+   "visual": "fecho",
+   "fecho": {
+    "proximo": "Capítulo 2",
+    "quando": "sexta, 18/12",
+    "sobre": "o dólar da semana",
+    "pedido": "salvar",
+    "pedido_na_fala": 0,
+    "pedido_texto": "Salva pra conferir na sexta."
+   },
+   "falas": [
+    {
+     "texto": "Salva pra conferir."
+    }
+   ]
   }
+ ],
+ "capa": {
+  "cena": 1,
+  "t": 30.0,
+  "titulo": "Babilônia já anotava o preço da comida",
+  "sub": "e o juro da prata durou mil anos"
+ }
 }
