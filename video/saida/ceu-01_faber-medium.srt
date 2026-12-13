@@ -1,31 +1,31 @@
 1
-00:00:00,350 --> 00:00:02,668
+00:00:00,350 --> 00:00:02,688
 Tem três luzes acordando antes de você.
 
 2
-00:00:03,568 --> 00:00:06,117
+00:00:03,588 --> 00:00:06,176
 São planetas: Vênus, Júpiter e Marte.
 
 3
-00:00:06,217 --> 00:00:08,738
+00:00:06,276 --> 00:00:08,840
 Estão ali toda madrugada deste fim de ano.
 
 4
-00:00:12,568 --> 00:00:17,660
+00:00:12,588 --> 00:00:17,732
 Mas no domingo, dia 27, eles recebem visita: a Lua passa perto de Júpiter.
 
 5
-00:00:17,760 --> 00:00:19,430
+00:00:17,832 --> 00:00:19,468
 E na segunda, perto de Marte.
 
 6
-00:00:22,568 --> 00:00:26,203
+00:00:22,588 --> 00:00:26,261
 Então, em 6 de fevereiro, a Lua vai fazer uma visita bem maior.
 
 7
-00:00:26,303 --> 00:00:28,646
+00:00:26,361 --> 00:00:28,720
 A quem? No próximo capítulo.
 
 8
-00:00:29,746 --> 00:00:31,277
+00:00:29,820 --> 00:00:31,316
 Manda pra quem acorda cedo.
