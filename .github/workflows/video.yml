@@ -1,0 +1,61 @@
+name: Montar vídeo
+
+# Monta um episódio em vídeo vertical com voz sintética aberta (Piper).
+# Teste: roda nas branches claude/** e grava o resultado em video/saida/ na própria branch.
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: "Arquivo do episódio"
+        default: "video/episodios/ceu-01.json"
+  push:
+    branches: ["claude/**"]
+    paths: ["video/montar.py", "video/conferir.py", "video/episodios/**", ".github/workflows/video.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    env:
+      EPISODIO: ${{ github.event.inputs.episodio || 'video/episodios/ceu-01.json' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          pip install -q piper-tts ephem numpy pillow faster-whisper num2words
+      - name: Baixar vozes abertas em português (Piper)
+        run: |
+          mkdir -p vozes
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR
+          for v in faber/medium cadu/medium jeff/medium edresson/low; do
+            nome="pt_BR-${v%/*}-${v#*/}"
+            curl -fsSL "$base/$v/$nome.onnx" -o "vozes/$nome.onnx" \
+              && curl -fsSL "$base/$v/$nome.onnx.json" -o "vozes/$nome.onnx.json" \
+              && curl -fsSL "$base/$v/MODEL_CARD" -o "vozes/$nome.MODEL_CARD" \
+              || { echo "sem $nome"; rm -f vozes/$nome.*; }
+          done
+          ls -la vozes
+      - name: Montar uma versão por voz
+        run: |
+          id=$(python -c "import json,sys;print(json.load(open('$EPISODIO'))['id'])")
+          mkdir -p video/saida
+          for m in vozes/*.onnx; do
+            v=$(basename "$m" .onnx)
+            python video/montar.py "$EPISODIO" --modelo "$m" --nome "${id}_${v#pt_BR-}"
+          done
+          for c in vozes/*.MODEL_CARD; do cp "$c" "video/saida/licenca-$(basename "$c" .MODEL_CARD).txt"; done
+      - name: Conferir a narração com o Whisper
+        run: python video/conferir.py "$EPISODIO" video/saida
+      - name: Guardar o resultado na branch
+        run: |
+          rm -f video/saida/*_voz.wav
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video/saida
+          git commit -m "Vídeo de teste montado pelo Actions" || exit 0
+          git push

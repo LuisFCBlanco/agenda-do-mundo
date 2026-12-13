@@ -1,0 +1,29 @@
+{
+  "id": "ceu-01",
+  "serie": "Céu: O trio da madrugada",
+  "titulo": "A visita",
+  "postar_em": "2026-12-23",
+  "local": {"nome": "Lorena (SP)", "lat": -22.73, "lon": -45.12, "altitude_m": 530},
+  "fuso": -3,
+  "ceu_hora": "2026-12-27 04:49",
+  "visitas": [
+    {"alvo": "Júpiter", "quando": "2026-12-27 04:49", "etiqueta": "27/12, 4h49"},
+    {"alvo": "Marte", "quando": "2026-12-28 04:50", "etiqueta": "28/12, 4h50"}
+  ],
+  "cenas": [
+    {"visual": "abertura", "som": "grilos", "min_s": 3,
+     "falas": [{"texto": "Tem três luzes acordando antes de você."}]},
+    {"visual": "etiquetas", "som": "grilos_baixando", "min_s": 9,
+     "falas": [{"texto": "São planetas: Vênus, Júpiter e Marte."},
+               {"texto": "Estão ali toda madrugada deste fim de ano."}]},
+    {"visual": "visita", "som": "sintetizador", "min_s": 10,
+     "falas": [{"texto": "Mas no domingo, dia 27, eles recebem visita: a Lua passa perto de Júpiter.",
+                "voz": "Mas no domingo, dia vinte e sete, eles recebem visita: a Lua passa perto de Júpiter."},
+               {"texto": "E na segunda, perto de Marte."}]},
+    {"visual": "despedida", "som": "silencio_no_fim", "min_s": 8, "texto_grande": "6/2",
+     "falas": [{"texto": "Então, em 6 de fevereiro, a Lua vai fazer uma visita bem maior.",
+                "voz": "Então, em seis de fevereiro, a Lua vai fazer uma visita bem maior."},
+               {"texto": "A quem? No próximo capítulo."},
+               {"texto": "Manda pra quem acorda cedo.", "pausa_antes_s": 1.0}]}
+  ]
+}
