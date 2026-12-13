@@ -214,7 +214,8 @@ a{color:var(--accent)}
     const nomeDe=id=>(cat.regioes.find(r=>r.id===id)||{}).nome||id;
     meu.cidades.filter(c=>c!==cid).forEach(c=>{const d=el('div',{className:'linha'},esc(nomeDe(c))+' ');const t=el('button',{type:'button',className:'mini'},'Tirar');t.addEventListener('click',()=>{meu.cidades=meu.cidades.filter(x=>x!==c);salvaMeu();renderOutras();});d.appendChild(t);oc.appendChild(d);});
     if(meu.cidades.filter(c=>c!==cid).length<3){const so=el('select',{'aria-label':'Outra cidade'});so.appendChild(el('option',{value:''},'Somar uma cidade'));
-      cat.regioes.filter(r=>r.id!==cid&&!meu.cidades.includes(r.id)).sort((a,b)=>a.nome.localeCompare(b.nome)).forEach(r=>so.appendChild(el('option',{value:r.id},esc(r.nome+(r.pais==='BR'?' ('+r.uf+')':' · '+r.pais_nome)))));
+      const gs={};cat.regioes.filter(r=>r.id!==cid&&!meu.cidades.includes(r.id)).forEach(r=>{const k=r.pais==='BR'?'Brasil · '+r.uf:r.pais_nome;(gs[k]=gs[k]||[]).push(r);});
+      Object.keys(gs).sort((a,b)=>(a.startsWith('Brasil')?0:1)-(b.startsWith('Brasil')?0:1)||a.localeCompare(b)).forEach(k=>{const og=document.createElement('optgroup');og.label=k;gs[k].sort((a,b)=>a.nome.localeCompare(b.nome)).forEach(r=>og.appendChild(el('option',{value:r.id},esc(r.nome))));so.appendChild(og);});
       so.addEventListener('change',()=>{if(!so.value)return;meu.cidades=[...meu.cidades.filter(c=>c!==cid),so.value];salvaMeu();if(modo!=='areas'){modo='areas';mem.set('modo',modo);tudo();}else renderOutras();});oc.appendChild(so);}
     box.appendChild(oc);
   }
