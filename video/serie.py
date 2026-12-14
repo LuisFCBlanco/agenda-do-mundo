@@ -971,7 +971,12 @@ def main():
     base = os.path.join(args.saida, nome)
 
     horizontal = ep.get("formato") == "horizontal"
-    LW, LH = (HW, HH) if horizontal else (W, H)
+    imersivo = ep.get("formato") == "imersivo"
+    LW, LH = (HW, HH) if horizontal or imersivo else (W, H)
+    gerar = quadros
+    if imersivo:
+        import imersivo as mod_imersivo
+        gerar = mod_imersivo.quadros
 
     if args.capa:
         if horizontal:
@@ -984,7 +989,7 @@ def main():
 
     if args.quadros:
         alvos = {int(float(s) * FPS) for s in args.quadros.split(",")}
-        for k, q in zip(sorted(alvos), quadros(ep, cenas, total, alvos)):
+        for k, q in zip(sorted(alvos), gerar(ep, cenas, total, alvos)):
             Image.frombytes("RGB", (LW, LH), q).save(f"{base}_{k / FPS:05.1f}s.png")
         print(f"{total:.1f} s; cenas: " + ", ".join(f"{c['visual']}@{c['ini']:.1f}" for c in cenas))
         return
@@ -1001,7 +1006,7 @@ def main():
            "-crf", str(ep.get("crf", 20)), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-shortest",
            "-movflags", "+faststart", base + ".mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for q in quadros(ep, cenas, total):
+    for q in gerar(ep, cenas, total):
         p.stdin.write(q)
     p.stdin.close()
     if p.wait() != 0:

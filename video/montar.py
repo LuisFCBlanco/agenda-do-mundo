@@ -243,10 +243,37 @@ def suave(t, a, b):
 
 # ---------------------------------------------------------------- voz
 
+_KOKORO = None
+
+
+def kokoro(texto, voz):
+    """Voz Kokoro (modelo aberto, Apache 2.0), vozes pf_dora, pm_alex e pm_santa em português do Brasil."""
+    global _KOKORO
+    if _KOKORO is None:
+        from kokoro import KPipeline
+        _KOKORO = KPipeline(lang_code="p")
+    vel = float(os.environ.get("KOKORO_VEL", "1.1"))
+    partes = []
+    for r in _KOKORO(texto, voice=voz, speed=vel):
+        audio = getattr(r, "audio", None)
+        if audio is None:
+            audio = r[2]
+        if audio is not None:
+            partes.append(np.asarray(audio.cpu().numpy() if hasattr(audio, "cpu") else audio, np.float32))
+    a24 = np.concatenate(partes) if partes else np.zeros(2400, np.float32)
+    x = np.arange(int(len(a24) * SR / 24000)) * 24000 / SR
+    return np.interp(x, np.arange(len(a24)), a24).astype(np.float32)
+
+
 def sintetizar(texto, modelo, escala):
     if not modelo:
         dur = len(texto.split()) / (2.6 / escala) + 0.2
         return np.zeros(int(dur * SR), np.float32)
+    if modelo.startswith("kokoro:"):
+        a = kokoro(texto, modelo.split(":", 1)[1])
+        limiar = 0.01 * max(np.abs(a).max(), 1e-6)
+        idx = np.where(np.abs(a) > limiar)[0]
+        return a[max(0, idx[0] - 800): idx[-1] + 2400] if len(idx) else a
     with tempfile.TemporaryDirectory() as tmp:
         bruto = os.path.join(tmp, "v.wav")
         subprocess.run([sys.executable, "-m", "piper", "-m", modelo, "-f", bruto,
@@ -320,7 +347,7 @@ def linha_do_tempo(ep, modelo, escala):
             d = len(audio) / SR
             falas.append({"texto": fala["texto"], "ini": cursor, "fim": cursor + d, "audio": audio})
             cursor += d + 0.18
-        fim = max(inicio + cena.get("min_s", 0), cursor + 0.1)
+        fim = max(inicio + cena.get("min_s", 0), cursor + 0.1 + cena.get("cauda_s", 0))
         cenas.append({**cena, "ini": inicio, "fim": fim, "falas_t": falas})
         t = fim
     return cenas, t + 1.2

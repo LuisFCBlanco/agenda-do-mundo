@@ -11,9 +11,12 @@ on:
       vozes:
         description: "Vozes do Piper (padrão: Faber, escolhida em 13/12/2026)"
         default: "faber/medium"
+      kokoro:
+        description: "Vozes Kokoro para comparar (aberta, Apache 2.0), ex.: pm_alex pm_santa pf_dora; vazio = nenhuma"
+        default: ""
   push:
     branches: ["claude/**"]
-    paths: ["video/montar.py", "video/serie.py", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
+    paths: ["video/montar.py", "video/serie.py", "video/imersivo.py", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
 
 permissions:
   contents: write
@@ -24,13 +27,14 @@ jobs:
     env:
       EPISODIOS: ${{ github.event.inputs.episodios || 'video/episodios/festas-01.json video/episodios/festas-01-fb.json video/episodios/economia-01.json' }}
       VOZES: ${{ github.event.inputs.vozes || 'faber/medium' }}
+      KOKORO: ${{ github.event.inputs.kokoro || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: |
-          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core fonts-dejavu-extra
           sudo apt-get install -y -q fonts-inter || echo "sem Inter, fica a DejaVu"
           pip install -q piper-tts ephem numpy pillow faster-whisper num2words
       - name: Baixar vozes abertas em português (Piper)
@@ -45,6 +49,14 @@ jobs:
               || { echo "sem $nome"; rm -f vozes/$nome.*; }
           done
           ls -la vozes
+      - name: Instalar a voz Kokoro (só quando pedida)
+        if: env.KOKORO != ''
+        run: |
+          sudo apt-get install -y -q espeak-ng
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro soundfile
+          for v in $KOKORO; do touch "vozes/kokoro-$v.kokoro"; done
+          curl -fsSL https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md -o vozes/kokoro.MODEL_CARD || true
       - name: Montar uma versão por voz
         run: |
           mkdir -p video/saida
@@ -55,13 +67,18 @@ jobs:
               v=$(basename "$m" .onnx)
               python "$prog" "$ep" --modelo "$m" --nome "${id}_${v#pt_BR-}"
             done
+            for m in vozes/*.kokoro; do
+              [ -e "$m" ] || continue
+              v=$(basename "$m" .kokoro)
+              python "$prog" "$ep" --modelo "kokoro:${v#kokoro-}" --nome "${id}_${v}"
+            done
           done
           for c in vozes/*.MODEL_CARD; do cp "$c" "video/saida/licenca-$(basename "$c" .MODEL_CARD).txt"; done
       - name: Conferir a narração com o Whisper
         run: |
           for ep in $EPISODIOS; do python video/conferir.py "$ep" video/saida; done
           # com uma voz só, o vídeo escolhido já está em <id>.mp4: não guarda duas cópias
-          if [ "$(ls vozes/*.onnx | wc -l)" = 1 ]; then
+          if [ "$(ls vozes/*.onnx vozes/*.kokoro 2>/dev/null | wc -l)" = 1 ]; then
             v=$(basename vozes/*.onnx .onnx); rm -f video/saida/*_"${v#pt_BR-}".mp4
           fi
       - name: Guardar uma cópia como artefato (para vídeo grande)

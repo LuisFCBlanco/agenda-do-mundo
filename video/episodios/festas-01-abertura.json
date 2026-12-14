@@ -1,0 +1,116 @@
+{
+ "id": "festas-01-abertura",
+ "selo": "FESTAS · episódio 1 de 8",
+ "titulo": "Por que o escuro pede fogo",
+ "formato": "imersivo",
+ "crf": 22,
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "grave",
+ "cenas": [
+  {
+   "visual": "quarto",
+   "local": "Estocolmo · 13 de dezembro · 6h",
+   "falas": [
+    {
+     "texto": "Treze de dezembro, seis da manhã, em Estocolmo."
+    },
+    {
+     "texto": "Lá fora ainda é noite fechada."
+    },
+    {
+     "texto": "Uma menina de vestido branco entra no quarto escuro com uma coroa de velas acesas na cabeça."
+    },
+    {
+     "texto": "É a noite de Luzia. E os suecos diziam que essa era a noite mais longa do ano."
+    }
+   ]
+  },
+  {
+   "visual": "dois_dias",
+   "falas": [
+    {
+     "texto": "Só que ela não é."
+    },
+    {
+     "texto": "A noite mais longa cai no dia 21. Faltam oito dias.",
+     "voz": "A noite mais longa cai no dia vinte e um. Faltam oito dias."
+    },
+    {
+     "texto": "Parece um erro de tradição."
+    }
+   ]
+  },
+  {
+   "visual": "poema",
+   "local": "Inglaterra · século 17",
+   "falas": [
+    {
+     "texto": "Antes de concluir isso, olha este poema."
+    },
+    {
+     "texto": "Inglaterra, século 17. O poeta John Donne escreve sobre o dia de Santa Luzia.",
+     "voz": "Inglaterra, século dezessete. O poeta John Donne escreve sobre o dia de Santa Luzia."
+    },
+    {
+     "texto": "E no título ele crava: o dia mais curto do ano."
+    }
+   ]
+  },
+  {
+   "visual": "engano",
+   "falas": [
+    {
+     "texto": "Dois povos, separados por um mar, com o mesmo engano."
+    },
+    {
+     "texto": "Ou então não era engano."
+    }
+   ]
+  },
+  {
+   "visual": "pistas",
+   "falas": [
+    {
+     "texto": "Para resolver isso, a gente vai seguir três pistas."
+    },
+    {
+     "texto": "Um túmulo de cinco mil anos na Irlanda."
+    },
+    {
+     "texto": "Um almanaque romano escrito para um cristão rico."
+    },
+    {
+     "texto": "E um erro de onze minutos que ninguém percebeu por mil anos."
+    }
+   ],
+   "cauda_s": 2.6
+  },
+  {
+   "visual": "brasil",
+   "falas": [
+    {
+     "texto": "E no fim você vai ver que, aqui no Brasil, a gente comemora as duas metades dessa história todo ano, sem saber."
+    }
+   ]
+  },
+  {
+   "visual": "pergunta",
+   "titulo": "Por que o escuro pede fogo",
+   "selo": "FESTAS · episódio 1",
+   "falas": [
+    {
+     "texto": "Mas primeiro, a pergunta que tirava o sono dessa gente."
+    },
+    {
+     "texto": "O que o céu faz em dezembro?"
+    }
+   ],
+   "cauda_s": 4.0
+  }
+ ]
+}
