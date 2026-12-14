@@ -127,7 +127,7 @@
       diasDaLua(A,r.nak,hoje,new Date(hoje.getTime()+ANOS_LUA*ANO)).forEach(j=>{const dia=diaLocal(new Date((j.ini.getTime()+j.fim.getTime())/2),tz);
         ev('dasa-lua-'+iso(dia),dia,'🌙 A Lua volta à sua nakṣatra, '+n[0],
           'Das '+horaLocal(j.ini,tz)+' às '+horaLocal(j.fim,tz)+', a Lua passa pela mesma mansão em que estava quando você nasceu.\n\n'+
-          n[0]+' quer dizer '+n[1]+'. É regida por '+n[2]+' e tem como símbolo '+n[3]+'.'+(n[4]?' No céu, é a região de '+n[4]+'.':'')+'\n\n'+
+          n[0]+' quer dizer '+n[1]+'. É regida por '+n[2]+'. O símbolo dela é '+n[3]+'.'+(n[4]?' No céu, é a região de '+n[4]+'.':'')+'\n\n'+
           'No Jyotish, este é o seu janma tārā, a primeira das nove "estrelas" contadas a partir da nakṣatra do nascimento. A tradição o trata como dia em que a mente está mais em casa e pede cuidado: bom para cuidar do corpo e rever, não para começar coisa grande.\n\n'+
           'No céu de verdade: a Lua volta ao mesmo ponto entre as estrelas a cada 27,3 dias, o mês sideral. É desse ritmo que nascem as 27 mansões.\n\n'+CONTA);});}
     L.push('END:VCALENDAR');
@@ -155,7 +155,7 @@
       const [y,mo,d]=dv.split('-').map(Number),[h,mi]=hv.split(':').map(Number);
       const nasc=utc(y,mo,d,h,mi,$('dsFuso').value),r=calcula(nasc,A),agora=new Date(),x=onde(r,agora),n=NAKTXT[r.nak];
       const lua=diasDaLua(A,r.nak,agora,new Date(agora.getTime()+40*DIA))[0],px=proxima(r,agora);
-      let html='<h3>Sua Lua nasceu em '+esc(n[0])+'</h3><p class="r">'+esc(n[0])+' quer dizer '+esc(n[1])+'. É regida por '+esc(n[2])+' e tem como símbolo '+esc(n[3])+'.'+(n[4]?' No céu, é a região de '+esc(n[4])+'.':'')+' Fica em '+RASHI[r.rashi]+', a '+(r.lon%30).toFixed(1).replace('.',',')+'° do começo do signo.</p>';
+      let html='<h3>Sua Lua nasceu em '+esc(n[0])+'</h3><p class="r">'+esc(n[0])+' quer dizer '+esc(n[1])+'. É regida por '+esc(n[2])+'. O símbolo dela é '+esc(n[3])+'.'+(n[4]?' No céu, é a região de '+esc(n[4])+'.':'')+' Fica em '+RASHI[r.rashi]+', a '+(r.lon%30).toFixed(1).replace('.',',')+'° do começo do signo.</p>';
       if(lua)html+='<p><b>🌙 A Lua volta à sua nakṣatra '+faltam(lua.ini)+'</b>, das '+horaLocal(lua.ini,aqui)+' às '+horaLocal(lua.fim,aqui)+'. Isso acontece a cada 27 dias, e cada volta vai para o calendário.</p>';
       if(x){html+='<div class="item"></div><h3>Você está em '+curto(x.m.i)+' / '+curto(x.a.i)+' / '+curto(x.p.i)+'</h3>'+par(linhaFases(x));
         if(px)html+='<p><b>A próxima subfase, '+de(px.i)+', começa '+faltam(px.ini)+'</b> ('+fmt(px.ini)+').</p>';
