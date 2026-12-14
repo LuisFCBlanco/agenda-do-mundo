@@ -1,6 +1,6 @@
 name: Montar vídeo
 
-# Monta um episódio em vídeo vertical com voz sintética aberta (Piper).
+# Monta episódios em vídeo (vertical, ou horizontal quando o episódio pede) com voz sintética aberta (Piper).
 # Teste: roda nas branches claude/** e grava o resultado em video/saida/ na própria branch.
 on:
   workflow_dispatch:
@@ -64,9 +64,17 @@ jobs:
           if [ "$(ls vozes/*.onnx | wc -l)" = 1 ]; then
             v=$(basename vozes/*.onnx .onnx); rm -f video/saida/*_"${v#pt_BR-}".mp4
           fi
+      - name: Guardar uma cópia como artefato (para vídeo grande)
+        uses: actions/upload-artifact@v4
+        with:
+          name: saida
+          path: video/saida/
+          retention-days: 7
       - name: Guardar o resultado na branch
         run: |
           rm -f video/saida/*_voz.wav
+          # o GitHub recusa arquivo acima de 100 MB: esse fica só no artefato
+          find video/saida -type f -size +95M -print -delete
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add video/saida

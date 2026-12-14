@@ -173,9 +173,10 @@ def v_globo(camada, cena, tl, dur, ctx):
     if g.get("nota"):
         d.text((W / 2, cy + R + 50), g["nota"], font=fonte(28, False), anchor="mm",
                fill=CINZA + (int(255 * suave(tl, giro, giro + 0.6)),))
-    if cena.get("roma"):
+    if cena.get("roma") is not None:
         o = suave(tl, marcas[cena["roma"]], marcas[cena["roma"]] + 0.6)
-        roma(camada, 850, cy - R + 30, 110, o)
+        rx, ry = cena.get("roma_pos", (850, cy - R + 30))
+        roma(camada, rx, ry, 110, o)
 
 
 # ---------------------------------------------------------------- velas, romã, calendário
@@ -505,6 +506,233 @@ def v_moedas(camada, cena, tl, dur, ctx):
                fill=CINZA + (int(255 * suave(tl, 0.3, 1.0)),))
 
 
+# ---------------------------------------------------------------- horizonte, túmulo, pergaminho
+
+AZ_CACHE = {}
+
+
+def azimute_nascer(lat, lon, data):
+    """Azimute (graus) do nascer do Sol nessa data, com refração, calculado com ephem."""
+    chave = (lat, lon, data)
+    if chave not in AZ_CACHE:
+        import ephem
+        o = ephem.Observer()
+        o.lat, o.lon, o.horizon = str(lat), str(lon), "-0:50"
+        o.date = data
+        o.date = o.next_rising(ephem.Sun())
+        AZ_CACHE[chave] = math.degrees(ephem.Sun(o).az)
+    return AZ_CACHE[chave]
+
+
+def v_horizonte(camada, cena, tl, dur, ctx):
+    """Onde o Sol nasce no horizonte: pontos do outono escorregando para o sul e parando em dezembro.
+    Depois, uma lupa compara o quanto o ponto anda de 18 a 25/12 com a largura do Sol."""
+    hz = cena["horizonte"]
+    lat, lon = hz["lugar"]
+    m = ctx["marcas"]
+    d = Draw(camada)
+    y_h = 980
+    # céu de madrugada e chão
+    for i in range(0, 520, 8):
+        a = int(150 * (i / 520) ** 1.6)
+        d.rectangle((60, y_h - i - 8, W - 60, y_h - i), fill=(40, 60, 96, a))
+    d.rectangle((60, y_h, W - 60, y_h + 120), fill=(22, 30, 26, 255))
+    d.line((60, y_h, W - 60, y_h), fill=(98, 194, 163, 200), width=3)
+    zoom = suave(tl, m[hz.get("zoom_na_fala", 4)] - 0.2, m[hz.get("zoom_na_fala", 4)] + 0.8)
+    d.text((90, y_h + 60), "leste", font=fonte(30, False), anchor="lm", fill=CINZA + (int(220 * (1 - zoom)),))
+    d.text((W - 90, y_h + 60), "sudeste", font=fonte(30, False), anchor="rm", fill=CINZA + (int(220 * (1 - zoom)),))
+    datas = hz["datas"]
+    az = [azimute_nascer(lat, lon, dt) for dt, _ in datas]
+    a0, a1 = min(az) - 3, max(az) + 3
+    sol = sprite_brilho(14, (255, 214, 140), 1.0)
+    passo = max(0.35, (m[min(2, len(m) - 1)] - 0.2) / max(1, len(datas)))
+    for i, ((dt, rot), a) in enumerate(zip(datas, az)):
+        o = suave(tl, 0.4 + i * passo, 0.8 + i * passo) * (1 - zoom)
+        if o <= 0:
+            continue
+        x = 90 + (a - a0) / (a1 - a0) * (W - 180)
+        colar(camada, sol, x, y_h - 6, o)
+        if rot:
+            dd = Draw(camada)
+            dd.text((x, y_h - 70 - (i % 2) * 44), rot, font=fonte(30), anchor="mm", fill=CLARO + (int(255 * o),))
+    if zoom > 0:
+        d = Draw(camada)
+        a = int(255 * zoom)
+        # o Sol em tamanho de lupa: 0,53 grau de largura
+        px_grau = 900
+        r = 0.265 * px_grau
+        cx, cy = W / 2, y_h - r - 40
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 196, 110, int(70 * zoom)),
+                  outline=(255, 214, 140, a), width=5)
+        a18 = azimute_nascer(lat, lon, hz.get("de", "2026/12/18"))
+        amax = max(azimute_nascer(lat, lon, f"2026/12/{dd_}") for dd_ in range(18, 26))
+        larg = max(6, (amax - a18) * px_grau)
+        d.rectangle((cx - larg / 2, y_h - 12, cx + larg / 2, y_h + 12), fill=VERMELHO + (a,))
+        d.line((cx - r, y_h - 30, cx - r, y_h - 50), fill=OURO + (a,), width=3)
+        d.line((cx + r, y_h - 30, cx + r, y_h - 50), fill=OURO + (a,), width=3)
+        d.text((cx, y_h + 70), hz.get("rotulo_zoom", ""), font=fonte(34), anchor="mm", fill=CLARO + (a,))
+        d.text((cx, cy - r - 40), "largura do Sol: meio grau", font=fonte(32, False), anchor="mm",
+               fill=OURO + (a,))
+    if hz.get("nota"):
+        d = Draw(camada)
+        d.text((W / 2, 1230), hz["nota"], font=fonte(28, False), anchor="mm",
+               fill=CINZA + (int(255 * suave(tl, 0.3, 1.0)),))
+
+
+def v_tumulo(camada, cena, tl, dur, ctx):
+    """Corte de Newgrange: monte, corredor subindo até a câmara, abertura sobre a porta e o feixe."""
+    tm = cena.get("tumulo", {})
+    m = ctx["marcas"]
+    d = Draw(camada)
+    y_chao = 1080
+    # monte
+    d.pieslice((140, y_chao - 360, 1080 - 60, y_chao + 360), 180, 360, fill=(70, 84, 60, 255),
+               outline=(120, 140, 100, 255), width=4)
+    d.rectangle((40, y_chao, W - 40, y_chao + 60), fill=(40, 46, 36, 255))
+    # corredor de pedra subindo para a câmara
+    xe, ye = 250, y_chao - 40           # entrada
+    xc, yc = 760, y_chao - 120          # câmara
+    d.polygon([(xe, ye - 46), (xc - 60, yc - 40), (xc - 60, yc + 34), (xe, ye + 14)], fill=(18, 20, 22, 255))
+    d.ellipse((xc - 90, yc - 110, xc + 90, yc + 60), fill=(18, 20, 22, 255))
+    # abertura em cima da porta
+    d.rectangle((xe - 6, ye - 96, xe + 40, ye - 70), fill=(18, 20, 22, 255))
+    # Sol nascendo à esquerda
+    luz = 0.0
+    for ini, fim in tm.get("luz", [[2, 99]]):
+        a_ini = m[min(ini, len(m) - 1)]
+        a_fim = m[fim] if fim < len(m) else dur + 9
+        luz = max(luz, suave(tl, a_ini - 0.1, a_ini + 1.4) * (1 - suave(tl, a_fim - 0.3, a_fim + 0.4)))
+    colar(camada, sprite_brilho(22, (255, 200, 120), 1.0), 90, y_chao - 30 - 40 * luz, 0.3 + 0.7 * luz)
+    if luz > 0:
+        feixe = Image.new("RGBA", camada.size, (0, 0, 0, 0))
+        df = Draw(feixe)
+        a = int(200 * luz)
+        df.polygon([(90, y_chao - 70 - 40 * luz), (xe + 30, ye - 92), (xc + 20, yc - 10),
+                    (xc + 10, yc + 20), (xe + 30, ye - 72)], fill=(255, 214, 130, a))
+        df.ellipse((xc - 70, yc - 60, xc + 70, yc + 40), fill=(255, 220, 150, int(160 * luz)))
+        camada.alpha_composite(feixe)
+        d = Draw(camada)
+    f = fonte(32)
+    o = suave(tl, 0.4, 1.0)
+    for txt, x, y, anc in ((tm.get("rotulo_abertura", "abertura"), xe - 20, ye - 180, "lm"),
+                           (tm.get("rotulo_corredor", "corredor"), (xe + xc) / 2, y_chao + 110, "mm"),
+                           (tm.get("rotulo_camara", "câmara"), xc + 40, yc - 170, "mm")):
+        d.text((x, y), txt, font=f, anchor=anc, fill=CLARO + (int(255 * o),))
+    d.line((xe + 10, ye - 140, xe + 16, ye - 100), fill=CLARO + (int(200 * o),), width=3)
+    d.line((xc + 30, yc - 140, xc + 10, yc - 100), fill=CLARO + (int(200 * o),), width=3)
+    if tm.get("nota"):
+        d.text((W / 2, 1250), tm["nota"], font=fonte(28, False), anchor="mm", fill=CINZA + (int(255 * o),))
+
+
+def n_linhas(d, texto, f, larg_max):
+    linhas, atual = 1, ""
+    for p in texto.split():
+        teste = (atual + " " + p).strip()
+        if d.textlength(teste, font=f) <= larg_max or not atual:
+            atual = teste
+        else:
+            linhas += 1; atual = p
+    return linhas
+
+
+def v_pergaminho(camada, cena, tl, dur, ctx):
+    """Página antiga com linhas que entram uma a uma; a tradução vem embaixo de cada linha."""
+    pg = cena["pergaminho"]
+    m = ctx["marcas"]
+    d = Draw(camada)
+    o = suave(tl, 0.1, 0.6)
+    blocos = []
+    for ln in pg["linhas"]:
+        tam = ln.get("tam", 48)
+        f = fonte(tam, ln.get("destaque", False) or tam >= 50)
+        h_txt = n_linhas(d, ln["texto"], f, 820) * tam * 1.25
+        h_sub = n_linhas(d, ln["sub"], fonte(30, False), 820) * 38 + 14 if ln.get("sub") else 0
+        blocos.append((ln, f, h_txt, h_sub))
+    corpo = sum(h + s_ + 36 for _, _, h, s_ in blocos)
+    alt = 150 + corpo + (80 if pg.get("fonte") else 30)
+    x0, x1 = 90, W - 90
+    y0 = max(430, 830 - alt / 2)
+    y1 = y0 + alt
+    d.rounded_rectangle((x0, y0, x1, y1), 24, fill=(228, 214, 178, int(245 * o)),
+                        outline=(150, 120, 70, int(255 * o)), width=5)
+    escuro = (52, 38, 24)
+    caixa_texto(d, pg["titulo"], fonte(36), W / 2, y0 + 62, escuro, None, o, 820)
+    d.line((x0 + 60, y0 + 115, x1 - 60, y0 + 115), fill=(150, 120, 70, int(255 * o)), width=2)
+    y = y0 + 150
+    for ln, f, h_txt, h_sub in blocos:
+        mk = m[min(ln.get("na_fala", 0), len(m) - 1)]
+        oi = suave(tl, mk, mk + 0.5)
+        cor = (150, 30, 30) if ln.get("destaque") else escuro
+        if oi > 0:
+            caixa_texto(d, ln["texto"], f, W / 2, y + h_txt / 2, cor, None, oi, 820)
+            if ln.get("sub"):
+                caixa_texto(d, ln["sub"], fonte(30, False), W / 2, y + h_txt + 8 + (h_sub - 14) / 2,
+                            (96, 80, 60), None, oi, 820)
+        y += h_txt + h_sub + 36
+    if pg.get("fonte"):
+        d.text((W / 2, y1 - 40), pg["fonte"], font=fonte(26, False), anchor="mm", fill=(110, 90, 66, int(255 * o)))
+
+
+# ---------------------------------------------------------------- formato horizontal (YouTube)
+
+HW, HH = 1920, 1080
+RECORTE = (0, 380, 1080, 1300)      # faixa do quadro vertical onde ficam os desenhos
+COLUNA = (452, 18, 1015, 865)       # x, y, largura, altura da faixa no quadro horizontal
+
+
+def fundo_h():
+    y = np.linspace(0, 1, HH)[:, None, None]
+    topo, baixo = np.array([6, 9, 16]), np.array([14, 22, 30])
+    arr = np.broadcast_to(topo + (baixo - topo) * y, (HH, HW, 3)).astype(np.uint8)
+    return Image.fromarray(arr).convert("RGBA")
+
+
+def painel_capitulos(d, ep, atual, cor):
+    d.text((40, 70), ep["selo"], font=fonte(26), anchor="lm", fill=cor + (255,))
+    caixa = fonte(40)
+    palavras, linhas, lin = ep["titulo"].split(), [], ""
+    for p in palavras:
+        if d.textlength((lin + " " + p).strip(), font=caixa) <= 390:
+            lin = (lin + " " + p).strip()
+        else:
+            linhas.append(lin); lin = p
+    linhas.append(lin)
+    for i, l in enumerate(linhas):
+        d.text((40, 130 + i * 50), l, font=caixa, anchor="lm", fill=CLARO + (255,))
+    y = 150 + len(linhas) * 50 + 30
+    for i, nome in enumerate(ep.get("capitulos", [])):
+        tam = 25
+        while tam > 18 and d.textlength(nome, font=fonte(tam, i == atual)) > 360:
+            tam -= 1
+        if i == atual:
+            d.rounded_rectangle((28, y - 24, 440, y + 24), 14, fill=(10, 14, 22, 220), outline=cor + (255,), width=2)
+            corl = cor
+        else:
+            corl = CLARO if i < atual else CINZA
+        d.text((48, y), f"{i + 1}", font=fonte(22), anchor="lm", fill=corl + (200,))
+        d.text((80, y), nome, font=fonte(tam, i == atual), anchor="lm", fill=corl + (255 if i <= atual else 170,))
+        y += 56
+
+
+def painel_direito(d, c, tl, cor):
+    lado = c.get("lado")
+    if lado:
+        o = suave(tl, 0.8, 1.6)
+        f = fonte(24, False)
+        palavras, linhas, lin = lado.split(), [], ""
+        for p in palavras:
+            if d.textlength((lin + " " + p).strip(), font=f) <= 380:
+                lin = (lin + " " + p).strip()
+            else:
+                linhas.append(lin); lin = p
+        linhas.append(lin)
+        d.text((1500, 300), "de onde vem", font=fonte(22), anchor="lm", fill=cor + (int(230 * o),))
+        for i, l in enumerate(linhas):
+            d.text((1500, 340 + i * 32), l, font=f, anchor="lm", fill=CINZA + (int(255 * o),))
+    d.text((1880, 70), "Agenda do Mundo", font=fonte(30), anchor="rm", fill=CLARO + (230,))
+    d.text((1880, 112), "@Agenda.Mundo", font=fonte(24, False), anchor="rm", fill=VERDE + (230,))
+
+
 # ---------------------------------------------------------------- fecho
 
 def balao(d, cx, cy, r, cor, a):
@@ -599,10 +827,10 @@ def trilha(cenas, total, acorde):
 
 VISUAIS = {"globo": v_globo, "vela": v_vela, "tres_velas": v_tres_velas, "calendario": v_calendario,
            "tabua_tomate": v_tabua_tomate, "tabua_dividida": v_tabua_dividida, "carta": v_carta, "lista": v_lista,
-           "moedas": v_moedas}
+           "moedas": v_moedas, "horizonte": v_horizonte, "tumulo": v_tumulo, "pergaminho": v_pergaminho}
 
 
-def quadros(ep, cenas, total):
+def quadros(ep, cenas, total, so=None):
     cor = tuple(ep.get("cor", OURO))
     base = fundo()
     f_leg = fonte(54)
@@ -610,8 +838,15 @@ def quadros(ep, cenas, total):
     for i, c in enumerate(cenas):
         if c["visual"] == "globo" and i > 0 and cenas[i - 1]["visual"] == "globo" and "de" not in c["globo"]:
             c["globo"] = {**c["globo"], "de": cenas[i - 1]["globo"]["centro"]}
+    horizontal = ep.get("formato") == "horizontal"
+    if horizontal:
+        base_h, f_leg_h = fundo_h(), fonte(44)
+        atos, atual = [], 0
+        for c in cenas:
+            atual = c.get("ato", atual)
+            atos.append(atual)
     n = int(total * FPS)
-    for k in range(n):
+    for k in (sorted(so) if so else range(n)):
         t = k / FPS
         i = max(j for j, c in enumerate(cenas) if c["ini"] <= t or j == 0)
         c = cenas[i]
@@ -632,6 +867,21 @@ def quadros(ep, cenas, total):
             arr = np.array(camada)
             arr[..., 3] = (arr[..., 3] * o).astype(np.uint8)
             camada = Image.fromarray(arr, "RGBA")
+        if horizontal:
+            img = base_h.copy()
+            faixa = camada.crop(RECORTE).resize(COLUNA[2:], Image.BILINEAR)
+            img.alpha_composite(faixa, COLUNA[:2])
+            txt = Image.new("RGBA", (HW, HH), (0, 0, 0, 0))
+            d = Draw(txt)
+            painel_capitulos(d, ep, atos[i], cor)
+            painel_direito(d, c, tl, cor)
+            for f in c["falas_t"]:
+                if f["ini"] - 0.08 <= t <= f["fim"] + 0.15:
+                    of = suave(t, f["ini"] - 0.08, f["ini"] + 0.08) * (1 - suave(t, f["fim"] + 0.02, f["fim"] + 0.15))
+                    caixa_texto(d, f["texto"], f_leg_h, HW / 2, 975, CLARO, (0, 0, 0, 165), of, 1500)
+            img.alpha_composite(txt)
+            yield img.convert("RGB").tobytes()
+            continue
         img.alpha_composite(camada)
         txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = Draw(txt)
@@ -672,6 +922,37 @@ def capa(ep, cenas):
     return img
 
 
+def capa_h(ep, cenas):
+    """Miniatura do YouTube: desenho à direita, título grande à esquerda."""
+    cor = tuple(ep.get("cor", OURO))
+    c_info = ep.get("capa", {})
+    c = cenas[c_info.get("cena", 0)]
+    ctx = {"marcas": [f["ini"] - c["ini"] for f in c["falas_t"]] or [0.0]}
+    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    VISUAIS[c["visual"]](camada, c, c_info.get("t", 30.0), 60.0, ctx)
+    img = fundo_h()
+    faixa = camada.crop(RECORTE).resize((1170, 997), Image.LANCZOS)
+    img.alpha_composite(faixa, (760, 40))
+    d = Draw(img)
+    d.text((70, 110), ep["selo"], font=fonte(40), anchor="lm", fill=cor + (255,))
+    f = fonte(112)
+    palavras, linhas, lin = c_info.get("titulo", ep["titulo"]).split(), [], ""
+    for p in palavras:
+        if d.textlength((lin + " " + p).strip(), font=f) <= 900:
+            lin = (lin + " " + p).strip()
+        else:
+            linhas.append(lin); lin = p
+    linhas.append(lin)
+    y0 = 540 - len(linhas) * 66
+    for i, l in enumerate(linhas):
+        d.text((70, y0 + i * 132), l, font=f, anchor="lm", fill=CLARO, stroke_width=4, stroke_fill=(6, 9, 16))
+    if c_info.get("sub"):
+        d.text((70, y0 + len(linhas) * 132 + 40), c_info["sub"], font=fonte(52, False), anchor="lm", fill=cor,
+               stroke_width=3, stroke_fill=(6, 9, 16))
+    d.text((70, 1000), "Agenda do Mundo", font=fonte(44), anchor="lm", fill=CLARO)
+    return img
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episodio")
@@ -689,18 +970,22 @@ def main():
     nome = args.nome or ep["id"]
     base = os.path.join(args.saida, nome)
 
+    horizontal = ep.get("formato") == "horizontal"
+    LW, LH = (HW, HH) if horizontal else (W, H)
+
     if args.capa:
-        capa(ep, cenas).convert("RGB").save(base + "_capa.png")
-        print(base + "_capa.png")
+        if horizontal:
+            capa_h(ep, cenas).convert("RGB").save(base + "_capa.jpg", quality=92)
+            print(base + "_capa.jpg")
+        else:
+            capa(ep, cenas).convert("RGB").save(base + "_capa.png")
+            print(base + "_capa.png")
         return
 
     if args.quadros:
         alvos = {int(float(s) * FPS) for s in args.quadros.split(",")}
-        for k, q in enumerate(quadros(ep, cenas, total)):
-            if k in alvos:
-                Image.frombytes("RGB", (W, H), q).save(f"{base}_{k / FPS:05.1f}s.png")
-            if k >= max(alvos):
-                break
+        for k, q in zip(sorted(alvos), quadros(ep, cenas, total, alvos)):
+            Image.frombytes("RGB", (LW, LH), q).save(f"{base}_{k / FPS:05.1f}s.png")
         print(f"{total:.1f} s; cenas: " + ", ".join(f"{c['visual']}@{c['ini']:.1f}" for c in cenas))
         return
 
@@ -711,9 +996,9 @@ def main():
             w.writeframes((np.clip(dados, -1, 1) * 32767).astype(np.int16).tobytes())
     open(base + ".srt", "w", encoding="utf-8").write(srt(cenas))
 
-    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{LW}x{LH}",
            "-r", str(FPS), "-i", "-", "-i", base + ".wav", "-c:v", "libx264", "-preset", "medium",
-           "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-shortest",
+           "-crf", str(ep.get("crf", 20)), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-shortest",
            "-movflags", "+faststart", base + ".mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for q in quadros(ep, cenas, total):
@@ -722,6 +1007,16 @@ def main():
     if p.wait() != 0:
         sys.exit("ffmpeg falhou")
     os.remove(base + ".wav")
+    if ep.get("capitulos"):
+        # capítulos para a descrição do YouTube, com os tempos reais da narração
+        linhas, atual = [], None
+        for c in cenas:
+            if "ato" in c and c["ato"] != atual:
+                atual = c["ato"]
+                s_ = int(c["ini"])
+                linhas.append(f"{s_ // 60}:{s_ % 60:02d} {ep['capitulos'][atual]}")
+        open(base + "_capitulos.txt", "w", encoding="utf-8").write("\n".join(linhas) + "\n")
+        capa_h(ep, cenas).convert("RGB").save(base + "_capa.jpg", quality=92) if horizontal else None
     print(f"{base}.mp4  ({total:.1f} s)")
 
 
