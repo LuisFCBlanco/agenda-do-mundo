@@ -437,7 +437,10 @@ def quadros(ep, cenas, total, so=None):
         if c.get("parte"):
             op = suave(tl, 0.4, 1.0) * (1 - suave(tl, 3.6, 4.2))
             if op > 0.01:
-                d.text((90, HH - 190), c["parte"], font=fonte(40), fill=OURO + (int(255 * op),))
+                # título do capítulo logo acima da legenda, para nunca ficar por baixo dela
+                ativas = [f for f in c["falas_t"] if f["ini"] - 0.08 <= t <= f["fim"] + 0.15]
+                topo = min((2 * _cy_legenda(d, f["texto"], f_leg) - 1048 for f in ativas), default=1000)
+                caixa_texto(d, c["parte"], fonte(36), HW / 2, topo - 52, OURO, (0, 0, 0, 170), op, 1500)
         for f in c["falas_t"]:
             if f["ini"] - 0.08 <= t <= f["fim"] + 0.15:
                 of = suave(t, f["ini"] - 0.08, f["ini"] + 0.08) * (1 - suave(t, f["fim"] + 0.02, f["fim"] + 0.15))
