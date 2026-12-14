@@ -64,6 +64,7 @@ jobs:
             id=$(python -c "import json;print(json.load(open('$ep'))['id'])")
             case "$id" in ceu-*) prog=video/montar.py ;; *) prog=video/serie.py ;; esac
             for m in vozes/*.onnx; do
+              [ -e "$m" ] || continue
               v=$(basename "$m" .onnx)
               python "$prog" "$ep" --modelo "$m" --nome "${id}_${v#pt_BR-}"
             done
