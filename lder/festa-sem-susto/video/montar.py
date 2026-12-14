@@ -17,9 +17,9 @@ partes = []
 for i, c in enumerate(d["cenas"], 1):
     wav = os.path.join(tmp, f"f{i}.wav")
     subprocess.run([sys.executable, "-m", "piper", "-m", a.modelo, "-f", wav, "--length-scale", "0.92",
-                    "--sentence-silence", "0.15"], input=c["fala"].encode(), check=True, capture_output=True)
+                    "--sentence-silence", "0.1"], input=c["fala"].encode(), check=True, capture_output=True)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav],
-                               check=True, capture_output=True, text=True).stdout) + 0.45
+                               check=True, capture_output=True, text=True).stdout) + 0.15
     frames = int(dur * 30)
     mp4 = os.path.join(tmp, f"p{i}.mp4")
     img = os.path.join(base, "cenas", f"cena-{i:02d}.png")
