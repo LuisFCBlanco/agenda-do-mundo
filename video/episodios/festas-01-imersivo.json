@@ -1,0 +1,1080 @@
+{
+ "id": "festas-01-imersivo",
+ "serie": "Festas: A volta ao mundo em festas",
+ "selo": "FESTAS · episódio 1 de 8",
+ "capitulo": 1,
+ "titulo": "Por que o escuro pede fogo",
+ "formato": "imersivo",
+ "crf": 24,
+ "postar_em": "2026-12-15",
+ "proximo": "2026-12-21",
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "grave",
+ "capitulos": [
+  "O mistério de Luzia",
+  "O céu de dezembro",
+  "Pista 1: o túmulo",
+  "Pista 2: o almanaque",
+  "Pista 3: o erro de onze minutos",
+  "Trocar a festa sem apagar o fogo",
+  "As duas metades que você comemora",
+  "O que muda pra você",
+  "Episódio 2"
+ ],
+ "fontes": "Roteiro e fontes no Claude Doc do episódio. Efemérides calculadas com ephem para São Paulo; voz Kokoro pm_santa (Apache 2.0); imagens desenhadas pelo programa.",
+ "cenas": [
+  {
+   "visual": "quarto",
+   "local": "Estocolmo · 13 de dezembro · 6h",
+   "falas": [
+    {
+     "texto": "Treze de dezembro, seis da manhã, em Estocolmo."
+    },
+    {
+     "texto": "Lá fora ainda é noite fechada."
+    },
+    {
+     "texto": "Uma menina de vestido branco entra no quarto escuro com uma coroa de velas acesas na cabeça."
+    },
+    {
+     "texto": "É a noite de Luzia. E os suecos diziam que essa era a noite mais longa do ano."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "dois_dias",
+   "falas": [
+    {
+     "texto": "Só que ela não é."
+    },
+    {
+     "texto": "A noite mais longa cai no dia 21. Faltam oito dias.",
+     "voz": "A noite mais longa cai no dia vinte e um. Faltam oito dias."
+    },
+    {
+     "texto": "Parece um erro de tradição."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "poema",
+   "local": "Inglaterra · século 17",
+   "falas": [
+    {
+     "texto": "Antes de concluir isso, olha este poema."
+    },
+    {
+     "texto": "Inglaterra, século 17. O poeta John Donne escreve sobre o dia de Santa Luzia.",
+     "voz": "Inglaterra, século dezessete. O poeta John Donne escreve sobre o dia de Santa Luzia."
+    },
+    {
+     "texto": "E no título ele crava: o dia mais curto do ano."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "engano",
+   "falas": [
+    {
+     "texto": "Dois povos, separados por um mar, com o mesmo engano."
+    },
+    {
+     "texto": "Ou então não era engano."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "pistas",
+   "falas": [
+    {
+     "texto": "Para resolver isso, a gente vai seguir três pistas."
+    },
+    {
+     "texto": "Um túmulo de cinco mil anos na Irlanda."
+    },
+    {
+     "texto": "Um almanaque romano escrito para um cristão rico."
+    },
+    {
+     "texto": "E um erro de onze minutos que ninguém percebeu por mil anos."
+    }
+   ],
+   "cauda_s": 2.6,
+   "ato": 0
+  },
+  {
+   "visual": "brasil",
+   "falas": [
+    {
+     "texto": "E no fim você vai ver que, aqui no Brasil, a gente comemora as duas metades dessa história todo ano, sem saber."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "pergunta",
+   "titulo": "Por que o escuro pede fogo",
+   "selo": "FESTAS · episódio 1",
+   "falas": [
+    {
+     "texto": "Mas primeiro, a pergunta que tirava o sono dessa gente."
+    },
+    {
+     "texto": "O que o céu faz em dezembro?"
+    }
+   ],
+   "cauda_s": 4.0,
+   "ato": 0
+  },
+  {
+   "visual": "terra",
+   "falas": [
+    {
+     "texto": "Para entender o medo dessa gente, a gente precisa olhar o planeta de fora."
+    },
+    {
+     "texto": "A Terra gira inclinada, uns 23,5 graus. Em dezembro, a metade de cima fica virada para longe do Sol.",
+     "voz": "A Terra gira inclinada, uns vinte e três graus e meio. Em dezembro, a metade de cima fica virada para longe do Sol."
+    },
+    {
+     "texto": "E quanto mais ao norte você mora, mais curto fica o dia."
+    }
+   ],
+   "ato": 1,
+   "parte": "O céu de dezembro"
+  },
+  {
+   "visual": "luz_do_dia",
+   "falas": [
+    {
+     "texto": "No dia 21, em Estocolmo, o Sol fica só seis horas no céu.",
+     "voz": "No dia vinte e um, em Estocolmo, o Sol fica só seis horas no céu."
+    },
+    {
+     "texto": "Na Sicília, terra de Luzia, pouco mais de nove e meia."
+    },
+    {
+     "texto": "Em São Paulo, treze e meia."
+    },
+    {
+     "texto": "A mesma data, três mundos."
+    }
+   ],
+   "ato": 1,
+   "titulo": "21 de dezembro: horas de Sol",
+   "cidades": [
+    {
+     "nome": "Estocolmo",
+     "nasce": 8.72,
+     "poe": 14.8,
+     "rotulo": "6 h",
+     "na_fala": 0
+    },
+    {
+     "nome": "Siracusa",
+     "nasce": 7.14,
+     "poe": 16.75,
+     "rotulo": "9 h 37",
+     "na_fala": 1
+    },
+    {
+     "nome": "São Paulo",
+     "nasce": 5.28,
+     "poe": 18.87,
+     "rotulo": "13 h 35",
+     "na_fala": 2
+    }
+   ]
+  },
+  {
+   "visual": "cabana",
+   "falas": [
+    {
+     "texto": "Agora apaga a luz elétrica e volta alguns milhares de anos."
+    },
+    {
+     "texto": "Seis horas de claridade é o tempo de trabalhar, cuidar dos bichos e buscar lenha."
+    },
+    {
+     "texto": "O resto é frio, escuro e a comida que você guardou no outono."
+    },
+    {
+     "texto": "Se o estoque não chega até a primavera, alguém da casa também não chega."
+    }
+   ],
+   "ato": 1
+  },
+  {
+   "visual": "nascente",
+   "falas": [
+    {
+     "texto": "E tinha um detalhe que deixava tudo mais assustador."
+    },
+    {
+     "texto": "Repara onde o Sol nasce. No outono, esse ponto vai escorregando, dia após dia, para o sul."
+    },
+    {
+     "texto": "Perto do dia 21, ele para.",
+     "voz": "Perto do dia vinte e um, ele para."
+    },
+    {
+     "texto": "Eu fiz a conta para a Irlanda: entre 18 e 25 de dezembro, o ponto do nascer anda menos de um quinto da largura do próprio Sol.",
+     "voz": "Eu fiz a conta para a Irlanda: entre dezoito e vinte e cinco de dezembro, o ponto do nascer anda menos de um quinto da largura do próprio Sol."
+    },
+    {
+     "texto": "A olho nu, por uma semana, o Sol nasce no mesmo lugar."
+    }
+   ],
+   "ato": 1
+  },
+  {
+   "visual": "palavra",
+   "falas": [
+    {
+     "texto": "É daí que vem a palavra solstício. Sol, mais sistere, que em latim é parar."
+    },
+    {
+     "texto": "O Sol que para."
+    }
+   ],
+   "ato": 1,
+   "palavra": "solstício",
+   "lingua": "do latim solstitium",
+   "partes": [
+    {
+     "txt": "sol",
+     "sig": "o Sol",
+     "na_fala": 0
+    },
+    {
+     "txt": "sistere",
+     "sig": "parar",
+     "na_fala": 0
+    }
+   ],
+   "resumo": {
+    "txt": "o Sol que para",
+    "na_fala": 1
+   }
+  },
+  {
+   "visual": "fogueira",
+   "falas": [
+    {
+     "texto": "E se ele parou, ele volta? Hoje a gente sabe que sim."
+    },
+    {
+     "texto": "Quem vivia ali só tinha certeza depois de dias olhando o horizonte."
+    },
+    {
+     "texto": "Até lá, a resposta era o fogo: acender no escuro aquilo que você espera que volte do céu."
+    },
+    {
+     "texto": "E teve gente que levou essa vigília tão a sério que ergueu uma construção inteira para ela. É a nossa primeira pista."
+    }
+   ],
+   "ato": 1,
+   "cauda_s": 0.8
+  },
+  {
+   "visual": "newgrange",
+   "falas": [
+    {
+     "texto": "Irlanda, por volta de 3100 antes de Cristo. Um monte de pedra e terra chamado Newgrange.",
+     "voz": "Irlanda, por volta de três mil e cem antes de Cristo. Um monte de pedra e terra chamado Niugreinge."
+    }
+   ],
+   "ato": 2,
+   "parte": "Pista 1: o túmulo",
+   "local": "Newgrange, Irlanda · c. 3100 a.C."
+  },
+  {
+   "visual": "linha",
+   "falas": [
+    {
+     "texto": "Ele é uns quinhentos anos mais velho que a Grande Pirâmide do Egito, e que o Stonehenge do jeito que ele está hoje.",
+     "voz": "Ele é uns quinhentos anos mais velho que a Grande Pirâmide do Egito, e que o Stônhendj do jeito que ele está hoje."
+    }
+   ],
+   "ato": 2,
+   "titulo": "mais velho que as pirâmides",
+   "itens": [
+    {
+     "ano": "3100 a.C.",
+     "txt": "Newgrange",
+     "pos": 0.1,
+     "na_fala": 0
+    },
+    {
+     "ano": "c. 2560 a.C.",
+     "txt": "Grande Pirâmide",
+     "pos": 0.5,
+     "na_fala": 0,
+     "cor": [
+      200,
+      200,
+      210
+     ]
+    },
+    {
+     "ano": "c. 2500 a.C.",
+     "txt": "Stonehenge como está hoje",
+     "pos": 0.7,
+     "na_fala": 0,
+     "cor": [
+      150,
+      180,
+      210
+     ]
+    }
+   ]
+  },
+  {
+   "visual": "newgrange",
+   "falas": [
+    {
+     "texto": "Por dentro, é um túmulo: um corredor de pedra que leva a uma câmara onde ficavam os restos dos mortos."
+    },
+    {
+     "texto": "Em cima da entrada, os construtores deixaram uma abertura."
+    },
+    {
+     "texto": "Em dois ou três dias perto de 21 de dezembro, o Sol que nasce entra por ela, atravessa o corredor e ilumina a câmara por uns dezessete minutos.",
+     "voz": "Em dois ou três dias perto de vinte e um de dezembro, o Sol que nasce entra por ela, atravessa o corredor e ilumina a câmara por uns dezessete minutos."
+    },
+    {
+     "texto": "No resto do ano, escuro."
+    }
+   ],
+   "ato": 2,
+   "luz_na_fala": 2,
+   "rotulos": [
+    [
+     "abertura",
+     470,
+     830
+    ],
+    [
+     "corredor",
+     880,
+     800
+    ],
+    [
+     "câmara",
+     1390,
+     830
+    ]
+   ]
+  },
+  {
+   "visual": "dupla",
+   "falas": [
+    {
+     "texto": "Eles não deixaram nada escrito."
+    },
+    {
+     "texto": "Mas deixaram uma combinação: os mortos e o renascer da luz, no mesmo lugar e na mesma manhã."
+    },
+    {
+     "texto": "Guarda essa dupla, porque ela vai aparecer de novo, do outro lado do mar."
+    }
+   ],
+   "ato": 2,
+   "rodape": "guarda essa dupla",
+   "rodape_na_fala": 2
+  },
+  {
+   "visual": "debate",
+   "falas": [
+    {
+     "texto": "E vale saber o que se discute lá. A fachada branca que o turista vê foi reconstruída nos anos 1960 pelo arqueólogo Michael O'Kelly, e muitos colegas acham que ficou diferente do original.",
+     "voz": "E vale saber o que se discute lá. A fachada branca que o turista vê foi reconstruída nos anos sessenta pelo arqueólogo Máicol O'Kéli, e muitos colegas acham que ficou diferente do original."
+    },
+    {
+     "texto": "Em 2016, um pesquisador disse que até a abertura de cima tinha sido inventada na reforma.",
+     "voz": "Em dois mil e dezesseis, um pesquisador disse que até a abertura de cima tinha sido inventada na reforma."
+    },
+    {
+     "texto": "Os arqueólogos responderam com fotos do começo do século 20 em que ela já aparece. A abertura é antiga. A fachada é discutível.",
+     "voz": "Os arqueólogos responderam com fotos do começo do século vinte em que ela já aparece. A abertura é antiga. A fachada é discutível."
+    }
+   ],
+   "ato": 2,
+   "titulo": "o que se discute em Newgrange",
+   "lados": [
+    {
+     "titulo": "a fachada",
+     "ideia": "reconstruída nos anos 1960; muitos acham que ficou diferente",
+     "quem": "obra de M. O'Kelly",
+     "na_fala": 0,
+     "cor": [
+      200,
+      140,
+      90
+     ]
+    },
+    {
+     "titulo": "a abertura",
+     "ideia": "em 2016, alguém disse que era invenção da reforma",
+     "quem": "fotos do início do séc. 20 já a mostram",
+     "na_fala": 1,
+     "cor": [
+      98,
+      150,
+      194
+     ]
+    }
+   ],
+   "veredito": {
+    "txt": "abertura antiga, fachada discutível",
+    "na_fala": 2
+   }
+  },
+  {
+   "visual": "frase",
+   "falas": [
+    {
+     "texto": "O que eles já sabiam: sem escrita, sem metal e sem relógio, marcaram o dia mais curto do ano com tanta precisão que a luz ainda entra no lugar certo cinco mil anos depois."
+    },
+    {
+     "texto": "Então a noite mais longa cai perto do dia 21 há pelo menos cinco mil anos. Guarda isso, porque a próxima pista é uma festa marcada em outro dia.",
+     "voz": "Então a noite mais longa cai perto do dia vinte e um há pelo menos cinco mil anos. Guarda isso, porque a próxima pista é uma festa marcada em outro dia."
+    }
+   ],
+   "ato": 2,
+   "frase": "Sem escrita, sem metal e sem relógio, marcaram o dia mais curto do ano. A luz ainda entra no lugar certo 5 mil anos depois.",
+   "cauda_s": 0.6
+  },
+  {
+   "visual": "mes",
+   "falas": [
+    {
+     "texto": "Avança três mil anos. Roma."
+    },
+    {
+     "texto": "Em dezembro, Roma tinha a Saturnália, a festa de Saturno, com banquete e troca de presentes."
+    },
+    {
+     "texto": "Começava no dia 17, chegou a durar uma semana e acabava no dia 23.",
+     "voz": "Começava no dia dezessete, chegou a durar uma semana e acabava no dia vinte e três."
+    }
+   ],
+   "ato": 3,
+   "parte": "Pista 2: o almanaque",
+   "titulo": "dezembro em Roma",
+   "faixas": [
+    {
+     "de": 17,
+     "ate": 23,
+     "txt": "Saturnália",
+     "na_fala": 2
+    }
+   ]
+  },
+  {
+   "visual": "palavra",
+   "falas": [
+    {
+     "texto": "No século 3, o escritor Censorino já chamava o solstício de nascimento do Sol.",
+     "voz": "No século terceiro, o escritor Censorino já chamava o solstício de nascimento do Sol."
+    },
+    {
+     "texto": "Em 274, o imperador Aureliano deu força ao culto do Sol Invicto.",
+     "voz": "Em duzentos e setenta e quatro, o imperador Aureliano deu força ao culto do Sol Invicto."
+    },
+    {
+     "texto": "Invicto é quem não foi vencido: in, não, e victus, vencido. O Sol que perde para o escuro todo fim de tarde, e volta.",
+     "voz": "Invicto é quem não foi vencido: in, não, e víctus, vencido. O Sol que perde para o escuro todo fim de tarde, e volta."
+    }
+   ],
+   "ato": 3,
+   "palavra": "Sol Invicto",
+   "lingua": "latim, culto reforçado em 274",
+   "partes": [
+    {
+     "txt": "in",
+     "sig": "não",
+     "na_fala": 2
+    },
+    {
+     "txt": "victus",
+     "sig": "vencido",
+     "na_fala": 2
+    }
+   ],
+   "resumo": {
+    "txt": "o Sol que não foi vencido",
+    "na_fala": 2
+   }
+  },
+  {
+   "visual": "almanaque",
+   "falas": [
+    {
+     "texto": "Agora o documento que é a nossa pista. Roma, ano 354. Um calígrafo monta um almanaque de luxo para um cristão rico.",
+     "voz": "Agora o documento que é a nossa pista. Roma, ano trezentos e cinquenta e quatro. Um calígrafo monta um almanaque de luxo para um cristão rico."
+    },
+    {
+     "texto": "No dia 25 de dezembro, o calendário diz: aniversário do Invicto, trinta corridas de carro.",
+     "voz": "No dia vinte e cinco de dezembro, o calendário diz: aniversário do Invicto, trinta corridas de carro."
+    },
+    {
+     "texto": "E numa lista do mesmo livro, no mesmo dia: nasceu Cristo em Belém da Judeia."
+    },
+    {
+     "texto": "É o registro mais antigo das duas festas lado a lado, no mesmo papel."
+    }
+   ],
+   "ato": 3,
+   "local": "Roma · ano 354"
+  },
+  {
+   "visual": "citacao",
+   "falas": [
+    {
+     "texto": "Para quem crê, a coincidência tem sentido próprio. O profeta Malaquias prometeu que nasceria o sol da justiça."
+    },
+    {
+     "texto": "E no Evangelho de João, Jesus diz: eu sou a luz do mundo."
+    }
+   ],
+   "ato": 3,
+   "linhas": [
+    {
+     "txt": "nascerá o sol da justiça",
+     "italico": true,
+     "tam": 58,
+     "na_fala": 0,
+     "trad": "Malaquias 4,2 (3,20 em algumas Bíblias)"
+    },
+    {
+     "txt": "eu sou a luz do mundo",
+     "italico": true,
+     "tam": 58,
+     "na_fala": 1,
+     "trad": "Evangelho de João 8,12"
+    }
+   ]
+  },
+  {
+   "visual": "debate",
+   "falas": [
+    {
+     "texto": "Mas quem chegou primeiro ao dia 25? Esse debate tem três séculos e não acabou.",
+     "voz": "Mas quem chegou primeiro ao dia vinte e cinco? Esse debate tem três séculos e não acabou."
+    },
+    {
+     "texto": "A versão mais famosa, que virou certeza nos séculos 18 e 19: a Igreja pegou a festa do Sol e trocou o nome.",
+     "voz": "A versão mais famosa, que virou certeza nos séculos dezoito e dezenove: a Igreja pegou a festa do Sol e trocou o nome."
+    },
+    {
+     "texto": "A outra é a teoria do cálculo, de Louis Duchesne e Thomas Talley. Por volta do ano 200, Tertuliano pôs a morte de Jesus em 25 de março.",
+     "voz": "A outra é a teoria do cálculo, de Luí Duchêne e Tômas Tóli. Por volta do ano duzentos, Tertuliano pôs a morte de Jesus em vinte e cinco de março."
+    },
+    {
+     "texto": "Textos rabínicos diziam que os profetas morriam na data em que tinham sido concebidos. Concebido em 25 de março, mais nove meses: 25 de dezembro.",
+     "voz": "Textos rabínicos diziam que os profetas morriam na data em que tinham sido concebidos. Concebido em vinte e cinco de março, mais nove meses: vinte e cinco de dezembro."
+    },
+    {
+     "texto": "E o historiador Steven Hijmans foi além: a primeira prova segura de uma festa do Sol Invicto no dia 25 é de depois de 360. Pode ter sido a pagã que reagiu à cristã.",
+     "voz": "E o historiador Stíven Ráimans foi além: a primeira prova segura de uma festa do Sol Invicto no dia vinte e cinco é de depois de trezentos e sessenta. Pode ter sido a pagã que reagiu à cristã."
+    }
+   ],
+   "ato": 3,
+   "titulo": "quem chegou primeiro ao dia 25?",
+   "lados": [
+    {
+     "titulo": "troca de nome",
+     "ideia": "a Igreja pegou a festa do Sol e mudou o nome",
+     "quem": "certeza dos séculos 18 e 19",
+     "na_fala": 1,
+     "cor": [
+      200,
+      140,
+      90
+     ]
+    },
+    {
+     "titulo": "cálculo",
+     "ideia": "morte em 25/3, concepção na mesma data, mais 9 meses",
+     "quem": "Duchesne e Talley",
+     "na_fala": 2,
+     "cor": [
+      98,
+      150,
+      194
+     ]
+    },
+    {
+     "titulo": "reação",
+     "ideia": "a festa pagã do dia 25 só aparece depois de 360",
+     "quem": "Steven Hijmans",
+     "na_fala": 4,
+     "cor": [
+      120,
+      170,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "visual": "vela",
+   "falas": [
+    {
+     "texto": "As fontes antigas não decidem. O que fica de pé é isto: duas leituras da mesma noite foram parar no mesmo dia, e o céu tinha escolhido essa noite muito antes das duas."
+    }
+   ],
+   "ato": 3,
+   "texto": "o céu escolheu antes"
+  },
+  {
+   "visual": "siracusa",
+   "falas": [
+    {
+     "texto": "E foi nesse mundo que viveu a dona da nossa história. Em Roma, Lucius era o nome de quem nascia com a primeira luz do dia. Lucia, no feminino.",
+     "voz": "E foi nesse mundo que viveu a dona da nossa história. Em Roma, Lúcius era o nome de quem nascia com a primeira luz do dia. Lúcia, no feminino."
+    },
+    {
+     "texto": "Por volta do ano 300, em Siracusa, na Sicília, uma Lucia de família rica deu o dote aos pobres e foi denunciada como cristã pelo noivo.",
+     "voz": "Por volta do ano trezentos, em Siracusa, na Sicília, uma Lúcia de família rica deu o dote aos pobres e foi denunciada como cristã pelo noivo."
+    },
+    {
+     "texto": "Morreu num 13 de dezembro, perto de 304. O relato foi escrito séculos depois e mistura memória e lenda.",
+     "voz": "Morreu num treze de dezembro, perto de trezentos e quatro. O relato foi escrito séculos depois e mistura memória e lenda."
+    },
+    {
+     "texto": "E repara: em 304, o dia 13 não tinha nada de especial no céu. Então como ele virou a noite mais longa? Terceira pista.",
+     "voz": "E repara: em trezentos e quatro, o dia treze não tinha nada de especial no céu. Então como ele virou a noite mais longa? Terceira pista."
+    }
+   ],
+   "ato": 3,
+   "local": "Siracusa, Sicília · c. 304",
+   "local_na_fala": 1,
+   "nome": "Lucia",
+   "sub": "de lux, luz",
+   "cauda_s": 0.6
+  },
+  {
+   "visual": "escorrega",
+   "falas": [
+    {
+     "texto": "Em 46 antes de Cristo, Júlio César deu a Roma um calendário de 365 dias e seis horas por ano.",
+     "voz": "Em quarenta e seis antes de Cristo, Júlio César deu a Roma um calendário de trezentos e sessenta e cinco dias e seis horas por ano."
+    },
+    {
+     "texto": "Só que o ano do Sol é uns onze minutos mais curto."
+    },
+    {
+     "texto": "Onze minutos por ano somam um dia a cada 128 anos.",
+     "voz": "Onze minutos por ano somam um dia a cada cento e vinte e oito anos."
+    },
+    {
+     "texto": "E a noite mais longa foi escorregando no calendário. 21, 20, 19.",
+     "voz": "E a noite mais longa foi escorregando no calendário. Vinte e um, vinte, dezenove."
+    },
+    {
+     "texto": "Por volta de 1300, chegou no dia 13.",
+     "voz": "Por volta de mil e trezentos, chegou no dia treze."
+    },
+    {
+     "texto": "A moça chamada luz passou a cair na noite mais escura do ano. Ninguém planejou. Foi um erro de onze minutos, acumulado por mil anos."
+    }
+   ],
+   "ato": 4,
+   "parte": "Pista 3: o erro de onze minutos",
+   "anda_na_fala": 3,
+   "chega_na_fala": 4
+  },
+  {
+   "visual": "poema",
+   "falas": [
+    {
+     "texto": "É por isso que John Donne, numa Inglaterra que ainda usava o calendário de César,"
+    },
+    {
+     "texto": "escreveu sobre Santa Luzia"
+    },
+    {
+     "texto": "como o dia mais curto. Ele não estava enganado."
+    }
+   ],
+   "ato": 4,
+   "local": "Inglaterra · século 17"
+  },
+  {
+   "visual": "lussi",
+   "falas": [
+    {
+     "texto": "E no norte, essa noite já tinha dono."
+    },
+    {
+     "texto": "Na Escandinávia se contava que no dia 13 se abria a passagem para o mundo dos mortos. E quem andava com eles era Lussi, uma figura que vinha conferir se o trabalho da casa estava pronto para o Natal.",
+     "voz": "Na Escandinávia se contava que no dia treze se abria a passagem para o mundo dos mortos. E quem andava com eles era Lússi, uma figura que vinha conferir se o trabalho da casa estava pronto para o Natal."
+    },
+    {
+     "texto": "Havia quem ficasse acordado a noite inteira para proteger a fazenda."
+    },
+    {
+     "texto": "Repara: os mortos e a noite mais longa, de novo. A mesma dupla do túmulo da Irlanda. Ninguém provou ligação entre os dois. O que se repete é a dupla."
+    }
+   ],
+   "ato": 4,
+   "local": "Escandinávia · noite de 13 de dezembro"
+  },
+  {
+   "visual": "linha",
+   "falas": [
+    {
+     "texto": "Lucia do sul e Lussi do norte, dois nomes quase com o mesmo som, ficaram com a mesma noite. E a santa da luz foi engolindo o medo do escuro.",
+     "voz": "Lúcia do sul e Lússi do norte, dois nomes quase com o mesmo som, ficaram com a mesma noite. E a santa da luz foi engolindo o medo do escuro."
+    },
+    {
+     "texto": "O registro mais antigo de uma Lucia de branco visitando as casas é de 1764, no oeste da Suécia.",
+     "voz": "O registro mais antigo de uma Lúcia de branco visitando as casas é de mil setecentos e sessenta e quatro, no oeste da Suécia."
+    },
+    {
+     "texto": "O museu Skansen levou a festa para Estocolmo no fim do século 19, e um concurso de 1927 espalhou pelo país.",
+     "voz": "O museu Skânsen levou a festa para Estocolmo no fim do século dezenove, e um concurso de mil novecentos e vinte e sete espalhou pelo país."
+    },
+    {
+     "texto": "O vestido branco costuma ser lido como a roupa do batismo, a faixa vermelha como o sangue da mártir, e as velas como a luz que entra no escuro."
+    }
+   ],
+   "ato": 4,
+   "titulo": "como a Luzia virou a festa da Suécia",
+   "itens": [
+    {
+     "ano": "c. 304",
+     "txt": "Lucia morre em Siracusa",
+     "pos": 0.0,
+     "na_fala": 0,
+     "cor": [
+      98,
+      150,
+      194
+     ]
+    },
+    {
+     "ano": "1764",
+     "txt": "Lucia de branco nas casas, oeste da Suécia",
+     "pos": 0.55,
+     "na_fala": 1
+    },
+    {
+     "ano": "fim do séc. 19",
+     "txt": "museu Skansen, Estocolmo",
+     "pos": 0.78,
+     "na_fala": 2
+    },
+    {
+     "ano": "1927",
+     "txt": "concurso espalha a festa",
+     "pos": 0.95,
+     "na_fala": 2
+    }
+   ]
+  },
+  {
+   "visual": "salto",
+   "falas": [
+    {
+     "texto": "E agora fecha o mistério do começo."
+    },
+    {
+     "texto": "Em 1753, a Suécia trocou de calendário e pulou onze dias. A noite mais longa voltou para perto do 21. A festa de Luzia ficou no 13.",
+     "voz": "Em mil setecentos e cinquenta e três, a Suécia trocou de calendário e pulou onze dias. A noite mais longa voltou para perto do vinte e um. A festa de Luzia ficou no treze."
+    },
+    {
+     "texto": "Ela perdeu o motivo do céu e mudou de sentido: deixou de marcar o fundo do escuro e passou a anunciar que a luz vem aí."
+    }
+   ],
+   "ato": 4,
+   "pula_na_fala": 1,
+   "luz_na_fala": 2
+  },
+  {
+   "visual": "frase",
+   "falas": [
+    {
+     "texto": "O que eles já sabiam: durante séculos, quem dizia que a noite de Luzia era a mais longa acertava o céu. O calendário é que estava errado."
+    }
+   ],
+   "ato": 4,
+   "frase": "Quem dizia que a noite de Luzia era a mais longa acertava o céu. O calendário é que estava errado.",
+   "cauda_s": 0.6
+  },
+  {
+   "visual": "citacao",
+   "falas": [
+    {
+     "texto": "Sobra uma pergunta. Como uma festa cristã se encaixa tão bem em noites que já eram de outros povos? Existe uma carta que mostra o método."
+    },
+    {
+     "texto": "No ano 601, o papa Gregório Magno escreveu a um missionário que ia para a Inglaterra: não destruam os templos, destruam os ídolos.",
+     "voz": "No ano seiscentos e um, o papa Gregório Magno escreveu a um missionário que ia para a Inglaterra: não destruam os templos, destruam os ídolos."
+    },
+    {
+     "texto": "Lavem o templo com água benta, ponham um altar, e deixem o povo continuar a festa, agora agradecendo a Deus."
+    },
+    {
+     "texto": "O motivo está na própria carta: quem quer subir ao lugar mais alto sobe por degraus, não aos saltos."
+    }
+   ],
+   "ato": 5,
+   "parte": "Trocar a festa sem apagar o fogo",
+   "local": "Roma · ano 601",
+   "autor": "Gregório Magno, carta ao abade Melito",
+   "linhas": [
+    {
+     "txt": "não destruam os templos, destruam os ídolos",
+     "italico": true,
+     "tam": 50,
+     "na_fala": 1
+    },
+    {
+     "txt": "deixem o povo continuar a festa",
+     "italico": true,
+     "tam": 50,
+     "na_fala": 2
+    },
+    {
+     "txt": "quem sobe ao lugar mais alto sobe por degraus, não aos saltos",
+     "negrito": true,
+     "tam": 50,
+     "na_fala": 3,
+     "vermelho": true
+    }
+   ]
+  },
+  {
+   "visual": "mexico",
+   "falas": [
+    {
+     "texto": "Mil anos depois, o mesmo método atravessa o oceano. No México, os mexicas tinham perto do fim do ano a festa de Huitzilopochtli, o sol guerreiro.",
+     "voz": "Mil anos depois, o mesmo método atravessa o oceano. No México, os mexicas tinham perto do fim do ano a festa de Uitsilopóchtli, o sol guerreiro."
+    },
+    {
+     "texto": "O nome vem do náuatle: huitzilin, beija-flor, e opochtli, esquerda, que para eles era o sul. O beija-flor do sul.",
+     "voz": "O nome vem do náuatle: uitsílin, beija-flor, e opóchtli, esquerda, que para eles era o sul. O beija-flor do sul."
+    },
+    {
+     "texto": "No mito, ele nasce já armado e vence a irmã, que vira a Lua. O sol que nasce derrotando a noite."
+    }
+   ],
+   "ato": 5,
+   "local": "Tenochtitlan · festa de Panquetzaliztli"
+  },
+  {
+   "visual": "posadas",
+   "falas": [
+    {
+     "texto": "Nos anos 1580, frades do convento de Acolman conseguiram do papa licença para nove missas antes do Natal, de 16 a 24 de dezembro.",
+     "voz": "Nos anos mil quinhentos e oitenta, frades do convento de Acolman conseguiram do papa licença para nove missas antes do Natal, de dezesseis a vinte e quatro de dezembro."
+    },
+    {
+     "texto": "Daí vieram as Posadas, de posada, pouso. Nove noites refazendo José e Maria, batendo de porta em porta pedindo abrigo."
+    },
+    {
+     "texto": "Dá para ler de dois jeitos. Como conquista, porque a festa antiga foi trocada. Ou como sobrevivência, porque a noite de fogo continuou acesa dentro da nova."
+    }
+   ],
+   "ato": 5,
+   "local": "México · 16 a 24 de dezembro",
+   "acende_na_fala": 1
+  },
+  {
+   "visual": "yalda",
+   "falas": [
+    {
+     "texto": "E no Irã, a noite mais longa se chama Yalda. A família vira a noite na casa dos mais velhos, com romã, melancia e o livro do poeta Hafez aberto ao acaso para ler a sorte do ano.",
+     "voz": "E no Irã, a noite mais longa se chama Iálda. A família vira a noite na casa dos mais velhos, com romã, melancia e o livro do poeta Ráfez aberto ao acaso para ler a sorte do ano."
+    },
+    {
+     "texto": "Em 2022, a Unesco reconheceu a Yalda como patrimônio da humanidade.",
+     "voz": "Em dois mil e vinte e dois, a Unesco reconheceu a Iálda como patrimônio da humanidade."
+    }
+   ],
+   "ato": 5,
+   "local": "Irã · noite de Yalda"
+  },
+  {
+   "visual": "palavra",
+   "falas": [
+    {
+     "texto": "Só que Yalda não é uma palavra persa. É siríaco, a língua dos cristãos da Mesopotâmia, e quer dizer nascimento. Era o nome que eles davam ao Natal.",
+     "voz": "Só que Iálda não é uma palavra persa. É siríaco, a língua dos cristãos da Mesopotâmia, e quer dizer nascimento. Era o nome que eles davam ao Natal."
+    },
+    {
+     "texto": "Num país muçulmano, uma festa mais antiga que o islã chama a noite mais longa com a palavra cristã para o Natal."
+    },
+    {
+     "texto": "Muita gente diz que a Yalda era o nascimento do deus Mitra. É popular, mas os estudiosos não aceitam como provado. O que se sabe é o caminho da palavra: nascimento, de novo, na noite mais longa.",
+     "voz": "Muita gente diz que a Iálda era o nascimento do deus Mitra. É popular, mas os estudiosos não aceitam como provado. O que se sabe é o caminho da palavra: nascimento, de novo, na noite mais longa."
+    }
+   ],
+   "ato": 5,
+   "palavra": "Yalda",
+   "lingua": "do siríaco, a língua dos cristãos da Mesopotâmia",
+   "partes": [
+    {
+     "txt": "yaldā",
+     "sig": "nascimento",
+     "na_fala": 0
+    }
+   ],
+   "resumo": {
+    "txt": "nascimento, na noite mais longa",
+    "na_fala": 2
+   }
+  },
+  {
+   "visual": "brasil",
+   "falas": [
+    {
+     "texto": "Agora a promessa do começo. Todas essas festas nasceram no norte, onde dezembro é inverno. Quando chegaram ao Brasil, o céu estava do avesso."
+    },
+    {
+     "texto": "O Natal chegou aqui no verão. Por isso a sua sala tem pinheiro, que no norte era o verde que resistia na neve, neve de algodão e pisca-pisca, com trinta graus lá fora."
+    },
+    {
+     "texto": "E o caminho contrário também aconteceu. As fogueiras de São João, na Europa, eram fogueiras do solstício de verão, a noite mais curta."
+    },
+    {
+     "texto": "Os portugueses trouxeram a fogueira. Só que junho, aqui, tem a nossa noite mais longa."
+    },
+    {
+     "texto": "O astrônomo Ronaldo Mourão chamou isso de transposição cultural. Uma festa de inverno no nosso verão, uma festa de verão no nosso inverno. Você comemora as duas metades."
+    }
+   ],
+   "ato": 6,
+   "parte": "As duas metades que você comemora"
+  },
+  {
+   "visual": "luziania",
+   "falas": [
+    {
+     "texto": "E Luzia também veio. Em 1746, garimpeiros em Goiás fincaram uma cruz no nome dela.",
+     "voz": "E Luzia também veio. Em mil setecentos e quarenta e seis, garimpeiros em Goiás fincaram uma cruz no nome dela."
+    },
+    {
+     "texto": "A cidade se chamou Santa Luzia até 1943, e hoje é Luziânia. Aqui ela virou a santa dos olhos.",
+     "voz": "A cidade se chamou Santa Luzia até mil novecentos e quarenta e três, e hoje é Luziânia. Aqui ela virou a santa dos olhos."
+    }
+   ],
+   "ato": 6,
+   "local": "Goiás · 1746"
+  },
+  {
+   "visual": "numeros",
+   "falas": [
+    {
+     "texto": "E o seu céu este mês? Em São Paulo, o nascer do sol mais cedo do ano já passou: foi em 29 de novembro, às 5h11.",
+     "voz": "E o seu céu este mês? Em São Paulo, o nascer do sol mais cedo do ano já passou: foi em vinte e nove de novembro, às cinco e onze."
+    },
+    {
+     "texto": "O dia mais longo é 21 de dezembro, com treze horas e trinta e cinco minutos de luz.",
+     "voz": "O dia mais longo é vinte e um de dezembro, com treze horas e trinta e cinco minutos de luz."
+    },
+    {
+     "texto": "E o pôr do sol mais tarde ainda vem: 13 de janeiro, às 18h58.",
+     "voz": "E o pôr do sol mais tarde ainda vem: treze de janeiro, às seis e cinquenta e oito da tarde."
+    }
+   ],
+   "ato": 7,
+   "parte": "O que muda pra você",
+   "local": "São Paulo · calculado para 2026",
+   "cartoes": [
+    {
+     "titulo": "nascer mais cedo",
+     "valor": "5h11",
+     "sub": "29 de novembro (já passou)",
+     "na_fala": 0,
+     "cor": [
+      160,
+      190,
+      230
+     ]
+    },
+    {
+     "titulo": "dia mais longo",
+     "valor": "13h35",
+     "sub": "21 de dezembro",
+     "na_fala": 1
+    },
+    {
+     "titulo": "pôr do sol mais tarde",
+     "valor": "18h58",
+     "sub": "13 de janeiro",
+     "na_fala": 2,
+     "cor": [
+      240,
+      140,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "visual": "orbita",
+   "falas": [
+    {
+     "texto": "Por que não cai tudo no mesmo dia? Porque a órbita da Terra não é um círculo perfeito."
+    },
+    {
+     "texto": "No começo de janeiro a gente passa mais perto do Sol, e mais rápido, e o meio-dia do Sol vai atrasando em relação ao relógio."
+    },
+    {
+     "texto": "Quer o pôr do sol mais tarde do ano para um passeio ou uma foto? Marca janeiro, não o dia 21.",
+     "voz": "Quer o pôr do sol mais tarde do ano para um passeio ou uma foto? Marca janeiro, não o dia vinte e um."
+    }
+   ],
+   "ato": 7,
+   "rotulo_na_fala": 1
+  },
+  {
+   "visual": "vela",
+   "falas": [
+    {
+     "texto": "E na próxima vez que alguém disser que o Natal é uma festa pagã disfarçada, você já tem a conversa: a data é disputada até hoje, e o céu escolheu a noite antes de qualquer religião."
+    }
+   ],
+   "ato": 7,
+   "texto": "a data é disputada; a noite, não"
+  },
+  {
+   "visual": "proximo",
+   "falas": [
+    {
+     "texto": "No dia 21, a gente atravessa o Equador. Os povos do sul também tinham a sua festa do sol que volta, só que em junho, quando a noite mais longa é nossa.",
+     "voz": "No dia vinte e um, a gente atravessa o Equador. Os povos do sul também tinham a sua festa do sol que volta, só que em junho, quando a noite mais longa é nossa."
+    },
+    {
+     "texto": "O que acontece com uma festa de inverno quando ela cai no meio do verão? Episódio 2, segunda, 21 de dezembro.",
+     "voz": "O que acontece com uma festa de inverno quando ela cai no meio do verão? Episódio dois, segunda, vinte e um de dezembro."
+    },
+    {
+     "texto": "E na sua casa, dezembro acende o quê? Conta aqui nos comentários."
+    }
+   ],
+   "ato": 8,
+   "parte": "Episódio 2",
+   "selo": "FESTAS · episódio 2",
+   "pergunta": "O que acontece com uma festa de inverno quando ela cai no meio do verão?",
+   "quando": "segunda, 21 de dezembro",
+   "comenta": "na sua casa, dezembro acende o quê?",
+   "pergunta_na_fala": 1,
+   "comenta_na_fala": 2,
+   "cauda_s": 3.0
+  }
+ ]
+}

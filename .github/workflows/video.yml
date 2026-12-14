@@ -79,7 +79,14 @@ jobs:
           for ep in $EPISODIOS; do python video/conferir.py "$ep" video/saida; done
           # com uma voz só, o vídeo escolhido já está em <id>.mp4: não guarda duas cópias
           if [ "$(ls vozes/*.onnx vozes/*.kokoro 2>/dev/null | wc -l)" = 1 ]; then
-            v=$(basename vozes/*.onnx .onnx); rm -f video/saida/*_"${v#pt_BR-}".mp4
+            for m in vozes/*.onnx vozes/*.kokoro; do
+              [ -e "$m" ] || continue
+              v=$(basename "$m"); v=${v%.onnx}; v=${v%.kokoro}
+              for ep in $EPISODIOS; do
+                id=$(python -c "import json;print(json.load(open('$ep'))['id'])")
+                rm -f "video/saida/${id}_${v#pt_BR-}.mp4"
+              done
+            done
           fi
       - name: Guardar uma cópia como artefato (para vídeo grande)
         uses: actions/upload-artifact@v4

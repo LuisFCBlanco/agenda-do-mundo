@@ -10,7 +10,7 @@ import math
 import os
 
 import numpy as np
-from PIL import Image, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 from functools import lru_cache
 
@@ -19,6 +19,66 @@ from montar import CLARO, FPS, OURO, caixa_texto, colar, fonte, suave
 from serie import CINZA, VERMELHO, Draw, chama
 
 sprite_brilho = lru_cache(maxsize=64)(montar.sprite_brilho)   # o mesmo brilho serve a todos os quadros
+
+
+def _desloca(xy, dx, dy):
+    if isinstance(xy[0], (tuple, list)):
+        return [(p[0] + dx, p[1] + dy) for p in xy]
+    return [v + (dx if i % 2 == 0 else dy) for i, v in enumerate(xy)]
+
+
+def _caixa(xy):
+    pts = xy if isinstance(xy[0], (tuple, list)) else list(zip(xy[0::2], xy[1::2]))
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+class Mistura(ImageDraw.ImageDraw):
+    """ImageDraw que mistura cores semitransparentes com o fundo (o padrão do PIL as substitui,
+    e uma caixa com 15% de branco saía branca). Cores opacas seguem o caminho normal."""
+
+    def __init__(self, img):
+        super().__init__(img)
+        self._img = img
+
+    @staticmethod
+    def _transp(*cores):
+        return any(isinstance(c, tuple) and len(c) == 4 and c[3] < 255 for c in cores)
+
+    def _camada(self, nome, xy, caixa, args, kw):
+        pad = 6 + int(kw.get("width") or 0)
+        x0, y0 = max(int(caixa[0]) - pad, 0), max(int(caixa[1]) - pad, 0)
+        x1, y1 = min(int(caixa[2]) + pad + 1, self._img.width), min(int(caixa[3]) + pad + 1, self._img.height)
+        if x1 <= x0 or y1 <= y0:
+            return
+        cam = Image.new("RGBA", (x1 - x0, y1 - y0), (0, 0, 0, 0))
+        getattr(ImageDraw.ImageDraw, nome)(ImageDraw.Draw(cam), _desloca(xy, -x0, -y0) if nome != "text" else (xy[0] - x0, xy[1] - y0), *args, **kw)
+        self._img.alpha_composite(cam, (x0, y0))
+
+    def text(self, xy, texto, fill=None, **kw):
+        if fill is not None and len(fill) == 4 and fill[3] < 4:
+            return
+        if not self._transp(fill):
+            return super().text(xy, texto, fill=fill, **kw)
+        caixa = self.textbbox(xy, texto, font=kw.get("font"), anchor=kw.get("anchor"))
+        self._camada("text", xy, caixa, (texto,), dict(kw, fill=fill))
+
+
+def _metodo(nome):
+    original = getattr(ImageDraw.ImageDraw, nome)
+
+    def f(self, xy, *args, **kw):
+        if not self._transp(kw.get("fill"), kw.get("outline")):
+            return original(self, xy, *args, **kw)
+        if kw.get("fill") is not None and len(kw["fill"]) == 4 and kw["fill"][3] < 2 and kw.get("outline") is None:
+            return
+        self._camada(nome, xy, _caixa(xy), args, kw)
+    return f
+
+
+for _n in ("rectangle", "rounded_rectangle", "ellipse", "polygon", "line", "pieslice", "arc"):
+    setattr(Mistura, _n, _metodo(_n))
+Draw = Mistura
 
 HW, HH = 1920, 1080
 ZOOM = 0.06   # quanto a câmera aproxima ao longo de uma cena
@@ -331,6 +391,9 @@ def c_pergunta(cena, tl, dur, ctx):
 CENAS = {"quarto": c_quarto, "dois_dias": c_dois_dias, "poema": c_poema, "engano": c_engano,
          "pistas": c_pistas, "brasil": c_brasil, "pergunta": c_pergunta}
 
+from imersivo_cenas import NOVAS   # noqa: E402  (cenas do vídeo longo)
+CENAS.update(NOVAS)
+
 
 def camera(img, u, sentido):
     """Aproxima devagar; sentido alterna o ponto de fuga entre as cenas para não cansar."""
@@ -340,6 +403,18 @@ def camera(img, u, sentido):
     cy = HH / 2
     caixa = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
     return img.resize((HW, HH), Image.BILINEAR, box=caixa)
+
+
+def _cy_legenda(d, texto, f, larg_max=1500, base=1048):
+    """Centro vertical para a legenda terminar sempre acima de base, com 1, 2 ou 3 linhas."""
+    n, atual = 1, ""
+    for p in texto.split():
+        teste = (atual + " " + p).strip()
+        if d.textlength(teste, font=f) <= larg_max:
+            atual = teste
+        else:
+            n += 1; atual = p
+    return base - (f.size * 1.25 * n) / 2 - 16
 
 
 def quadros(ep, cenas, total, so=None):
@@ -366,6 +441,6 @@ def quadros(ep, cenas, total, so=None):
         for f in c["falas_t"]:
             if f["ini"] - 0.08 <= t <= f["fim"] + 0.15:
                 of = suave(t, f["ini"] - 0.08, f["ini"] + 0.08) * (1 - suave(t, f["fim"] + 0.02, f["fim"] + 0.15))
-                caixa_texto(d, f["texto"], f_leg, HW / 2, 1000, CLARO, (0, 0, 0, 150), of, 1500)
+                caixa_texto(d, f["texto"], f_leg, HW / 2, _cy_legenda(d, f["texto"], f_leg), CLARO, (0, 0, 0, 150), of, 1500)
         d.text((HW - 40, 40), "Agenda do Mundo", font=fonte(26, False), anchor="ra", fill=(235, 235, 230, 110))
         yield img.convert("RGB").tobytes()
