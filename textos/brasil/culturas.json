@@ -1,202 +1,272 @@
 [
  {
   "area": "biologia",
-  "titulo": "Robert Koch nasce em 1843, o homem que pôs nome no bacilo da tuberculose",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem já tirou uma chapa do pulmão por causa de tosse comprida deve algo a um médico alemão de interior que olhava lâminas depois do expediente. Robert Koch nasceu em 11 de dezembro de 1843 e, em 1882, mostrou que a tuberculose é causada por uma bactéria, o Mycobacterium tuberculosis. O método dele virou regra: isolar o micróbio, cultivá-lo puro e reproduzir a doença num animal sadio, o que separa suspeita de prova. Recebeu o Nobel de Fisiologia ou Medicina em 1905.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Robert Koch, biographical (nobelprize.org/prizes/medicine/1905/koch/biographical)"
- },
- {
-  "area": "geociencias",
-  "titulo": "Dia Mundial do Solo",
-  "data": "2026-12-05",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Pise num canteiro de terra escura depois da chuva e você está em cima de um sistema vivo que leva séculos para formar poucos centímetros. A FAO e a ONU marcam o 5 de dezembro como o dia de lembrar que o solo filtra água, guarda carbono e sustenta quase tudo o que se come, e que erosão e compactação o consomem bem mais depressa do que ele se refaz.",
-  "confianca": "agenda",
-  "fonte": "Organização das Nações Unidas para a Alimentação e a Agricultura, World Soil Day (fao.org/world-soil-day)"
- },
- {
-  "area": "geociencias",
-  "titulo": "Apollo 17 decola de noite e fotografa a Terra inteira, 1972",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem vê hoje a foto da Terra como bola de gude azul, com a África no topo e a Antártida embaixo, está olhando para o que a tripulação da Apollo 17 registrou no caminho para a Lua. A nave partiu da Flórida em 7 de dezembro de 1972, o único lançamento noturno do programa, e o Sol ficava atrás dos astronautas, de modo que o planeta aparece todo iluminado. É a imagem conhecida como Blue Marble, e foi a última vez que humanos saíram da órbita da Terra.",
-  "confianca": "agenda",
-  "fonte": "NASA, Apollo 17 Mission (nasa.gov/mission/apollo-17) e NASA Image and Video Library, AS17-148-22727"
- },
- {
-  "area": "geociencias",
-  "titulo": "Dia Internacional das Montanhas",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem olha uma serra ao longe vê uma caixa d'água: neve e chuva que ficam presas nas altitudes alimentam rios dos quais depende boa parte da humanidade. A ONU dedica o 11 de dezembro às montanhas, onde o aquecimento do clima derrete geleiras e muda o ritmo da água que desce para os vales.",
-  "confianca": "agenda",
-  "fonte": "Organização das Nações Unidas, International Mountain Day (fao.org/international-mountain-day)"
- },
- {
-  "area": "geociencias",
-  "titulo": "Amundsen chega ao Polo Sul, 1911",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No fim do verão austral, com sol 24 horas por dia, cinco noruegueses com cachorros e esquis chegaram ao ponto mais ao sul da Terra em 14 de dezembro de 1911, mais de um mês antes da expedição britânica de Scott. Amundsen apostou em cães, esquis e depósitos de comida bem marcados, e cada escolha pesou na corrida pelo gelo.",
-  "confianca": "agenda",
-  "fonte": "Roald Amundsen, The South Pole, 1912 (Fram Museum, frammuseum.no)"
- },
- {
-  "area": "ciencia",
-  "titulo": "A sonda Galileo mergulha em Júpiter, 1995",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 7 de dezembro de 1995, uma cápsula do tamanho de uma panela entrou na atmosfera de Júpiter a cerca de 170 mil km/h e mediu o gigante por dentro durante quase uma hora, até ser esmagada pela pressão. Foi a primeira e até hoje a única sonda a entrar na atmosfera do planeta. Ela mostrou ventos muito fortes e menos água do que se previa.",
-  "confianca": "agenda",
-  "fonte": "NASA Science, Galileo Mission to Jupiter (science.nasa.gov/mission/galileo)"
- },
- {
-  "area": "ciencia",
-  "titulo": "Cerimônia do Nobel em Estocolmo",
-  "data": "2026-12-10",
-  "hora": "15:00",
-  "duracao_min": 30,
-  "descricao": "No dia da morte de Alfred Nobel, em 1896, a Sala de Concertos de Estocolmo recebe os laureados em física, química, medicina, literatura e economia, que ouvem o rei da Suécia entregar a medalha. O Nobel da Paz é entregue no mesmo dia em Oslo, na Noruega. Os nomes de 2026 estão no site do prêmio.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, programa da cerimônia 2026 (nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026)"
- },
- {
-  "area": "ciencia",
-  "titulo": "Geminidas: a chuva de meteoros mais generosa do ano",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem sair de casa na noite de 13 para 14 de dezembro, longe das luzes, vai ver riscos de luz cruzando o céu a partir da constelação de Gêmeos. A origem é um asteroide, o 3200 Phaethon: a Terra atravessa a trilha de poeira e pedrinhas que ele deixa, e cada grão queima ao entrar na atmosfera a cerca de 35 km por segundo. O radiante fica mais alto por volta das 2h locais, e a Lua crescente de cerca de 16% se põe cedo e deixa o céu escuro. A atividade vai de 4 a 20 de dezembro.",
-  "confianca": "agenda",
-  "fonte": "Space.com, matéria de 4/12/2026 sobre as Geminidas 2026 (space.com/stargazing/meteor-showers)"
- },
- {
-  "area": "ciencia",
-  "titulo": "Planck apresenta a lei da radiação, 1900",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um forno aquecido muda de cor do vermelho ao branco, e a física do século 19 não explicava a mistura de cores. Em 14 de dezembro de 1900, Max Planck apresentou à Sociedade Alemã de Física a fórmula que concordava com as medidas, ao custo de supor que a energia é trocada em pacotes. Esse dia é tratado como o nascimento da teoria quântica.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Max Planck, Nobel Lecture 1920 (nobelprize.org/prizes/physics/1918/planck/lecture)"
- },
- {
-  "area": "tecnologia",
-  "titulo": "A demonstração que mostrou mouse, janelas e links, 1968",
+  "titulo": "Uma cobra guardada desde 1965 era de uma espécie que ninguém tinha descrito",
   "data": "2026-12-09",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Numa tarde de 9 de dezembro de 1968, em San Francisco, Douglas Engelbart ficou 90 minutos mostrando ao vivo a uma plateia de engenheiros um mouse, janelas, hipertexto e edição de texto compartilhada com alguém a distância. A apresentação ficou conhecida como a mãe de todas as demonstrações.",
+  "descricao": "Num frasco de coleção, uma cobra mexicana esperou décadas com o nome errado. Ela agora se chama Thamnophis citlaltepetl, em referência ao nome indígena do vulcão Pico de Orizaba, e vive nas florestas de neblina de Hidalgo e Veracruz. A equipe juntou anatomia e DNA (cerca de 5% de diferença para a parente mais próxima, em dois genes mitocondriais) e achou outros seis exemplares. Coleção de museu funciona assim: o bicho fica ali até alguém fazer a pergunta certa.",
   "confianca": "agenda",
-  "fonte": "SRI International e Stanford, The Mother of All Demos (dougengelbart.org/content/view/209)"
+  "fonte": "Kutok e colegas, ZooKeys 1299, 2026 (doi.org/10.3897/zookeys.1299.200673); divulgação da University of Illinois em sciencedaily.com/releases/2026/12/261207182458.htm"
+ },
+ {
+  "area": "biologia",
+  "titulo": "21 vespas de Darwin novas de uma vez",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Aquela vespinha fina, de antenas compridas, que passeia pela folhagem pode ser de uma espécie sem nome. Uma revisão do gênero Cisaris descreveu 21 espécies de uma só tacada. São icneumonídeos, o grupo das vespas de Darwin, conhecidas por pôr ovos em outros insetos, o que as torna freios naturais de populações. Nomear é o primeiro passo para saber o que se perde quando uma mata some.",
+  "confianca": "agenda",
+  "fonte": "Ranjith, Quicke, Priyadarsanan, Hebert e Butcher, European Journal of Taxonomy 1137, 2026 (doi.org/10.5852/ejt.2026.1137.3372)"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Missouri apresenta 12 plantas novas, de uma orquídea do Peru a uma erva de corredeira em Camarões",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Tem árvore de uns 30 metros em Madagascar que só agora ganhou nome, e já criticamente ameaçada: Schizolaena impressa. O Jardim Botânico do Missouri reuniu doze das espécies que seus cientistas descreveram em 2026, entre elas a orquídea Ponthieva ravenii, do Peru, uma trepadeira brasileira (Cuspidaria dulciflora) e um maracujá sem folhas da Colômbia e do Equador, Passiflora aphylla. A instituição diz descrever cerca de 200 plantas novas por ano.",
+  "confianca": "agenda",
+  "fonte": "Missouri Botanical Garden, Discover + Share, 11/12/2026 (discoverandshare.org/2026/12/11/12-new-plant-species-described-by-missouri-botanical-garden-scientists-in-2026)"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Um maracujá novo da Colômbia entra para a lista: Passiflora caduca",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A flor do maracujazeiro, com aquela coroa de filamentos que parece enfeite, rende parentes que a botânica ainda está contando. Mais um acaba de ser descrito na Colômbia, a Passiflora caduca. O gênero interessa à mesa e à conservação: parentes silvestres guardam variedade genética que pode ajudar o maracujá cultivado a resistir a doenças e a secas.",
+  "confianca": "agenda",
+  "fonte": "MacDougal e Hernández, Phytotaxa 788(2), 2026 (doi.org/10.11646/phytotaxa.788.2.7), via novataxa.blogspot.com/2026/12/passiflora.html"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Começa a contagem de aves de Natal, a ciência cidadã que vem desde 1900",
+  "data": "2026-12-14",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Gente agasalhada, de binóculo no pescoço, anotando cada passarinho antes do café: é a 127ª Christmas Bird Count da Audubon, que vai de 14 de dezembro a 5 de janeiro. São mais de 2.800 círculos de 24 km de diâmetro, do Canadá à América do Sul, e participar é de graça (inscrição em christmasbirdcount.org). Como o método se repete há mais de um século, dá para medir quais aves estão sumindo.",
+  "confianca": "agenda",
+  "fonte": "National Audubon Society, 3/12/2026 (audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O vulcão Awu, na Indonésia, sobe de alerta e a zona proibida aumenta",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem mora na ilha de Sangihe, no norte da Indonésia, passou a ter um limite novo: nada de chegar a menos de 4 km da cratera do Awu. O órgão indonésio de vulcões elevou o alerta para 3, numa escala que vai até 4, em 6 de dezembro, e no dia seguinte ampliou a área de exclusão. No mesmo boletim, o Semeru teve fluxos piroclásticos e voos desviados, e o Sheveluch, na Rússia, lançou cinzas a 11 km de altitude.",
+  "confianca": "agenda",
+  "fonte": "Smithsonian Global Volcanism Program e USGS, Weekly Volcanic Activity Report de 3 a 9/12/2026 (volcano.si.edu/reports_weekly.cfm)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O Velociraptor famoso pode ter sido quatro bichos diferentes",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O predador que o cinema fez do tamanho de um homem era, na vida real, um animal pequeno e emplumado do deserto de Gobi, e talvez não um só. Um estudo comparou estatisticamente os fósseis atribuídos a Velociraptor mongoliensis e concluiu que ali há quatro espécies, três delas novas: Velociraptor galtuul, Velociraptor djadokhtari e Pterolestes fenex, esta de um gênero novo.",
+  "confianca": "agenda",
+  "fonte": "Napoli e colegas, PNAS, 7/12/2026 (doi.org/10.1073/pnas.2614968123); National Geographic, 7/12/2026"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Nyana, o crânio quase inteiro de um avô dos dinossauros gigantes",
+  "data": "2026-12-11",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um crânio tão completo que dá para estudar osso por osso saiu das rochas do Cabo Oriental, na África do Sul, perto da fronteira com o Lesoto. Batizado Nyana rooiwalensis, é um sauropodomorfo de cerca de 210 milhões de anos, parente antigo dos pescoçudos. Devia pesar uns 400 kg e morreu jovem: os ossos mostram no máximo duas linhas de crescimento, que se leem como os anéis de uma árvore.",
+  "confianca": "agenda",
+  "fonte": "University of the Witwatersrand, 11/12/2026, sobre artigo na Royal Society Open Science (wits.ac.za/news/latest-news/opinion/2026/2026-12)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Kīlauea, no Havaí, deve voltar a jorrar lava",
+  "data": "2026-12-14",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Brilho forte nas duas bocas da cratera à noite e lava transbordando em golfadas: o Kīlauea dá os sinais do 58º episódio de chafarizes desta erupção. O observatório havaiano apontava em 13 de dezembro a janela de 13 a 15. O vulcão funciona como panela de pressão: o magma reenche o reservatório, o chão do cume incha (medido por inclinômetros) e a válvula abre.",
+  "confianca": "confirmar",
+  "fonte": "USGS Hawaiian Volcano Observatory, boletim de 13/12/2026, via watchers.news/2026/12/13/kilauea-episode-58-forecast-window-summit-inflation"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O dia em que o monte Fuji entrou em erupção pela última vez, em 1707",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Imagine Tóquio amanhecendo escura, com vários centímetros de cinza nas ruas. Foi o que viu a cidade, então Edo, a cerca de 100 km da montanha, quando o Fuji explodiu em 16 de dezembro de 1707, poucas semanas depois de um grande terremoto. A erupção de Hōei durou até fevereiro de 1708 e é a mais recente do vulcão. Para as lavouras, a cinza significou fome e rios entupidos.",
+  "confianca": "agenda",
+  "fonte": "Hōei eruption, Wikipedia (en.wikipedia.org/wiki/H%C5%8Dei_eruption)"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "A semana em que a matemática recebeu teoremas sem as provas",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um pesquisador publica no próprio site 41 enunciados formais, entre eles a conjectura abc, e os colegas ficam com o resultado anunciado e a demonstração por ver. Foi o que fez Levent Alpöge, da Anthropic, em 7 de dezembro, em meio a uma série de resultados obtidos com inteligência artificial. A abc trata de como somas e fatores primos se relacionam. Enquanto as provas não saem e são examinadas, vale como anúncio.",
+  "confianca": "agenda",
+  "fonte": "Quanta Magazine, The AI Avalanche Continues to Sweep Over Math, 11/12/2026 (quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211)"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Bóson de Higgs virando dois múons: a pista mais forte até agora",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Acontece em cerca de uma a cada 5 mil desintegrações do Higgs, e o experimento ATLAS, no CERN, está conseguindo enxergar. Somando os dados de duas fases do LHC, o sinal chegou a 4,3 sigmas, o que os físicos chamam de evidência (descoberta pede 5). Importa porque testa se o campo de Higgs dá massa também às partículas da segunda família, como o múon, do jeito que a teoria prevê.",
+  "confianca": "agenda",
+  "fonte": "ATLAS Collaboration, CERN, dezembro de 2026 (atlas.cern/Updates/Briefing/Higgs-dimuon-Run3)"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Sai o avanço do ano da revista Physics World",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nêutrons e prótons são colados por glúons, e agora há quem diga ter visto uma bola feita quase só dessa cola. A candidata a glueball do experimento BESIII, na China, é um dos dez finalistas do prêmio de avanço do ano da Physics World, ao lado de relógios nucleares, ressonância magnética multiplexada e um grande estado de gato de Schrödinger. O vencedor é anunciado em 17 de dezembro.",
+  "confianca": "confirmar",
+  "fonte": "Physics World, lista de finalistas de 2026, resumida em science.report (12/12/2026)"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "O núcleo do átomo se parte numa bancada em Berlim, 1938",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma mesa de madeira, parafina, fios e frascos: com esse equipamento Otto Hahn e Fritz Strassmann bombardearam urânio com nêutrons em meados de dezembro de 1938 e acharam bário, um elemento com pouco mais da metade do peso. A explicação veio de Lise Meitner e Otto Frisch: o núcleo tinha se dividido, liberando uma energia enorme. Dali saíram os reatores e a bomba.",
+  "confianca": "agenda",
+  "fonte": "American Institute of Physics, Physics Today, The discovery of nuclear fission (physicstoday.aip.org/features/the-discovery-of-nuclear-fission)"
  },
  {
   "area": "tecnologia",
-  "titulo": "Ada Lovelace nasceu em 1815",
-  "data": "2026-12-10",
+  "titulo": "OpenAI lança o GPT-6.3 Astra",
+  "data": "2026-12-11",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Quem escreve um programa hoje segue um raciocínio que Ada Lovelace publicou em 1843, ao anotar a máquina analítica de Babbage: ela descreveu um método passo a passo para calcular números de Bernoulli e notou que a máquina poderia manipular símbolos, não apenas números. Nasceu em 10 de dezembro de 1815.",
+  "descricao": "Quem abriu o ChatGPT na sexta em um plano pago começou a receber um modelo novo. O GPT-6.3 Astra entrou em liberação gradual no ChatGPT, no Codex e na API, um mês depois do 6.2, de que o próprio Sam Altman admitiu haver reclamações. O ritmo mostra a disputa apertada entre os laboratórios de inteligência artificial.",
   "confianca": "agenda",
-  "fonte": "Computer History Museum, Ada Lovelace (computerhistory.org) e Science Museum Group, Ada Lovelace"
+  "fonte": "Fortune, 11/12/2026 (fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not)"
  },
  {
   "area": "tecnologia",
-  "titulo": "O primeiro sinal de rádio atravessa o Atlântico, 1901",
-  "data": "2026-12-12",
+  "titulo": "O primeiro transistor amplifica um sinal, 1947",
+  "data": "2026-12-16",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Num barracão de Signal Hill, na Terra Nova, Marconi segurou um fone e ouviu três pontinhos em código Morse vindos da Inglaterra, a mais de 3 mil km. Era 12 de dezembro de 1901, e o sinal sem fio cruzou o oceano pela primeira vez. A antena era uma pipa a dezenas de metros de altura.",
+  "descricao": "Um pedacinho de germânio, dois contatos de ouro e uma mola: parecia gambiarra, e amplificava o sinal cerca de cem vezes. John Bardeen e Walter Brattain fizeram o aparelho funcionar nos Bell Labs em 16 de dezembro de 1947 e o mostraram à chefia uma semana depois. Sem calor, sem tubo de vidro e cada vez menor, o transistor é o que está aos bilhões dentro do seu telefone.",
   "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Guglielmo Marconi, biographical (nobelprize.org/prizes/physics/1909/marconi/biographical)"
+  "fonte": "Physics Today, Demonstration of the transistor (physicstoday.aip.org/news/demonstration-of-the-transistor); Computer History Museum"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "Os irmãos Wright voam com motor, 1903",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Vento frio, areia e uma engenhoca de madeira e pano em Kitty Hawk, na Carolina do Norte: em 17 de dezembro de 1903, Orville Wright ficou 12 segundos no ar. No quarto voo do dia, Wilbur chegou a 59 segundos. O segredo estava menos no motor do que no controle, porque os dois tinham aprendido a torcer as asas para equilibrar o avião.",
+  "confianca": "agenda",
+  "fonte": "Smithsonian National Air and Space Museum, 1903 Wright Flyer (si.edu/object/1903-wright-flyer%3Anasm_A19610048000)"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "Ariane 6 lança satélite de tempo Metop-SG B1 da Guiana Francesa",
+  "data": "2026-12-17",
+  "hora": "21:36",
+  "duracao_min": 30,
+  "descricao": "Clarão sobre a floresta de Kourou às 21h36: o foguete Ariane 62 leva ao espaço um satélite europeu de meteorologia, para uma órbita de cerca de 800 km que passa perto dos polos. A separação é prevista para pouco mais de uma hora depois. Medidas de satélites assim alimentam os modelos que fazem a previsão do tempo.",
+  "confianca": "confirmar",
+  "fonte": "Arianespace, comunicado de 25/11/2026, voo VA272 (newsroom.arianespace.com)"
  },
  {
   "area": "musica",
-  "titulo": "Sibelius nasce em 1865",
-  "data": "2026-12-08",
+  "titulo": "Beethoven é batizado em Bonn, 1770",
+  "data": "2026-12-17",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A Finlândia ouvida em Finlandia, com seus metais graves e a melodia que virou hino, foi escrita por Jean Sibelius, nascido em 8 de dezembro de 1865. A obra de 1899 serviu de símbolo de identidade quando o país ainda fazia parte do Império Russo.",
+  "descricao": "Basta assobiar quatro notas, três curtas e uma longa, para alguém completar a Quinta. O registro na paróquia de São Remígio, em Bonn, diz que o menino Ludwig foi batizado em 17 de dezembro de 1770. O dia do nascimento não ficou anotado, e por isso o aniversário costuma ser lembrado no dia 16.",
   "confianca": "agenda",
-  "fonte": "Sibelius Museum, Turku, e Finnish Music Information Centre, Jean Sibelius (fimic.fi)"
+  "fonte": "Cidade de Bonn, registro de batismo de Beethoven (bonn.de/bonn-erleben/beethoven/beethovens-taufeintrag.php)"
  },
  {
   "area": "musica",
-  "titulo": "Kid Cudi lança Visions in the Night",
+  "titulo": "Sexta de discos: trilha de Werwulf, South Arcade e Vybz Kartel",
+  "data": "2026-12-18",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Três estreias para gostos bem diferentes chegam às plataformas: a trilha de Robin Carolan para o filme Werwulf, o álbum Welcome 2 the Real World, da banda South Arcade, e The Sun, do jamaicano Vybz Kartel. Dezembro costuma ter poucos lançamentos grandes, porque as vendas de fim de ano favorecem catálogo e coletânea.",
+  "confianca": "confirmar",
+  "fonte": "List of 2026 albums (July to December), Wikipedia, consultada em 13/12/2026"
+ },
+ {
+  "area": "musica",
+  "titulo": "Édith Piaf nasce em 1915",
+  "data": "2026-12-19",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma mulher miúda de vestido preto, parada diante do microfone, enchendo um teatro inteiro com a voz: essa é a imagem que ficou de Édith Piaf, nascida em Paris em 19 de dezembro de 1915. Cantou na rua antes de chegar aos palcos, e de La Vie en rose a Non, je ne regrette rien virou a voz da canção francesa.",
+  "confianca": "agenda",
+  "fonte": "Biography.com, Édith Piaf (biography.com/musicians/edith-piaf)"
+ },
+ {
+  "area": "letras",
+  "titulo": "Estreante brasileiro ganha o Prêmio Caminhos e sai em três continentes",
+  "data": "2026-12-09",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um romance que ainda nem virou livro já tem editora no Brasil, em Angola e em Portugal. É Ninguém mata o soberano, de Túlio Pires Bragança, escolhido entre 20 finalistas estreantes na cerimônia de 9 de dezembro, em São Paulo. A publicação nos três países está prevista para 2027.",
+  "confianca": "agenda",
+  "fonte": "Publishing Perspectives, 4/12/2026 (publishingperspectives.com/2026/12/the-winner-of-a-brazilian-literary-prize-for-debut-authors-will-reach-three-continents)"
+ },
+ {
+  "area": "letras",
+  "titulo": "Miguel D'Alte vence o Prêmio José Saramago",
   "data": "2026-12-10",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "O álbum chega às plataformas nesta quinta, segundo a agenda de lançamentos de dezembro.",
+  "descricao": "Na Casa dos Bicos, em Lisboa, onde fica a fundação do escritor, saiu o nome do português Miguel D'Alte, com o romance O lugar onde tudo se desvanece, escolhido entre 426 obras. Leva 40 mil euros e publicação em Portugal e no Brasil.",
+  "confianca": "agenda",
+  "fonte": "PublishNews, 10/12/2026 (publishnews.com.br/materias/2026/12/10/miguel-dalte-premio)"
+ },
+ {
+  "area": "letras",
+  "titulo": "Jane Austen faz 251 anos",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Alguém relendo Orgulho e Preconceito no ônibus, sorrindo sozinho com uma frase sobre solteiros ricos, é cena comum mais de dois séculos depois. Jane Austen nasceu em 16 de dezembro de 1775, em Steventon, na Inglaterra, e a casa onde viveu em Chawton, hoje museu, costuma comemorar a data. Sua ironia sobre dinheiro e casamento segue fácil de reconhecer.",
+  "confianca": "agenda",
+  "fonte": "Jane Austen's House, Chawton (janeaustens.house)"
+ },
+ {
+  "area": "letras",
+  "titulo": "O Quebra-Nozes no Theatro Municipal do Rio",
+  "data": "2026-12-16",
+  "hora": "19:00",
+  "duracao_min": 30,
+  "descricao": "Flocos de neve dançando no palco enquanto lá fora faz calor de dezembro. O balé com música de Tchaikovsky está em temporada no Municipal do Rio até 27 de dezembro, com sessões de 16 a 19 às 19h e no dia 20 às 17h. A obra estreou em São Petersburgo em 1892 e virou ritual de fim de ano no mundo todo. Confira ingressos na bilheteria antes de ir.",
   "confianca": "confirmar",
-  "fonte": "InMusic Blog, December 2026 album releases (inmusicblog.com/new-music/december-2026-album-releases)"
- },
- {
-  "area": "musica",
-  "titulo": "Berlioz nasce em 1803",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem ouve a Sinfonia Fantástica ouve um compositor de 26 anos, nascido em 11 de dezembro de 1803, pondo uma orquestra grande a contar uma obsessão amorosa, com tema recorrente que muda de cara a cada movimento. Estreou em Paris em 1830.",
-  "confianca": "agenda",
-  "fonte": "Bibliothèque nationale de France, Hector Berlioz (data.bnf.fr)"
- },
- {
-  "area": "musica",
-  "titulo": "Trilha de Grand Theft Auto VI assinada pelo Justice",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A dupla francesa de música eletrônica aparece na agenda de lançamentos de dezembro com a trilha original do jogo, marcada para 11 de dezembro. A informação vem de uma agenda de imprensa e pode mudar.",
-  "confianca": "confirmar",
-  "fonte": "InMusic Blog, December 2026 album releases (inmusicblog.com/new-music/december-2026-album-releases)"
- },
- {
-  "area": "letras",
-  "titulo": "Emily Dickinson nasce em 1830",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quase toda a obra dela veio a público só depois da morte: poemas curtos, pontuação própria e hífens, escritos em Amherst, Massachusetts, a partir de 10 de dezembro de 1830, data de nascimento.",
-  "confianca": "agenda",
-  "fonte": "Emily Dickinson Museum, Amherst (emilydickinsonmuseum.org)"
- },
- {
-  "area": "letras",
-  "titulo": "Solzhenitsyn nasce em 1918",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Autor de Um dia na vida de Ivan Deníssovitch, nasceu em 11 de dezembro de 1918 em Kislovodsk, e recebeu o Nobel de Literatura em 1970.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Aleksandr Solzhenitsyn, biographical (nobelprize.org/prizes/literature/1970/solzhenitsyn/biographical)"
- },
- {
-  "area": "letras",
-  "titulo": "Flaubert nasce em 1821",
-  "data": "2026-12-12",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Autor de Madame Bovary, que passou anos polindo frase por frase em Croisset, nasceu em Rouen em 12 de dezembro de 1821. O romance saiu em folhetim em 1856 e rendeu processo por ofensa à moral.",
-  "confianca": "agenda",
-  "fonte": "Bibliothèque nationale de France, Gustave Flaubert (data.bnf.fr)"
+  "fonte": "Miscelana, The Nutcracker 2026, 2/12/2026 (miscelana.com/2026/12/02/the-nutcracker-2026-from-rio-de-janeiro-to-tokyo)"
  },
  {
   "area": "gastronomia",
-  "titulo": "O banquete do Nobel, com cardápio guardado em segredo",
-  "data": "2026-12-10",
-  "hora": "19:00",
+  "titulo": "Lichia e cereja chegam caras para o Natal em Fortaleza",
+  "data": "2026-12-07",
+  "hora": null,
   "duracao_min": 30,
-  "descricao": "Depois da cerimônia, cerca de 1.300 convidados jantam no salão azul da prefeitura de Estocolmo. O cardápio é segredo até a noite, e a sobremesa é servida em desfile. O jantar acompanha o prêmio desde 1901.",
+  "descricao": "O quilo da lichia a 70 reais faz muita gente levar só um punhado. No atacado da Ceasa do Ceará, em Maracanaú, ela custava o dobro de dezembro de 2025, e a caixa de 5 kg de cereja passou de 250 para 400 reais (alta de 60%). Há alívio em outras pontas da ceia: a maçã importada caiu 30% e a noz sem casca, 20%. O pêssego nacional ficou estável, a 20 reais o quilo.",
   "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, programa da cerimônia 2026 (nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026)"
+  "fonte": "GCMais, 7/12/2026, com dados da Ceasa-CE (gcmais.com.br/noticias/2026/12/07/lichia-dobra-de-preco-e-cereja-fica-60-mais-cara-na-ceasa-ce-para-o-natal)"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "Começam as Posadas no México, com ponche no fogo",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O cheiro de tejocote, cana e canela subindo da panela avisa que a rua vai ter festa. De 16 a 24 de dezembro, as famílias mexicanas refazem em nove noites a busca de Maria e José por hospedagem, quebram piñatas e servem ponche navideño, pozole e empanadas doces. A bebida quente faz sentido: é quando as noites esfriam no planalto, e as frutas do ponche estão na safra.",
+  "confianca": "agenda",
+  "fonte": "Smithsonian Center for Folklife and Cultural Heritage, Foodways and Holidays: Las Posadas (folklife.si.edu/magazine/foodways-holidays-las-posadas)"
  }
 ]
