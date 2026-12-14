@@ -1,52 +1,92 @@
 [
  {
   "area": "campo",
-  "titulo": "Soja no sul do Maranhão, arroz irrigado em colheita",
+  "titulo": "Piauí com 87% da soja plantada, Maranhão com 46%",
   "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No sul do Maranhão o plantio de soja segue em andamento, enquanto parte do estado ainda cumpre o vazio sanitário, período sem soja viva no campo para quebrar o ciclo de pragas. O boletim registra também a colheita do arroz irrigado e o início da semeadura do arroz de sequeiro, além do milho nos Gerais de Balsas, plantado depois que a soja foi priorizada.",
+  "descricao": "No cerrado do Piauí o plantio já está perto do fim, mas no Maranhão mais da metade da área de soja ainda esperava a plantadeira. Os dois estados dividem a mesma fronteira agrícola e não o mesmo relógio: cada produtor semeia quando o solo junta umidade suficiente para a semente nascer de uma vez.",
   "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
+  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Soja do cerrado piauiense para quando falta umidade no solo",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No sudoeste do Piauí, no cerrado, o plantio de soja avança, mas já houve paradas por baixa umidade do solo. A maior parte das lavouras está em boas condições. Plantar em solo seco é arriscado porque a semente pode germinar com a primeira chuva e morrer no veranico seguinte. A previsão da Conab trazia até 60 mm no Matopiba, com possível restrição de água no sudoeste do Piauí.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Bahia com milho florescendo e soja enchendo grão",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Bahia a chuva regular mantém o plantio de feijão e milho avançando, e parte do milho já está em floração. Há lavouras de soja em enchimento de grãos, a fase em que a falta de água mais pesa na produtividade. A previsão da Conab para a semana apontava possível restrição hídrica no estado.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Festa do Morro da Conceição fecha 122ª edição no Recife",
+  "titulo": "Bahia passa da metade do milho; arroz do Maranhão mal começou",
   "data": "2026-12-08",
-  "hora": "00:00",
-  "duracao_min": 1140,
-  "descricao": "Na terça, dia da padroeira, o Morro da Conceição, na zona norte do Recife, tem missa de hora em hora desde a meia-noite, no palco externo e no santuário. A procissão de encerramento concentra às 14h30 no Cais do Apolo e sai às 15h, com celebração solene às 19h na praça do Morro. Na véspera, às 18h, chega a imagem de Nossa Senhora das Dores, de Juazeiro do Norte.",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na Bahia o milho já foi semeado em 59% da área prevista. No Maranhão, o arroz tinha apenas 7% semeados, porque o sequeiro, que depende só do céu, espera a chuva se firmar antes de a semente ir para a terra.",
+  "confianca": "sazonal",
+  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Na Ceasa do Ceará, lichia dobra de preço para a ceia",
+  "data": "2026-12-07",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem foi ao entreposto de Maracanaú montar a mesa de Natal encontrou a lichia a R$ 70 o quilo, o dobro de um ano antes, e a caixa de 5 kg de cereja a R$ 400, alta de 60%. Na direção contrária, a caixa de maçã importada caiu 30% e o quilo da noz sem casca, 20%. O pêssego nacional ficou parado em R$ 20 o quilo.",
   "confianca": "agenda",
-  "fonte": "Folha de Pernambuco, 28/11/2026 (atualizada em 29/11)"
+  "fonte": "Ceasa-CE, comparação de dezembro de 2026 com dezembro de 2025, conforme GCMais, 07/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Caju de safra perfuma a feira no Ceará",
+  "data": "2026-12-15",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Dá para achar a banca do caju pelo cheiro. É tempo de safra: o cajueiro floresce na estação seca, quando quase não há chuva para estragar a flor, e entrega o fruto no fim do ano. Em meados de novembro o quilo saía de R$ 3,80 a R$ 4 na Ceasa de Maracanaú. O que se come como fruta é o pedúnculo inchado; o fruto de verdade é a castanha pendurada embaixo.",
+  "confianca": "sazonal",
+  "fonte": "Ceasa-CE, conforme GCMais, 18/11/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Procissão de Nossa Senhora da Conceição da Praia em Salvador",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 120,
-  "descricao": "O dia 8 de dezembro é a festa da padroeira da Bahia, Nossa Senhora da Conceição da Praia, com missas desde a madrugada na Basílica e procissão pelas ruas do Comércio. Os baianos também lembram Iemanjá nesse dia, no sincretismo. O horário de 2026 ainda precisa ser conferido com a Basílica.",
-  "confianca": "confirmar",
-  "fonte": "Padrão do festejo conforme Muita Informação, 08/12/2025; programação de 2026 a confirmar com a Basílica"
+  "titulo": "Santa Luzia em procissão fecha a festa de Mossoró",
+  "data": "2026-12-13",
+  "hora": "17:00",
+  "duracao_min": 180,
+  "descricao": "A Avenida Presidente Dutra se enche no fim da tarde com os devotos que acompanham a imagem de Santa Luzia do Santuário de Santa Clara até a Catedral. É o encerramento de uma festa aberta no dia 1º. A santa é invocada como protetora dos olhos, e o seu nome vem do latim para luz.",
+  "confianca": "agenda",
+  "fonte": "Programação da Festa de Santa Luzia 2026, conforme Costa Branca News, 12/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Pastoril, boi e afoxé no Cais da Alfândega, no Recife",
+  "data": "2026-12-13",
+  "hora": "16:00",
+  "duracao_min": 300,
+  "descricao": "Meninas de cordão azul e cordão encarnado, um boi que dança no meio do povo e os tambores do afoxé dividem o mesmo palco ao pé da árvore de 32 metros. O ciclo natalino do Recife reúne o pastoril, que encena a ida das pastoras a Belém, e folguedos de boi, num domingo que termina com um Auto de Natal afro-brasileiro às 20h.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura do Recife, Natal Alumiado, conforme CBN Recife, 11/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cantata de Natal na Liberdade, em Salvador",
+  "data": "2026-12-16",
+  "hora": "19:00",
+  "duracao_min": 90,
+  "descricao": "O Coral da Polícia Militar da Bahia canta na Paróquia Menino Jesus de Praga, no bairro da Liberdade. A apresentação faz parte do Natal do Salvador, que este ano marca os 475 anos da primeira diocese do Brasil.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese de São Salvador da Bahia, programação do Natal do Salvador, 25/11/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Auto de Natal em Cajazeiras, Salvador",
+  "data": "2026-12-18",
+  "hora": "20:00",
+  "duracao_min": 90,
+  "descricao": "Em Cajazeiras, a história do nascimento de Jesus é encenada pelo Grupo OPA na Paróquia São Marcos. O auto é teatro religioso trazido pelos portugueses, usado desde o período colonial para contar o evangelho a quem não lia.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese de São Salvador da Bahia, programação do Natal do Salvador, 25/11/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Música de Natal em frente à Prefeitura de São Luís",
+  "data": "2026-12-20",
+  "hora": "19:00",
+  "duracao_min": 90,
+  "descricao": "Com o Centro Histórico aceso em tons que lembram o bumba meu boi e a palha trançada, o domingo tem apresentações de Natalina da Paixão às 19h e de Fernando de Carvalho às 19h40, diante da Prefeitura. A iluminação fica ligada das 18h à meia-noite até 10 de janeiro.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura de São Luís, conforme O Imparcial, 11/12/2026"
  }
 ]

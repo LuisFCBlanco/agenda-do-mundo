@@ -1,52 +1,102 @@
 [
  {
   "area": "campo",
-  "titulo": "Soja sob pivô floresce no Triângulo Mineiro",
+  "titulo": "Minas e São Paulo terminam de plantar a soja",
   "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No noroeste de Minas e no Triângulo Mineiro, a soja plantada sob pivô central já entra na fase reprodutiva, em boas condições, porque a irrigação permitiu semear cedo. No resto do estado a semeadura está na reta final, e o milho de primeira safra foi atrasado pelas chuvas.",
+  "descricao": "Nos campos mineiros e paulistas a soja já está toda no chão: a Conab marca 100% nos dois estados. Daqui em diante o que decide a safra é a chuva, sobretudo quando as vagens estiverem enchendo, lá pelo começo do ano.",
   "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
+  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Feijão paulista termina colheita com perdas pela umidade",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em São Paulo a colheita do feijão de primeira safra acabou, com perdas causadas pelo excesso de umidade, que faz a vagem apodrecer ou o grão brotar. A semeadura de soja e de milho no estado já está concluída, segundo a Conab.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Temporais de até 100 mm no sul de Minas, em São Paulo e no Rio",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A previsão da Conab para 1 a 8 de dezembro trazia temporais localizados no Sudeste, com até 100 mm no sul de Minas e partes de São Paulo e do Rio de Janeiro e faixas pontuais de até 200 mm. No norte de Minas, ao contrário, havia possível restrição hídrica.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Festa de Nossa Senhora da Conceição em Niterói chega ao dia da procissão das velas",
+  "titulo": "Milho de Minas em 97% da área semeada",
   "data": "2026-12-08",
   "hora": null,
-  "duracao_min": 120,
-  "descricao": "A Igreja de Nossa Senhora da Conceição, na Rua da Conceição, 216, no centro de Niterói, comemora 355 anos de festa. No dia 8 há missas e, depois da última, a Procissão das Velas. Horários no site da igreja.",
-  "confianca": "agenda",
-  "fonte": "Diário do Rio, 27/11/2026"
+  "duracao_min": 30,
+  "descricao": "Sobra pouco chão sem milho em Minas: 97,1% da primeira safra já foi semeada. O grão plantado agora atravessa o verão no campo e precisa de água principalmente no pendoamento, quando um veranico custa espigas falhadas.",
+  "confianca": "sazonal",
+  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Manga e abacaxi puxam a banca de fruta na Ceagesp",
+  "data": "2026-12-15",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Manga palmer e tommy, abacaxi pérola e havaí chegam em volume ao maior entreposto de São Paulo, junto com melancia, morango e banana. O calor do fim do ano amadurece depressa e concentra açúcar, e a oferta grande costuma ajudar o preço.",
+  "confianca": "sazonal",
+  "fonte": "Ceagesp, Seção de Economia e Desenvolvimento, conforme WebTV Paracatu, 05/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Batata e pimentão entre as hortaliças mais em conta de dezembro",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Sacos de batata e caixas de pimentão verde, amarelo e vermelho estão entre as compras que a Ceagesp indica para gastar menos neste mês. A explicação é a oferta maior do verão: com mais mercadoria disputando o mesmo comprador, o preço cede.",
+  "confianca": "sazonal",
+  "fonte": "Ceagesp, conforme WebTV Paracatu, 05/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Dia de Santa Luzia, com missas desde as 5h no Castelo, no Rio",
-  "data": "2026-12-13",
-  "hora": "05:00",
-  "duracao_min": 780,
-  "descricao": "No domingo a Igreja de Santa Luzia, no Castelo, abre com alvorada às 5h e missas de hora em hora até as 17h. Às 18h há Te Deum com o Coral do Santíssimo Sacramento da Matriz de Santana, e barracas de comida típica ficam na porta. Santa Luzia é a protetora dos olhos. De quarta a sexta antes há exposição de arte sacra na sacristia, das 9h às 16h.",
+  "titulo": "Coral da Osesp canta no vão do MASP",
+  "data": "2026-12-14",
+  "hora": "18:30",
+  "duracao_min": 60,
+  "descricao": "No fim da tarde de segunda, o vão livre do MASP, na Avenida Paulista, vira sala de concerto de graça, com o Coral da Osesp regido por Kaique Stumpf. Quem sai do trabalho para no caminho.",
   "confianca": "agenda",
-  "fonte": "Diário do Rio, 22/11/2026"
+  "fonte": "Agenda Viva SP, conforme Jornal Meu Bairro Liberdade, 09/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Concerto à luz de velas na Praia de Botafogo",
+  "data": "2026-12-15",
+  "hora": "18:00",
+  "duracao_min": 90,
+  "descricao": "Velas acesas na esplanada da FGV, de frente para a enseada de Botafogo, no Rio, para o concerto Candlelight da série de Natal Concertos na Enseada. A entrada é gratuita.",
+  "confianca": "agenda",
+  "fonte": "FGV Arte, Concertos na Enseada, conforme Aurora Cultural, 27/11/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Coros cantam das janelas no Centro de Vitória",
+  "data": "2026-12-18",
+  "hora": "19:00",
+  "duracao_min": 60,
+  "descricao": "Na Praça Costa Pereira, é preciso olhar para cima: os coralistas se espalham pelas janelas do Triplex Vermelho e a cantata desce até a praça, de graça. É um jeito de levar gente de volta ao centro da cidade à noite.",
+  "confianca": "agenda",
+  "fonte": "Folha Vitória, guia de Natal 2026, atualizado em 09/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cantatas no coreto da Praça da Liberdade, em BH",
+  "data": "2026-12-19",
+  "hora": "17:00",
+  "duracao_min": 180,
+  "descricao": "Corais se revezam no coreto da Praça da Liberdade entre as luzes e a vila de Natal: o sábado reúne o coral da escola de música Ecos, o do Instituto São Rafael, o Puer Singers e outros, a partir das 17h, sem ingresso.",
+  "confianca": "agenda",
+  "fonte": "Programação do Natal da Mineiridade 2026, conforme Itatiaia, 01/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cortejo do Papai Noel e águas dançantes no Ibirapuera",
+  "data": "2026-12-19",
+  "hora": "17:30",
+  "duracao_min": 210,
+  "descricao": "Perto dos portões 9 e 10 do Ibirapuera, o Papai Noel desfila às 17h30 e, depois que escurece, uma cortina de água serve de tela para projeções, com sessões às 19h30, 20h30 e 21h30. A grande árvore pode ser visitada por dentro das 19h às 23h, de graça.",
+  "confianca": "agenda",
+  "fonte": "Programação da Árvore de Natal do Ibirapuera 2026, conforme NC News, 05/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Concerto de Natal no Palácio das Artes, em BH",
+  "data": "2026-12-20",
+  "hora": "18:00",
+  "duracao_min": 90,
+  "descricao": "A Orquestra Sinfônica de Minas Gerais, o Coral Lírico e o Coral Infantojuvenil dividem o palco do Grande Teatro do Palácio das Artes, com ingressos a partir de R$ 15.",
+  "confianca": "agenda",
+  "fonte": "Fundação Clóvis Salgado, conforme AgendaBH, dezembro de 2026"
  }
 ]

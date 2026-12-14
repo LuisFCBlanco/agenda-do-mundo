@@ -1,72 +1,72 @@
 [
  {
   "area": "campo",
-  "titulo": "Trigo gaúcho termina a colheita com qualidade abaixo da prevista",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Rio Grande do Sul a colheita do trigo terminou nas principais regiões produtoras, e a Conab diz que produtividade e qualidade seguem abaixo das projeções iniciais. A Campanha e a região sul, de semeadura mais tardia, ainda tinham grão por colher. No país, a colheita estava em 97,0%.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Trigo catarinense no fim da colheita, com medo de giberela",
+  "titulo": "Soja em 98% no Paraná e 84% no Rio Grande do Sul",
   "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Em Santa Catarina o oeste e o extremo oeste estão perto do fim da colheita do trigo, mas no Planalto Norte, Planalto Sul e Serra a colheita depende de maturação e tempo seco. Com o solo úmido, o produtor teme giberela, doença de fungo que mancha a espiga, além de acamamento e grãos brotando na espiga.",
+  "descricao": "No Paraná quase toda a soja já está plantada, enquanto no Rio Grande do Sul ainda há lavoura por abrir. O gaúcho costuma semear mais tarde, e parte da soja entra onde há pouco estava o trigo colhido.",
   "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
+  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Arroz gaúcho com semeadura fechada no sul e na fronteira oeste",
-  "data": "2026-12-09",
+  "titulo": "Santa Catarina ainda tem um quinto da soja por plantar",
+  "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No Rio Grande do Sul a semeadura do arroz está concluída na região sul e na fronteira oeste e segue na região central, com condição boa. No Brasil, 80,4% da área de arroz estava semeada. Em Santa Catarina as lavouras perfilham, mas as semeadas tarde ou ressemeadas ficaram desuniformes.",
+  "descricao": "Com 79,8% da área semeada, Santa Catarina anda atrás dos vizinhos. Em novembro a Conab já apontava que o excesso de umidade tinha comprometido o estabelecimento das lavouras: com o solo encharcado, a máquina não entra e a semente corre o risco de apodrecer.",
   "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
+  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026; Conab, Boletim de Monitoramento Agrícola de novembro, 27/11/2026"
  },
  {
   "area": "campo",
-  "titulo": "Temporais de até 100 mm ameaçam lavouras do Sul",
-  "data": "2026-12-10",
+  "titulo": "Arroz gaúcho com 99% semeados e milho do Paraná plantado",
+  "data": "2026-12-08",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A previsão da Conab para 1 a 8 de dezembro dava chuva na semana toda no Sul, com tempestades de até 100 mm e pontualmente 200 mm e possíveis danos às lavouras, e até 80 mm no oeste de Santa Catarina e sudoeste do Paraná. No Rio Grande do Sul, temporais já tinham atingido lavouras em Tupanciretã e Tuparendi.",
+  "descricao": "A semente de arroz já está em praticamente toda a área prevista no Rio Grande do Sul, e o milho de primeira safra terminou de ser plantado no Paraná. No estado gaúcho, o milho chegava a 92%.",
   "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, boletim de 01/12/2026"
+  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Pêssego de Pelotas chega escasso neste dezembro",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A banca de pêssego da região sul gaúcha tem menos fruta que no ano passado. Em novembro a Emater estimava quebra de 70% em Pelotas, com cerca de 10 mil toneladas, depois de chuva e granizo em agosto atingirem os pomares na época em que a planta define a safra. A queda também reduz o serviço nas fábricas de compota.",
+  "confianca": "sazonal",
+  "fonte": "Emater/RS-Ascar, estimativa de novembro de 2026, conforme Canal Rural e Click Petróleo e Gás, 16/11/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Natal do Palácio Avenida volta à Rua XV em Curitiba",
-  "data": "2026-12-11",
-  "hora": "20:15",
-  "duracao_min": 60,
-  "descricao": "Na 36ª edição, o Natal do Palácio Avenida, na Rua XV de Novembro, 11, tem apresentação às 20h15 nos dias 11, 12 e 13.",
+  "titulo": "Auto de Natal mudo no Largo da Catedral, em Florianópolis",
+  "data": "2026-12-17",
+  "hora": "19:00",
+  "duracao_min": 90,
+  "descricao": "Diante da Catedral, o nascimento de Jesus é encenado sem uma palavra, só com gestos e a Banda de Música da Polícia Militar. No mesmo começo de noite, a caravana iluminada atravessa a ponte Hercílio Luz rumo à Beira-Mar Norte, a partir das 20h30.",
   "confianca": "agenda",
-  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
+  "fonte": "Programação do Natal Floripa 2026, conforme Floripa.com e Correio SC, novembro e dezembro de 2026"
  },
  {
   "area": "cultura",
-  "titulo": "Lanternefest ilumina o Bosque Alemão em Curitiba",
-  "data": "2026-12-12",
-  "hora": "19:30",
-  "duracao_min": 120,
-  "descricao": "No Bosque Alemão, na Rua Schubert, 175, a Festa das Lanternas tem procissão iluminada e oficina de bolachas às 19h30, neste sábado e domingo.",
-  "confianca": "agenda",
-  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Cantata de Natal do Cajuru, em Curitiba",
-  "data": "2026-12-09",
+  "titulo": "Desfile de Natal na Beira-Mar Continental",
+  "data": "2026-12-20",
   "hora": "20:00",
   "duracao_min": 90,
-  "descricao": "Na Rua da Cidadania do Cajuru, Av. Prefeito Maurício Fruet, 2.150, o bairro faz sua cantata de Natal às 20h, com entrada gratuita.",
+  "descricao": "Carros alegóricos iluminados passam pela Beira-Mar Continental, no lado de Florianópolis que fica fora da ilha. É o segundo grande desfile da temporada na cidade, pensado para quem mora do outro lado da ponte.",
   "confianca": "agenda",
-  "fonte": "Gazeta do Povo, programação do Natal de Curitiba 2026"
+  "fonte": "Programação do Natal Floripa 2026, conforme Floripa.com e Correio SC, novembro e dezembro de 2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Nativitaten canta o Natal sobre a água em Gramado",
+  "data": "2026-12-21",
+  "hora": "20:00",
+  "duracao_min": 90,
+  "descricao": "Em Gramado, vozes e efeitos de água e luz contam o nascimento de Jesus ao ar livre, no Serra Park. O espetáculo faz parte do Natal Luz e tem ingresso pago, e vale levar agasalho porque a serra esfria à noite.",
+  "confianca": "agenda",
+  "fonte": "Programação do Natal Luz 2026, conforme Passeios.org, atualizado em 12/12/2026"
  }
 ]
