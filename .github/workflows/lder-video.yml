@@ -1,0 +1,41 @@
+name: Lder vídeo de anúncio
+
+# Monta o vídeo do anúncio do Festa sem Susto com a voz Faber (Piper) e grava em lder/festa-sem-susto/video/saida/.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["lder/festa-sem-susto/video/montar.py", "lder/festa-sem-susto/video/*.json", "lder/festa-sem-susto/video/cenas/**", ".github/workflows/lder-video.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q piper-tts
+      - name: Baixar a voz Faber
+        run: |
+          mkdir -p vozes
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL "$base/pt_BR-faber-medium.onnx" -o vozes/pt_BR-faber-medium.onnx
+          curl -fsSL "$base/pt_BR-faber-medium.onnx.json" -o vozes/pt_BR-faber-medium.onnx.json
+      - name: Montar
+        run: |
+          cd lder/festa-sem-susto/video
+          for r in *.json; do python montar.py "$r" --modelo ../../../vozes/pt_BR-faber-medium.onnx --saida saida; done
+      - name: Gravar na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add lder/festa-sem-susto/video/saida
+          git commit -m "Vídeo do anúncio montado [skip ci]" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

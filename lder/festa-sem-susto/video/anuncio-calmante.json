@@ -1,0 +1,37 @@
+{
+ "id": "calmante-video",
+ "cenas": [
+  {
+   "titulo": "Seu cachorro treme quando começam os fogos?",
+   "icone": true,
+   "fala": "Seu cachorro treme quando começam os fogos?"
+  },
+  {
+   "titulo": "O calmante mais usado na virada deixa ele quieto.",
+   "corpo": "Mas não tira o medo.",
+   "icone": false,
+   "fala": "O calmante mais usado na virada deixa ele quieto. Mas não tira o medo.",
+   "cor": "#F2A541",
+   "ctam": 96,
+   "cpeso": 600
+  },
+  {
+   "titulo": "Ele fica parado, mas segue apavorado.",
+   "corpo": "E o medo pode piorar nos anos seguintes.",
+   "fala": "Ele fica parado, mas segue apavorado. E o medo pode piorar nos anos seguintes.",
+   "ctam": 64
+  },
+  {
+   "titulo": "O que fazer no lugar:",
+   "corpo": "preparar a casa, montar um refúgio seguro e falar com o veterinário a tempo. Vale para o gato também.",
+   "tam": 96,
+   "fala": "O guia Festa sem Susto mostra o que fazer no lugar: preparar a casa, montar um refúgio seguro e falar com o veterinário a tempo. Vale para o gato também."
+  },
+  {
+   "titulo": "Passe a <span style=\"white-space:nowrap\">meia-noite</span> sem fuga e sem pânico.",
+   "icone": true,
+   "preco": true,
+   "fala": "Dezenove e noventa, com checklist para imprimir. Toque em saiba mais."
+  }
+ ]
+}
