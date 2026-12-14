@@ -12,8 +12,13 @@ import os
 import numpy as np
 from PIL import Image, ImageFont
 
-from montar import CLARO, FPS, OURO, caixa_texto, colar, fonte, sprite_brilho, suave
+from functools import lru_cache
+
+import montar
+from montar import CLARO, FPS, OURO, caixa_texto, colar, fonte, suave
 from serie import CINZA, VERMELHO, Draw, chama
+
+sprite_brilho = lru_cache(maxsize=64)(montar.sprite_brilho)   # o mesmo brilho serve a todos os quadros
 
 HW, HH = 1920, 1080
 ZOOM = 0.06   # quanto a câmera aproxima ao longo de uma cena
