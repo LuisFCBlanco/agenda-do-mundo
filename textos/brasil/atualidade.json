@@ -1,82 +1,92 @@
 [
  {
   "area": "economia",
-  "titulo": "Dólar fecha a R$ 5,70 e Ibovespa cai 0,25% em pregão de pouca liquidez",
-  "data": "2026-12-04",
+  "titulo": "Ata do Copom esfria a aposta em corte e Bolsa cai pela quarta vez seguida",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Quem olhou o painel na sexta viu o dólar subir e fechar em R$ 5,70, enquanto o Ibovespa recuou 0,25%, a 170.284 pontos, perto da mínima do dia (170.158). O pregão teve liquidez reduzida, com menos negócios no mercado, e nesses dias qualquer ordem grande mexe mais no preço, o que aumenta a oscilação.",
+  "descricao": "Quem abriu o aplicativo da corretora no fim da terça viu mais vermelho: o Ibovespa caiu 0,66%, aos 162.466 pontos, na mínima do dia, e o dólar ficou praticamente parado em R$ 5,771. A ata divulgada de manhã explica a manutenção da Selic em 13,75%: a inflação ao consumidor voltou a acelerar, as expectativas para prazos longos seguem acima da meta de 3% e a economia perde ritmo. O Banco Central não deu data para voltar a cortar. Juro alto por mais tempo encarece o crédito e tira atrativo das ações. Lá fora o dia também foi ruim, com o índice S&P 500, de Nova York, em queda de 1,30%.",
   "confianca": "agenda",
-  "fonte": "Itaú Investimentos, fechamento de 4 de dezembro de 2026 (publicado às 19h28)"
+  "fonte": "Banco Central, ata do Copom de 15 de dezembro de 2026, via Agência Brasil (O Repórter) e Diário do Sudoeste, 15 de dezembro de 2026"
  },
  {
   "area": "economia",
-  "titulo": "Ibovespa cede 0,83% a 168.867 pontos no dia da segunda rodada de medidas fiscais",
-  "data": "2026-12-07",
+  "titulo": "Bolsa sobe 0,70% com bancos e interrompe quatro quedas; dólar fica perto de R$ 5,77",
+  "data": "2026-12-16",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A segunda caiu num dia de notícia fiscal: o governo apresentou a segunda rodada de medidas de ajuste, e o Ibovespa oscilou bastante antes de fechar em queda de 0,83%, aos 168.867 pontos. O dólar fechou em queda sobre a sexta, quando tinha encerrado a R$ 5,70. O mercado olha esses pacotes para saber quanto de corte de gasto e de receita eles de fato trazem, porque isso pesa nos juros futuros e no câmbio.",
+  "descricao": "Depois de quatro pregões no vermelho, o painel da quarta fechou verde: Ibovespa a 163.610 pontos, alta de 0,70%, puxado pela recuperação dos bancos e pelas ações de tecnologia em Nova York. O dólar quase não saiu do lugar, perto de R$ 5,77, com o mercado ainda atento às contas públicas e à tramitação do Orçamento de 2027. O respiro não devolve tudo: na sexta, dia 11, o índice tinha fechado em 165.174 pontos.",
   "confianca": "agenda",
-  "fonte": "Itaú Investimentos, fechamento de 7 de dezembro de 2026 (publicado às 19h08)"
- },
- {
-  "area": "economia",
-  "titulo": "Copom mantém a Selic em 13,75% por unanimidade e não dá data para retomar cortes",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem tem financiamento ou aplicação atrelada à Selic não vê mudança: na quarta, os sete integrantes do Copom mantiveram a taxa em 13,75% ao ano, na última reunião de 2026, depois de cinco cortes de 0,25 ponto interrompidos em 4 de novembro. O comunicado diz que a inflação segue acima do teto da meta (projeção do BC de 5,5% para 2026, ante 5,6% antes) e que a projeção para o horizonte de segundo trimestre de 2028 subiu de 3,5% para 3,6%. Pesaram choques de oferta (petróleo, clima, câmbio), juros altos nas economias avançadas e a atividade em desaceleração. Segundo o Boletim Focus citado pela SpaceMoney, o mercado espera a Selic em 13,75% até agosto de 2027. A ata sai na terça, dia 15.",
-  "confianca": "agenda",
-  "fonte": "Money Times, 9 de dezembro de 2026 (19h07); ND Mais, 9 de dezembro de 2026 (19h19); SpaceMoney, 9 de dezembro de 2026 (19h02); Banco Central, comunicado do Copom"
+  "fonte": "SpaceMoney, Diário do Sudoeste e Misto Brasil, fechamento de 16 de dezembro de 2026; Paraná Shop, fechamento de 11 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Arroba do boi fecha a R$ 397,50 e a carne segue cara com pouco boi pronto",
-  "data": "2026-12-04",
+  "titulo": "Boi gordo começa a semana em R$ 394,55 a arroba, com frigorífico comprando pouco",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "O boi gordo ficou praticamente parado na primeira semana de dezembro: o indicador Cepea/Esalq de São Paulo fechou sexta, dia 4, a R$ 397,50 por arroba, queda de 0,05% no dia e de 0,15% no mês até ali. Na média das 28 regiões acompanhadas a arroba subiu 0,64% na semana, com 20 em alta e os maiores avanços em Campo Grande (MS, 2,79%) e Sorriso (MT, 1,90%). O contrato de dezembro na B3 fechou a R$ 399,10, 2,37% abaixo do fim de novembro. O preço do boi chega ao açougue com semanas de atraso, por isso o corte na prateleira ainda não apareceu.",
+  "descricao": "No curral, a conversa da segunda foi de pouca pressa: parte dos frigoríficos nem voltou às compras, e outros já têm animais garantidos até a primeira semana de janeiro. O indicador de São Paulo fechou a R$ 394,55 por arroba, recuo de 0,11% no dia e de 0,89% em dezembro. Sem disputa pelo gado, o preço escorrega devagar (no dia 4 estava em R$ 397,50). No açougue, mudança de arroba demora semanas para aparecer, então não conte com picanha mais barata por causa disso.",
   "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicador do boi gordo de 4 de dezembro de 2026, via Canal Rural (Hildeberto Jr.), 7 de dezembro de 2026"
+  "fonte": "Cepea/Esalq, indicador do boi gordo de 14 de dezembro de 2026, via Canal Rural, 15 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Café arábica cai pela terceira vez seguida e fecha a R$ 1.616,84 a saca",
-  "data": "2026-12-04",
+  "titulo": "Café arábica volta a subir e vai a R$ 1.672,57 a saca, enquanto o conilon cai",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A saca de 60 kg de arábica fechou sexta, dia 4, a R$ 1.616,84 no indicador Cepea/Esalq, queda de 0,52% no dia, a terceira seguida, e de 2,33% em dezembro até ali. O robusta ficou em R$ 871,58 (menos 0,35%). O preço do pó na prateleira costuma demorar meses para refletir o do grão: o recuo atual alivia o produtor comprador de insumos antes de aliviar o consumidor. A StoneX projeta redução de 13,7% na safra brasileira de arábica e recorde de conilon.",
+  "descricao": "Os dois cafés que se misturam no coador andam em direções opostas. A saca de arábica fechou a terça a R$ 1.672,57, alta de 1,09% no dia e cerca de 3,4% acima do dia 4. O robusta (conilon) caiu para R$ 811,99 e já perde 7,30% em dezembro. O arábica acompanhou a alta em Nova York, onde ele é negociado, e o robusta seguiu pressionado em Londres. Para quem compra pó, a diferença importa porque as marcas combinam os dois grãos, e o repasse ao supermercado costuma levar meses.",
   "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicadores do café de 4 de dezembro de 2026, via Brasil 61 (Sophia Maria Duarte Muniz), 4 de dezembro de 2026; StoneX, projeção de safra citada na mesma matéria"
+  "fonte": "Cepea/Esalq, indicadores do café de 15 de dezembro de 2026, via Brasil 61, 15 de dezembro de 2026; comparação com o indicador de 4 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Diesel S10 cai para R$ 7,19 e botijão de gás baixa para R$ 115,11 na semana da ANP",
-  "data": "2026-12-05",
+  "titulo": "Diesel S10 recua para R$ 7,11 o litro, mas o botijão de gás sobe para R$ 115,62",
+  "data": "2026-12-12",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na bomba, o alívio foi pequeno: na semana de 29 de novembro a 5 de dezembro, a ANP mediu o diesel S10 a R$ 7,19 o litro em média (queda de 0,4%), a gasolina estável em R$ 6,47 e o botijão de 13 kg a R$ 115,11 (menos 0,8%). O diesel move o frete de tudo o que vai ao mercado, então é ele que mais pesa nos alimentos. A pesquisa também mostra a distância entre regiões: o diesel S10 chegou a R$ 9,99 no Sudeste, a gasolina a R$ 8,99 no Norte e o botijão a R$ 161 no Sul.",
+  "descricao": "No posto, oito centavos a menos no diesel; na revenda de gás, alguns a mais no botijão. A média da ANP para a semana de 6 a 12 de dezembro ficou em R$ 7,11 no diesel S10 (queda de 1,11%), R$ 6,46 na gasolina (quase estável) e R$ 115,62 no botijão de 13 kg (alta de 0,44%). Como caminhão leva quase tudo até a feira e o mercado, o diesel pesa no frete dos alimentos. Num tanque de 500 litros, a diferença da semana dá R$ 40.",
   "confianca": "agenda",
-  "fonte": "ANP, Levantamento de Preços de Combustíveis e GLP, semana de 29 de novembro a 5 de dezembro de 2026, via Times Brasil/Estadão Conteúdo (Nicholas Siqueira), 4 de dezembro de 2026"
+  "fonte": "ANP, Levantamento de Preços de Combustíveis e GLP, semana de 6 a 12 de dezembro de 2026, via Canal Rural/Estadão Conteúdo e Times Brasil, 11 de dezembro de 2026"
  },
  {
   "area": "investidor",
-  "titulo": "Inflação ao consumidor dos EUA (CPI de novembro) sai na quinta",
-  "data": "2026-12-10",
-  "hora": "10:30",
+  "titulo": "Banco Central publica o Relatório de Política Monetária às 8h",
+  "data": "2026-12-17",
+  "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Às 10h30 (Brasília) o Bureau of Labor Statistics divulga o CPI de novembro, o índice de preços ao consumidor americano, no mesmo horário dos pedidos semanais de seguro-desemprego. Em outubro o índice cheio subiu 0,4% e o núcleo (sem alimentos e energia) 0,3%. É o dado que mais pesa nas apostas sobre os juros dos EUA, e juros americanos altos puxam dinheiro dos emergentes e pressionam o real.",
+  "descricao": "Antes de a Bolsa abrir na quinta, sai o documento trimestral em que o Banco Central mostra para onde acha que vão a inflação e a atividade. Vem dois dias depois da ata que não marcou data para cortar a Selic, e na última reunião a projeção para a inflação de 2026 estava em 5,5%. O leitor atento procura a trajetória dos próximos trimestres: quanto mais longe da meta de 3%, mais tempo o juro tende a ficar parado.",
   "confianca": "agenda",
-  "fonte": "Bureau of Labor Statistics, calendário de divulgações; Rio Times, agenda da semana de 7 a 11 de dezembro de 2026; BPMoney, agenda de 6 de dezembro de 2026"
+  "fonte": "Money Times e BPMoney, agendas de 13 de dezembro de 2026; Banco Central, comunicado do Copom de 9 de dezembro de 2026"
  },
  {
   "area": "investidor",
-  "titulo": "IPCA de novembro e IBC-Br de outubro saem na sexta às 9h",
-  "data": "2026-12-11",
+  "titulo": "Banco da Inglaterra (9h) e Banco Central Europeu (10h15) decidem juros",
+  "data": "2026-12-17",
   "hora": "09:00",
   "duracao_min": 30,
-  "descricao": "O IBGE divulga às 9h o IPCA de novembro, a inflação oficial. Em outubro o índice foi de 0,14% no mês e 4,63% em 12 meses; a prévia de novembro (IPCA-15) subiu 0,22%, com 4,64% em 12 meses, puxada por alimentos. No mesmo horário o Banco Central publica o IBC-Br de outubro, considerado uma prévia do PIB mensal, que mostra se a economia que encolheu 0,4% no terceiro trimestre continuou esfriando.",
+  "descricao": "A manhã de quinta tem duas decisões em pouco mais de uma hora. A expectativa publicada é de alta de 0,25 ponto nas duas: a taxa inglesa iria de 4,00% para 4,25%, e a de depósito da zona do euro, de 2,50% para 2,75%. Às 10h45 a presidente do BCE, Christine Lagarde, explica a decisão. Juro subindo em países ricos, depois da alta nos Estados Unidos na semana passada, faz o investidor exigir mais para deixar dinheiro em países como o Brasil.",
   "confianca": "agenda",
-  "fonte": "IBGE, calendário do IPCA; Banco Central, calendário do IBC-Br; BPMoney, agenda de 6 de dezembro de 2026 (atualizada às 19h20); Safras & Mercado, agenda de 4 de dezembro de 2026; Rio Times, 6 de dezembro de 2026; IPCA-15 novembro: IBGE via Jornal do Comércio, novembro de 2026"
+  "fonte": "Boletim Nacional, Money Times e BPMoney, agendas de 13 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Banco do Japão decide juros na virada de quinta para sexta",
+  "data": "2026-12-18",
+  "hora": "00:00",
+  "duracao_min": 30,
+  "descricao": "Enquanto o Brasil dorme, Tóquio anuncia sua taxa, por volta da meia-noite, com expectativa de alta de 1,25% para 1,50% ao ano. A coletiva vem às 3h30. O Japão passou décadas com dinheiro quase de graça, e muita gente tomava emprestado em iene para aplicar onde o juro é maior, inclusive no real. Cada alta lá encarece essa operação e pode fazer o dinheiro voltar para casa, mexendo no câmbio aqui.",
+  "confianca": "agenda",
+  "fonte": "Boletim Nacional e BPMoney, agendas de 13 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Contas externas de novembro saem às 8h30 de sexta",
+  "data": "2026-12-18",
+  "hora": "08:30",
+  "duracao_min": 30,
+  "descricao": "O Banco Central abre na sexta o extrato do país com o resto do mundo: quanto entrou e saiu em comércio, serviços, juros, lucros e investimento. No mês anterior, o investimento direto somou US$ 9,09 bilhões, mais que o dobro do déficit de US$ 3,97 bilhões nas transações correntes. Essa folga importa para o dólar, porque dinheiro que entra para abrir ou ampliar negócio costuma ficar, ao contrário do que vem só para aproveitar juro.",
+  "confianca": "agenda",
+  "fonte": "Boletim Nacional, agenda de 14 a 18 de dezembro de 2026; Banco Central, estatísticas do setor externo"
  }
 ]
