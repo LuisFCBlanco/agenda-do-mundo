@@ -25,6 +25,12 @@ Entram pela lista `feriados_municipais` da cidade em `config.json`: `"data": "MM
 
 A cada geração sai `docs/pauta-da-semana.md` (e `.json`): os assuntos com data e fonte dos próximos 8 dias (textos pesquisados, efemérides, lançamentos), por área, para servir de ponto de partida de roteiro de vídeo. O site tem o link.
 
+## O livro de cada dia
+
+A cada geração saem `docs/livro/AAAA-MM-DD.md` (uma página por dia, de hoje até o fim da janela), `docs/livro/index.md` e `docs/livro.json`, para a cidade em `livro.lugar` do `config.json`. Cada página abre com a Lua do dia (quanto está iluminada e em que semana do ciclo está) e a duração do dia ali e nas cidades de `livro.contraste`, e depois separa os eventos em quatro partes: o que é fixo da data, o que gira (Lua, Sol, planetas e as outras contagens), o que volta nesta época do ano e o que é só deste ano. Cada item leva a lente (humano, matéria ou cosmos) e a camada (mundo, país, região ou cidade). Nada é inventado: é o mesmo conteúdo dos calendários, reorganizado como página de livro.
+
+O Céu da noite também traz eclipses do Sol e da Lua (com início, máximo, fim e quanto do Sol a Lua cobre em cada cidade) e os dias em que um planeta para e começa ou termina o movimento retrógrado. As Estações trazem o periélio e o afélio.
+
 ## Pontos em aberto
 
 - Banco Central, Open-Meteo e eBird foram testados com respostas no formato documentado de cada um, não contra os servidores reais. O primeiro "Run workflow" é o teste real.

@@ -1695,5 +1695,6 @@
     "Corpo e saúde",
     "Artes, lazer e história"
   ],
+  "livro": {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"]},
   "servico_url": "https://agenda-do-mundo.luisfcblanco.workers.dev"
 }
