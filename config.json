@@ -12,7 +12,19 @@
       "lat": -23.5475,
       "lon": -46.6361,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-25",
+          "nome": "Aniversário de São Paulo",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "rio-de-janeiro",
@@ -23,7 +35,14 @@
       "lat": -22.9064,
       "lon": -43.1822,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-20",
+          "nome": "Dia de São Sebastião",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "belo-horizonte",
@@ -34,7 +53,24 @@
       "lat": -19.9208,
       "lon": -43.9378,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-15",
+          "nome": "Assunção de Nossa Senhora",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Imaculada Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "vitoria",
@@ -45,7 +81,19 @@
       "lat": -20.3194,
       "lon": -40.3378,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "09-08",
+          "nome": "Nossa Senhora da Vitória",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "curitiba",
@@ -56,7 +104,19 @@
       "lat": -25.4278,
       "lon": -49.2731,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "09-08",
+          "nome": "Nossa Senhora da Luz dos Pinhais",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "florianopolis",
@@ -67,7 +127,19 @@
       "lat": -27.5967,
       "lon": -48.5492,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-23",
+          "nome": "Aniversário de Florianópolis",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "porto-alegre",
@@ -78,7 +150,19 @@
       "lat": -30.0328,
       "lon": -51.2302,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "02-02",
+          "nome": "Nossa Senhora dos Navegantes",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "salvador",
@@ -89,7 +173,24 @@
       "lat": -12.9756,
       "lon": -38.491,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "06-24",
+          "nome": "São João",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição da Praia",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "recife",
@@ -100,7 +201,24 @@
       "lat": -8.0539,
       "lon": -34.8811,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "06-24",
+          "nome": "São João",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "07-16",
+          "nome": "Nossa Senhora do Carmo",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "fortaleza",
@@ -111,7 +229,24 @@
       "lat": -3.7172,
       "lon": -38.5431,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-19",
+          "nome": "São José",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-15",
+          "nome": "Nossa Senhora da Assunção",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "sao-luis",
@@ -122,7 +257,24 @@
       "lat": -2.5297,
       "lon": -44.3028,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "06-29",
+          "nome": "São Pedro",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "09-08",
+          "nome": "Aniversário de São Luís",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "teresina",
@@ -133,7 +285,24 @@
       "lat": -5.0892,
       "lon": -42.8019,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-16",
+          "nome": "Aniversário de Teresina",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "natal",
@@ -144,7 +313,24 @@
       "lat": -5.795,
       "lon": -35.2094,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-06",
+          "nome": "Santos Reis",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "11-21",
+          "nome": "Nossa Senhora da Apresentação",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "joao-pessoa",
@@ -155,7 +341,19 @@
       "lat": -7.115,
       "lon": -34.8631,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "06-24",
+          "nome": "São João",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "maceio",
@@ -166,7 +364,24 @@
       "lat": -9.6658,
       "lon": -35.7353,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-27",
+          "nome": "Nossa Senhora dos Prazeres",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "aracaju",
@@ -177,7 +392,29 @@
       "lat": -10.9111,
       "lon": -37.0717,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-17",
+          "nome": "Aniversário de Aracaju",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "06-24",
+          "nome": "São João",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "belem",
@@ -188,7 +425,19 @@
       "lat": -1.4558,
       "lon": -48.5044,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "manaus",
@@ -199,7 +448,29 @@
       "lat": -3.1019,
       "lon": -60.025,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa-47",
+          "nome": "Terça-feira de Carnaval",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "10-24",
+          "nome": "Aniversário de Manaus",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "macapa",
@@ -210,7 +481,14 @@
       "lat": 0.0389,
       "lon": -51.0664,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "02-04",
+          "nome": "Aniversário de Macapá",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "boa-vista",
@@ -221,7 +499,34 @@
       "lat": 2.8197,
       "lon": -60.6733,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-20",
+          "nome": "São Sebastião",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "06-29",
+          "nome": "São Pedro",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "07-09",
+          "nome": "Aniversário de Boa Vista",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "porto-velho",
@@ -232,7 +537,24 @@
       "lat": -8.7619,
       "lon": -63.9039,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-24",
+          "nome": "Instalação do município",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "05-24",
+          "nome": "Nossa Senhora Auxiliadora",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "10-02",
+          "nome": "Criação do município",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "rio-branco",
@@ -243,7 +565,14 @@
       "lat": -9.9747,
       "lon": -67.81,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "12-28",
+          "nome": "Aniversário de Rio Branco",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "palmas",
@@ -254,7 +583,19 @@
       "lat": -10.1675,
       "lon": -48.3277,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-19",
+          "nome": "São José",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "05-20",
+          "nome": "Aniversário de Palmas",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "brasilia",
@@ -265,7 +606,19 @@
       "lat": -15.7797,
       "lon": -47.9297,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026); feriado distrital"
+        },
+        {
+          "data": "11-30",
+          "nome": "Dia do Evangélico (distrital)",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "goiania",
@@ -276,7 +629,24 @@
       "lat": -16.6786,
       "lon": -49.2539,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "05-24",
+          "nome": "Nossa Senhora Auxiliadora",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "10-24",
+          "nome": "Aniversário de Goiânia",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "cuiaba",
@@ -287,7 +657,24 @@
       "lat": -15.5961,
       "lon": -56.0967,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "04-08",
+          "nome": "Aniversário de Cuiabá",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "campo-grande",
@@ -298,7 +685,19 @@
       "lat": -20.4428,
       "lon": -54.6464,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "06-13",
+          "nome": "Santo Antônio",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-26",
+          "nome": "Aniversário de Campo Grande",
+          "fonte": "Contajá, calendário de feriados 2027 das capitais (fonte secundária, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "lorena",
@@ -320,6 +719,11 @@
           "data": "11-14",
           "nome": "Aniversário de Lorena",
           "fonte": "Band Vale, matéria de 13/11/2026 sobre o aniversário da cidade"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
         }
       ]
     },
@@ -332,7 +736,19 @@
       "lat": -22.8164,
       "lon": -45.1925,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "06-13",
+          "nome": "Santo Antônio, padroeiro",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "10-25",
+          "nome": "Frei Galvão, santo nascido em Guaratinguetá",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "taubate",
@@ -343,7 +759,19 @@
       "lat": -23.0264,
       "lon": -45.5553,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "10-04",
+          "nome": "São Francisco das Chagas, padroeiro",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "02-05",
+          "nome": "Feriado municipal",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "sao-jose-dos-campos",
@@ -354,7 +782,24 @@
       "lat": -23.1794,
       "lon": -45.8869,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-19",
+          "nome": "São José, padroeiro",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "07-27",
+          "nome": "Aniversário de São José dos Campos",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "franca",
@@ -376,6 +821,11 @@
           "data": "12-08",
           "nome": "Nossa Senhora da Conceição, padroeira de Franca",
           "fonte": "Jornal da Franca, 06/12/2026: Prefeitura suspende serviços no feriado municipal"
+        },
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
         }
       ]
     },
@@ -388,7 +838,19 @@
       "lat": -21.1775,
       "lon": -47.8103,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-20",
+          "nome": "São Sebastião, padroeiro",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "06-19",
+          "nome": "Aniversário de Ribeirão Preto",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "campinas",
@@ -399,7 +861,19 @@
       "lat": -22.9056,
       "lon": -47.0608,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "12-08",
+          "nome": "Nossa Senhora da Conceição, padroeira",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "santos",
@@ -410,7 +884,19 @@
       "lat": -23.9608,
       "lon": -46.3336,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "01-26",
+          "nome": "Aniversário de Santos",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "09-08",
+          "nome": "Nossa Senhora do Monte Serrat, padroeira",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "sorocaba",
@@ -421,7 +907,19 @@
       "lat": -23.5017,
       "lon": -47.4581,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-15",
+          "nome": "Aniversário de Sorocaba",
+          "fonte": "TJSP, relação de feriados municipais de 2027 aprovada pelo Conselho Superior da Magistratura (via Portal DORI, consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "uberlandia",
@@ -432,7 +930,24 @@
       "lat": -18.9186,
       "lon": -48.2772,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-15",
+          "nome": "Nossa Senhora da Abadia",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        },
+        {
+          "data": "08-31",
+          "nome": "São Raimundo e aniversário da cidade",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "juiz-de-fora",
@@ -443,7 +958,19 @@
       "lat": -21.7642,
       "lon": -43.3503,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        },
+        {
+          "data": "06-13",
+          "nome": "Santo Antônio, padroeiro",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "montes-claros",
@@ -454,7 +981,19 @@
       "lat": -16.735,
       "lon": -43.8617,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "pascoa+60",
+          "nome": "Corpus Christi",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        },
+        {
+          "data": "07-03",
+          "nome": "Aniversário de Montes Claros",
+          "fonte": "TJMG, Portaria Conjunta 1798/PR/2026, feriados municipais das comarcas de Minas Gerais (consulta em 18/12/2026)"
+        }
+      ]
     },
     {
       "id": "londrina",
@@ -476,7 +1015,14 @@
       "lat": -26.3044,
       "lon": -48.8456,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "03-09",
+          "nome": "Aniversário de Joinville",
+          "fonte": "NSC Total, \"O que abre e o que fecha no feriado de 9 de março em Joinville\" (fonte secundária)"
+        }
+      ]
     },
     {
       "id": "caxias-do-sul",
@@ -509,7 +1055,14 @@
       "lat": -7.2306,
       "lon": -35.8811,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "10-11",
+          "nome": "Emancipação política de Campina Grande",
+          "fonte": "Jornal da Paraíba, \"Feriadão em Campina Grande: o que abre e o que fecha 11 e 12 de outubro\" (fonte secundária)"
+        }
+      ]
     },
     {
       "id": "petrolina",
@@ -520,7 +1073,14 @@
       "lat": -9.3986,
       "lon": -40.5008,
       "pais": "BR",
-      "pais_nome": "Brasil"
+      "pais_nome": "Brasil",
+      "feriados_municipais": [
+        {
+          "data": "09-21",
+          "nome": "Emancipação de Petrolina",
+          "fonte": "SpaceMoney, matéria sobre o feriado de 21 de setembro em Petrolina (fonte secundária)"
+        }
+      ]
     },
     {
       "id": "santarem",
@@ -1695,7 +2255,21 @@
     "Corpo e saúde",
     "Artes, lazer e história"
   ],
-  "livro": {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"],
-            "regioes": {"norte": "manaus", "nordeste": "recife", "centro-oeste": "cuiaba", "sudeste": "lorena", "sul": "porto-alegre"}},
+  "livro": {
+    "lugar": "lorena",
+    "contraste": [
+      "belem",
+      "brasilia",
+      "porto-alegre",
+      "londres-gb"
+    ],
+    "regioes": {
+      "norte": "manaus",
+      "nordeste": "recife",
+      "centro-oeste": "cuiaba",
+      "sudeste": "lorena",
+      "sul": "porto-alegre"
+    }
+  },
   "servico_url": "https://agenda-do-mundo.luisfcblanco.workers.dev"
 }

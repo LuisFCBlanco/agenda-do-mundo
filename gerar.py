@@ -2510,6 +2510,31 @@ def regioes_do_dia(d, por_lugar, regs):
     return linhas, dados
 
 
+def feriados_no_brasil(d, regs):
+    """Onde é feriado neste dia no Brasil, fora os nacionais: estaduais (por UF) e municipais (cidades com lista em config.json)."""
+    nac = holidays.country_holidays("BR", years=[d.year])
+    if d in nac:
+        return []
+    est, mun, ufs = {}, {}, {}
+    for r in regs.values():
+        if r.get("pais", "BR") != "BR" or not r.get("uf"):
+            continue
+        ufs.setdefault(r["uf"], r)
+        for dd, nome, _ in feriados_municipais(r, [d.year]):
+            if dd == d:
+                mun.setdefault(nome, []).append(r["nome"])
+    for uf in sorted(ufs):
+        h = holidays.country_holidays("BR", subdiv=uf, years=[d.year], language="pt_BR")
+        if d in h:
+            est.setdefault(h[d], []).append(uf)
+    linhas = []
+    if est:
+        linhas.append("- **Estadual:** " + "; ".join(f"{nome} ({', '.join(u)})" for nome, u in est.items()) + ".")
+    if mun:
+        linhas.append("- **Municipal:** " + "; ".join(f"{nome} ({', '.join(sorted(c))})" for nome, c in sorted(mun.items())) + ".")
+    return linhas
+
+
 def livro_do_dia(eventos_por_area, reg, por_lugar=None):
     """Escreve docs/livro/AAAA-MM-DD.md (uma página por dia), docs/livro/index.md e docs/livro.json."""
     global TZ
@@ -2556,6 +2581,11 @@ def livro_do_dia(eventos_por_area, reg, por_lugar=None):
         TZ = ZoneInfo(reg.get("tz", FUSO_BR))
         if blocos:
             linhas += ["## O mesmo dia no Brasil", "", "_Uma cidade de cada região: luz do dia, festas e campo da região._", ""] + blocos + [""]
+        fer = feriados_no_brasil(d, regs)
+        pag["feriados_no_brasil"] = fer
+        if fer:
+            linhas += ["## Feriado hoje em outras partes do Brasil", "",
+                       "_Estados e cidades onde hoje não é dia útil. Municipais só das cidades que já têm lista conferida._", ""] + fer + [""]
         for r, nome in RITMO_NOME.items():
             grupo = [x for x in itens if x["ritmo"] == r]
             if not grupo:
