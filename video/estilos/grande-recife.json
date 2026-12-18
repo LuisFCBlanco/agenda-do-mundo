@@ -14,7 +14,10 @@
  "palavra_fonte": "a conferir na pesquisa da semana",
  "busca_foto": [
   "Recife skyline",
+  "Recife vista aérea",
+  "Rio Capibaribe Recife",
   "Recife orla",
+  "Recife Antigo",
   "Recife Boa Viagem"
  ],
  "busca_som": [
@@ -24,5 +27,25 @@
   "maracatu"
  ],
  "id": "grande-recife",
- "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora",
+ "titulo_inclui": [
+  "skyline",
+  "orla",
+  "capibaribe",
+  "panorama",
+  "vista",
+  "aerial",
+  "a[eé]rea",
+  "Boa Viagem",
+  "Recife Antigo",
+  "Marco Zero"
+ ],
+ "titulo_evita": [
+  "man ",
+  "woman",
+  "biking",
+  "feira",
+  "feirinha",
+  "people"
+ ]
 }

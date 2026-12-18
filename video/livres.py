@@ -122,6 +122,12 @@ def escolher(est, tipo):
             return c
     for busca in est.get("busca_foto" if tipo == "foto" else "busca_som", []):
         cs = candidatos(busca, tipo)
+        inclui = est.get("titulo_inclui" if tipo == "foto" else "som_titulo_inclui")
+        if inclui:
+            cs = [c for c in cs if re.search("|".join(inclui), c["titulo"], re.I)]
+        evita = est.get("titulo_evita")
+        if evita and tipo == "foto":
+            cs = [c for c in cs if not re.search("|".join(evita), c["titulo"], re.I)]
         print(f"  {tipo} '{busca}': {len(cs)} com licença livre")
         if cs:
             return cs[0]

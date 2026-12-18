@@ -15,10 +15,27 @@
  "busca_foto": [
   "Vale dos Vinhedos vinhedo",
   "vineyard Bento Gonçalves",
-  "parreiral Rio Grande do Sul",
-  "Bento Gonçalves vinhedo"
+  "vinhedo Serra Gaúcha",
+  "vinhedos Rio Grande do Sul",
+  "vineyard Rio Grande do Sul Brazil",
+  "parreiral"
  ],
  "busca_som": [],
  "id": "serra-gaucha",
- "som_nota": "a busca no Commons trouxe um tom de afinação (440 Hz), não acordeom; sem som até achar um arquivo certo"
+ "som_nota": "a busca no Commons trouxe um tom de afinação (440 Hz), não acordeom; sem som até achar um arquivo certo",
+ "titulo_inclui": [
+  "vinhed",
+  "vineyard",
+  "parreir",
+  "videira",
+  "vinha",
+  "grape"
+ ],
+ "titulo_evita": [
+  "restaurant",
+  "cantina",
+  "pessoas",
+  "people",
+  "festa"
+ ]
 }
