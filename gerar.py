@@ -244,6 +244,200 @@ def area_ceu(reg):
                           f"{texto}\n\nLua {ilum}% iluminada na madrugada seguinte: {cond}\n"
                           f"Data de pico aproximada: varia cerca de um dia de ano para ano.\n\nBase: calendário de chuvas da International Meteor Organization; Lua calculada com PyEphem.",
                           dia_todo=True))
+    return out + area_eclipses(reg) + area_paradas(reg)
+
+
+# ---------------------------------------------------------------- Eclipses, paradas dos planetas e periélio
+UA_KM = 149597870.7
+R_TERRA = 6378.14
+
+
+def _paralaxe(corpo):
+    return math.asin(R_TERRA / (corpo.earth_distance * UA_KM))
+
+
+def _geo(t):
+    s, l = ephem.Sun(), ephem.Moon()
+    s.compute(ephem.Date(t)); l.compute(ephem.Date(t))
+    return s, l
+
+
+def _minimo(f, t, janela=0.6, passo=1 / 144):
+    """Instante (ephem) em que f é mínima perto de t: varredura de 10 em 10 minutos e refino de 20 em 20 segundos."""
+    xs = [t - janela + i * passo for i in range(int(2 * janela / passo) + 1)]
+    m = min(xs, key=f)
+    xs = [m - passo + i * passo / 30 for i in range(61)]
+    m = min(xs, key=f)
+    return m, f(m)
+
+
+def eclipses_entre(ini, fim):
+    """Eclipses do Sol e da Lua entre duas datas, vistos do centro da Terra. Devolve dicionários com tipo e números."""
+    out = []
+    t = ephem.Date(datetime.combine(ini, datetime.min.time()))
+    fim_ed = float(ephem.Date(datetime.combine(fim, datetime.min.time())))
+    while True:
+        lua_nova = float(ephem.next_new_moon(t))
+        cheia = float(ephem.next_full_moon(t))
+        prox = min(lua_nova, cheia)
+        if prox > fim_ed:
+            break
+        if prox == lua_nova:
+            def sep(x):
+                s, l = _geo(x)
+                return float(ephem.separation(s, l))
+            m, d = _minimo(sep, lua_nova)
+            s, l = _geo(m)
+            pl, ps = _paralaxe(l), _paralaxe(s)
+            if d < float(s.radius) + float(l.radius) + pl - ps:
+                razao = float(l.radius) / float(s.radius)
+                central = d < pl - ps
+                tipo = ("total" if razao >= 1 else "anular") if central else "parcial"
+                out.append({"corpo": "sol", "tipo": tipo, "max": m, "razao": razao, "sep_graus": math.degrees(d)})
+        else:
+            def sep_anti(x):
+                s, l = _geo(x)
+                return math.pi - float(ephem.separation(s, l))
+            m, d = _minimo(sep_anti, cheia)
+            s, l = _geo(m)
+            pl, ps, rs, rl = _paralaxe(l), _paralaxe(s), float(s.radius), float(l.radius)
+            umbra, penumbra = 1.02 * (pl + ps - rs), 1.02 * (pl + ps + rs)
+            if d < penumbra + rl:
+                tipo = "total" if d < umbra - rl else ("parcial" if d < umbra + rl else "penumbral")
+                mag = (umbra + rl - d) / (2 * rl) if tipo != "penumbral" else (penumbra + rl - d) / (2 * rl)
+                out.append({"corpo": "lua", "tipo": tipo, "max": m, "magnitude": mag, "sep_graus": math.degrees(d)})
+        t = ephem.Date(prox + 1)
+    return out
+
+
+def eclipse_solar_local(reg, ecl):
+    """Como o eclipse do Sol aparece de uma cidade: início, máximo, fim e quanto do Sol a Lua cobre. None se não dá para ver."""
+    o = observador(reg)
+    pontos = []
+    for i in range(-240, 241, 2):
+        o.date = ephem.Date(ecl["max"] + i / 1440)
+        s, l = ephem.Sun(), ephem.Moon()
+        s.compute(o); l.compute(o)
+        if math.degrees(s.alt) < -0.8:
+            continue
+        d, rs, rl = float(ephem.separation(s, l)), float(s.radius), float(l.radius)
+        if d < rs + rl:
+            pontos.append((float(o.date), (rs + rl - d) / (2 * rs), d < abs(rl - rs), math.degrees(s.alt)))
+    if not pontos:
+        return None
+    pico = max(pontos, key=lambda x: x[1])
+    return {"inicio": pontos[0][0], "fim": pontos[-1][0], "max": pico[0], "fracao": min(pico[1], 1.0),
+            "central": any(p[2] for p in pontos), "alt": pico[3]}
+
+
+ECL_TXT = {
+    ("sol", "anular"): "A Lua passa bem na frente do Sol, mas está longe da Terra e parece menor que ele: sobra um anel de fogo em volta. O anel só aparece numa faixa estreita; fora dela, o eclipse é parcial.",
+    ("sol", "total"): "A Lua cobre o Sol inteiro numa faixa estreita da Terra, e o dia vira noite por alguns minutos. Fora da faixa, o eclipse é parcial.",
+    ("sol", "parcial"): "A Lua passa raspando na frente do Sol e cobre só uma parte dele, como uma mordida no disco.",
+    ("lua", "total"): "A Lua entra inteira na sombra da Terra e fica avermelhada: é a luz do Sol filtrada por todos os nasceres e pores do sol do planeta ao mesmo tempo.",
+    ("lua", "parcial"): "Uma parte da Lua entra na sombra escura da Terra e parece mordida.",
+    ("lua", "penumbral"): "A Lua passa só pela meia-sombra da Terra. Ela escurece pouco, e muita gente nem percebe; com foto lado a lado, a borda fica mais cinzenta.",
+}
+SEGURANCA_SOL = "Nunca olhe para o Sol sem filtro próprio para eclipse (ISO 12312-2): óculos escuros comuns e filme de raio X não protegem. Um furinho num papelão projetando o Sol no chão funciona e é seguro."
+
+
+def area_eclipses(reg):
+    out = []
+    for e in eclipses_entre(INI, FIM_ANO):
+        quando = local(ephem.Date(e["max"]))
+        nome = f"Eclipse {e['tipo']} do {'Sol' if e['corpo'] == 'sol' else 'da Lua'}"
+        base = ECL_TXT[(e["corpo"], e["tipo"])]
+        if e["corpo"] == "sol":
+            loc = eclipse_solar_local(reg, e)
+            if loc:
+                ini, mx, fim = (local(ephem.Date(x)) for x in (loc["inicio"], loc["max"], loc["fim"]))
+                pct = round(loc["fracao"] * 100)
+                como = ("o anel completo" if e["tipo"] == "anular" else "a fase total") if loc["central"] else f"parcial, com a Lua cobrindo cerca de {pct}% do diâmetro do Sol"
+                titulo = f"{nome}: visível daqui, {('anel completo' if e['tipo'] == 'anular' else 'total') if loc['central'] else f'a Lua cobre {pct}% da largura do Sol'}"
+                desc = (f"{base}\n\nEm {reg['nome']}: começa às {hm(ini)}, chega ao máximo às {hm(mx)} e termina às {hm(fim)}, "
+                        f"{como}, com o Sol a {loc['alt']:.0f}° de altura no máximo. Quem está mais perto da faixa central vê mais Sol coberto.\n\n{SEGURANCA_SOL}")
+                out.append(ev(f"eclipse-sol-{quando:%Y%m%d}", titulo, ini, fim, desc + "\n\nBase: posições do Sol e da Lua calculadas com PyEphem para esta cidade; a borda da faixa varia alguns quilômetros com o relevo, então confira num mapa de eclipse antes de viajar."))
+            else:
+                desc = f"{base}\n\nDe {reg['nome']} ele não aparece: aqui o Sol está abaixo do horizonte ou a sombra da Lua passa longe. Máximo para a Terra às {hm(quando)} de {quando:%d/%m}."
+                out.append(ev(f"eclipse-sol-{quando:%Y%m%d}", f"{nome} (não visível daqui)", quando.date(), dia_todo=True,
+                              descricao=desc + "\n\nBase: PyEphem."))
+        else:
+            o = observador(reg); o.date = ephem.Date(e["max"])
+            l = ephem.Moon(); l.compute(o)
+            alt = math.degrees(l.alt)
+            onde = (f"Em {reg['nome']} a Lua está a {alt:.0f}° de altura no momento máximo, a {rumo(l.az)}: dá para ver." if alt > 0
+                    else f"Em {reg['nome']} a Lua está abaixo do horizonte no momento máximo; não dá para ver daqui.")
+            out.append(ev(f"eclipse-lua-{quando:%Y%m%d}", nome + ("" if alt > 0 else " (não visível daqui)"), quando, quando + timedelta(minutes=60),
+                          f"{base}\n\nMáximo às {hm(quando)} de {quando:%d/%m}. {onde}\nEclipse da Lua não tem perigo: pode olhar a olho nu.\n\nBase: sombra da Terra e posições calculadas com PyEphem."))
+    return out
+
+
+PARADAS_TXT = {
+    "interno": "Mercúrio e Vênus andam por dentro da órbita da Terra. Quando passam entre nós e o Sol, eles nos ultrapassam por dentro e parecem andar para trás contra as estrelas.",
+    "externo": "A Terra anda mais rápido que os planetas de fora. Quando ela ultrapassa um deles, ele parece parar e andar para trás contra as estrelas, como um carro mais lento visto da janela de um carro que passa.",
+}
+
+
+def area_paradas(reg):
+    """Planetas que param e mudam de sentido contra as estrelas (começo e fim do movimento retrógrado)."""
+    out = []
+    t0 = float(ephem.Date(datetime.combine(INI, datetime.min.time())))
+    t1 = float(ephem.Date(datetime.combine(FIM_ANO, datetime.min.time())))
+    for nome, cls in PLANETAS:
+        def lon(t):
+            p = cls(); p.compute(ephem.Date(t))
+            return math.degrees(ephem.Ecliptic(p).lon)
+
+        def anda(t):
+            return ((lon(t + 0.5) - lon(t - 0.5) + 180) % 360 - 180) > 0
+        t, ant = t0, anda(t0)
+        while t < t1:
+            t += 1
+            agora = anda(t)
+            if agora != ant:
+                q = local(_bissecao(anda, t - 1, t))
+                if agora:
+                    tit, frase = f"{nome} volta a andar para a frente no céu", f"{nome} termina o movimento retrógrado e volta a andar para leste contra as estrelas."
+                else:
+                    tit, frase = f"{nome} para e começa a andar para trás no céu", f"{nome} começa o movimento retrógrado: por algumas semanas ele anda para oeste contra as estrelas."
+                tipo = "interno" if nome in ("Mercúrio", "Vênus") else "externo"
+                out.append(ev(f"ceu-parada-{nome}-{q:%Y%m%d}", tit, q.date(), dia_todo=True, descricao=
+                              f"{frase} Nada muda no planeta: o que muda é o ponto de vista daqui.\n\n{PARADAS_TXT[tipo]}\n\n"
+                              f"Os astrônomos antigos levaram séculos para explicar esse laço: Ptolomeu usou círculos dentro de círculos; Copérnico mostrou que basta pôr o Sol no centro.\n\n"
+                              f"Base: longitude eclíptica de {nome} calculada com PyEphem, dia a dia."))
+            ant = agora
+    return out
+
+
+def area_perielio(reg):
+    """Periélio e afélio: a Terra mais perto e mais longe do Sol."""
+    out = []
+    t0 = float(ephem.Date(datetime.combine(INI, datetime.min.time())))
+    t1 = float(ephem.Date(datetime.combine(FIM_ANO, datetime.min.time())))
+
+    def dist(t):
+        s = ephem.Sun(); s.compute(ephem.Date(t))
+        return s.earth_distance
+
+    t = t0 + 1
+    while t < t1:
+        a, b, c = dist(t - 1), dist(t), dist(t + 1)
+        if (b < a and b <= c) or (b > a and b >= c):
+            perto = b < a
+            f = dist if perto else (lambda x: -dist(x))
+            m, _ = _minimo(f, t, janela=1.2, passo=1 / 24)
+            q, km = local(ephem.Date(m)), dist(m) * UA_KM
+            if INI <= q.date() <= FIM_ANO:
+                out.append(ev(f"sol-{'perielio' if perto else 'afelio'}-{q:%Y%m%d}",
+                              f"{'Periélio: a Terra no ponto mais perto do Sol' if perto else 'Afélio: a Terra no ponto mais longe do Sol'}",
+                              q.date(), dia_todo=True, descricao=
+                              f"Às {hm(q)} de {q:%d/%m}, a Terra passa a {br(km / 1e6, 1)} milhões de km do Sol. "
+                              + ("É em janeiro, no meio do verão do sul e do inverno do norte: prova de que a estação não vem da distância, e sim da inclinação do eixo. "
+                                 "Perto do Sol a Terra também anda mais rápido, e por isso o verão do sul é uns quatro dias mais curto que o do norte."
+                                 if perto else "É em julho, no inverno do sul e no verão do norte. A diferença de distância ao longo do ano é de uns 3%, pequena demais para fazer estação.")
+                              + "\n\nBase: distância Terra-Sol calculada com PyEphem."))
+            t += 20
+        t += 1
     return out
 
 
@@ -384,7 +578,7 @@ def area_estacoes(reg):
         if q.date() <= FIM_ANO:
             out.append(ev(f"sol-marco-{q:%Y%m%d}", titulo, q, q + timedelta(minutes=30),
                           f"{texto}\nMomento exato: {q.strftime('%d/%m/%Y')} às {hm(q)}.\n\nA causa é a inclinação de 23,4° do eixo da Terra, não a distância ao Sol: a Terra fica mais perto do Sol em janeiro, quando é verão no hemisfério sul e inverno no norte.\n\nBase: PyEphem."))
-    return out
+    return out + area_perielio(reg)
 
 
 # ---------------------------------------------------------------- Feriados
@@ -2122,6 +2316,7 @@ def main():
             por_lugar.setdefault(mid, {})[area["id"]] = gerar_area(area, lugar, mid, catalogo)
     gslug = {g: unicodedata.normalize("NFKD", g).encode("ascii", "ignore").decode().lower().replace(",", "").replace(" ", "-") for g in CFG["grupos"]}
     catalogo["grupos_id"] = gslug
+    livro_areas = {}
     for reg in CFG["regioes"]:
         tudo, grupos, daqui = [], {}, []
         for area in CFG["areas"]:
@@ -2133,6 +2328,8 @@ def main():
                 evs = por_lugar.get("brasil", {}).get(area["id"], [])
             else:
                 evs = []
+            if reg["id"] == LIVRO_CFG["lugar"]:
+                livro_areas[area["id"]] = evs
             evs = com_emoji(evs, area["emoji"])
             if area["id"] in SO_DAQUI:
                 evs = [dict(e, titulo=f"{reg['nome']}: {e['titulo']}") for e in evs]
@@ -2164,6 +2361,12 @@ def main():
     (RAIZ / "falhas.txt").write_text("\n".join(falhas), encoding="utf-8")
     (RAIZ / "docs" / "catalogo.json").write_text(json.dumps(catalogo, ensure_ascii=False, indent=1), encoding="utf-8")
     pauta_da_semana(por_lugar)
+    livro_reg = next((r for r in CFG["regioes"] if r["id"] == LIVRO_CFG["lugar"]), None)
+    if livro_reg:
+        try:
+            livro_do_dia(livro_areas, livro_reg, por_lugar)
+        except Exception as ex:  # o livro nunca pode derrubar os calendários
+            log(f"[livro] não saiu: {type(ex).__name__}: {ex}")
 
 
 PAUTA_EXTRA = {"nestedia", "lancamentos"}  # áreas calculadas que também rendem assunto de vídeo
@@ -2206,6 +2409,170 @@ def pauta_da_semana(por_lugar, dias=8):
         linhas += [f"- **{d:%d/%m} · {x['lugar']} · {x['titulo']}**", f"  {corpo}", ""]
     (RAIZ / "docs" / "pauta-da-semana.md").write_text("\n".join(linhas), encoding="utf-8")
     log(f"[pauta] {len(itens)} assuntos de {HOJE} a {ate}")
+
+
+# ---------------------------------------------------------------- O livro do dia
+# Cada dia é uma página: o que volta todo ano nesta data (fixo), o que gira (Lua, céu e as outras contagens),
+# o que volta na mesma estação e o que é só deste ano. Cada item leva a lente (humano, matéria, cosmos) e a camada
+# (mundo, país, região ou cidade), para outra região ou país entrar só trocando a camada local.
+LIVRO_CFG = {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"],
+             "regioes": {"norte": "manaus", "nordeste": "recife", "centro-oeste": "cuiaba", "sudeste": "lorena", "sul": "porto-alegre"},
+             **CFG.get("livro", {})}
+RITMO = {
+    "fixo": {"feriados", "dias", "historia", "nestedia", "liturgia"},
+    "gira": {"lua", "ceu", "sol", "estacoes", "rodadoano", "japones", "egito", "andina", "judaico", "islamico", "chines",
+             "hindu", "vedico", "jyotish", "maia", "persa", "budista", "etiope", "bahai", "asia", "ayurveda"},
+    "estacao": {"avifauna", "botanica", "entomologia", "campo", "cultura", "aves", "gastronomia"},
+}
+RITMO_NOME = {"fixo": "O que é fixo desta data", "gira": "O que gira", "estacao": "O que volta nesta época do ano",
+              "ano": "O que é só deste ano"}
+RITMO_TXT = {"fixo": "Volta todo ano neste mesmo dia do calendário.",
+             "gira": "Depende da Lua, do Sol, dos planetas ou de outra contagem: no ano que vem cai em outro dia.",
+             "estacao": "Volta todo ano por esta época, mas nunca no mesmo dia.",
+             "ano": "Dado, notícia ou previsão deste ano: não se repete."}
+MOVEIS = ("páscoa", "pascoa", "carnaval", "cinzas", "corpus christi", "sexta-feira santa", "paixão", "pentecostes",
+          "ascensão", "ramos", "advento", "quaresma")
+LENTE = {
+    "cosmos": {"lua", "ceu", "sol", "estacoes", "lancamentos", "jyotish"},
+    "materia": {"clima", "ar", "avifauna", "aves", "botanica", "entomologia", "terremotos", "naturais", "materiais", "biologia",
+                "geociencias", "ciencia", "tecnologia", "economia", "investidor", "agro", "campo", "energia", "reservatorios"},
+}
+LENTE_NOME = {"humano": "humano", "materia": "matéria", "cosmos": "cosmos"}
+
+
+def lente(aid):
+    return next((k for k, v in LENTE.items() if aid in v), "humano")
+
+
+ANIVERSARIO = re.compile(r"\b\d+ anos d[aeo]s?\b|\b(1[0-9]{3}|20[0-9]{2})\b")
+
+
+def ritmo(aid, e):
+    if aid in ("feriados", "liturgia") and any(m in e["titulo"].lower() for m in MOVEIS):
+        return "gira"  # festas presas à Páscoa: andam com a Lua
+    r = next((k for k, v in RITMO.items() if aid in v), "ano")
+    if r == "ano":  # efeméride escrita como notícia ("80 anos do terremoto", "Apollo 8, 1968"): volta todo ano nesta data
+        m = ANIVERSARIO.search(e["titulo"])
+        if m and (not m.group(1) or int(m.group(1)) < HOJE.year):
+            return "fixo"
+    return r
+
+
+def camada(area, reg):
+    if area["escopo"] == "local":
+        return f"cidade ({reg['nome']})" if area["id"] in SO_DAQUI else "mundo, visto daqui"
+    if area["escopo"] == "regional":
+        return f"região ({CFG['macros'].get(reg.get('macro', ''), reg.get('macro', ''))})"
+    return "mundo" if area.get("alcance") == "mundo" else f"país ({reg.get('pais_nome', 'Brasil')})"
+
+
+def lua_do_dia(d):
+    t = ephem.Date(datetime(d.year, d.month, d.day, 12, tzinfo=TZ).astimezone(timezone.utc))
+    l = ephem.Moon(); l.compute(t)
+    fases = [(ephem.previous_new_moon(t), "Lua nova"), (ephem.previous_first_quarter_moon(t), "quarto crescente"),
+             (ephem.previous_full_moon(t), "Lua cheia"), (ephem.previous_last_quarter_moon(t), "quarto minguante")]
+    q, nome = max(fases, key=lambda x: float(x[0]))
+    return round(l.phase), nome, local(q).date()
+
+
+def duracao(reg, d):
+    x = dados_sol(reg, d)
+    h = (float(x["poe"]) - float(x["nasce"])) * 24
+    return x, f"{int(h)}h{round(h % 1 * 60):02d}"
+
+
+def resumo(txt, limite=320):
+    p = re.split(r"\n\s*\n", txt.strip())[0].replace("\n", " ").strip()
+    if len(p) <= limite:
+        return p
+    corte = p[:limite]
+    fim = max(corte.rfind(". "), corte.rfind("! "), corte.rfind("? "))
+    return corte[:fim + 1] if fim > 80 else corte.rsplit(" ", 1)[0] + "…"
+
+
+def regioes_do_dia(d, por_lugar, regs):
+    """Bloco de contraste: o mesmo dia em uma cidade de cada região do Brasil (luz, festas e campo da região)."""
+    global TZ
+    linhas, dados = [], []
+    for mac, cid in LIVRO_CFG["regioes"].items():
+        r = regs.get(cid)
+        if not r:
+            continue
+        TZ = ZoneInfo(r.get("tz", FUSO_BR))
+        sol, dur = duracao(r, d)
+        evs = [e for aid in ("cultura", "campo") for e in por_lugar.get(mac, {}).get(aid, []) if e["inicio"][:10] == d.isoformat() and not e.get("eco")]
+        nat = sum(1 for aid in ("avifauna", "botanica", "entomologia") for e in por_lugar.get(mac, {}).get(aid, []) if e["inicio"][:10] == d.isoformat())
+        dados.append({"regiao": CFG["macros"][mac], "cidade": r["nome"], "nasce": hm(local(sol["nasce"])), "poe": hm(local(sol["poe"])),
+                      "dia": dur, "festas_e_campo": [e["titulo"] for e in evs], "natureza": nat})
+        extra = ("; " + "; ".join(e["titulo"] for e in evs)) if evs else ""
+        linhas.append(f"- **{CFG['macros'][mac]} ({r['nome']})**: Sol das {dados[-1]['nasce']} às {dados[-1]['poe']}, {dur} de dia; "
+                      f"{nat} itens de natureza da região{extra}.")
+    return linhas, dados
+
+
+def livro_do_dia(eventos_por_area, reg, por_lugar=None):
+    """Escreve docs/livro/AAAA-MM-DD.md (uma página por dia), docs/livro/index.md e docs/livro.json."""
+    global TZ
+    TZ = ZoneInfo(reg.get("tz", FUSO_BR))
+    areas = {a["id"]: a for a in CFG["areas"]}
+    regs = {r["id"]: r for r in CFG["regioes"]}
+    contraste = [regs[i] for i in LIVRO_CFG["contraste"] if i in regs]
+    pasta = RAIZ / "docs" / "livro"
+    pasta.mkdir(parents=True, exist_ok=True)
+    dias_json, indice = [], [f"# O livro de cada dia · {reg['nome']}", "",
+                              "Cada página junta o que é fixo da data, o que gira, o que volta na estação e o que é só deste ano, "
+                              "com a lente de cada item (humano, matéria, cosmos) e a camada (mundo, país, região ou cidade).", ""]
+    semana = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+    d = HOJE
+    while d <= FIM:
+        ilum, fase, desde = lua_do_dia(d)
+        sol, dur = duracao(reg, d)
+        outros = []
+        for c in contraste:
+            TZ = ZoneInfo(c.get("tz", FUSO_BR))
+            try:
+                outros.append({"lugar": c["nome"], "dia": duracao(c, d)[1]})
+            except (ephem.AlwaysUpError, ephem.NeverUpError):
+                outros.append({"lugar": c["nome"], "dia": "sem pôr do sol" if c["lat"] * (1 if d.month in (5, 6, 7, 8) else -1) > 0 else "sem nascer do sol"})
+        TZ = ZoneInfo(reg.get("tz", FUSO_BR))
+        itens, vistos = [], set()
+        for aid, evs in eventos_por_area.items():
+            for e in evs:
+                if e["inicio"][:10] != d.isoformat() or e.get("eco") or e["uid"] in vistos:
+                    continue  # o eco de uma tradição numa área de tema já está na própria tradição
+                vistos.add(e["uid"])
+                itens.append({"area": aid, "area_nome": areas[aid]["nome"], "ritmo": ritmo(aid, e), "lente": lente(aid),
+                              "camada": camada(areas[aid], reg), "titulo": e["titulo"], "texto": resumo(e["descricao"])})
+        ordem_area = {a["id"]: i for i, a in enumerate(CFG["areas"])}
+        itens.sort(key=lambda x: (list(RITMO_NOME).index(x["ritmo"]), ordem_area[x["area"]]))
+        pag = {"data": d.isoformat(), "dia_semana": semana[d.weekday()], "lua": {"iluminada": ilum, "semana_de": fase, "desde": desde.isoformat()},
+               "sol": {"nasce": hm(local(sol["nasce"])), "poe": hm(local(sol["poe"])), "dia": dur}, "contraste": outros, "itens": itens}
+        dias_json.append(pag)
+        linhas = [f"# {d:%d/%m/%Y}, {pag['dia_semana']}", "",
+                  f"Lua {ilum}% iluminada, na semana do {fase} (desde {desde:%d/%m}). "
+                  f"Em {reg['nome']} o Sol nasce às {pag['sol']['nasce']} e se põe às {pag['sol']['poe']}: {dur} de dia.",
+                  "Duração do dia no mesmo dia: " + "; ".join(f"{o['lugar']} {o['dia']}" for o in outros) + ".", ""]
+        blocos, pag["regioes"] = regioes_do_dia(d, por_lugar or {}, regs)
+        TZ = ZoneInfo(reg.get("tz", FUSO_BR))
+        if blocos:
+            linhas += ["## O mesmo dia no Brasil", "", "_Uma cidade de cada região: luz do dia, festas e campo da região._", ""] + blocos + [""]
+        for r, nome in RITMO_NOME.items():
+            grupo = [x for x in itens if x["ritmo"] == r]
+            if not grupo:
+                continue
+            linhas += [f"## {nome}", "", f"_{RITMO_TXT[r]}_", ""]
+            for x in grupo:
+                linhas.append(f"- **{x['titulo']}** ({LENTE_NOME[x['lente']]} · {x['camada']} · {x['area_nome']}). {x['texto']}")
+            linhas.append("")
+        (pasta / f"{d.isoformat()}.md").write_text("\n".join(linhas), encoding="utf-8")
+        cont = {r: sum(1 for x in itens if x["ritmo"] == r) for r in RITMO_NOME}
+        indice.append(f"- [{d:%d/%m} ({pag['dia_semana']})]({d.isoformat()}.md): Lua {ilum}%, {dur} de dia; "
+                      f"fixos {cont['fixo']}, giram {cont['gira']}, da estação {cont['estacao']}, só deste ano {cont['ano']}")
+        d += timedelta(days=1)
+    (pasta / "index.md").write_text("\n".join(indice) + "\n", encoding="utf-8")
+    (RAIZ / "docs" / "livro.json").write_text(json.dumps({"lugar": reg["id"], "de": HOJE.isoformat(), "ate": FIM.isoformat(), "dias": dias_json},
+                                                       ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"[livro] {len(dias_json)} páginas para {reg['nome']}")
 
 
 if __name__ == "__main__":

@@ -1695,5 +1695,7 @@
     "Corpo e saúde",
     "Artes, lazer e história"
   ],
+  "livro": {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"],
+            "regioes": {"norte": "manaus", "nordeste": "recife", "centro-oeste": "cuiaba", "sudeste": "lorena", "sul": "porto-alegre"}},
   "servico_url": "https://agenda-do-mundo.luisfcblanco.workers.dev"
 }
