@@ -781,6 +781,10 @@ HINDU = {"Diwali": ("Diwali, a festa das luzes", "Lamparinas acesas em casas e t
 
 
 IST = timezone(timedelta(hours=5, minutes=30))
+try:  # homilias lidas e aprovadas por Luís (18/12/2026): camadas do dia, chave interior, outras tradições e homilia
+    HOMILIAS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "textos", "homilias", "homilias.json"), encoding="utf-8"))
+except Exception:
+    HOMILIAS = {}
 
 
 def gita_jayanti():
@@ -806,7 +810,8 @@ def gita_jayanti():
                                   "Gita quer dizer canção; Bhagavad, do Senhor. São 700 versos em 18 capítulos, dentro do livro 6 do Mahabharata, compostos entre os séculos 2 a.C. e 2 d.C., segundo a maioria dos estudiosos. "
                                   "Cai no Mokshada Ekadashi, o 11º dia da Lua crescente do mês Margashirsha; moksha é libertação. "
                                   "Em Kurukshetra, no estado de Haryana, há leitura contínua do texto, e muitos devotos jejuam.\n\n"
-                                  "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\nBase: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
+                                  "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\n"
+                                  + (HOMILIAS.get("gita", "") + "\n\n" if HOMILIAS.get("gita") else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
                 break
     return out
 
@@ -1959,6 +1964,9 @@ def area_liturgia(reg):
     out = []
     def add(d, titulo, texto, chave, base="cômputo da Páscoa (dateutil), regra do Concílio de Niceia."):
         if INI <= d <= FIM_ANO:
+            hom = HOMILIAS.get(chave.replace("-br", ""))
+            if hom:
+                texto += "\n\n" + hom
             out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
     BASE_BR = ("datas do calendário litúrgico católico no Brasil, conferidas no GCatholic (2026 a 2028); "
                "idade de cada festa: Enciclopédia Católica (New Advent) e Vatican News.")
