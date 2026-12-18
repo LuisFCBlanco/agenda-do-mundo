@@ -1,0 +1,23 @@
+{
+ "estilo": "vale-do-paraiba",
+ "foto": {
+  "titulo": "File:Rio Paraíba do Sul visto de Pindamonhangaba 1.jpg",
+  "classe": 0,
+  "licenca": "CC0",
+  "autor": "Themium",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Rio_Para%C3%ADba_do_Sul_visto_de_Pindamonhangaba_1.jpg/1920px-Rio_Para%C3%ADba_do_Sul_visto_de_Pindamonhangaba_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Para%C3%ADba_do_Sul_visto_de_Pindamonhangaba_1.jpg",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "arquivo": "video/saida/livres/vale-do-paraiba.jpg"
+ },
+ "som": {
+  "titulo": "File:Cantar é meu destino.ogg",
+  "classe": 1,
+  "licenca": "CC BY 4.0",
+  "autor": "Zequinha da Viola",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Cantar_%C3%A9_meu_destino.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cantar_%C3%A9_meu_destino.ogg",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "arquivo": "video/saida/livres/vale-do-paraiba-som.ogg"
+ }
+}
