@@ -19,7 +19,7 @@ Mas longo quanto depende de onde você está.
 Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.
 
 6
-00:00:22,926 --> 00:00:25,396
+00:00:22,926 --> 00:00:25,391
 No Vale do Paraíba, 13 horas e meia.
 
 7
@@ -43,9 +43,9 @@ O dia mais curto de lá, em junho, tem só 23 minutos a menos.
 Do sul ao norte, mais de uma hora e meia de diferença no mesmo dia.
 
 12
-00:00:47,997 --> 00:00:53,051
+00:00:47,997 --> 00:00:53,048
 O que muda pra você: quanto mais ao sul, mais o verão estica a sua tarde, e mais junho a encurta.
 
 13
-00:00:53,031 --> 00:00:56,792
+00:00:53,028 --> 00:00:56,790
 Quanto mais ao norte, mais a luz do seu dia é igual o ano inteiro.

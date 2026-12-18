@@ -1,0 +1,23 @@
+{
+ "estilo": "baixada-cuiabana",
+ "foto": {
+  "titulo": "File:Pôr-do-sol - Cuiabá - Mato Grosso.jpg",
+  "classe": 1,
+  "licenca": "CC BY 2.0",
+  "autor": "Dizão Gonçalves",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/P%C3%B4r-do-sol_-_Cuiab%C3%A1_-_Mato_Grosso.jpg/1920px-P%C3%B4r-do-sol_-_Cuiab%C3%A1_-_Mato_Grosso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "pagina": "https://commons.wikimedia.org/wiki/File:P%C3%B4r-do-sol_-_Cuiab%C3%A1_-_Mato_Grosso.jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "arquivo": "video/saida/livres/baixada-cuiabana.jpg"
+ },
+ "som": {
+  "titulo": "File:Eastern Kingbird Call.ogg",
+  "classe": 2,
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Anc516",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Eastern_Kingbird_Call.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Eastern_Kingbird_Call.ogg",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "arquivo": "video/saida/livres/baixada-cuiabana-som.ogg"
+ }
+}
