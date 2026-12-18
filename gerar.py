@@ -684,6 +684,9 @@ ISLAMICO = [(1, 1, "Ano-novo islâmico", "Primeiro de Muharram, que marca a Hég
             (1, 10, "Ashura", "Dia de jejum voluntário para sunitas; para xiitas, luto pela morte de Hussein em Karbala."),
             (3, 12, "Mawlid", "Nascimento do profeta Maomé, celebrado em boa parte do mundo muçulmano."),
             (9, 1, "Começa o Ramadã", "Mês de jejum do nascer ao pôr do sol. A refeição que quebra o jejum ao anoitecer se chama iftar."),
+            (9, 27, "Laylat al-Qadr, a Noite do Destino", "A noite em que, para a tradição, o Alcorão começou a ser revelado a Maomé; a surata 97 diz que ela vale mais que mil meses. "
+             "O texto não fixa a data: os ditos do profeta a põem numa das noites ímpares dos últimos dez dias do Ramadã, e a 27ª é a mais observada. "
+             "Como o dia islâmico começa ao pôr do sol, a vigília é na noite anterior a esta data."),
             (10, 1, "Eid al-Fitr", "Festa do fim do Ramadã: oração da manhã, roupas novas, visitas e doações."),
             (12, 10, "Eid al-Adha", "Festa do Sacrifício, no auge da peregrinação a Meca, lembrando Abraão."),]
 
@@ -777,6 +780,37 @@ HINDU = {"Diwali": ("Diwali, a festa das luzes", "Lamparinas acesas em casas e t
          "Chhath": ("Chhath Puja", "Oferendas ao Sol nascente e poente às margens dos rios.")}
 
 
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def gita_jayanti():
+    """Mokshada Ekadashi: 11º tithi da quinzena clara do mês Margashirsha (amanta: Lua nova com o Sol sideral em Escorpião), pelo nascer do sol em Nova Délhi."""
+    delhi = {"lat": 28.6139, "lon": 77.2090}
+    out, t = [], ephem.Date(datetime.combine(INI - timedelta(days=20), datetime.min.time()))
+    while True:
+        nm = ephem.next_new_moon(t)
+        t = ephem.Date(nm + 1)
+        if ephem.Date(nm).datetime().date() > FIM_ANO:
+            break
+        if int(((lon_sol(nm) - ayanamsa(nm)) % 360) // 30) != 7:  # 7 = Vrishchika (Escorpião)
+            continue
+        d0 = ephem.Date(nm).datetime().replace(tzinfo=timezone.utc).astimezone(IST).date()
+        for k in range(8, 15):
+            d = d0 + timedelta(days=k)
+            o = observador(delhi, "-0:34")
+            o.date = datetime(d.year, d.month, d.day, 0, tzinfo=IST).astimezone(timezone.utc)
+            if tithi(o.next_rising(ephem.Sun())) >= 11:
+                if INI <= d <= FIM_ANO:
+                    out.append(ev(f"hin-gita-{d:%Y}", "Gita Jayanti: o dia da Bhagavad Gita", d, dia_todo=True, descricao=
+                                  "Lembra o dia em que, pela tradição, Krishna ensinou a Bhagavad Gita a Arjuna no campo de batalha de Kurukshetra, antes da guerra do Mahabharata. "
+                                  "Gita quer dizer canção; Bhagavad, do Senhor. São 700 versos em 18 capítulos, dentro do livro 6 do Mahabharata, compostos entre os séculos 2 a.C. e 2 d.C., segundo a maioria dos estudiosos. "
+                                  "Cai no Mokshada Ekadashi, o 11º dia da Lua crescente do mês Margashirsha; moksha é libertação. "
+                                  "Em Kurukshetra, no estado de Haryana, há leitura contínua do texto, e muitos devotos jejuam.\n\n"
+                                  "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\nBase: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
+                break
+    return out
+
+
 def area_hindu(reg):
     anos = list(range(INI.year, FIM_ANO.year + 1))
     h = holidays.India(years=anos, language="en_US")
@@ -785,7 +819,7 @@ def area_hindu(reg):
     except Exception:
         pass
     h = {d: n for d, n in h.items() if not re.search(r"\((Saptami|Mahashtami|Mahanavami)\)", n)}  # Dussehra é o 10º dia
-    return _primeiro_dia(h, HINDU, "O calendário hindu é lunissolar, com meses que seguem a Lua; por isso a data muda a cada ano no nosso calendário. "
+    return gita_jayanti() + _primeiro_dia(h, HINDU, "O calendário hindu é lunissolar, com meses que seguem a Lua; por isso a data muda a cada ano no nosso calendário. "
                          "Data do calendário oficial de feriados da Índia.\n\nBase: python-holidays.", "hin")
 
 
@@ -1279,6 +1313,18 @@ def area_maia(reg):
                       "mas para os maias era só a virada de um ciclo.\n\n"
                       "Os significados dos nomes são os mais citados, em maia iucateque, e variam entre povos e estudiosos. "
                       "A ligação com o nosso calendário é a correlação GMT, a mais aceita; a outra mais usada desloca tudo em dois dias.\n\nBase: cálculo aritmético."))
+    d = INI
+    while d <= FIM_ANO:
+        num, nome, *_ = maia(d)
+        if num == 8 and nome == 10:  # 8 Chuwen, em k'iche' Wajxaqib' B'atz'
+            out.append(ev(f"maia-8batz-{d:%Y%m%d}", "Wajxaqib' B'atz': ano-novo do calendário sagrado maia", d, dia_todo=True, descricao=
+                          "Wajxaqib' B'atz' quer dizer 8 B'atz' em k'iche'. B'atz' é o mesmo dia que os maias iucatecos chamam Chuwen, o macaco artesão, "
+                          "e o nome vem de fio: o dia fala do destino e da continuidade com o passado. Nas terras altas da Guatemala, os aj q'ij, os guardiões do dia, "
+                          "celebram nesta data o começo de um novo ciclo de 260 dias, e novos guardiões são iniciados. "
+                          "No Popol Vuh, o livro sagrado k'iche' registrado no século 16, os irmãos Jun B'atz' e Jun Chowen, mestres das artes, viram macacos. "
+                          "Volta a cada 260 dias, então cai em meses diferentes a cada ano.\n\n"
+                          "Base: cálculo aritmético pela correlação GMT; sobre o dia B'atz', o Museu Nacional do Índio Americano (Smithsonian)."))
+        d += timedelta(days=1)
     return out
 
 
@@ -1416,6 +1462,14 @@ def area_budista(reg):
                           + ("Nas luas nova e cheia, os monges se reúnem para recitar o Patimokkha, as regras da comunidade. " if maior else "")
                           + "O costume é anterior ao Buda: vinha de dias de jejum védicos ligados às fases da Lua.\n\n"
                           f"{fase.capitalize()} às {hm(q)} (horário daqui).\n\nBase: fases da Lua calculadas com PyEphem."))
+    for ano in range(INI.year, FIM_ANO.year + 1):
+        d = date(ano, 12, 8)
+        if INI <= d <= FIM_ANO:
+            out.append(ev(f"bud-bodhi-{ano}", "Dia da Iluminação do Buda (Bodhi, Rohatsu)", d, dia_todo=True, descricao=
+                          "Lembra a noite em que Siddhartha, sentado sob a árvore bodhi em Bodh Gaya, na Índia, alcançou a iluminação. "
+                          "Bodhi vem do páli e do sânscrito budh, despertar; Buda quer dizer o desperto. "
+                          "O dia 8 de dezembro é a data fixa do budismo japonês, o Rohatsu (oitavo dia do décimo segundo mês), em que mosteiros zen fazem uma semana de meditação intensa antes. "
+                          "Outras escolas lembram a iluminação no 8º dia do 12º mês lunar (o Laba chinês) ou, no Theravada, junto com o Vesak.\n\nBase: data fixa da tradição japonesa."))
     return out
 
 
