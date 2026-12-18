@@ -1,0 +1,26 @@
+{
+ "nome": "Manaus",
+ "paleta": [
+  "#0F1F1C",
+  "#1D4D3F",
+  "#3F7F5F",
+  "#C08A4A",
+  "#E8EFE6"
+ ],
+ "textura": "rio",
+ "textura_inspiracao": "o encontro de duas águas em linhas onduladas",
+ "palavra": "igarapé",
+ "sentido": "do tupi, caminho de canoa: braço estreito de rio",
+ "palavra_fonte": "a conferir na pesquisa da semana",
+ "busca_foto": [
+  "Encontro das Águas Manaus",
+  "Rio Negro Manaus",
+  "Manaus aerial"
+ ],
+ "busca_som": [
+  "Amazon rainforest dawn",
+  "floresta amazônica sons"
+ ],
+ "id": "manaus",
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+}

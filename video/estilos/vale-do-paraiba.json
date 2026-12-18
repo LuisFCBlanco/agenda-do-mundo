@@ -1,0 +1,26 @@
+{
+ "nome": "Vale do Paraíba",
+ "paleta": [
+  "#1E2A24",
+  "#3E5B45",
+  "#8FA67A",
+  "#C9A66B",
+  "#EEF0E6"
+ ],
+ "textura": "serra",
+ "textura_inspiracao": "perfil da Mantiqueira em linhas",
+ "palavra": "Mantiqueira",
+ "sentido": "nome de origem tupi, lido em geral como serra que chora, pelas nascentes",
+ "palavra_fonte": "a conferir na pesquisa da semana",
+ "busca_foto": [
+  "Serra da Mantiqueira Vale do Paraíba",
+  "Rio Paraíba do Sul Guaratinguetá",
+  "Mantiqueira São Paulo"
+ ],
+ "busca_som": [
+  "viola caipira",
+  "Brazilian viola caipira"
+ ],
+ "id": "vale-do-paraiba",
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+}

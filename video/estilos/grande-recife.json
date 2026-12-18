@@ -1,0 +1,26 @@
+{
+ "nome": "Grande Recife",
+ "paleta": [
+  "#14202E",
+  "#1F5E7A",
+  "#E3A33B",
+  "#D9542C",
+  "#F4EEE2"
+ ],
+ "textura": "xilo",
+ "textura_inspiracao": "hachura e raios de sol no jeito da xilogravura, sem copiar gravura",
+ "palavra": "frevo",
+ "sentido": "de ferver: a dança e a música do Carnaval do Recife e de Olinda",
+ "palavra_fonte": "a conferir na pesquisa da semana",
+ "busca_foto": [
+  "Recife Marco Zero",
+  "Recife skyline Boa Viagem",
+  "Olinda Recife view"
+ ],
+ "busca_som": [
+  "frevo",
+  "rabeca"
+ ],
+ "id": "grande-recife",
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+}

@@ -16,7 +16,7 @@ on:
         default: ""
   push:
     branches: ["claude/**"]
-    paths: ["video/montar.py", "video/serie.py", "video/imersivo.py", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
+    paths: ["video/montar.py", "video/serie.py", "video/imersivo.py", "video/regional.py", "video/livres.py", "video/estilos/**", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
 
 permissions:
   contents: write
@@ -49,6 +49,8 @@ jobs:
               || { echo "sem $nome"; rm -f vozes/$nome.*; }
           done
           ls -la vozes
+      - name: Baixar foto e som livres (episódios com bloco regional)
+        run: for ep in $EPISODIOS; do python video/livres.py "$ep"; done
       - name: Instalar a voz Kokoro (só quando pedida)
         if: env.KOKORO != ''
         run: |

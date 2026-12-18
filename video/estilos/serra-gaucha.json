@@ -1,0 +1,27 @@
+{
+ "nome": "Serra Gaúcha",
+ "paleta": [
+  "#2E1F2B",
+  "#6B2D4A",
+  "#7C8F4E",
+  "#D9B46A",
+  "#F2E6D0"
+ ],
+ "textura": "parreiral",
+ "textura_inspiracao": "fileiras de parreiral vistas de cima",
+ "palavra": "filó",
+ "sentido": "serão de conversa, canto e comida entre famílias de imigrantes italianos",
+ "palavra_fonte": "a conferir na pesquisa da semana",
+ "busca_foto": [
+  "Vale dos Vinhedos Bento Gonçalves",
+  "vinhedo Serra Gaúcha",
+  "Caxias do Sul paisagem"
+ ],
+ "busca_som": [
+  "acordeon gaúcho",
+  "gaita ponto",
+  "accordion Brazil"
+ ],
+ "id": "serra-gaucha",
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+}

@@ -393,6 +393,8 @@ CENAS = {"quarto": c_quarto, "dois_dias": c_dois_dias, "poema": c_poema, "engano
 
 from imersivo_cenas import NOVAS   # noqa: E402  (cenas do vídeo longo)
 CENAS.update(NOVAS)
+from regional import REGIONAIS   # noqa: E402  (bloco "O mesmo dia no Brasil" com roupa regional)
+CENAS.update(REGIONAIS)
 
 
 def camera(img, u, sentido):

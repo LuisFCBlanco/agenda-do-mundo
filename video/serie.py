@@ -795,6 +795,31 @@ def sino(n_total, inicio, f=880.0):
     return out
 
 
+def som_regional(n_total, cena, seg=4.5, ganho=0.22):
+    """Vinheta do instrumento da região no começo da cena (cenas com "estilo" e som livre baixado)."""
+    out = np.zeros(n_total)
+    nome = cena.get("estilo")
+    if not nome or cena.get("som") is False:
+        return out
+    meta = os.path.join("video/saida/livres", nome + ".json")
+    if not os.path.exists(meta):
+        return out
+    arq = json.load(open(meta, encoding="utf-8")).get("som", {}).get("arquivo")
+    if not arq or not os.path.exists(arq):
+        return out
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", arq, "-t", str(seg), "-ac", "1", "-ar", str(SR),
+                          "-f", "f32le", "-"], capture_output=True).stdout
+    a = np.frombuffer(pcm, np.float32).copy()
+    if not len(a) or np.abs(a).max() == 0:
+        return out
+    a *= ganho / np.abs(a).max()
+    L = len(a)
+    a *= np.clip(np.arange(L) / (0.3 * SR), 0, 1) * np.clip((L - np.arange(L)) / (1.2 * SR), 0, 1)
+    i = int(cena["ini"] * SR)
+    out[i:i + L] = a[: max(0, min(L, n_total - i))]
+    return out
+
+
 ACORDES = {
     "quente": [(130.81, 1.0), (196.0, 0.6), (261.63, 0.4), (329.63, 0.25)],   # dó maior aberto
     "grave": [(110.0, 1.0), (164.81, 0.6), (220.0, 0.35), (261.63, 0.2)],     # lá menor
@@ -816,6 +841,8 @@ def trilha(cenas, total, acorde):
     musica *= envelope(n, [(0, 1), (ultima["fim"], 1), (total + 1, 0)])
     for c in cenas[1:]:
         musica += sino(n, c["ini"], 660.0 if c["visual"] != "fecho" else 990.0)
+    for c in cenas:
+        musica += som_regional(n, c)
     fala_on = (np.convolve(np.abs(voz) > 0.01, np.ones(SR // 5) / (SR // 5), "same") > 0).astype(float)
     duck = 1 - 0.4 * np.convolve(fala_on, np.ones(SR // 10) / (SR // 10), "same")
     mix = voz + musica * duck

@@ -1,0 +1,26 @@
+{
+ "nome": "Baixada Cuiabana",
+ "paleta": [
+  "#2A1712",
+  "#9C3B22",
+  "#E07A2E",
+  "#F2C14E",
+  "#F6EAD3"
+ ],
+ "textura": "chita",
+ "textura_inspiracao": "flores simples de tecido de chita, sem copiar estampa",
+ "palavra": "siriri",
+ "sentido": "dança de roda cuiabana, tocada na viola de cocho",
+ "palavra_fonte": "a conferir na pesquisa da semana",
+ "busca_foto": [
+  "Cuiabá Mato Grosso",
+  "Rio Cuiabá",
+  "Chapada dos Guimarães"
+ ],
+ "busca_som": [
+  "viola de cocho",
+  "siriri Cuiabá"
+ ],
+ "id": "baixada-cuiabana",
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+}

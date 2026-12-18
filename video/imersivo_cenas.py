@@ -290,7 +290,7 @@ def c_luz_do_dia(cena, tl, dur, ctx):
     d.text((960, 120), cena.get("titulo", "21 de dezembro"), font=fonte(52), anchor="mm", fill=OURO + (int(255 * o),))
     x0, x1 = 520, 1720
     for i, c in enumerate(cena["cidades"]):
-        y = 300 + i * 200
+        y = cena.get("y0", 300) + i * cena.get("passo", 200)
         oc = suave(tl, na(ctx, c, i), na(ctx, c, i) + 0.4)
         d.text((x0 - 40, y), c["nome"], font=fonte(46), anchor="rm", fill=CLARO + (int(255 * max(oc, 0.2)),))
         d.rounded_rectangle((x0, y - 34, x1, y + 34), 34, fill=(30, 36, 60, 255))

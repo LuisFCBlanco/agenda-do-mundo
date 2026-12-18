@@ -1,0 +1,206 @@
+{
+ "serie": "Agenda do Mundo: o livro",
+ "selo": "VOLUME 1 · capítulo 1",
+ "capitulo": 1,
+ "titulo": "A luz que volta",
+ "formato": "imersivo",
+ "crf": 24,
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "grave",
+ "fontes": "Nascer e pôr do Sol calculados com ephem (mesma conta do calendário da Agenda). Voz Kokoro pm_santa (Apache 2.0).",
+ "id": "solsticio-brasil-atual",
+ "cenas": [
+  {
+   "visual": "newgrange",
+   "local": "Newgrange, Irlanda · há mais de 5 mil anos",
+   "luz_na_fala": 0,
+   "falas": [
+    {
+     "texto": "Há mais de cinco mil anos, na Irlanda, gente esperava este mesmo dia para ver o Sol entrar num túmulo de pedra."
+    },
+    {
+     "texto": "Lá era a noite mais longa do ano. Aqui é o contrário."
+    }
+   ],
+   "ato": 0
+  },
+  {
+   "visual": "frase",
+   "cabeca": "21 de dezembro",
+   "frase": "O mesmo dia no Brasil",
+   "falas": [
+    {
+     "texto": "O mesmo dia no Brasil: 21 de dezembro, o dia mais longo do ano no hemisfério sul.",
+     "voz": "O mesmo dia no Brasil: vinte e um de dezembro, o dia mais longo do ano no hemisfério sul."
+    },
+    {
+     "texto": "Mas longo quanto depende de onde você está."
+    }
+   ]
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "Serra Gaúcha",
+   "y0": 540,
+   "cidades": [
+    {
+     "nome": "Caxias do Sul",
+     "nasce": 5.366666666666666,
+     "poe": 19.383333333333333,
+     "rotulo": "14h01"
+    }
+   ],
+   "falas": [
+    {
+     "texto": "Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.",
+     "voz": "Na Serra Gaúcha, são catorze horas de luz: o Sol só se põe às sete e vinte e três da noite."
+    }
+   ],
+   "min_s": 4.5
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "Vale do Paraíba",
+   "y0": 540,
+   "cidades": [
+    {
+     "nome": "Lorena",
+     "nasce": 5.2,
+     "poe": 18.733333333333334,
+     "rotulo": "13h33"
+    }
+   ],
+   "falas": [
+    {
+     "texto": "No Vale do Paraíba, 13 horas e meia.",
+     "voz": "No Vale do Paraíba, treze horas e meia."
+    }
+   ],
+   "min_s": 4.5
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "Baixada Cuiabana",
+   "y0": 540,
+   "cidades": [
+    {
+     "nome": "Cuiabá",
+     "nasce": 5.166666666666667,
+     "poe": 18.233333333333334,
+     "rotulo": "13h04"
+    }
+   ],
+   "falas": [
+    {
+     "texto": "Na Baixada Cuiabana, 13 horas.",
+     "voz": "Na Baixada Cuiabana, treze horas."
+    }
+   ],
+   "min_s": 4.5
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "Grande Recife",
+   "y0": 540,
+   "cidades": [
+    {
+     "nome": "Recife",
+     "nasce": 4.983333333333333,
+     "poe": 17.583333333333332,
+     "rotulo": "12h36"
+    }
+   ],
+   "falas": [
+    {
+     "texto": "No Grande Recife, 12 horas e meia, com o Sol nascendo antes das cinco.",
+     "voz": "No Grande Recife, doze horas e meia, com o Sol nascendo antes das cinco."
+    }
+   ],
+   "min_s": 4.5
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "Manaus",
+   "y0": 540,
+   "cidades": [
+    {
+     "nome": "Manaus",
+     "nasce": 5.8,
+     "poe": 18.116666666666667,
+     "rotulo": "12h19"
+    }
+   ],
+   "falas": [
+    {
+     "texto": "Em Manaus, quase no equador, 12 horas e 19 minutos.",
+     "voz": "Em Manaus, quase no equador, doze horas e dezenove minutos."
+    },
+    {
+     "texto": "O dia mais curto de lá, em junho, tem só 23 minutos a menos.",
+     "voz": "O dia mais curto de lá, em junho, tem só vinte e três minutos a menos."
+    }
+   ],
+   "min_s": 4.5
+  },
+  {
+   "visual": "luz_do_dia",
+   "titulo": "21 de dezembro: horas de Sol",
+   "y0": 250,
+   "passo": 150,
+   "cidades": [
+    {
+     "nome": "Serra Gaúcha",
+     "nasce": 5.366666666666666,
+     "poe": 19.383333333333333,
+     "rotulo": "14h01",
+     "na_fala": 0
+    },
+    {
+     "nome": "Vale do Paraíba",
+     "nasce": 5.2,
+     "poe": 18.733333333333334,
+     "rotulo": "13h33",
+     "na_fala": 0
+    },
+    {
+     "nome": "Baixada Cuiabana",
+     "nasce": 5.166666666666667,
+     "poe": 18.233333333333334,
+     "rotulo": "13h04",
+     "na_fala": 0
+    },
+    {
+     "nome": "Grande Recife",
+     "nasce": 4.983333333333333,
+     "poe": 17.583333333333332,
+     "rotulo": "12h36",
+     "na_fala": 0
+    },
+    {
+     "nome": "Manaus",
+     "nasce": 5.8,
+     "poe": 18.116666666666667,
+     "rotulo": "12h19",
+     "na_fala": 0
+    }
+   ],
+   "falas": [
+    {
+     "texto": "Do sul ao norte, mais de uma hora e meia de diferença no mesmo dia."
+    },
+    {
+     "texto": "O que muda pra você: quanto mais ao sul, mais o verão estica a sua tarde, e mais junho a encurta."
+    },
+    {
+     "texto": "Quanto mais ao norte, mais a luz do seu dia é igual o ano inteiro."
+    }
+   ],
+   "cauda_s": 1.5
+  }
+ ]
+}
