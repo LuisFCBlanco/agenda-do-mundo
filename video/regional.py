@@ -144,10 +144,12 @@ def c_regiao(cena, tl, dur, ctx):
     d = Draw(img)
     o = suave(tl, 0.2, 0.9)
     x = 220
-    d.text((x, 600), e["nome"], font=serif(96, negrito=True), anchor="ls", fill=c[4] + (int(255 * o),))
+    d.text((x, 600), e["nome"], font=serif(96, negrito=True), anchor="ls", fill=c[4] + (int(255 * o),),
+           stroke_width=4, stroke_fill=c[0] + (int(200 * o),))
     nasce, poe = cena["nasce"], cena["poe"]
     sub = f"nasce {h2txt(nasce)} · põe {h2txt(poe)}"
-    d.text((x, 660), sub, font=fonte(36, False), anchor="ls", fill=CLARO + (int(230 * o),))
+    d.text((x, 660), sub, font=fonte(36, False), anchor="ls", fill=CLARO + (int(230 * o),),
+           stroke_width=3, stroke_fill=c[0] + (int(200 * o),))
     p = suave(tl, 0.8, 2.4)
     barra_luz(d, x, 1700, 735, 30, nasce, poe, cena["rotulo"], c[3], (20, 22, 30), c[0], p, o)
     for h, rot in ((0, "0h"), (12, "meio-dia"), (24, "24h")):
