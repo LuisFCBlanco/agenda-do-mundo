@@ -23,5 +23,14 @@
   "floresta amazônica"
  ],
  "id": "manaus",
- "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora",
+ "mapa": {
+  "uf": "AM",
+  "cidade": "Manaus",
+  "lat": -3.1019,
+  "lon": -60.025,
+  "cidades": [
+   "Manaus"
+  ]
+ }
 }

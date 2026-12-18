@@ -40,5 +40,17 @@
   "people",
   "festa",
   "7842479908"
- ]
+ ],
+ "mapa": {
+  "uf": "RS",
+  "cidade": "Caxias do Sul",
+  "lat": -29.1681,
+  "lon": -51.1794,
+  "cidades": [
+   "Caxias do Sul",
+   "Bento Gonçalves",
+   "Farroupilha",
+   "Garibaldi"
+  ]
+ }
 }

@@ -118,7 +118,8 @@ def legenda_local(d, texto, t0, t, x=90, y=80):
     o = 1 - suave(t, t0 + 6, t0 + 7)
     if o <= 0.01:
         return
-    d.text((x, y), parte, font=fonte(34, False), fill=(225, 228, 220, int(235 * o)))
+    d.text((x, y), parte, font=fonte(34, False), fill=(232, 234, 228, int(245 * o)),
+           stroke_width=3, stroke_fill=(0, 0, 0, int(190 * o)))
     if n < len(texto) and int(t * 3) % 2 == 0:
         w = d.textlength(parte, font=fonte(34, False))
         d.rectangle((x + w + 4, y + 4, x + w + 18, y + 40), fill=(225, 228, 220, int(200 * o)))

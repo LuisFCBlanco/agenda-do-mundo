@@ -19,7 +19,7 @@ import subprocess
 from functools import lru_cache
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from montar import CLARO, OURO, FPS, fonte, suave
 from serie import CINZA
@@ -123,7 +123,8 @@ def credito(d, nome, o=1.0):
     if not f:
         return
     txt = f"Foto: {f['autor'][:60]} · {f['licenca']} · Wikimedia Commons"
-    d.text((HW - 150, 120), txt, font=fonte(22, False), anchor="ra", fill=(235, 235, 230, int(170 * o)))
+    d.text((HW - 150, 120), txt, font=fonte(24, False), anchor="ra", fill=(240, 240, 235, int(225 * o)),
+           stroke_width=3, stroke_fill=(0, 0, 0, int(190 * o)))
 
 
 def h2txt(h):
@@ -131,6 +132,19 @@ def h2txt(h):
 
 
 def c_regiao(cena, tl, dur, ctx):
+    nome = cena["estilo"]
+    # primeiro o mapa (Brasil, estado, região); a foto entra depois, com o tempo de leitura contado dali
+    M = cena.get("mapa_s", 3.4) if _camadas(nome) else 0.0
+    if M and tl < M - 0.5:
+        return desenhar_mapa(nome, tl)
+    img = _c_regiao_foto(cena, tl - M, dur - M, ctx, M)
+    if M and tl < M + 0.1:
+        mp = desenhar_mapa(nome, tl)
+        return Image.blend(mp, img, suave(tl, M - 0.5, M + 0.1))
+    return img
+
+
+def _c_regiao_foto(cena, tl, dur, ctx, M=0.0):
     nome = cena["estilo"]
     e = estilo(nome)
     c = e["cores"]
@@ -156,7 +170,8 @@ def c_regiao(cena, tl, dur, ctx):
         d.text((x + (1700 - x) * h / 24, 790), rot, font=fonte(24, False), anchor="mm", fill=CLARO + (int(160 * o),))
     # palavra local, com o sentido quebrado em até duas linhas
     k = cena.get("palavra_na_fala", 1)
-    op = suave(tl, marca(ctx, k) + 0.8, marca(ctx, k) + 1.4)
+    t_card = max(marca(ctx, k) - M + 0.8, 0.9)
+    op = suave(tl, t_card, t_card + 0.6)
     if op > 0:
         fw, fs = serif(62, italico=True), fonte(28, False)
         linhas, atual = [], ""
@@ -231,6 +246,183 @@ def c_regioes_barras(cena, tl, dur, ctx):
     return img
 
 
+# ---------------------------------------------------------------- mapa de cima para baixo
+
+MAPAS = os.path.join(LIVRES, "mapas")
+
+
+def _geo(nome):
+    caminho = os.path.join(MAPAS, nome + ".json")
+    return json.load(open(caminho, encoding="utf-8")) if os.path.exists(caminho) else None
+
+
+def _aneis(geom):
+    if geom["type"] == "Polygon":
+        return [np.array(geom["coordinates"][0], dtype=float)]
+    if geom["type"] == "MultiPolygon":
+        return [np.array(p[0], dtype=float) for p in geom["coordinates"]]
+    return []
+
+
+@lru_cache(maxsize=None)
+def _camadas(nome):
+    """Contornos prontos para desenhar: estados do Brasil e regiões imediatas do estado da região."""
+    info = _geo(nome)
+    br = _geo("brasil")
+    if not info or not br:
+        return None
+    estados = [(f["properties"].get("sigla", ""), _aneis(f["geometry"])) for f in br["features"]]
+    uf = _geo(info["uf"])
+    imediatas = []
+    if uf:
+        imediatas = [(str(f["properties"].get("codarea")), f["properties"].get("nome", ""), _aneis(f["geometry"]))
+                     for f in uf["features"]]
+    return info, estados, imediatas
+
+
+def _caixa(aneis, folga=1.0):
+    pts = np.concatenate(aneis)
+    x0, y0 = pts.min(0)
+    x1, y1 = pts.max(0)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    return cx, cy, max(x1 - x0, 0.05) * folga, max(y1 - y0, 0.05) * folga
+
+
+def _vista(caixa, w=HW, h=HH, margem=0.78):
+    """Centro e escala (pixels por grau) para a caixa caber na tela; a longitude encolhe com o cosseno da latitude."""
+    cx, cy, lw, lh = caixa
+    k = math.cos(math.radians(cy))
+    esc = min(w * margem / (lw * k), h * margem / lh)
+    return cx, cy, esc
+
+
+def _mistura_vista(a, b, u):
+    # a escala anda em log, para a aproximação parecer uma câmera descendo e não um salto no fim
+    return (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, math.exp(math.log(a[2]) + (math.log(b[2]) - math.log(a[2])) * u))
+
+
+def _tela(aneis_pts, vista, k):
+    cx, cy, esc = vista
+    xs = HW / 2 + (aneis_pts[:, 0] - cx) * esc * k
+    ys = HH / 2 - (aneis_pts[:, 1] - cy) * esc
+    return list(zip(xs.tolist(), ys.tolist()))
+
+
+def desenhar_mapa(nome, tl):
+    """Brasil com o estado aceso, depois o estado com a região acesa e o ponto da cidade."""
+    cam = _camadas(nome)
+    if not cam:
+        return None
+    info, estados, imediatas = cam
+    c = estilo(nome)["cores"]
+    meu_uf = [a for s, an in estados if s == info["uf"] for a in an]
+    acesas = [a for cod, _, an in imediatas if cod in info["imediatas"] for a in an]
+    v_br = _vista(_caixa([a for _, an in estados for a in an]))
+    v_uf = _vista(_caixa(meu_uf or [np.array([[info["lon"], info["lat"]]])], 1.05))
+    v_rg = _vista(_caixa(acesas or meu_uf, 2.4), margem=0.62)
+    if tl < 1.0:
+        v = v_br
+    elif tl < 1.8:
+        v = _mistura_vista(v_br, v_uf, suave(tl, 1.0, 1.8))
+    elif tl < 2.3:
+        v = v_uf
+    else:
+        v = _mistura_vista(v_uf, v_rg, suave(tl, 2.3, 3.1))
+    k = math.cos(math.radians(v[1]))
+    img = Image.new("RGB", (HW, HH), (10, 14, 24))
+    d = ImageDraw.Draw(img)
+    luz_uf = suave(tl, 0.2, 0.8)
+    cor_uf = tuple(int(46 + (cc - 46) * luz_uf) for cc in c[1])
+    for sigla, an in estados:
+        for a in an:
+            pts = _tela(a, v, k)
+            d.polygon(pts, fill=cor_uf if sigla == info["uf"] else (40, 46, 60), outline=(92, 100, 118))
+    luz_rg = suave(tl, 2.2, 2.8)
+    if imediatas and tl >= 1.8:
+        for cod, _, an in imediatas:
+            for a in an:
+                pts = _tela(a, v, k)
+                if cod in info["imediatas"]:
+                    cor = tuple(int(cu + (cr - cu) * luz_rg) for cu, cr in zip(c[1], c[3]))
+                    d.polygon(pts, fill=cor, outline=c[4])
+                else:
+                    d.polygon(pts, outline=tuple(min(255, cc + 40) for cc in c[1]))
+    img = img.convert("RGBA")
+    dd = Draw(img)
+    # rótulos: o estado primeiro, depois a região e a cidade
+    o1 = suave(tl, 0.3, 0.8)
+    dd.text((150, 170), "Brasil", font=fonte(34, False), anchor="ls", fill=CLARO + (int(200 * o1),),
+            stroke_width=2, stroke_fill=(0, 0, 0, int(160 * o1)))
+    dd.text((150, 240), info["uf_nome"], font=serif(68, negrito=True), anchor="ls", fill=CLARO + (int(255 * o1),),
+            stroke_width=3, stroke_fill=(0, 0, 0, int(180 * o1)))
+    o2 = suave(tl, 2.5, 3.0)
+    if o2 > 0:
+        dd.text((150, 320), estilo(nome)["nome"], font=serif(68, negrito=True), anchor="ls",
+                fill=c[3] + (int(255 * o2),), stroke_width=3, stroke_fill=(0, 0, 0, int(180 * o2)))
+        x, y = _tela(np.array([[info["lon"], info["lat"]]]), v, k)[0]
+        dd.ellipse((x - 12, y - 12, x + 12, y + 12), fill=c[4] + (int(255 * o2),), outline=(0, 0, 0, int(255 * o2)), width=3)
+        dd.text((x + 22, y), info["cidade"], font=fonte(34), anchor="lm", fill=CLARO + (int(255 * o2),),
+                stroke_width=3, stroke_fill=(0, 0, 0, int(200 * o2)))
+        dd.text((150, HH - 70), "contorno: regiões imediatas do IBGE", font=fonte(22, False), anchor="ls",
+                fill=CINZA + (int(200 * o2),))
+    return img
+
+
+def c_mapa_brasil(cena, tl, dur, ctx):
+    """O Brasil inteiro com o ponto de cada região, na ordem da fala, para situar antes de descer."""
+    br = _geo("brasil")
+    img = Image.new("RGB", (HW, HH), (10, 14, 24))
+    if not br:
+        return img.convert("RGBA")
+    estados = [(f["properties"].get("sigla", ""), _aneis(f["geometry"])) for f in br["features"]]
+    v = _vista(_caixa([a for _, an in estados for a in an]), margem=0.86)
+    k = math.cos(math.radians(v[1]))
+    d = ImageDraw.Draw(img)
+    for _, an in estados:
+        for a in an:
+            d.polygon(_tela(a, v, k), fill=(40, 46, 60), outline=(92, 100, 118))
+    img = img.convert("RGBA")
+    dd = Draw(img)
+    o = suave(tl, 0.1, 0.6)
+    dd.text((120, 130), cena.get("titulo", "Onde fica cada um"), font=serif(64, negrito=True), anchor="ls",
+            fill=CLARO + (int(255 * o),))
+    for i, nome in enumerate(cena["estilos"]):
+        info = _geo(nome)
+        if not info:
+            continue
+        c = estilo(nome)["cores"]
+        t0 = 0.5 + i * cena.get("passo_s", 0.6)
+        oi = suave(tl, t0, t0 + 0.4)
+        x, y = _tela(np.array([[info["lon"], info["lat"]]]), v, k)[0]
+        dd.ellipse((x - 14, y - 14, x + 14, y + 14), fill=c[3] + (int(255 * oi),), outline=(0, 0, 0, int(255 * oi)), width=3)
+        lado = 1 if x < HW * 0.62 else -1
+        dd.text((x + lado * 26, y), estilo(nome)["nome"], font=fonte(34), anchor="lm" if lado > 0 else "rm",
+                fill=CLARO + (int(255 * oi),), stroke_width=3, stroke_fill=(0, 0, 0, int(200 * oi)))
+    return img
+
+
+def c_ilha_nevoa(cena, tl, dur, ctx):
+    """Reserva da cena do Muse para Hy-Brasil: mar escuro, faixas de névoa e uma ilha que aparece e some."""
+    img = gradiente((14, 20, 32), (6, 10, 16))
+    d = Draw(img)
+    d.rectangle((0, 640, HW, HH), fill=(10, 22, 30, 255))
+    for y in range(650, HH, 14):
+        d.line((0, y, HW, y + 3), fill=(40, 70, 84, 120), width=2)
+    vis = suave(tl, 1.0, 2.6) * (1 - suave(tl, dur - 2.0, dur - 0.6))
+    pts = [(620, 650), (700, 600), (790, 570), (900, 540), (1010, 556), (1120, 586), (1240, 612), (1320, 650)]
+    d.polygon(pts, fill=(30, 46, 44, int(255 * vis)))
+    for k in range(6):
+        y = 520 + k * 34
+        x = (tl * (24 + 9 * k) + k * 310) % (HW + 900) - 900
+        d.rounded_rectangle((x, y, x + 900, y + 46), 23, fill=(200, 210, 214, 46))
+    o = suave(tl, 0.4, 1.0)
+    d.text((960, 230), cena.get("titulo", "Hy-Brasil"), font=serif(88, negrito=True), anchor="mm", fill=CLARO + (int(255 * o),),
+           stroke_width=3, stroke_fill=(0, 0, 0, int(180 * o)))
+    d.text((960, 320), cena.get("sub", "nos mapas de 1325 a 1873"), font=fonte(38, False), anchor="mm",
+           fill=OURO + (int(240 * o),), stroke_width=3, stroke_fill=(0, 0, 0, int(180 * o)))
+    return img
+
+
 # ---------------------------------------------------------------- cena do Muse
 
 _QUADROS = {}
@@ -273,5 +465,5 @@ def c_muse(cena, tl, dur, ctx):
     return img
 
 
-REGIONAIS = {"regiao": c_regiao, "regioes_abre": c_regioes_abre, "regioes_barras": c_regioes_barras,
+REGIONAIS = {"regiao": c_regiao, "mapa_brasil": c_mapa_brasil, "ilha_nevoa": c_ilha_nevoa, "regioes_abre": c_regioes_abre, "regioes_barras": c_regioes_barras,
              "muse": c_muse}

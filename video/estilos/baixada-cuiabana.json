@@ -21,5 +21,15 @@
   "viola de cocho"
  ],
  "id": "baixada-cuiabana",
- "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora",
+ "mapa": {
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "lat": -15.5961,
+  "lon": -56.0967,
+  "cidades": [
+   "Cuiabá",
+   "Várzea Grande"
+  ]
+ }
 }

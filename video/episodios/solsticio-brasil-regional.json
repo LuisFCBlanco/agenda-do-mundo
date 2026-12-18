@@ -28,12 +28,32 @@
    "falas": [
     {
      "texto": "Há mais de cinco mil anos, na Irlanda, gente esperava este mesmo dia para ver o Sol entrar num túmulo de pedra."
-    },
-    {
-     "texto": "Lá era a noite mais longa do ano. Aqui é o contrário."
     }
    ],
    "ato": 0
+  },
+  {
+   "visual": "muse",
+   "reserva": "ilha_nevoa",
+   "arquivos": [
+    "video/dados/muse/hy-brasil.mp4"
+   ],
+   "titulo": "Hy-Brasil",
+   "sub": "nos mapas de 1325 a 1873",
+   "local": "Costa oeste da Irlanda · lenda",
+   "falas": [
+    {
+     "texto": "Os irlandeses também contavam de uma ilha chamada Brasil, escondida na névoa, que só aparecia um dia a cada sete anos."
+    },
+    {
+     "texto": "Ela esteve nos mapas de 1325 a 1873, e nunca foi achada.",
+     "voz": "Ela esteve nos mapas de mil trezentos e vinte e cinco a mil oitocentos e setenta e três, e nunca foi achada."
+    },
+    {
+     "texto": "Lá, hoje é a noite mais longa do ano. No Brasil que existe, é o contrário."
+    }
+   ],
+   "cauda_s": 0.8
   },
   {
    "visual": "regioes_abre",
@@ -54,7 +74,26 @@
     {
      "texto": "Mas longo quanto depende de onde você está."
     }
-   ]
+   ],
+   "min_s": 6.5
+  },
+  {
+   "visual": "mapa_brasil",
+   "estilos": [
+    "serra-gaucha",
+    "vale-do-paraiba",
+    "baixada-cuiabana",
+    "grande-recife",
+    "manaus"
+   ],
+   "titulo": "Onde fica cada um",
+   "passo_s": 0.7,
+   "falas": [
+    {
+     "texto": "Cinco lugares, do Sul ao Norte."
+    }
+   ],
+   "min_s": 5.5
   },
   {
    "visual": "regiao",
@@ -67,10 +106,12 @@
    "falas": [
     {
      "texto": "Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.",
-     "voz": "Na Serra Gaúcha, são catorze horas de luz: o Sol só se põe às sete e vinte e três da noite."
+     "voz": "Na Serra Gaúcha, são catorze horas de luz: o Sol só se põe às sete e vinte e três da noite.",
+     "pausa_antes_s": 2.4
     }
    ],
-   "min_s": 4.5
+   "min_s": 10.0,
+   "mapa_s": 3.4
   },
   {
    "visual": "regiao",
@@ -83,10 +124,12 @@
    "falas": [
     {
      "texto": "No Vale do Paraíba, 13 horas e meia.",
-     "voz": "No Vale do Paraíba, treze horas e meia."
+     "voz": "No Vale do Paraíba, treze horas e meia.",
+     "pausa_antes_s": 2.4
     }
    ],
-   "min_s": 4.5
+   "min_s": 10.0,
+   "mapa_s": 3.4
   },
   {
    "visual": "regiao",
@@ -99,10 +142,12 @@
    "falas": [
     {
      "texto": "Na Baixada Cuiabana, 13 horas.",
-     "voz": "Na Baixada Cuiabana, treze horas."
+     "voz": "Na Baixada Cuiabana, treze horas.",
+     "pausa_antes_s": 2.4
     }
    ],
-   "min_s": 4.5
+   "min_s": 10.0,
+   "mapa_s": 3.4
   },
   {
    "visual": "regiao",
@@ -115,10 +160,12 @@
    "falas": [
     {
      "texto": "No Grande Recife, 12 horas e meia, com o Sol nascendo antes das cinco.",
-     "voz": "No Grande Recife, doze horas e meia, com o Sol nascendo antes das cinco."
+     "voz": "No Grande Recife, doze horas e meia, com o Sol nascendo antes das cinco.",
+     "pausa_antes_s": 2.4
     }
    ],
-   "min_s": 4.5
+   "min_s": 10.0,
+   "mapa_s": 3.4
   },
   {
    "visual": "regiao",
@@ -131,14 +178,16 @@
    "falas": [
     {
      "texto": "Em Manaus, quase no equador, 12 horas e 19 minutos.",
-     "voz": "Em Manaus, quase no equador, doze horas e dezenove minutos."
+     "voz": "Em Manaus, quase no equador, doze horas e dezenove minutos.",
+     "pausa_antes_s": 2.4
     },
     {
      "texto": "O dia mais curto de lá, em junho, tem só 23 minutos a menos.",
      "voz": "O dia mais curto de lá, em junho, tem só vinte e três minutos a menos."
     }
    ],
-   "min_s": 4.5
+   "min_s": 10.0,
+   "mapa_s": 3.4
   },
   {
    "visual": "regioes_barras",
@@ -196,7 +245,7 @@
      "texto": "Quanto mais ao norte, mais a luz do seu dia é igual o ano inteiro."
     }
    ],
-   "cauda_s": 1.5
+   "cauda_s": 3.0
   }
  ]
 }

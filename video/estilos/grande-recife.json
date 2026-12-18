@@ -47,5 +47,16 @@
   "feira",
   "feirinha",
   "people"
- ]
+ ],
+ "mapa": {
+  "uf": "PE",
+  "cidade": "Recife",
+  "lat": -8.0539,
+  "lon": -34.8811,
+  "cidades": [
+   "Recife",
+   "Olinda",
+   "Jaboatão dos Guararapes"
+  ]
+ }
 }

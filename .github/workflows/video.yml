@@ -16,7 +16,7 @@ on:
         default: ""
   push:
     branches: ["claude/**"]
-    paths: ["video/montar.py", "video/serie.py", "video/imersivo.py", "video/regional.py", "video/livres.py", "video/estilos/**", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
+    paths: ["video/montar.py", "video/serie.py", "video/imersivo.py", "video/regional.py", "video/livres.py", "video/mapas.py", "video/estilos/**", "video/conferir.py", "video/dados/**", "video/episodios/**", ".github/workflows/video.yml"]
 
 permissions:
   contents: write
@@ -51,6 +51,8 @@ jobs:
           ls -la vozes
       - name: Baixar foto e som livres (episódios com bloco regional)
         run: for ep in $EPISODIOS; do python video/livres.py "$ep"; done
+      - name: Baixar os contornos do IBGE (mapa de cima para baixo)
+        run: for ep in $EPISODIOS; do python video/mapas.py "$ep" || true; done
       - name: Instalar a voz Kokoro (só quando pedida)
         if: env.KOKORO != ''
         run: |

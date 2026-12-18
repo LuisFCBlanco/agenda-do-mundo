@@ -22,5 +22,19 @@
   "Brazilian viola caipira"
  ],
  "id": "vale-do-paraiba",
- "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora"
+ "som_nota": "gravação nossa ou de acervo livre (CC0, domínio público, CC BY ou CC BY-SA); NC fica de fora",
+ "mapa": {
+  "uf": "SP",
+  "cidade": "Lorena",
+  "lat": -22.7308,
+  "lon": -45.1247,
+  "cidades": [
+   "São José dos Campos",
+   "Taubaté",
+   "Pindamonhangaba",
+   "Guaratinguetá",
+   "Lorena",
+   "Cruzeiro"
+  ]
+ }
 }
