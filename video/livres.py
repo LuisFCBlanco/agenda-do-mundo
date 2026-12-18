@@ -75,6 +75,9 @@ def candidatos(busca, tipo):
         if k is None:
             continue
         if tipo == "foto":
+            # quer a paisagem de hoje: gravura antiga, mapa e planta ficam de fora
+            if re.search(r"AMH-|engrav|gravura|\bmapa?\b|\bplanta\b|\bplan\b|desenho|drawing|1[5-8]\d\d", pg["title"], re.I):
+                continue
             w, h = ii.get("width", 0), ii.get("height", 1)
             if w < 1600 or not (1.25 <= w / h <= 2.4):
                 continue
