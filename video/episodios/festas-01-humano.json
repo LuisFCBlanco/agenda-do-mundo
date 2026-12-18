@@ -1,0 +1,95 @@
+{
+ "id": "festas-01-humano",
+ "serie": "Festas: A volta ao mundo em festas",
+ "selo": "FESTAS · capítulo 1",
+ "capitulo": 1,
+ "titulo": "Por que a gente acende luz em dezembro?",
+ "titulo_fixo": true,
+ "postar_em": "2026-12-20",
+ "proximo": "2026-12-28",
+ "ritmo": 0.9,
+ "cor": [239, 193, 90],
+ "acorde": "quente",
+ "capa": {"cena": 0, "titulo": "Por que a gente acende luz em dezembro?"},
+ "fontes": "Sol em 21/12 em Estocolmo (6,5 h) e Lorena (13,7 h): calculado com ephem. Melatonina sobe no escuro e cai com a luz: OpenStax, Anatomy and Physiology, 17.7 The Pineal Gland. Depressão de inverno descrita em 29 pacientes e luz forte artificial em 11: Rosenthal et al., Archives of General Psychiatry, 1984 (PubMed 6581756). Conversas ao redor do fogo entre os Ju/'hoansi, 81% das conversas longas em roda à noite eram histórias: Wiessner, PNAS, 2014 (PMC4191796). Yalda: Unesco 2022. Posadas: verbete das Posadas.",
+ "cenas": [
+  {
+   "visual": "vela",
+   "falas": [
+    {"texto": "Dezembro chega e a gente enche a casa de luzinha."},
+    {"texto": "Só que aqui é o mês com mais sol do ano. Então por quê?"}
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {"titulo": "Sol no céu em 21/12", "valor": "6 h 30", "sub": "Estocolmo, Suécia · cálculo com ephem", "chip": "Lorena: quase 14 horas", "chip_na_fala": 1},
+   "falas": [
+    {"texto": "Porque o costume nasceu do outro lado do mundo.", "voz": "Porque o costume nasceu do outro lado do mundo."},
+    {"texto": "Em Estocolmo, no dia 21, o Sol fica só seis horas e meia no céu.", "voz": "Em Estocolmo, no dia vinte e um, o Sol fica só seis horas e meia no céu."}
+   ]
+  },
+  {
+   "visual": "lista",
+   "lista": {"titulo": "No escuro, o corpo", "itens": [
+     {"rotulo": "o cérebro solta", "valor": "melatonina", "na_fala": 1},
+     {"rotulo": "o recado dela", "valor": "hora de dormir", "na_fala": 1},
+     {"rotulo": "com a luz", "valor": "ela cai e a gente desperta", "na_fala": 2}
+    ], "fonte": "OpenStax, Anatomia e Fisiologia, glândula pineal"},
+   "falas": [
+    {"texto": "E o corpo sente essa noite comprida."},
+    {"texto": "No escuro, o cérebro solta melatonina, o hormônio que avisa que é hora de dormir."},
+    {"texto": "Com luz, ela cai e a gente desperta."}
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {"titulo": "Depressão de inverno", "valor": "1984", "sub": "Rosenthal e equipe, EUA · 29 pacientes", "chip": "luz forte ajudou", "chip_na_fala": 2},
+   "falas": [
+    {"texto": "Em algumas pessoas, o humor afunda junto com o dia."},
+    {"texto": "Em 1984, médicos americanos descreveram a depressão que volta todo inverno.", "voz": "Em mil novecentos e oitenta e quatro, médicos americanos descreveram a depressão que volta todo inverno."},
+    {"texto": "E luz artificial forte, esticando o dia, aliviou."}
+   ]
+  },
+  {
+   "visual": "lista",
+   "lista": {"titulo": "Ao redor do fogo", "itens": [
+     {"rotulo": "de dia", "valor": "trabalho e queixa", "na_fala": 2},
+     {"rotulo": "à noite, em roda", "valor": "81% eram histórias", "na_fala": 3}
+    ], "fonte": "Wiessner, PNAS 2014 · deserto do Kalahari"},
+   "falas": [
+    {"texto": "Antes da eletricidade, a resposta era o fogo."},
+    {"texto": "Uma antropóloga ouviu as conversas de um povo do deserto do Kalahari."},
+    {"texto": "De dia, falavam de trabalho e reclamavam."},
+    {"texto": "À noite, em volta do fogo, 81% das conversas longas eram histórias.", "voz": "À noite, em volta do fogo, oitenta e um por cento das conversas longas eram histórias."}
+   ]
+  },
+  {
+   "visual": "tres_velas",
+   "velas": ["Luzia", "Posadas", "Yalda"],
+   "frase": "a noite mais longa, juntos",
+   "frase_na_fala": 2,
+   "falas": [
+    {"texto": "Por isso a Suécia canta Santa Luzia com velas."},
+    {"texto": "O México bate de porta em porta nas Posadas."},
+    {"texto": "E o Irã passa a Yalda, a noite mais longa, acordado em família."}
+   ]
+  },
+  {
+   "visual": "vela",
+   "falas": [
+    {"texto": "Ninguém atravessa a noite mais longa sozinho."},
+    {"texto": "Acender junto é dizer: você não está sozinho no escuro."}
+   ]
+  },
+  {
+   "visual": "fecho",
+   "fecho": {"proximo": "No YouTube", "quando": "o céu de dezembro", "sobre": "por que lá é noite e aqui é sol", "pedido": "comentar", "pedido_texto": "E na sua casa, dezembro acende o quê?", "pedido_na_fala": 3},
+   "falas": [
+    {"texto": "Aqui, em pleno verão, a gente herdou o gesto sem a noite."},
+    {"texto": "Então o que vale guardar é o que ele faz: juntar gente. Acenda com alguém."},
+    {"texto": "Por que a mesma data é noite lá e sol aqui? Tá no vídeo longo, no YouTube."},
+    {"texto": "E na sua casa, dezembro acende o quê?"}
+   ]
+  }
+ ]
+}

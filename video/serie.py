@@ -886,7 +886,10 @@ def quadros(ep, cenas, total, so=None):
         txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = Draw(txt)
         selo(d, ep, cor)
-        if i == 0:
+        if ep.get("titulo_fixo"):
+            # título-pergunta fixo: fica na tela o vídeo inteiro, para quem chega no meio saber do que se trata
+            caixa_texto(d, ep["titulo"], fonte(60), W / 2, 290, CLARO, (10, 14, 22, 200), suave(t, 0.1, 0.6), 920)
+        elif i == 0:
             ot = suave(t, 0.2, 0.8) * (1 - suave(t, dur - 0.6, dur))
             d.text((W / 2, 262), ep["titulo"], font=fonte(64), anchor="mm", fill=CLARO + (int(255 * ot),))
         for f in c["falas_t"]:
