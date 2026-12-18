@@ -1314,10 +1314,11 @@
       "id": "tecnologia",
       "nome": "Tecnologia",
       "grupo": "Ciência e tecnologia",
-      "escopo": "nacional",
+      "escopo": "regional",
+      "nacional_tambem": true,
       "emoji": "💻",
-      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
-      "resumo": "Lançamentos, marcos da computação e da inteligência artificial, e os eventos do setor.",
+      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento; eventos da lista Agenda Tech Brasil",
+      "resumo": "Lançamentos, marcos da computação e da inteligência artificial, e os eventos de tecnologia da sua região e online.",
       "alcance": "mundo"
     },
     {
@@ -1518,6 +1519,56 @@
       "fonte": "cálculo astronômico (PyEphem)",
       "resumo": "Os dias de uposatha nas fases da Lua e o Vesak, o dia de Buda.",
       "emoji": "☸️",
+      "alcance": "mundo"
+    },
+    {
+      "id": "etiope",
+      "nome": "Calendário etíope",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo aritmético",
+      "resumo": "Os 13 meses do ano etíope, o ano-novo, Meskel, o Natal, a Epifania e a Páscoa da Igreja Tewahedo.",
+      "emoji": "🇪🇹",
+      "alcance": "mundo"
+    },
+    {
+      "id": "bahai",
+      "nome": "Calendário bahá'í",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem)",
+      "resumo": "Os 19 meses de 19 dias, os nove dias santos, os dias intercalares e o jejum.",
+      "emoji": "🌟",
+      "alcance": "mundo"
+    },
+    {
+      "id": "andina",
+      "nome": "Festas andinas",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "cálculo astronômico (PyEphem) e datas fixas",
+      "resumo": "Inti Raymi e Willkakuti no solstício, Pachamama, Alasita e as festas incas dos cronistas.",
+      "emoji": "🏔️",
+      "alcance": "mundo"
+    },
+    {
+      "id": "asia",
+      "nome": "Festas da Ásia",
+      "grupo": "Culturas e tradições",
+      "escopo": "nacional",
+      "fonte": "calendários oficiais de feriados (python-holidays), UNESCO e órgãos de cultura dos países",
+      "resumo": "Do Leste ao Sul da Ásia: Seollal, Tết, Losar, Nyepi, Songkran, Naadam, Chuseok, Dashain, Tihar, o Dia da Língua de Bangladesh e mais, com a história de cada festa.",
+      "emoji": "🎎",
+      "alcance": "mundo"
+    },
+    {
+      "id": "egito",
+      "nome": "Egito antigo e copta",
+      "grupo": "Culturas e tradições",
+      "escopo": "local",
+      "fonte": "cálculo astronômico (PyEphem) e aritmético",
+      "resumo": "O dia em que Sírius reaparece antes do amanhecer na sua cidade e os meses do calendário copta, herdeiro do egípcio.",
+      "emoji": "☥",
       "alcance": "mundo"
     },
     {

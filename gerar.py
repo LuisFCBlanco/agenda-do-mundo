@@ -4,7 +4,7 @@ Roda todo dia no GitHub Actions. Áreas calculadas (Lua, céu, sol, feriados) n�
 precisam de internet; áreas com dados ao vivo (economia, clima, aves) buscam a
 fonte e, se ela falhar, mantêm os eventos que já estavam publicados.
 """
-import json, math, os, sys, unicodedata, urllib.error, urllib.request, urllib.parse
+import json, math, os, re, sys, unicodedata, urllib.error, urllib.request, urllib.parse
 from datetime import datetime, date, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -444,7 +444,7 @@ def _primeiro_dia(h, nomes_pt, desc_extra, prefixo):
             continue
         if not (INI <= d <= FIM_ANO):
             continue
-        chave = next((k for k in nomes_pt if k.lower() in base.lower()), None)
+        chave = next((k for k in nomes_pt if re.search(rf"\b{re.escape(k.lower())}\b", base.lower())), None)
         if chave is None:
             continue
         titulo, texto = nomes_pt[chave]
@@ -590,8 +590,189 @@ def area_hindu(reg):
         h.update(holidays.India(years=anos, language="en_US", categories=("optional",)))
     except Exception:
         pass
+    h = {d: n for d, n in h.items() if not re.search(r"\((Saptami|Mahashtami|Mahanavami)\)", n)}  # Dussehra é o 10º dia
     return _primeiro_dia(h, HINDU, "O calendário hindu é lunissolar, com meses que seguem a Lua; por isso a data muda a cada ano no nosso calendário. "
                          "Data do calendário oficial de feriados da Índia.\n\nBase: python-holidays.", "hin")
+
+
+# ---------------------------------------------------------------- Festas da Ásia (lote 1: Leste e Sudeste; lote 2: Sul)
+# Datas: calendários oficiais de feriados de cada país, via python-holidays. Textos próprios, conferidos na UNESCO
+# (Songkran, Naadam, culto aos reis Hùng), no Instituto Nacional da Língua Coreana (Hangeul), no Ministério da Cultura
+# coreano (Chuseok), na autoridade de turismo da Tailândia (Loy Krathong) e em imprensa local (Nyepi, Tsagaan Sar).
+ASIA_BASE = ("Estas festas seguem calendários lunissolares, de meses lunares acertados ao Sol, ou o Sol sideral, por isso mudam de data no nosso calendário. "
+             "A data aqui é a do calendário oficial de feriados do país.")
+ASIA = [
+    ("KR", "Korean New Year", "Seollal, ano-novo lunar na Coreia",
+     "Primeiro dia do ano lunar coreano. Famílias voltam à cidade de origem, fazem o charye, a mesa de oferendas aos antepassados, "
+     "e os mais novos se curvam diante dos mais velhos no sebae, recebendo bênçãos e dinheiro. Come-se tteokguk, sopa de bolinho de arroz: "
+     "terminar a tigela é ganhar um ano de idade. A data pode cair um dia depois do ano-novo chinês porque a Coreia conta a Lua nova pelo horário de Seul, uma hora à frente de Pequim."),
+    ("VN", "Lunar New Year", "Tết Nguyên Đán, ano-novo lunar no Vietnã",
+     "Tết Nguyên Đán quer dizer festa do primeiro amanhecer. É a maior festa do Vietnã: limpar a casa, pagar dívidas, visitar os túmulos e receber o ano em família. "
+     "Na mesa vai o bánh chưng, bolo quadrado de arroz glutinoso com feijão e porco embrulhado em folha. A lenda conta que o príncipe Lang Liêu o criou "
+     "para o rei Hùng: quadrado como a Terra, enquanto o bánh giầy, redondo, é o céu. O Vietnã conta a Lua nova pelo horário de Hanói, uma hora atrás de Pequim, "
+     "e em alguns anos o Tết cai num dia diferente do ano-novo chinês."),
+    ("MN", "Lunar New Year", "Tsagaan Sar, o mês branco da Mongólia",
+     "Tsagaan Sar, o mês branco, abre o ano no calendário mongol, de origem tibetana; por isso às vezes cai um mês longe do ano-novo chinês. "
+     "Nos dias antes, as famílias fazem centenas de buuz, bolinhos de carne no vapor. No primeiro dia, vestidos com roupa tradicional, "
+     "os mongóis visitam parentes e amigos, dos mais velhos para os mais novos. O branco é a cor do leite, da pureza e do recomeço."),
+    ("ID", "Day of Silence", "Nyepi, o dia do silêncio em Bali",
+     "Ano-novo do calendário Saka dos hindus de Bali. Na véspera, procissões queimam os ogoh-ogoh, bonecos gigantes de demônios, para limpar a ilha. "
+     "Depois vêm 24 horas, das 6h às 6h, sem fogo nem luz, sem trabalho, sem sair de casa e sem diversão. A regra vale também para turistas: "
+     "o aeroporto internacional de Bali fecha e as balsas param. Com as luzes apagadas, muita gente vê a Via Láctea pela primeira vez."),
+    ("TH", "Songkran Festival", "Songkran: ano-novo da Tailândia, Laos, Camboja e Mianmar",
+     "Songkran vem do sânscrito sankranti, a passagem do Sol para um novo signo: aqui, a entrada em Áries no zodíaco sideral, que abre o ano. "
+     "Na Tailândia se derrama água nas mãos dos mais velhos e nas imagens de Buda, e a rua vira guerra de água, num dos meses mais quentes do ano. "
+     "No mesmo meio de abril o Laos festeja o Pi Mai, o Camboja o Choul Chnam Thmey e Mianmar o Thingyan, todos com água e templos. "
+     "A UNESCO inscreveu o Songkran tailandês como patrimônio imaterial em 2023."),
+    ("VN", "Hung Kings' Commemoration Day", "Dia dos reis Hùng no Vietnã",
+     "No começo do 3º mês lunar, o Vietnã homenageia os reis Hùng, fundadores lendários do primeiro reino. A lenda diz que descendem do dragão Lạc Long Quân "
+     "e da fada Âu Cơ, cujo saco de cem ovos deu origem aos povos do país. A cerimônia maior é no templo do monte Nghĩa Lĩnh, em Phú Thọ, "
+     "e pede chuva na hora certa, boa colheita e saúde. A UNESCO inscreveu o culto como patrimônio imaterial em 2012."),
+    ("MN", "07-11", "Naadam, os três jogos da Mongólia",
+     "De 11 a 13 de julho a Mongólia inteira para para os três jogos: luta, corrida de cavalos e arco e flecha, heranças da vida na estepe. "
+     "Na corrida, os jóqueis são crianças e as provas atravessam dezenas de quilômetros de estepe; na luta, não há categoria de peso nem limite de tempo. "
+     "A data coincide com o aniversário da revolução de 1921. A UNESCO inscreveu o Naadam como patrimônio imaterial em 2010."),
+    ("KR", "Chuseok", "Chuseok, a colheita da Lua cheia na Coreia",
+     "Chuseok cai no 15º dia do 8º mês lunar, a Lua cheia da colheita. Famílias visitam e limpam os túmulos dos antepassados, fazem o charye "
+     "e moldam juntas o songpyeon, bolinho de arroz em forma de meia-lua cozido sobre folhas de pinheiro. À noite as mulheres dançavam o ganggangsullae, "
+     "de mãos dadas em roda, patrimônio da UNESCO desde 2009. É a mesma Lua do Meio do Outono chinês."),
+    ("KR", "Hangul Day", "Dia do Hangeul, o alfabeto coreano",
+     "Lembra o Hunminjeongeum, os sons corretos para instruir o povo: o alfabeto que o rei Sejong criou em 1443 para que gente comum pudesse ler e escrever, "
+     "num país que escrevia em caracteres chineses. As letras desenham a posição da boca e da língua ao falar. "
+     "O dia 9 de outubro vem do prefácio do texto que explica o alfabeto, concluído em setembro de 1446 no calendário lunar."),
+    ("TH", "Loy Krathong", "Loy Krathong, as luzes no rio na Tailândia",
+     "Na Lua cheia do 12º mês lunar tailandês, solta-se nos rios e lagos o krathong, barquinho de tronco de bananeira e folhas com vela, incenso e flores, "
+     "em gratidão e respeito à água. As maiores festas são no parque histórico de Sukhothai, a antiga capital, e em Chiang Mai, "
+     "onde o Yi Peng enche o céu de lanternas. Hoje muitos lugares pedem krathong de material que se desfaz na água."),
+
+    # lote 2: Sul da Ásia (Nepal, Butão, Sri Lanka, Bangladesh). Conferido no Nepal Tourism Board (Dashain, Tihar),
+    # no Rubin Museum (Losar), na UNESCO (Mangal Shobhajatra), na ONU (Dia da Língua Materna) e no Sunday Times do Sri Lanka (Poson).
+    ("NP", "Gyalpo Lhosar", "Losar, ano-novo tibetano no Nepal e no Butão",
+     "Losar vem do tibetano lo, ano, e sar, novo. O Gyalpo Losar, o Losar real, é o dos tibetanos e sherpas e o mais festejado no Nepal; o Butão também para. "
+     "Os mosteiros fazem retiros e danças cham para afastar obstáculos, as famílias oferecem agradecimento e pedem perdão pelo ano que passou, "
+     "joga-se tsampa, farinha de cevada torrada, para o alto e se trocam as bandeiras de oração. "
+     "Não existe um Losar só: tamangs e gurungs têm os seus, em outras datas, porque cada povo do Himalaia faz a conta do calendário tibetano do seu jeito. "
+     "O calendário mongol do Tsagaan Sar vem da mesma raiz."),
+    ("BD", "Martyrs' Day and International Mother Language Day", "Ekushey: Dia dos Mártires da Língua em Bangladesh",
+     "Em 21 de fevereiro de 1952, quando Bangladesh ainda era parte do Paquistão, estudantes da Universidade de Daca protestaram contra a ordem de fazer do urdu a única língua oficial. "
+     "A polícia atirou e houve mortos. O movimento venceu: em 1956 o bengali virou língua oficial. "
+     "A data, chamada Ekushey, vinte e um em bengali, é lembrada com flores no Shaheed Minar, o monumento aos mártires, e com a canção que pergunta se é possível esquecer o 21 de fevereiro. "
+     "Em 1999 Bangladesh levou a UNESCO a criar no mesmo dia o Dia Internacional da Língua Materna, que a ONU reconheceu em 2008."),
+    ("LK", "Sinhala and Tamil New Year", "Ano-novo do Sol em Áries no Sul da Ásia",
+     "Quando o Sol entra em Áries no zodíaco sideral, metade do Sul da Ásia vira o ano. No Sri Lanka, cingaleses e tâmeis festejam juntos o Aluth Avurudda e o Puthandu, "
+     "com horários de bom agouro marcados pelos astrólogos para acender o fogo, cozinhar o arroz de leite e fazer a primeira transação do ano. "
+     "Em Bangladesh é o Pohela Boishakh, primeiro dia do mês Boishakh; em Daca, alunos e professores da faculdade de Belas Artes saem com máscaras e carros alegóricos "
+     "no Mangal Shobhajatra, criado em 1989 contra o governo militar e inscrito pela UNESCO em 2016. No Nepal começa o ano do calendário Vikram Sambat. "
+     "Na véspera, a Tailândia e seus vizinhos já abriram o ano com o Songkran."),
+    ("LK", "Poson Full Moon Poya Day", "Poson: a chegada do budismo ao Sri Lanka",
+     "Na Lua cheia de Poson, o Sri Lanka lembra o dia em que o monge Mahinda, filho do imperador indiano Ashoka, chegou ao monte de Mihintale, perto de Anuradhapura, no século 3 antes de Cristo. "
+     "O rei Devanampiya Tissa caçava ali; Mahinda o testou com enigmas, pregou para ele e o rei se converteu. Com o budismo vieram a escrita de textos, a arte e a arquitetura dos estupas, "
+     "e depois a irmã de Mahinda, Sangamitta, trouxe uma muda da árvore sob a qual o Buda se iluminou. "
+     "Multidões sobem as escadarias de Mihintale, e pela ilha se montam dansal, barracas que servem comida e bebida de graça."),
+    ("NP", "Bijaya Dashami", "Dashain: o dia da tika no Nepal",
+     "Dashain é a festa mais longa do Nepal, uns quinze dias. Começa no Ghatasthapana, quando se planta cevada no escuro, dentro de casa, para brotar o jamara amarelo. "
+     "No décimo dia, Bijaya Dashami, a vitória da deusa Durga sobre o demônio búfalo Mahishasura, os mais velhos põem na testa dos mais novos a tika, "
+     "pasta de arroz, iogurte e vermelhão, com o jamara na orelha e uma bênção. Katmandu esvazia, porque todo mundo volta à terra da família; o céu se enche de pipas e as vilas armam balanços de bambu. "
+     "Na Índia, o mesmo dia é o Dussehra."),
+    ("NP", "Gai Tihar", "Tihar: as cinco noites de luz do Nepal",
+     "Tihar homenageia Yama, o deus da morte, e Lakshmi, a deusa da fartura, em cinco dias. No primeiro se alimentam os corvos, mensageiros de Yama; no segundo, o Kukur Tihar, "
+     "os cães, guardas de Yama, ganham guirlanda, tika e comida, e isso vale para os de rua também. No terceiro se honra a vaca e, à noite, Lakshmi: casas cheias de lamparinas, "
+     "portas abertas e pegadas desenhadas no chão para a deusa entrar. Depois vêm os bois e, para os newares, o Mha Puja, uma oferenda ao próprio corpo. "
+     "No último, o Bhai Tika, as irmãs pintam a tika dos irmãos e pedem a Yama vida longa para eles. A noite de Lakshmi é a mesma do Diwali indiano."),
+]
+
+
+def area_asia(reg):
+    """Um evento no primeiro dia de cada festa; "MM-DD" na chave é data fixa (o Naadam, 11 de julho)."""
+    out, anos = [], list(range(INI.year, FIM_ANO.year + 1))
+    cal = {}
+    for pais in {p for p, *_ in ASIA}:
+        cls = holidays.country_holidays(pais).__class__
+        kw = {"language": "en_US"} if "en_US" in getattr(cls, "supported_languages", ()) else {}
+        cal[pais] = holidays.country_holidays(pais, years=anos, categories=getattr(cls, "supported_categories", ("public",)), **kw)
+
+    def tem(nome, chave):
+        return chave.lower() in [p.strip().lower() for p in (nome or "").split(";")]
+
+    for pais, chave, titulo, texto in ASIA:
+        if chave[:2].isdigit():
+            dias_festa = [date(a, int(chave[:2]), int(chave[3:])) for a in anos]
+        else:
+            h = cal[pais]
+            dias_festa = [d for d, nome in sorted(h.items()) if tem(nome, chave) and not tem(h.get(d - timedelta(days=1)), chave)]
+        for d in dias_festa:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"asia-{pais.lower()}-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
+                              f"{texto}\n\n{ASIA_BASE}\n\nBase: calendário oficial de feriados ({pais}), via python-holidays."))
+    return out
+
+
+# ---------------------------------------------------------------- Eventos de tecnologia (Agenda Tech Brasil)
+# A lista comunitária Agenda Tech Brasil (github.com/agenda-tech-brasil) traz data, nome, cidade, formato e site de
+# cada evento. Usamos só esses fatos, com texto nosso. Presenciais vão para a região do estado; online e híbridos,
+# para todo mundo. Quando a lista ainda não tem o ano seguinte, a área fica só com os textos da semana.
+ATB_URL = "https://raw.githubusercontent.com/agenda-tech-brasil/agenda-tech-brasil/main/README.md"
+MESES_PT = {m: i for i, m in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+                                        "setembro", "outubro", "novembro", "dezembro"], 1)}
+_ATB = None
+
+
+def slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+def agenda_tech():
+    global _ATB
+    if _ATB is None:
+        with urllib.request.urlopen(urllib.request.Request(ATB_URL, headers={"User-Agent": "agenda-do-mundo"}), timeout=30) as r:
+            _ATB = ler_agenda_tech(r.read().decode("utf-8"))
+    return _ATB
+
+
+def ler_agenda_tech(md):
+    linha_re = re.compile(r"^-\s*([\d ,e]+):\s*\[(.+?)\]\((https?://[^)\s]+)\)\s*(?:-\s*_([^_]+?)_)?\s*!\[(presencial|online|híbrido)\]", re.I)
+    ano = mes = None
+    out = []
+    for l in md.splitlines():
+        l = l.strip()
+        if m := re.match(r"##\s+Eventos em (\d{4})", l):
+            ano, mes = int(m.group(1)), None
+        elif l.startswith("## "):
+            ano = mes = None
+        elif l.startswith("### ") and ano:
+            mes = MESES_PT.get(l[4:].strip().lower())
+        elif ano and mes and (m := linha_re.match(l)):
+            dias_ = [int(x) for x in re.findall(r"\d+", m.group(1))]
+            try:
+                ini, fim = date(ano, mes, dias_[0]), date(ano, mes, max(dias_))
+            except ValueError:
+                continue
+            local_ = (m.group(4) or "").strip()
+            uf = local_.rsplit("/", 1)[-1].strip().upper() if "/" in local_ else ""
+            url = urllib.parse.urlsplit(m.group(3))
+            out.append({"inicio": ini, "fim": fim, "nome": m.group(2).strip(), "url": f"{url.scheme}://{url.netloc}{url.path}",
+                        "local": local_, "uf": uf, "modo": m.group(5).lower()})
+    return out
+
+
+def area_tecnologia(reg):
+    uf_macro = {r["uf"]: r["macro"] for r in CFG["regioes"] if r.get("uf")}
+    out = []
+    for x in agenda_tech():
+        if not (INI <= x["fim"] and x["inicio"] <= FIM_ANO):
+            continue
+        aberto = x["modo"] in ("online", "híbrido")
+        if reg["id"] != "brasil" and not aberto and uf_macro.get(x["uf"]) != reg["id"]:
+            continue
+        onde = {"online": "online", "híbrido": f"em {x['local']} e online"}.get(x["modo"], f"em {x['local']}" if x["local"] else "presencial")
+        titulo = f"{x['nome']} ({x['local'] or 'online'})" if x["modo"] != "online" else f"{x['nome']} (online)"
+        dias_txt = f"de {x['inicio']:%d/%m} a {x['fim']:%d/%m}" if x["fim"] != x["inicio"] else f"em {x['inicio']:%d/%m}"
+        e = ev(f"atb-{x['inicio']:%Y%m%d}-{slug(x['nome'])[:40]}", titulo, x["inicio"], dia_todo=True, descricao=
+               f"Evento de tecnologia {onde}, {dias_txt}. Programação, preço e inscrição no site do evento: {x['url']}\n\n"
+               "Base: lista comunitária Agenda Tech Brasil, conferida a cada geração.")
+        e["fim"] = (x["fim"] + timedelta(days=1)).isoformat()
+        out.append(e)
+    return out
 
 
 # ---------------------------------------------------------------- Védico e Ayurveda
@@ -1041,6 +1222,226 @@ def area_budista(reg):
                           + ("Nas luas nova e cheia, os monges se reúnem para recitar o Patimokkha, as regras da comunidade. " if maior else "")
                           + "O costume é anterior ao Buda: vinha de dias de jejum védicos ligados às fases da Lua.\n\n"
                           f"{fase.capitalize()} às {hm(q)} (horário daqui).\n\nBase: fases da Lua calculadas com PyEphem."))
+    return out
+
+
+# ---------------------------------------------------------------- Calendário etíope
+ETI_MESES = ["Meskerem", "Tikimt", "Hidar", "Tahsas", "Tir", "Yekatit", "Megabit", "Miyazya", "Ginbot", "Sene", "Hamle", "Nehase", "Pagume"]
+ETI_BASE = ("O calendário etíope tem 12 meses de 30 dias e um 13º, Pagume (do grego epagómenai, os dias acrescentados), com 5 dias, ou 6 no ano bissexto. "
+            "Vem do calendário copta de Alexandria, que herdou a estrutura do antigo calendário civil egípcio. "
+            "Fica 7 a 8 anos atrás do nosso porque a Igreja de Alexandria calculou de outro jeito o ano da Anunciação. "
+            "É o calendário oficial da Etiópia e da Igreja Ortodoxa Tewahedo; lá o relógio também é outro, e as 12 horas do dia contam a partir do nascer do Sol, por volta das 6h.")
+
+
+def etiope(y, m, d):
+    """Data do calendário etíope (era da Encarnação) -> data gregoriana, por dia juliano."""
+    return date.fromordinal(1724220 + 365 * (y - 1) + y // 4 + 30 * (m - 1) + d - 1721425)
+
+
+def area_etiope(reg):
+    from dateutil import easter as cp
+    out = []
+    for y in range(INI.year - 8, FIM_ANO.year - 6):
+        festas = [(etiope(y, 1, 1), "Enkutatash: ano-novo etíope " + str(y),
+                   "Enkutatash costuma ser traduzido como presente de joias: segundo a tradição, a rainha de Sabá voltou de Jerusalém e foi recebida com joias. "
+                   "Fim da estação das chuvas, com as flores amarelas do adey abeba nos campos e meninas cantando de casa em casa."),
+                  (etiope(y, 1, 17), "Meskel (achado da Cruz)",
+                   "Lembra a tradição de que a imperatriz Helena achou a cruz de Cristo no século 4, guiada pela fumaça de uma fogueira. "
+                   "Na véspera acende-se o Demera, uma grande fogueira, e a direção em que ela cai é lida como sinal para o ano. Patrimônio imaterial da UNESCO desde 2013."),
+                  (etiope(y, 4, 28 if (y - 1) % 4 == 3 else 29), "Genna (Natal etíope)",
+                   "Natal no calendário etíope, depois de 43 dias de jejum. A missa vara a noite, e o nome vem do jogo de ganna, parecido com o hóquei, que os pastores teriam jogado na noite do nascimento."),
+                  (etiope(y, 5, 11), "Timkat (Epifania)",
+                   "Festa do batismo de Jesus no rio Jordão. Os tabot, réplicas da Arca da Aliança guardadas em cada igreja, saem em procissão até a água, "
+                   "onde a multidão é aspergida. Patrimônio imaterial da UNESCO desde 2019.")]
+        for d, titulo, texto in festas:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"eti-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=f"{texto}\n\n{ETI_BASE}\n\nBase: cálculo aritmético do calendário etíope."))
+        for m in range(2, 14):
+            d = etiope(y, m, 1)
+            if INI <= d <= FIM:
+                fim = etiope(y, m, 5 + (1 if y % 4 == 3 else 0)) if m == 13 else etiope(y, m, 30)
+                out.append(ev(f"eti-mes-{d:%Y%m%d}", f"Começa {ETI_MESES[m - 1]}, {m}º mês do ano etíope {y}", d, dia_todo=True, descricao=
+                              f"{ETI_MESES[m - 1]} vai até {fim:%d/%m/%Y}.\n\n{ETI_BASE}\n\nBase: cálculo aritmético do calendário etíope."))
+    for ano in range(INI.year, FIM_ANO.year + 1):
+        d = cp.easter(ano, cp.EASTER_ORTHODOX)
+        if INI <= d <= FIM_ANO:
+            out.append(ev(f"eti-fasika-{ano}", "Fasika (Páscoa etíope)", d, dia_todo=True, descricao=
+                          "A maior festa da Igreja Tewahedo fecha os 55 dias de jejum da Quaresma, sem carne nem laticínios. "
+                          "A vigília acaba de madrugada, e a família quebra o jejum com doro wat, o ensopado de frango.\n\n"
+                          f"{ETI_BASE}\n\nBase: cômputo ortodoxo da Páscoa (dateutil), o mesmo das Igrejas do Oriente."))
+    return out
+
+
+# ---------------------------------------------------------------- Calendário bahá'í
+BAHAI_MESES = [("Bahá", "Esplendor"), ("Jalál", "Glória"), ("Jamál", "Beleza"), ("'Aẓamat", "Grandeza"), ("Núr", "Luz"), ("Raḥmat", "Misericórdia"),
+               ("Kalimát", "Palavras"), ("Kamál", "Perfeição"), ("Asmá'", "Nomes"), ("'Izzat", "Poder"), ("Mashíyyat", "Vontade"), ("'Ilm", "Conhecimento"),
+               ("Qudrat", "Força"), ("Qawl", "Fala"), ("Masá'il", "Perguntas"), ("Sharaf", "Honra"), ("Sulṭán", "Soberania"), ("Mulk", "Domínio"),
+               ("'Alá'", "Sublimidade")]
+BAHAI_BASE = ("O calendário badí' foi criado pelo Báb, que anunciou a fé bábí em 1844 no Irã, e confirmado por Bahá'u'lláh, fundador da Fé Bahá'í. "
+              "Tem 19 meses de 19 dias, cada um com o nome de um atributo de Deus, mais 4 ou 5 dias intercalares. "
+              "O dia começa no pôr do sol, então cada data começa na noite anterior. Desde 2015 o ano-novo é marcado pelo equinócio visto de Teerã, e antes os bahá'ís do Ocidente usavam 21 de março fixo. "
+              "Os bahá'ís são perseguidos no Irã desde o século 19, e a perseguição segue até hoje.")
+
+
+def _teera():
+    o = ephem.Observer()
+    o.lat, o.lon, o.pressure, o.horizon = "35.6892", "51.3890", 0, "-0:50"
+    return o
+
+
+def dia_bahai(t):
+    """Dia (parte clara) do dia bahá'í que contém o instante t: depois do pôr do sol em Teerã já é o dia seguinte."""
+    q = ephem.Date(t).datetime().replace(tzinfo=timezone.utc)
+    d = q.astimezone(TEERA).date()
+    o = _teera()
+    o.date = ephem.Date(datetime(d.year, d.month, d.day, 9, 0))
+    sol = ephem.Date(o.next_setting(ephem.Sun())).datetime().replace(tzinfo=timezone.utc)
+    return d + timedelta(days=1) if q > sol else d
+
+
+def area_bahai(reg):
+    out = []
+    for ano in range(INI.year - 1, FIM_ANO.year + 1):
+        n0 = dia_bahai(ephem.next_vernal_equinox(ephem.Date(f"{ano}/1/1")))
+        n1 = dia_bahai(ephem.next_vernal_equinox(ephem.Date(f"{ano + 1}/1/1")))
+        be, ala = ano - 1843, n1 - timedelta(days=19)
+        dia = lambda m, d: n0 + timedelta(days=19 * (m - 1) + d - 1)
+        t = ephem.Date(datetime(n0.year, n0.month, n0.day))
+        for _ in range(8):
+            t = ephem.next_new_moon(t)
+        lua = dia_bahai(t)
+        santos = [(n0, f"Naw-Rúz: ano-novo bahá'í {be}", "Novo dia, em persa: o primeiro dia do ano e o fim do jejum de 19 dias."),
+                  (dia(2, 13), "1º dia de Riḍván", "Em 1863, num jardim de Bagdá que ele chamou de Riḍván (paraíso), Bahá'u'lláh anunciou ser o mensageiro prometido pelo Báb. São 12 dias de festa, a maior do ano."),
+                  (dia(3, 2), "9º dia de Riḍván", "Lembra a chegada da família de Bahá'u'lláh ao jardim de Riḍván, em 1863."),
+                  (dia(3, 5), "12º dia de Riḍván", "Último dia de Riḍván, quando Bahá'u'lláh deixou o jardim rumo ao exílio em Istambul."),
+                  (dia(4, 8), "Declaração do Báb", "Na noite de 22 para 23 de maio de 1844, em Xiraz, o Báb declarou sua missão. Para os bahá'ís, é o começo da era."),
+                  (dia(4, 13), "Ascensão de Bahá'u'lláh", "Morte de Bahá'u'lláh, em 1892, em Bahjí, perto de Acre, onde hoje fica seu santuário. Lembrada às 3h da madrugada."),
+                  (dia(6, 17), "Martírio do Báb", "Em 1850, em Tabriz, o Báb foi fuzilado em praça pública. Lembrado ao meio-dia."),
+                  (lua + timedelta(days=1), "Nascimento do Báb", "Primeiro dos Nascimentos Gêmeos, celebrados depois da 8ª Lua nova do ano, pelo calendário lunar islâmico em que os dois nasceram."),
+                  (lua + timedelta(days=2), "Nascimento de Bahá'u'lláh", "Segundo dos Nascimentos Gêmeos: Bahá'u'lláh nasceu em Teerã, em 1817.")]
+        for d, titulo, texto in santos:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"bahai-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
+                              f"{texto} É um dos nove dias santos em que os bahá'ís não trabalham.\nComeça no pôr do sol de {d - timedelta(days=1):%d/%m}.\n\n{BAHAI_BASE}\n\n"
+                              "Base: equinócio, Lua nova e pôr do sol em Teerã calculados com PyEphem."))
+        for m in range(2, 20):
+            d = ala if m == 19 else dia(m, 1)
+            if not (INI <= d <= FIM):
+                continue
+            nome, sentido = BAHAI_MESES[m - 1]
+            extra = ("Começa o jejum: 19 dias sem comer nem beber do nascer ao pôr do sol, para quem tem de 15 a 70 anos e está com saúde.\n" if m == 19 else "")
+            out.append(ev(f"bahai-mes-{d:%Y%m%d}", f"Festa de 19 dias: mês de {nome} ({sentido})", d, dia_todo=True, descricao=
+                          f"{extra}A comunidade se reúne no primeiro dia de cada mês para orar, discutir os assuntos dela e confraternizar.\nComeça no pôr do sol de {d - timedelta(days=1):%d/%m}.\n\n"
+                          f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã calculados com PyEphem."))
+        ha = dia(18, 19) + timedelta(days=1)
+        if INI <= ha <= FIM:
+            out.append(ev(f"bahai-ha-{ha:%Y%m%d}", "Ayyám-i-Há (dias intercalares)", ha, dia_todo=True, descricao=
+                          f"Dias de Há, a letra que vale 5 no alfabeto árabe: os {(ala - ha).days} dias entre os meses de Mulk e 'Alá', até {ala - timedelta(days=1):%d/%m}, "
+                          "dedicados a presentes, hospitalidade e caridade antes do jejum.\n\n"
+                          f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã calculados com PyEphem."))
+    return out
+
+
+# ---------------------------------------------------------------- Andes
+ANDES_BASE = ("Quase tudo o que se sabe das festas incas vem de cronistas que escreveram depois da conquista espanhola, como Cristóbal de Molina, Garcilaso de la Vega e Guaman Poma, "
+              "que nem sempre concordam entre si. As festas de hoje são retomadas do século 20, misturadas ao catolicismo e às tradições quíchua e aimará que sobreviveram no campo.")
+
+
+def area_andina(reg):
+    out = []
+    for ano in range(INI.year, FIM_ANO.year + 1):
+        marcos = [(ephem.next_summer_solstice(ephem.Date(f"{ano}/1/1")), "andina-willka", "Willkakuti e Inti Raymi: solstício de junho",
+                   "O Sol chega ao ponto mais ao norte e, nos Andes, começa a voltar: é o dia mais curto do ano no hemisfério sul. "
+                   "Willkakuti, em aimará, é o retorno do Sol; em Tiwanaku, na Bolívia, a multidão espera o primeiro raio de braços erguidos. "
+                   "A Bolívia faz do dia o feriado do Ano Novo Andino Amazônico desde 2009; a contagem de anos aimarás que se anuncia nele é uma criação recente, contestada por historiadores."),
+                  (ephem.next_autumnal_equinox(ephem.Date(f"{ano}/1/1")), "andina-quya", "Quya Raymi: festa da rainha e da Lua",
+                   "Os cronistas põem em setembro a festa da Quya, a rainha, e da Lua, com a Situa: corredores levavam as doenças para fora de Cusco no começo das chuvas. "
+                   "Ligar a data ao equinócio é uma aproximação, porque os cronistas dão o mês, não o dia."),
+                  (ephem.next_winter_solstice(ephem.Date(f"{ano}/1/1")), "andina-qhapaq", "Qhapaq Raymi: solstício de dezembro",
+                   "Qhapaq Raymi, a festa magnífica: no solstício de verão do sul, os jovens nobres incas passavam pelo huarachikuy, o rito em que recebiam as sandálias e as armas de adulto. "
+                   "Era uma das maiores festas do ano, e cai perto do Natal, o que muitos estudiosos leem como sobreposição feita na colonização.")]
+        for t, chave, titulo, texto in marcos:
+            q = local(t)
+            if INI <= q.date() <= FIM_ANO:
+                out.append(ev(f"{chave}-{ano}", titulo, q, q + timedelta(minutes=30), descricao=
+                              f"{texto}\nMomento astronômico: {q:%d/%m/%Y} às {hm(q)}.\n\n{ANDES_BASE}\n\nBase: solstícios e equinócios calculados com PyEphem."))
+        fixas = [(date(ano, 1, 24), "Alasita: feira das miniaturas", "Em La Paz, compram-se miniaturas do que se quer no ano (casa, carro, diploma, dinheiro) e leva-se para benzer, "
+                  "ao meio-dia, junto do Ekeko, o deus aimará da fartura. Patrimônio imaterial da UNESCO desde 2017."),
+                 (date(ano, 6, 24), "Inti Raymi em Cusco", "Inti Raymi, em quíchua, é a festa do Sol, a maior do império inca. Proibida pelos espanhóis no século 16, "
+                  "foi recriada em 1944 pelo escritor Faustino Espinoza Navarro e é encenada todo 24 de junho na fortaleza de Sacsayhuamán."),
+                 (date(ano, 8, 1), "Dia da Pachamama", "Pachamama é a Mãe Terra (pacha, mundo, tempo; mama, mãe). Em agosto, mês em que a terra está com fome antes do plantio, "
+                  "abre-se um buraco no chão e se dá de comer a ela, a chamada challa. No noroeste da Argentina, toma-se caña con ruda no dia 1º para atravessar o inverno.")]
+        for d, titulo, texto in fixas:
+            if INI <= d <= FIM_ANO:
+                out.append(ev(f"andina-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=f"{texto}\n\n{ANDES_BASE}\n\nBase: data fixa da festa."))
+    return out
+
+
+# ---------------------------------------------------------------- Egito antigo e calendário copta
+COPTA_MESES = [("Thout", "do deus Thoth, da escrita e da sabedoria"), ("Paopi", "da festa de Opet, em Tebas"), ("Hathor", "da deusa Hathor"),
+               ("Koiak", "de Ka-her-ka, festa ligada a Osíris"), ("Tobi", "de uma festa de oferendas, origem debatida"), ("Meshir", "de um nome antigo de festa, origem debatida"),
+               ("Paremhat", "de Amenhotep, faraó divinizado"), ("Parmouti", "de Renenutet, deusa da colheita"), ("Pashons", "de Khonsu, deus da Lua"),
+               ("Paoni", "da festa do vale, em Tebas"), ("Epip", "de Ipet, deusa protetora"), ("Mesori", "de Mesut-Ra, o nascimento do Sol"),
+               ("Pi Kogi Enavot", "o mês pequeno")]
+ESTACAO_EG = {1: "Akhet, a cheia", 5: "Peret, quando a terra emerge e se planta", 9: "Shemu, a colheita"}
+EGITO_BASE = ("O calendário civil egípcio, de 12 meses de 30 dias mais 5, é um dos mais antigos em uso contínuo: vive hoje no calendário copta, "
+              "que os cristãos do Egito contam desde 284, a Era dos Mártires, em memória da perseguição de Diocleciano. "
+              "Os camponeses egípcios ainda o usam para plantar, porque os meses acompanham o Sol e o ciclo do Nilo.")
+
+
+def copta(y, m, d):
+    return date.fromordinal(1825029 + 365 * (y - 1) + y // 4 + 30 * (m - 1) + d - 1721425)
+
+
+def nascer_heliaco_sirius(reg, ano, arco=7.0):
+    """Primeira manhã em que Sírius nasce com o Sol ainda 'arco' graus abaixo do horizonte, depois de semanas escondida."""
+    sirius = ephem.star("Sirius")
+
+    def visivel(d):
+        o = ephem.Observer()
+        o.lat, o.lon, o.pressure, o.horizon = str(reg["lat"]), str(reg["lon"]), 0, "1"
+        o.date = ephem.Date(datetime(d.year, d.month, d.day)) - reg["lon"] / 360
+        try:
+            o.date = o.next_rising(sirius)
+        except ephem.CircumpolarError:
+            return False
+        return math.degrees(float(ephem.Sun(o).alt)) <= -arco
+
+    d = date(ano, 4, 15)
+    antes = visivel(d)
+    while d < date(ano, 10, 1):
+        d += timedelta(days=1)
+        v = visivel(d)
+        if v and not antes:
+            return d
+        antes = v
+    return None
+
+
+def area_egito(reg):
+    out = []
+    for ano in range(INI.year, FIM_ANO.year + 1):
+        d = nascer_heliaco_sirius(reg, ano) if reg.get("lat") is not None else None
+        if d and INI <= d <= FIM_ANO:
+            out.append(ev(f"egito-sopdet-{ano}", "Sírius reaparece antes do amanhecer (Wepet Renpet)", d, dia_todo=True, descricao=
+                          f"Primeira manhã do ano em que Sírius pode ser vista a leste pouco antes do nascer do Sol, depois de semanas escondida no brilho dele, olhando de {reg['nome']}. "
+                          "Os egípcios chamavam a estrela de Sopdet e viam nesse retorno o anúncio da cheia do Nilo, que fertilizava as margens; era a Wepet Renpet, a abertura do ano.\n\n"
+                          "Como o ano civil egípcio tinha 365 dias exatos, sem bissexto, o ano-novo do calendário escorregava um dia a cada quatro anos em relação a Sírius "
+                          "e só voltava a coincidir com ela depois de cerca de 1.460 anos, o ciclo sotíaco. O escritor romano Censorino registrou uma coincidência em 139 d.C., "
+                          "e egiptólogos usam esse ciclo para datar reinados, embora o método seja debatido.\n\n"
+                          "A data depende da latitude e da limpeza do céu e pode variar uns dois dias.\n\n"
+                          "Base: nascer de Sírius e altura do Sol calculados com PyEphem (Sol 7° abaixo do horizonte quando a estrela nasce)."))
+        for y in (ano - 284, ano - 283):
+            for m in range(1, 14):
+                d = copta(y, m, 1)
+                if not (INI <= d <= (FIM_ANO if m == 1 else FIM)):
+                    continue
+                nome, origem = COPTA_MESES[m - 1]
+                est = f" Abre a estação de {ESTACAO_EG[m]}." if m in ESTACAO_EG else ""
+                titulo = f"Nayrouz: ano-novo copta {y}" if m == 1 else f"Começa {nome}, mês copta"
+                texto = ("Nayrouz, o ano-novo copta, lembra os mártires da Igreja do Egito; come-se tâmara vermelha, pela cor do sangue dos mártires, e goiaba. " if m == 1 else "")
+                out.append(ev(f"copta-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
+                              f"{texto}{nome}: o nome vem {origem}, do antigo egípcio pelo copta.{est}\n\n{EGITO_BASE}\n\nBase: cálculo aritmético do calendário copta."))
     return out
 
 
@@ -1505,15 +1906,53 @@ def textos(escopo, aid):
 
 CALC = {"lua": area_lua, "ceu": area_ceu, "sol": area_sol, "estacoes": area_estacoes, "feriados": area_feriados,
         "judaico": area_judaico, "islamico": area_islamico, "chines": area_chines, "hindu": area_hindu,
-        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "saude": area_saude,
+        "vedico": area_vedico, "ayurveda": area_ayurveda, "jyotish": area_jyotish, "rodadoano": area_rodadoano, "maia": area_maia, "persa": area_persa, "japones": area_japones, "budista": area_budista, "etiope": area_etiope, "bahai": area_bahai, "andina": area_andina, "egito": area_egito, "asia": area_asia, "tecnologia": area_tecnologia, "saude": area_saude,
         "economia": area_economia, "investidor": area_investidor, "clima": area_clima, "ar": area_ar, "aves": area_aves,
         "liturgia": area_liturgia, "terremotos": area_terremotos, "lancamentos": area_lancamentos,
         "nestedia": area_nestedia, "naturais": area_naturais, "reservatorios": area_reservatorios}
-AO_VIVO = {"economia", "investidor", "clima", "ar", "aves", "terremotos", "lancamentos", "nestedia", "naturais", "reservatorios"}  # acumulam histórico e mantêm o anterior se a fonte cair
+AO_VIVO = {"tecnologia", "economia", "investidor", "clima", "ar", "aves", "terremotos", "lancamentos", "nestedia", "naturais", "reservatorios"}  # acumulam histórico e mantêm o anterior se a fonte cair
 
 
 # ---------------------------------------------------------------- saída
 DTSTAMP = datetime(2026, 1, 1, tzinfo=timezone.utc)  # fixo: evita reescrever todos os arquivos todo dia
+
+
+# O mesmo fenômeno marcado por várias áreas (a Lua cheia na Lua e no Uposatha; o equinócio nas Estações, na Roda do Ano,
+# no Nowruz, nos termos chineses e nas micro-estações japonesas) recebe uma chave comum, X-AGENDA-FENOMENO.
+# O link pessoal junta os eventos com a mesma chave num só. A chave vem do instante astronômico, não do texto.
+_SOL = None
+
+
+def _sol():
+    global _SOL
+    if _SOL is None:
+        _SOL = [(ephem.Date(t).datetime().replace(tzinfo=timezone.utc), k * 5) for t, k in cruzamentos(5, ate=FIM_ANO + timedelta(days=40))]
+    return _SOL
+
+
+FASE_CHAVE = {"lua nova": "nova", "quarto crescente": "crescente", "lua cheia": "cheia", "quarto minguante": "minguante"}
+
+
+LUNISSOLAR = {"ano-novo-lunar": ("ano-novo chinês", "seollal", "tết nguyên"), "meio-outono": ("meio do outono", "chuseok"),
+              "vijaya-dashami": ("dussehra", "dashain"), "noite-de-lakshmi": ("diwali", "tihar")}
+
+
+def fenomeno(e):
+    uid, tit = e["uid"], e["titulo"].lower()
+    if uid.startswith("lua-") or uid.startswith(("bud-upo-", "bud-vesak-")):  # fases da Lua: pelo dia local da fase
+        fase = "cheia" if uid.startswith("bud-vesak-") else next((v for k, v in FASE_CHAVE.items() if k in tit), None)
+        return f"lua-{fase}-{e['inicio'][:10].replace('-', '')}" if fase else None
+    for chave, nomes in LUNISSOLAR.items():  # o mesmo dia lunar em países vizinhos: ano-novo, Meio do Outono e Chuseok
+        if e["dia_todo"] and any(n in tit for n in nomes):
+            return f"{chave}-{e['inicio'][:10].replace('-', '')}"
+    if not e["dia_todo"]:  # solstícios, equinócios e os pontos de 5 em 5 graus do Sol: pelo instante
+        ini = datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc)
+        for u, lon in _sol():
+            if abs((u - ini).total_seconds()) <= 600:  # o equinócio do PyEphem e o cruzamento calculado aqui diferem uns 4 minutos
+                return f"sol{lon:03d}-{u:%Y%m%d}"
+    if eh_eco(e):  # o mesmo evento na tradição e na área de tema
+        return f"eco-{e['uid']}"
+    return None
 
 
 def para_ics(eventos, nome_cal, descricao):
@@ -1540,6 +1979,9 @@ def para_ics(eventos, nome_cal, descricao):
             v.add("dtstart", datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc))
             v.add("dtend", datetime.fromisoformat(e["fim"]).astimezone(timezone.utc))
         v.add("transp", "TRANSPARENT")
+        fen = fenomeno(e)
+        if fen:
+            v.add("x-agenda-fenomeno", fen)
         cal.add_component(v)
     return cal.to_ical()
 
@@ -1569,8 +2011,56 @@ def anterior(lugar_id, aid):
         return []
 
 
+# Ecos: um evento de tradição que também é assunto de uma área de tema aparece lá, com o mesmo UID e o emoji da
+# tradição. Quem marcou só Céu recebe o retorno de Sírius dos egípcios; quem marcou as duas áreas vê um evento só,
+# porque o link pessoal junta os iguais. Entra só o que o texto do próprio evento já sustenta.
+ECOS = {
+    "ceu": [("egito", "Sírius reaparece"), ("persa", "Tirgan")],
+    "historia": [("asia", "reis Hùng"), ("asia", "Ekushey"), ("asia", "Poson"), ("etiope", "Meskel"), ("andina", "Inti Raymi em Cusco"), ("andina", "Qhapaq Raymi")],
+    "gastronomia": [("etiope", "Fasika"), ("persa", "Shab-e Yalda"), ("chines", "Barco-Dragão"), ("chines", "Meio do Outono"), ("asia", "Tết")],
+    "letras": [("asia", "Hangeul"), ("asia", "Ekushey")],
+    "esporte": [("asia", "Naadam")],
+    "campo": [("andina", "Pachamama")],
+}
+PREFIXOS_TRADICAO = ("eti", "andina", "egito", "persa", "chi-", "copta", "asia-")
+_ECO_CACHE = {}
+BRASIL = {"id": "brasil", "nome": "Brasil", "tz": FUSO_BR, "lat": -15.7797, "lon": -47.9297, "uf": "DF"}
+
+
+def eh_eco(e):
+    return e["uid"].startswith(PREFIXOS_TRADICAO) and any(t in e["titulo"] for lst in ECOS.values() for _, t in lst)
+
+
+def ecos(aid, lugar, local):
+    out = []
+    areas = {a["id"]: a for a in CFG["areas"]}
+    for trad, trecho in ECOS.get(aid, []):
+        ta = areas[trad]
+        if ta["escopo"] == "local" and not local:
+            continue  # tradição calculada por cidade só ecoa numa área de tema também por cidade
+        fonte = lugar if ta["escopo"] == "local" else BRASIL
+        chave = (trad, fonte["id"])
+        if chave not in _ECO_CACHE:
+            try:
+                _ECO_CACHE[chave] = CALC[trad](fonte)
+            except Exception as ex:
+                log(f"[{fonte['id']}/{aid}] eco de {trad} não saiu: {type(ex).__name__}: {ex}")
+                _ECO_CACHE[chave] = []
+        out += [dict(e, titulo=f"{ta['emoji']} {e['titulo']}", eco=trad) for e in _ECO_CACHE[chave] if trecho in e["titulo"]]
+    return out
+
+
+def sem_repetir(eventos):
+    vistos, out = set(), []
+    for e in eventos:
+        if e["uid"] not in vistos:
+            vistos.add(e["uid"])
+            out.append(e)
+    return out
+
+
 def com_emoji(eventos, emoji):
-    return [dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
+    return [e if e.get("eco") else dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
 
 
 def gerar_area(area, lugar, escopo_textos, catalogo):
@@ -1591,9 +2081,16 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
             log(f"[{lugar['id']}/{aid}] não atualizou: {type(ex).__name__}: {ex}")
             catalogo["avisos"].append(f"{lugar['id']}/{aid}: {type(ex).__name__}: {ex}")
     extra = textos(escopo_textos, aid) if escopo_textos else []
+    if area.get("nacional_tambem") and escopo_textos and escopo_textos != "brasil":
+        extra = textos("brasil", aid) + extra  # área regional que também leva os textos do Brasil inteiro
+    extra += ecos(aid, lugar, area["escopo"] == "local")
     if acumula(aid):
         limite = (HOJE - timedelta(days=30)).isoformat()
-        junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite}
+        # Um texto reescrito (a prévia de um jogo que virou resultado, uma notícia atualizada) muda de título e, com ele,
+        # de UID. Por isso, num dia que os textos atuais já cobrem, a versão antiga sai em vez de ficar duplicada.
+        reescritos = {e["inicio"][:10] for e in extra if not e.get("eco")}
+        junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite
+                 and not (e["uid"].startswith("txt-") and e["inicio"][:10] in reescritos)}
         junto.update({e["uid"]: e for e in novos + extra})
         eventos = list(junto.values())
     else:
@@ -1617,7 +2114,7 @@ def main():
                 "servico": CFG.get("servico_url", ""), "feeds": {}, "avisos": []}
     brasil = {"id": "brasil", "nome": "Brasil", "tz": FUSO_BR, "lat": -15.7797, "lon": -47.9297, "uf": "DF"}
     por_lugar = {}
-    for area in [a for a in CFG["areas"] if a["escopo"] == "nacional"]:
+    for area in [a for a in CFG["areas"] if a["escopo"] == "nacional" or a.get("nacional_tambem")]:
         por_lugar.setdefault("brasil", {})[area["id"]] = gerar_area(area, brasil, "brasil", catalogo)
     for mid, mnome in CFG["macros"].items():
         lugar = {"id": mid, "nome": mnome, "tz": FUSO_BR}
@@ -1643,6 +2140,8 @@ def main():
             grupos.setdefault(area["grupo"], []).extend(evs)
             if area["id"] in SO_DAQUI:
                 daqui += [dict(e, uid=f"{reg['id']}-{e['uid']}") for e in evs]
+        tudo = sem_repetir(tudo)  # um eco e o evento da tradição têm o mesmo UID: no arquivo de tudo, fica um
+        grupos = {g: sem_repetir(evs) for g, evs in grupos.items()}
         tudo.sort(key=chave_ordem)
         pasta = SAIDA / reg["id"]
         pasta.mkdir(parents=True, exist_ok=True)
