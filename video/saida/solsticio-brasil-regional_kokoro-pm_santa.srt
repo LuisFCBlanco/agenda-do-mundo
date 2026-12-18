@@ -43,9 +43,9 @@ O dia mais curto de lá, em junho, tem só 23 minutos a menos.
 Do sul ao norte, mais de uma hora e meia de diferença no mesmo dia.
 
 12
-00:00:47,997 --> 00:00:53,048
+00:00:47,997 --> 00:00:53,050
 O que muda pra você: quanto mais ao sul, mais o verão estica a sua tarde, e mais junho a encurta.
 
 13
-00:00:53,028 --> 00:00:56,790
+00:00:53,030 --> 00:00:56,792
 Quanto mais ao norte, mais a luz do seu dia é igual o ano inteiro.
