@@ -4,7 +4,7 @@
  "selo": "FESTAS · capítulo 1 de 8",
  "capitulo": 1,
  "titulo": "Dezembro acende",
- "postar_em": "2026-12-15",
+ "postar_em": "2026-12-20",
  "proximo": "2026-12-21",
  "ritmo": 0.83,
  "cor": [
@@ -62,7 +62,8 @@
    },
    "falas": [
     {
-     "texto": "Domingo foi Santa Luzia, e Luzia vem de luz."
+     "texto": "Dia 13 foi Santa Luzia, e Luzia vem de luz.",
+     "voz": "Dia treze foi Santa Luzia, e Luzia vem de luz."
     },
     {
      "texto": "Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça."
@@ -128,8 +129,8 @@
    },
    "falas": [
     {
-     "texto": "Quarta, dia 16, o México começa as Posadas.",
-     "voz": "Quarta, dia dezesseis, o México começa as Posadas."
+     "texto": "Desde o dia 16, o México faz as Posadas.",
+     "voz": "Desde o dia dezesseis, o México faz as Posadas."
     },
     {
      "texto": "Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso."
