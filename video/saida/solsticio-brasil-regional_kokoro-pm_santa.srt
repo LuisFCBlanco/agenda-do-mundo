@@ -19,7 +19,7 @@ Mas longo quanto depende de onde você está.
 Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.
 
 6
-00:00:22,926 --> 00:00:25,391
+00:00:22,926 --> 00:00:25,396
 No Vale do Paraíba, 13 horas e meia.
 
 7
@@ -27,7 +27,7 @@ No Vale do Paraíba, 13 horas e meia.
 Na Baixada Cuiabana, 13 horas.
 
 8
-00:00:31,926 --> 00:00:35,952
+00:00:31,926 --> 00:00:35,945
 No Grande Recife, 12 horas e meia, com o Sol nascendo antes das cinco.
 
 9
