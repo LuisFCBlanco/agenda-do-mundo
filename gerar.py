@@ -2364,7 +2364,7 @@ def main():
     livro_reg = next((r for r in CFG["regioes"] if r["id"] == LIVRO_CFG["lugar"]), None)
     if livro_reg:
         try:
-            livro_do_dia(livro_areas, livro_reg)
+            livro_do_dia(livro_areas, livro_reg, por_lugar)
         except Exception as ex:  # o livro nunca pode derrubar os calendários
             log(f"[livro] não saiu: {type(ex).__name__}: {ex}")
 
@@ -2415,7 +2415,9 @@ def pauta_da_semana(por_lugar, dias=8):
 # Cada dia é uma página: o que volta todo ano nesta data (fixo), o que gira (Lua, céu e as outras contagens),
 # o que volta na mesma estação e o que é só deste ano. Cada item leva a lente (humano, matéria, cosmos) e a camada
 # (mundo, país, região ou cidade), para outra região ou país entrar só trocando a camada local.
-LIVRO_CFG = {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"], **CFG.get("livro", {})}
+LIVRO_CFG = {"lugar": "lorena", "contraste": ["belem", "brasilia", "porto-alegre", "londres-gb"],
+             "regioes": {"norte": "manaus", "nordeste": "recife", "centro-oeste": "cuiaba", "sudeste": "lorena", "sul": "porto-alegre"},
+             **CFG.get("livro", {})}
 RITMO = {
     "fixo": {"feriados", "dias", "historia", "nestedia", "liturgia"},
     "gira": {"lua", "ceu", "sol", "estacoes", "rodadoano", "japones", "egito", "andina", "judaico", "islamico", "chines",
@@ -2488,7 +2490,27 @@ def resumo(txt, limite=320):
     return corte[:fim + 1] if fim > 80 else corte.rsplit(" ", 1)[0] + "…"
 
 
-def livro_do_dia(eventos_por_area, reg):
+def regioes_do_dia(d, por_lugar, regs):
+    """Bloco de contraste: o mesmo dia em uma cidade de cada região do Brasil (luz, festas e campo da região)."""
+    global TZ
+    linhas, dados = [], []
+    for mac, cid in LIVRO_CFG["regioes"].items():
+        r = regs.get(cid)
+        if not r:
+            continue
+        TZ = ZoneInfo(r.get("tz", FUSO_BR))
+        sol, dur = duracao(r, d)
+        evs = [e for aid in ("cultura", "campo") for e in por_lugar.get(mac, {}).get(aid, []) if e["inicio"][:10] == d.isoformat() and not e.get("eco")]
+        nat = sum(1 for aid in ("avifauna", "botanica", "entomologia") for e in por_lugar.get(mac, {}).get(aid, []) if e["inicio"][:10] == d.isoformat())
+        dados.append({"regiao": CFG["macros"][mac], "cidade": r["nome"], "nasce": hm(local(sol["nasce"])), "poe": hm(local(sol["poe"])),
+                      "dia": dur, "festas_e_campo": [e["titulo"] for e in evs], "natureza": nat})
+        extra = ("; " + "; ".join(e["titulo"] for e in evs)) if evs else ""
+        linhas.append(f"- **{CFG['macros'][mac]} ({r['nome']})**: Sol das {dados[-1]['nasce']} às {dados[-1]['poe']}, {dur} de dia; "
+                      f"{nat} itens de natureza da região{extra}.")
+    return linhas, dados
+
+
+def livro_do_dia(eventos_por_area, reg, por_lugar=None):
     """Escreve docs/livro/AAAA-MM-DD.md (uma página por dia), docs/livro/index.md e docs/livro.json."""
     global TZ
     TZ = ZoneInfo(reg.get("tz", FUSO_BR))
@@ -2530,6 +2552,10 @@ def livro_do_dia(eventos_por_area, reg):
                   f"Lua {ilum}% iluminada, na semana do {fase} (desde {desde:%d/%m}). "
                   f"Em {reg['nome']} o Sol nasce às {pag['sol']['nasce']} e se põe às {pag['sol']['poe']}: {dur} de dia.",
                   "Duração do dia no mesmo dia: " + "; ".join(f"{o['lugar']} {o['dia']}" for o in outros) + ".", ""]
+        blocos, pag["regioes"] = regioes_do_dia(d, por_lugar or {}, regs)
+        TZ = ZoneInfo(reg.get("tz", FUSO_BR))
+        if blocos:
+            linhas += ["## O mesmo dia no Brasil", "", "_Uma cidade de cada região: luz do dia, festas e campo da região._", ""] + blocos + [""]
         for r, nome in RITMO_NOME.items():
             grupo = [x for x in itens if x["ritmo"] == r]
             if not grupo:
