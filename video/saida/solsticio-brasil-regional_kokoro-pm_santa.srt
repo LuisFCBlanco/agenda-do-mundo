@@ -3,49 +3,61 @@
 Há mais de cinco mil anos, na Irlanda, gente esperava este mesmo dia para ver o Sol entrar num túmulo de pedra.
 
 2
-00:00:06,456 --> 00:00:09,523
-Lá era a noite mais longa do ano. Aqui é o contrário.
+00:00:06,706 --> 00:00:13,703
+Os irlandeses também contavam de uma ilha chamada Brasil, escondida na névoa, que só aparecia um dia a cada sete anos.
 
 3
-00:00:09,753 --> 00:00:14,635
-O mesmo dia no Brasil: 21 de dezembro, o dia mais longo do ano no hemisfério sul.
+00:00:13,683 --> 00:00:19,778
+Ela esteve nos mapas de 1325 a 1873, e nunca foi achada.
 
 4
-00:00:14,615 --> 00:00:17,316
-Mas longo quanto depende de onde você está.
+00:00:19,758 --> 00:00:23,866
+Lá, hoje é a noite mais longa do ano. No Brasil que existe, é o contrário.
 
 5
-00:00:17,546 --> 00:00:22,696
-Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.
+00:00:24,896 --> 00:00:29,778
+O mesmo dia no Brasil: 21 de dezembro, o dia mais longo do ano no hemisfério sul.
 
 6
-00:00:22,926 --> 00:00:25,391
-No Vale do Paraíba, 13 horas e meia.
+00:00:29,758 --> 00:00:32,460
+Mas longo quanto depende de onde você está.
 
 7
-00:00:27,426 --> 00:00:29,684
-Na Baixada Cuiabana, 13 horas.
+00:00:32,690 --> 00:00:34,672
+Cinco lugares, do Sul ao Norte.
 
 8
-00:00:31,926 --> 00:00:35,952
-No Grande Recife, 12 horas e meia, com o Sol nascendo antes das cinco.
+00:00:40,590 --> 00:00:45,739
+Na Serra Gaúcha, são 14 horas de luz: o Sol só se põe às 19h23.
 
 9
-00:00:36,426 --> 00:00:39,837
-Em Manaus, quase no equador, 12 horas e 19 minutos.
+00:00:50,590 --> 00:00:53,052
+No Vale do Paraíba, 13 horas e meia.
 
 10
-00:00:39,817 --> 00:00:43,918
-O dia mais curto de lá, em junho, tem só 23 minutos a menos.
+00:01:00,590 --> 00:01:02,848
+Na Baixada Cuiabana, 13 horas.
 
 11
-00:00:44,148 --> 00:00:48,019
-Do sul ao norte, mais de uma hora e meia de diferença no mesmo dia.
+00:01:10,590 --> 00:01:14,608
+No Grande Recife, 12 horas e meia, com o Sol nascendo antes das cinco.
 
 12
-00:00:47,999 --> 00:00:53,052
-O que muda pra você: quanto mais ao sul, mais o verão estica a sua tarde, e mais junho a encurta.
+00:01:20,590 --> 00:01:23,999
+Em Manaus, quase no equador, 12 horas e 19 minutos.
 
 13
-00:00:53,032 --> 00:00:56,794
+00:01:23,979 --> 00:01:28,080
+O dia mais curto de lá, em junho, tem só 23 minutos a menos.
+
+14
+00:01:28,310 --> 00:01:32,181
+Do sul ao norte, mais de uma hora e meia de diferença no mesmo dia.
+
+15
+00:01:32,161 --> 00:01:37,214
+O que muda pra você: quanto mais ao sul, mais o verão estica a sua tarde, e mais junho a encurta.
+
+16
+00:01:37,194 --> 00:01:40,956
 Quanto mais ao norte, mais a luz do seu dia é igual o ano inteiro.
