@@ -1,111 +1,111 @@
 1
-00:00:00,300 --> 00:00:02,625
+00:00:00,300 --> 00:00:02,681
 Dezembro é o mês em que meio mundo acende uma luz.
 
 2
-00:00:02,605 --> 00:00:03,657
+00:00:02,661 --> 00:00:03,697
 E não é por acaso.
 
 3
-00:00:03,887 --> 00:00:06,490
+00:00:03,927 --> 00:00:06,542
 Dia 13 foi Santa Luzia, e Luzia vem de luz.
 
 4
-00:00:06,470 --> 00:00:10,321
+00:00:06,522 --> 00:00:10,355
 Na Suécia, meninas de branco abrem a manhã com uma coroa de velas na cabeça.
 
 5
-00:00:10,551 --> 00:00:11,659
+00:00:10,585 --> 00:00:11,677
 Por que dia 13?
 
 6
-00:00:11,639 --> 00:00:17,589
+00:00:11,657 --> 00:00:17,651
 No calendário antigo, que a Suécia usou até 1753, a noite de Luzia era a mais longa do ano.
 
 7
-00:00:17,569 --> 00:00:21,018
+00:00:17,631 --> 00:00:21,084
 O calendário mudou, e a noite mais longa foi parar no dia 21.
 
 8
-00:00:20,998 --> 00:00:22,550
+00:00:21,064 --> 00:00:22,641
 A festa ficou onde estava.
 
 9
-00:00:22,780 --> 00:00:25,429
+00:00:22,871 --> 00:00:25,542
 Desde o dia 16, o México faz as Posadas.
 
 10
-00:00:25,409 --> 00:00:29,445
+00:00:25,522 --> 00:00:29,556
 Nove noites batendo de porta em porta, refazendo José e Maria atrás de pouso.
 
 11
-00:00:29,425 --> 00:00:32,686
+00:00:29,536 --> 00:00:32,759
 Frades agostinianos começaram nos anos 1580,
 
 12
-00:00:32,666 --> 00:00:36,648
+00:00:32,739 --> 00:00:36,689
 num mês em que os astecas já festejavam o nascimento do deus sol, Huitzilopochtli.
 
 13
-00:00:36,878 --> 00:00:40,464
+00:00:36,919 --> 00:00:40,555
 E no dia 21, os iranianos passam a noite acordados no Shab-e Yalda,
 
 14
-00:00:40,444 --> 00:00:42,729
+00:00:40,535 --> 00:00:42,759
 com romã, melancia e poemas de Hafez.
 
 15
-00:00:42,709 --> 00:00:44,220
+00:00:42,739 --> 00:00:44,213
 Yalda quer dizer nascimento:
 
 16
-00:00:44,200 --> 00:00:46,608
+00:00:44,193 --> 00:00:46,618
 depois da noite mais longa, o sol volta a crescer.
 
 17
-00:00:46,838 --> 00:00:49,117
+00:00:46,848 --> 00:00:49,145
 Três povos, três religiões, a mesma conta:
 
 18
-00:00:49,097 --> 00:00:51,954
+00:00:49,125 --> 00:00:52,013
 no inverno do norte, acender luz na noite mais comprida.
 
 19
-00:00:52,184 --> 00:00:53,953
+00:00:52,243 --> 00:00:53,998
 E a gente com isso? Tudo.
 
 20
-00:00:53,933 --> 00:00:56,904
+00:00:53,978 --> 00:00:57,040
 A árvore de Natal veio da Alemanha, por volta de 1500.
 
 21
-00:00:56,884 --> 00:01:00,063
+00:00:57,020 --> 00:01:00,165
 O pinheiro verde no meio da neve prometia que a primavera ia voltar.
 
 22
-00:01:00,043 --> 00:01:04,084
+00:01:00,145 --> 00:01:04,219
 Por isso a sua sala tem pinheiro, neve de algodão e pisca-pisca, em pleno verão.
 
 23
-00:01:04,314 --> 00:01:10,052
+00:01:04,449 --> 00:01:10,391
 E Luzia também veio: em 1746, quem buscava ouro em Goiás fincou uma cruz em nome dela.
 
 24
-00:01:10,032 --> 00:01:15,027
+00:01:10,371 --> 00:01:15,452
 A cidade se chamou Santa Luzia até 1943. Hoje é Luziânia.
 
 25
-00:01:15,007 --> 00:01:18,022
+00:01:15,432 --> 00:01:18,406
 Só que aqui, dia 21 é o dia mais longo do ano.
 
 26
-00:01:18,002 --> 00:01:20,140
+00:01:18,386 --> 00:01:20,509
 Como a mesma data é noite lá e sol aqui?
 
 27
-00:01:20,120 --> 00:01:21,349
+00:01:20,489 --> 00:01:21,688
 No próximo capítulo.
 
 28
-00:01:21,579 --> 00:01:24,460
+00:01:21,918 --> 00:01:24,765
 E na sua casa, dezembro acende o quê? Conta aqui.
