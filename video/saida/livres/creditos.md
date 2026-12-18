@@ -1,5 +1,6 @@
 # Créditos de imagem e som (Wikimedia Commons)
 
+- Serra Gaúcha, foto: Vinhedo em Bento Gonçalves.jpg, por Patricialaraia, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Vinhedo_em_Bento_Gon%C3%A7alves.jpg)
 - Vale do Paraíba, foto: Rio Paraíba do Sul visto de Pindamonhangaba 1.jpg, por Themium, CC0 (https://commons.wikimedia.org/wiki/File:Rio_Para%C3%ADba_do_Sul_visto_de_Pindamonhangaba_1.jpg)
 - Vale do Paraíba, som: Cantar é meu destino.ogg, por Zequinha da Viola, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Cantar_%C3%A9_meu_destino.ogg)
 - Baixada Cuiabana, foto: Pôr-do-sol - Cuiabá - Mato Grosso.jpg, por Dizão Gonçalves, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:P%C3%B4r-do-sol_-_Cuiab%C3%A1_-_Mato_Grosso.jpg)
