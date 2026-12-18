@@ -26,8 +26,8 @@ SAIDA = "video/saida/livres/mapas"
 ESTILOS = "video/estilos"
 
 
-def baixar(url):
-    for tentativa in range(4):
+def baixar(url, vezes=4):
+    for tentativa in range(vezes):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "agenda-video-bot/1.0", "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=90) as r:
@@ -81,16 +81,38 @@ def main():
 
     for nome, m in alvos:
         uf = m["uf"]
-        if not os.path.exists(os.path.join(SAIDA, uf + ".json")):
-            malha = baixar(f"{IBGE}/v3/malhas/estados/{uf}?{GEO}&qualidade=intermediaria&intrarregiao=regiao-imediata")
-            imediatas = baixar(f"{IBGE}/v1/localidades/estados/{uf}/regioes-imediatas") or []
-            if not malha:
-                continue
-            nomes_im = {str(r["id"]): r["nome"] for r in imediatas}
-            for f in malha["features"]:
-                f["properties"]["nome"] = nomes_im.get(str(f["properties"].get("codarea")), "")
-            guardar(uf + ".json", malha)
         municipios = baixar(f"{IBGE}/v1/localidades/estados/{uf}/municipios") or []
+        if not os.path.exists(os.path.join(SAIDA, uf + ".json")):
+            id_uf = por_sigla[uf]["id"]
+            malha, nivel = None, ""
+            # a documentação do IBGE não diz o valor literal de intrarregiao: tenta os prováveis e anota o que serviu
+            for valor in ("regiao-imediata", "RegiaoImediata", "regiaoimediata", "imediata"):
+                for q in ("intermediaria", "minima"):
+                    malha = baixar(f"{IBGE}/v3/malhas/estados/{id_uf}?{GEO}&qualidade={q}&intrarregiao={valor}", 1)
+                    if malha:
+                        nivel = valor
+                        break
+                if malha:
+                    break
+            if malha:
+                imediatas = baixar(f"{IBGE}/v1/localidades/estados/{uf}/regioes-imediatas") or []
+                nomes_im = {str(r["id"]): r["nome"] for r in imediatas}
+                for f in malha["features"]:
+                    f["properties"]["nome"] = nomes_im.get(str(f["properties"].get("codarea")), "")
+            else:
+                # reserva: malha de municípios, cada um marcado com a região imediata a que pertence
+                malha = baixar(f"{IBGE}/v3/malhas/estados/{id_uf}?{GEO}&qualidade=minima&intrarregiao=municipio", 2)
+                if not malha:
+                    continue
+                nivel = "municipio"
+                im_de = {str(x["id"]): (x.get("regiao-imediata") or {}) for x in municipios}
+                for f in malha["features"]:
+                    ri = im_de.get(str(f["properties"].get("codarea")), {})
+                    f["properties"]["codarea"] = str(ri.get("id", ""))
+                    f["properties"]["nome"] = ri.get("nome", "")
+            malha["nivel"] = nivel
+            print(f"  {uf}: malha com intrarregiao={nivel}")
+            guardar(uf + ".json", malha)
         acesas = {}
         for cid in m["cidades"]:
             achou = next((x for x in municipios if sem_acento(x["nome"]) == sem_acento(cid)), None)
@@ -102,6 +124,8 @@ def main():
                 acesas[str(ri["id"])] = ri.get("nome", "")
         guardar(nome + ".json", {
             "uf": uf, "uf_nome": por_sigla[uf]["nome"], "imediatas": acesas,
+            "nivel": (json.load(open(os.path.join(SAIDA, uf + ".json"), encoding="utf-8")).get("nivel", "")
+                      if os.path.exists(os.path.join(SAIDA, uf + ".json")) else ""),
             "cidade": m["cidade"], "lat": m["lat"], "lon": m["lon"],
         })
         print(f"  {nome}: {por_sigla[uf]['nome']} · imediatas acesas: {', '.join(acesas.values()) or 'nenhuma'}")

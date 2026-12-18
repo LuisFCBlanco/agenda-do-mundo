@@ -338,14 +338,15 @@ def desenhar_mapa(nome, tl):
             pts = _tela(a, v, k)
             d.polygon(pts, fill=cor_uf if sigla == info["uf"] else (40, 46, 60), outline=(92, 100, 118))
     luz_rg = suave(tl, 2.2, 2.8)
+    municipal = info.get("nivel") == "municipio"
     if imediatas and tl >= 1.8:
         for cod, _, an in imediatas:
             for a in an:
                 pts = _tela(a, v, k)
                 if cod in info["imediatas"]:
                     cor = tuple(int(cu + (cr - cu) * luz_rg) for cu, cr in zip(c[1], c[3]))
-                    d.polygon(pts, fill=cor, outline=c[4])
-                else:
+                    d.polygon(pts, fill=cor, outline=cor if municipal else c[4])
+                elif not municipal:
                     d.polygon(pts, outline=tuple(min(255, cc + 40) for cc in c[1]))
     img = img.convert("RGBA")
     dd = Draw(img)
