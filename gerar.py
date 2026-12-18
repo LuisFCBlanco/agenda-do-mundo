@@ -1903,9 +1903,14 @@ def area_aves(reg):
 def area_liturgia(reg):
     from dateutil import easter as cp
     out = []
-    def add(d, titulo, texto, chave):
+    def add(d, titulo, texto, chave, base="cômputo da Páscoa (dateutil), regra do Concílio de Niceia."):
         if INI <= d <= FIM_ANO:
-            out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: cômputo da Páscoa (dateutil), regra do Concílio de Niceia."))
+            out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
+    BASE_BR = ("datas do calendário litúrgico católico no Brasil, conferidas no GCatholic (2026 a 2028); "
+               "idade de cada festa: Enciclopédia Católica (New Advent) e Vatican News.")
+
+    def domingo_entre(d0, dias):
+        return next(d0 + timedelta(days=k) for k in range(dias) if (d0 + timedelta(days=k)).isoweekday() == 7)
     for ano in range(INI.year, FIM_ANO.year + 2):
         p = cp.easter(ano)
         po = cp.easter(ano, cp.EASTER_ORTHODOX)
@@ -1924,7 +1929,49 @@ def area_liturgia(reg):
         add(adv, "Começa o Advento", "Quatro domingos de preparação para o Natal, que abrem o ano litúrgico. A coroa do Advento ganha uma vela acesa a cada domingo.", "advento")
         add(adv - timedelta(days=7), "Cristo Rei", "Último domingo do ano litúrgico católico.", "cristo-rei")
         add(natal, "Natal", "O nascimento de Jesus. A data de 25 de dezembro se firmou em Roma no século 4, perto do solstício de inverno do hemisfério norte.", "natal")
-        add(date(ano, 1, 6), "Dia de Reis (Epifania)", "A visita dos Reis Magos; no Brasil encerra o ciclo das folias de Reis.", "reis")
+        add(date(ano, 1, 6), "Dia de Reis (Epifania)", "A visita dos Reis Magos (Mateus 2,1-12); no Brasil encerra o ciclo das folias de Reis. A missa da Epifania no Brasil é no domingo entre 2 e 8 de janeiro.", "reis")
+        # ---- eventos do Novo Testamento (cada um com a passagem de origem e a idade da festa)
+        add(p - timedelta(days=3), "Quinta-feira Santa: a Última Ceia",
+            "A ceia de despedida, o lava-pés e a instituição da eucaristia (Mateus 26, Marcos 14, Lucas 22, João 13). "
+            "Já era celebrada no século 4, no relato da peregrina Egéria em Jerusalém.", "quinta", BASE_BR)
+        add(p + timedelta(days=39), "Ascensão do Senhor (data bíblica)",
+            "Quarenta dias depois da Páscoa, Jesus sobe ao céu diante dos discípulos (Lucas 24, Atos 1). "
+            "A festa aparece em documentos do começo do século 5; Agostinho já a dizia celebrada em toda parte. "
+            "No Brasil a missa da Ascensão passa para o domingo seguinte.", "ascensao", BASE_BR)
+        add(p + timedelta(days=42), "Ascensão do Senhor (missa no Brasil)",
+            "No Brasil a Ascensão, que cai numa quinta-feira, é celebrada no domingo seguinte (Lucas 24, Atos 1).", "ascensao-br", BASE_BR)
+        epif_br = domingo_entre(date(ano, 1, 2), 7)
+        batismo = epif_br + timedelta(days=1) if epif_br.day >= 7 else epif_br + timedelta(days=7)
+        add(batismo, "Batismo do Senhor",
+            "João batiza Jesus no rio Jordão, e o céu se abre (Mateus 3, Marcos 1, Lucas 3). As igrejas do Oriente já lembravam o batismo junto da Epifania, em 6 de janeiro, desde o século 4; "
+            "como festa própria no rito romano, no domingo depois da Epifania, é de 1969. No Brasil a Epifania vai ao domingo entre 2 e 8 de janeiro, "
+            f"que em {ano} é {epif_br.day}/1, e o Batismo vem no domingo seguinte (ou na segunda, se a Epifania cair em 7 ou 8).", "batismo", BASE_BR)
+        add(date(ano, 1, 25), "Conversão de São Paulo",
+            "Saulo, perseguidor dos cristãos, cai na estrada de Damasco, fica cego três dias e vira o apóstolo Paulo (Atos 9, 22 e 26; não está nos evangelhos). "
+            "A festa nasceu na Gália e aparece com o nome de Conversão no começo do século 8; Roma a adotou por volta de 750.", "paulo", BASE_BR)
+        add(date(ano, 2, 2), "Apresentação do Senhor (Candelária)",
+            "Quarenta dias depois do nascimento, Maria e José levam o menino ao Templo, e o velho Simeão o chama de \"luz para iluminar as nações\" (Lucas 2,22-40). "
+            "Em Jerusalém já se celebrava no século 4; a procissão em Roma veio com o papa Sérgio I (687-701), e a bênção das velas, que deu o nome de Candelária, "
+            "só se generalizou por volta do século 11.", "candelaria", BASE_BR)
+        anunc = date(ano, 3, 25)
+        if p - timedelta(days=7) <= anunc <= p + timedelta(days=7):
+            anunc = p + timedelta(days=8)          # Semana Santa ou oitava da Páscoa: segunda depois do 2º domingo da Páscoa
+        elif anunc.isoweekday() == 7:
+            anunc += timedelta(days=1)             # domingo da Quaresma: passa para a segunda
+        add(anunc, "Anunciação do Senhor",
+            "O anjo Gabriel anuncia a Maria que ela terá um filho (Lucas 1,26-38). Nove meses antes do Natal. "
+            "Aparece no sacramentário atribuído ao papa Gelásio (morto em 496), e os concílios de Toledo (656) e Trulo (692) já a dão como universal. "
+            "Quando 25 de março cai na Semana Santa ou na semana da Páscoa, a festa passa para a segunda-feira depois do segundo domingo da Páscoa.", "anunciacao", BASE_BR)
+        add(domingo_entre(date(ano, 6, 28), 7), "São Pedro e São Paulo",
+            "Os dois apóstolos mortos em Roma: Pedro, o pescador a quem Jesus diz \"tu és Pedro\" (Mateus 16,13-19), e Paulo, o perseguidor convertido. "
+            "A festa já está no calendário romano de 354, uma das mais antigas datas de santos. No Brasil vai ao domingo entre 28 de junho e 4 de julho.", "pedro-paulo", BASE_BR)
+        add(date(ano, 8, 6), "Transfiguração do Senhor",
+            "No alto de um monte, diante de Pedro, Tiago e João, o rosto de Jesus brilha como o Sol e aparecem Moisés e Elias (Mateus 17,1-9, Marcos 9, Lucas 9). "
+            "Nasceu no Oriente, provavelmente entre os séculos 4 e 5; no Ocidente o papa Calisto III a estendeu a toda a Igreja em 1456, "
+            "pela vitória cristã em Belgrado no dia 6 de agosto daquele ano.", "transfiguracao", BASE_BR)
+        add(date(ano, 12, 28), "Santos Inocentes",
+            "Herodes manda matar os meninos de Belém, e José foge com Maria e o menino para o Egito (Mateus 2,13-18). "
+            "Nenhuma fonte fora de Mateus registra a matança. A festa aparece no sacramentário leonino, do fim do século 5.", "inocentes", BASE_BR)
         add(date(ano, 11, 1), "Dia de Todos os Santos", "Celebra todos os santos, conhecidos ou não.", "santos")
         add(date(ano, 11, 2), "Finados", "Dia de lembrar os mortos, com visitas aos cemitérios.", "finados")
     return out
