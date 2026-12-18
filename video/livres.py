@@ -25,19 +25,23 @@ API = "https://commons.wikimedia.org/w/api.php"
 UA = "agenda-video-bot/1.0 (montagem de video com midia livre)"
 SAIDA = "video/saida/livres"
 ESTILOS = "video/estilos"
+FALHOU = False   # a busca não respondeu: não grava o registro, para a próxima rodada tentar de novo
 ORDEM = [("pd", r"^(public domain|pd|cc0)"), ("by", r"^cc by \d|^cc-by-\d|^cc by$"), ("by-sa", r"^cc by-sa|^cc-by-sa")]
 
 
 def api(**p):
     p.update(format="json", formatversion=2)
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(p), headers={"User-Agent": UA})
-    for tentativa in range(4):
+    global FALHOU
+    for tentativa in range(6):
+        time.sleep(1.5)   # o Commons limita pedidos seguidos (erro 429)
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
-        except Exception as e:  # rede instável no runner: tenta de novo
+        except Exception as e:  # rede instável ou limite: espera mais e tenta de novo
             print("  api:", e)
-            time.sleep(2 ** tentativa)
+            time.sleep(10 * 2 ** tentativa)
+    FALHOU = True
     return {}
 
 
@@ -135,7 +139,9 @@ def main():
         return
     os.makedirs(SAIDA, exist_ok=True)
     creditos = []
+    global FALHOU
     for nome in estilos:
+        FALHOU = False
         est = json.load(open(os.path.join(ESTILOS, nome + ".json"), encoding="utf-8"))
         meta_p = os.path.join(SAIDA, nome + ".json")
         if os.path.exists(meta_p):
@@ -157,7 +163,8 @@ def main():
                     continue
                 c["arquivo"] = destino
                 reg[tipo] = c
-            json.dump(reg, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            if not FALHOU or ("foto" in reg and "som" in reg):
+                json.dump(reg, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         for tipo in ("foto", "som"):
             c = reg.get(tipo)
             if c:
