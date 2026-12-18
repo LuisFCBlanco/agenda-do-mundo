@@ -811,7 +811,7 @@ def gita_jayanti():
                                   "Cai no Mokshada Ekadashi, o 11º dia da Lua crescente do mês Margashirsha; moksha é libertação. "
                                   "Em Kurukshetra, no estado de Haryana, há leitura contínua do texto, e muitos devotos jejuam.\n\n"
                                   "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\n"
-                                  + (HOMILIAS.get("gita", "") + "\n\n" if HOMILIAS.get("gita") else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
+                                  + (HOMILIAS.get("gita", "") + "\n\n" if HOMILIAS.get("gita") and d.year == 2026 else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
                 break
     return out
 
@@ -1964,7 +1964,7 @@ def area_liturgia(reg):
     out = []
     def add(d, titulo, texto, chave, base="cômputo da Páscoa (dateutil), regra do Concílio de Niceia."):
         if INI <= d <= FIM_ANO:
-            hom = HOMILIAS.get(chave.replace("-br", ""))
+            hom = HOMILIAS.get(chave.replace("-br", "")) if d.year <= 2027 else None  # os textos citam o céu de 2026 e 2027
             if hom:
                 texto += "\n\n" + hom
             out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
@@ -2366,6 +2366,27 @@ def com_emoji(eventos, emoji):
     return [e if e.get("eco") else dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
 
 
+HOMILIA_REGRAS = [  # (área, pedaço do título ou do uid, começo da data, chave em textos/homilias/homilias.json), aprovadas por Luís em 18/12/2026.
+    # Cada texto cita o céu daquele ano, então vale só para a data em que foi escrito.
+    ("chines", "Dongzhi", "2026-12-21", "tao"), ("judaico", "Tu BiShvat", "2027-01-23", "genesis"), ("judaico", "Pessach", "2027-04-22", "exodo"),
+    ("islamico", "Laylat al-Qadr", "2027-03", "alcorao"), ("maia", "maia-8batz-", "2027-03-09", "popolvuh"), ("budista", "Vesak", "2027-05-20", "buda")]
+
+
+def com_homilia(aid, eventos):
+    """Põe a homilia em camadas na descrição dos eventos que têm uma (antes da linha Base, se houver)."""
+    regras = [(trecho, data, chave) for a, trecho, data, chave in HOMILIA_REGRAS if a == aid and HOMILIAS.get(chave)]
+    if not regras:
+        return eventos
+    for e in eventos:
+        for trecho, data, chave in regras:
+            if ((trecho in e.get("titulo", "") or e.get("uid", "").startswith(trecho)) and e.get("inicio", "").startswith(data)
+                    and "Homilia:" not in e.get("descricao", "")):
+                d, hom = e.get("descricao", ""), HOMILIAS[chave]
+                i = d.rfind("\n\nBase:")
+                e["descricao"] = (d[:i] + "\n\n" + hom + d[i:]) if i >= 0 else (d + "\n\n" + hom).strip()
+    return eventos
+
+
 def gerar_area(area, lugar, escopo_textos, catalogo):
     """Calcula uma área para um lugar, junta os textos do Claude e grava .json e .ics. Devolve os eventos."""
     global TZ
@@ -2378,7 +2399,7 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
     ok, novos = True, []
     if aid in CALC:
         try:
-            novos = CALC[aid](lugar)
+            novos = com_homilia(aid, CALC[aid](lugar))
         except Exception as ex:
             ok = False
             log(f"[{lugar['id']}/{aid}] não atualizou: {type(ex).__name__}: {ex}")
