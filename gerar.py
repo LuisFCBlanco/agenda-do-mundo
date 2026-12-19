@@ -811,7 +811,7 @@ def gita_jayanti():
                                   "Cai no Mokshada Ekadashi, o 11º dia da Lua crescente do mês Margashirsha; moksha é libertação. "
                                   "Em Kurukshetra, no estado de Haryana, há leitura contínua do texto, e muitos devotos jejuam.\n\n"
                                   "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\n"
-                                  + (HOMILIAS.get("gita", "") + "\n\n" if HOMILIAS.get("gita") and d.year == 2026 else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
+                                  + (HOMILIAS["gita"] + "\n\n" + ceu_do_ano(d, True) + "\n\n" + CEU_DE_ENTAO["gita"] + "\n\n" if HOMILIAS.get("gita") else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
                 break
     return out
 
@@ -1964,11 +1964,12 @@ def area_liturgia(reg):
     out = []
     def add(d, titulo, texto, chave, base="cômputo da Páscoa (dateutil), regra do Concílio de Niceia."):
         if INI <= d <= FIM_ANO:
-            hom = HOMILIAS.get(chave.replace("-br", "")) if d.year <= 2027 or chave in CEU_DINAMICO else None  # textos fixos citam o céu de 2026 e 2027
+            k = chave.replace("-br", "")
+            hom = HOMILIAS.get(k)
             if hom:
                 texto += "\n\n" + hom
-            if chave in CEU_DINAMICO:
-                texto += "\n\n" + ceu_do_ano(d) + "\n\n" + CEU_DE_ENTAO[chave]
+                if k in CEU_DINAMICO:
+                    texto += "\n\n" + ceu_do_ano(d, k in CEU_SIDERAL) + "\n\n" + CEU_DE_ENTAO[k]
             out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
     BASE_BR = ("datas do calendário litúrgico católico no Brasil, conferidas no GCatholic (2026 a 2028); "
                "idade de cada festa: Enciclopédia Católica (New Advent) e Vatican News.")
@@ -2371,16 +2372,19 @@ def com_emoji(eventos, emoji):
 SIGNOS = ["Áries", "Touro", "Gêmeos", "Câncer", "Leão", "Virgem", "Libra", "Escorpião", "Sagitário", "Capricórnio", "Aquário", "Peixes"]
 
 
-def ceu_do_ano(d):
-    """O céu da noite do dia d, calculado todo ano: fase e brilho da Lua às 21h e o signo tropical do Sol."""
+def ceu_do_ano(d, sideral=False):
+    """O céu da noite do dia d, calculado todo ano: fase e brilho da Lua às 21h e o signo do Sol (tropical; sideral de Lahiri nas tradições da Índia)."""
     t = ephem.Date(datetime(d.year, d.month, d.day, 21, tzinfo=TZ).astimezone(timezone.utc))
     lua = ephem.Moon(t)
     ilum = round(lua.phase)
     cresce = ephem.next_full_moon(t) < ephem.next_new_moon(t)
     fase = "cheia" if ilum >= 97 else "nova" if ilum <= 3 else ("crescente" if cresce else "minguante")
     signo = SIGNOS[int(lon_sol(t) // 30) % 12]
+    sol = f"o Sol está em {signo} no zodíaco tropical"
+    if sideral:
+        sol += f" e em {SIGNOS[int(((lon_sol(t) - ayanamsa(t)) % 360) // 30)]} no sideral de Lahiri, o usado na Índia"
     return (f"O céu deste ano: na noite de {d:%d/%m/%Y}, a Lua está {fase}, com {ilum}% do disco iluminado, "
-            f"e o Sol está em {signo} no zodíaco tropical (calculado pela Agenda com PyEphem).")
+            f"e {sol} (calculado pela Agenda com PyEphem).")
 
 
 # O céu de quando o fato teria acontecido, nos casos em que a data permite um cálculo. Datas de eclipses: catálogo da NASA
@@ -2398,27 +2402,84 @@ CEU_DE_ENTAO = {
                "As mais citadas são 7 de abril do ano 30 e 3 de abril do ano 33. Em 3 de abril de 33 houve um eclipse parcial da Lua (catálogo da NASA), "
                "e Colin Humphreys e Graeme Waddington (Nature, 1983) calcularam que a Lua teria nascido em Jerusalém ainda eclipsada, avermelhada, "
                "o que eles ligam à Lua em sangue citada por Pedro em Atos 2,20. É hipótese, discutida entre historiadores."),
+    "batismo": ("O céu de então não ficou registrado. Lucas (3,1) põe o começo da pregação de João Batista no 15º ano do imperador Tibério, "
+                "o que dá 28 ou 29 d.C. O céu que se abre e a pomba fazem parte do relato, sem um fenômeno que se possa calcular."),
+    "paulo": ("O céu de então: Atos (22,6 e 26,13) fala de uma luz do céu ao meio-dia, mais forte que o Sol, por volta de 34 d.C. "
+              "Em 2015, o cientista planetário William Hartmann propôs, na revista Meteoritics & Planetary Science, que tivesse sido a explosão de um bólido no ar, "
+              "como a de Cheliabinsk, na Rússia, em 2013. O astrônomo do Vaticano Guy Consolmagno achou a hipótese muito improvável: não há cratera nem meteorito."),
+    "candelaria": ("O céu de então: o 2 de fevereiro fica 40 dias depois do Natal, o prazo da purificação depois de um parto na Lei de Moisés (Lucas 2,22). "
+                   "No céu, é perto do meio do caminho entre o solstício de dezembro e o equinócio de março: calculando com o PyEphem, no ano 30 o Sol chegava a esse ponto "
+                   "por volta de 5 de fevereiro do calendário juliano, e hoje chega por volta de 4 de fevereiro. No norte da Europa, a mesma época era o Imbolc celta, festa da luz que volta."),
+    "anunciacao": ("O céu de então: no calendário de Júlio César, 25 de março era o dia oficial do equinócio. O equinócio de verdade já caía antes: calculando com o PyEphem, "
+                   "no ano 1 e no ano 30 ele aconteceu em 22 de março do calendário juliano. Agostinho, no começo do século 5, registra a crença de que Jesus foi concebido "
+                   "num 25 de março, o mesmo dia em que morreu (A Trindade, livro 4, capítulo 5); contando nove meses dali se chega ao 25 de dezembro."),
+    "quinta": ("O céu de então: a ceia é ligada à Páscoa judaica, que cai na Lua cheia, e as datas mais citadas para ela são quinta, 6 de abril do ano 30, "
+               "ou quinta, 2 de abril do ano 33. Calculando com o PyEphem para Jerusalém, nas duas noites a Lua estava com mais de 99% do disco iluminado: "
+               "a ceia aconteceu, nas duas hipóteses, sob a Lua cheia."),
+    "ascensao": ("O céu de então: contando 40 dias a partir das duas datas mais citadas da ressurreição, a Ascensão cairia em 18 de maio do ano 30 ou em 14 de maio do ano 33. "
+                 "Calculando com o PyEphem, nos dois casos o Sol estava em Touro e a Lua era uma foice minguante, com menos de 10% iluminados, perto da Lua nova."),
+    "pedro-paulo": ("O céu de então: a tradição põe a morte de Pedro e de Paulo em Roma na perseguição de Nero, que começou depois do grande incêndio de 64. "
+                    "Tácito conta que houve quem notasse o começo do fogo em 19 de julho; calculando com o PyEphem, a Lua tinha ficado cheia dois dias antes e ainda clareava a noite, "
+                    "com mais de 90% do disco. No fim daquele ano, segundo Tácito (Anais 15,47), apareceu um cometa, sinal que Nero costumava expiar com sangue nobre."),
+    "transfiguracao": ("O céu de então não ficou registrado. Lucas (9,32) conta que Pedro e os outros estavam pesados de sono, o que dá à cena um tom de noite. "
+                       "A data de 6 de agosto vem do Oriente e foi estendida a toda a Igreja latina em 1457, pelo papa Calisto 3º."),
+    "gita": ("O céu de então: Aryabhata, no ano 499, contou que a Kali Yuga, a idade escura que segundo a tradição começa depois da guerra de Kurukshetra e da partida de Krishna, "
+             "teve início à meia-noite de Ujjain entre 17 e 18 de fevereiro de 3102 a.C. Parte da tradição diz que os planetas estavam alinhados nesse momento. "
+             "Calculando com o PyEphem, não estavam: Sol, Mercúrio e Saturno ficavam perto um do outro, mas a Lua e Marte estavam do lado oposto do céu, e os sete se espalhavam "
+             "por quase 200 graus. A data é uma conta de calendário feita muito depois, e os estudiosos propõem datas bem diferentes para a guerra."),
+    "tao": ("O céu de então: um calendário dos meses do século 3 a.C., guardado no Livro dos Ritos, diz que no segundo mês do inverno o Sol está na mansão Dou, "
+            "a Concha do Sul, estrelas que hoje chamamos de Sagitário. Calculando com o PyEphem, no solstício de 240 a.C. o Sol estava mesmo no fim da Dou. "
+            "Pela precessão do eixo da Terra, no solstício de hoje ele ainda nem chegou à primeira estrela dela: está uns 11 graus antes. "
+            "Foi comparando posições assim que o astrônomo chinês Yu Xi, no ano 336, percebeu que o ponto do solstício anda entre as estrelas, cerca de um grau a cada 50 anos."),
+    "genesis": ("O céu de então: Gênesis (1,14) dá aos luzeiros o papel de sinais para as estações, os dias e os anos. No tempo do Templo, o mês judaico não vinha de uma tabela: "
+                "testemunhas que viam a primeira Lua crescente iam ao tribunal em Jerusalém, e só depois do depoimento o mês era declarado (Mishná, Rosh Hashaná, capítulo 2). "
+                "O 15 de Shevat era a Lua cheia contada a partir de um olhar humano. O calendário calculado de hoje é atribuído pela tradição a Hillel 2º, por volta de 359 d.C."),
+    "alcorao": ("O céu de então: o Alcorão (2,189) responde a quem pergunta sobre as luas novas: são marcas do tempo para as pessoas. Antes do islã, os árabes intercalavam meses, "
+                "na leitura mais comum, para manter as festas nas mesmas estações; o Alcorão (9,36 e 37) condenou esse adiamento, e desde então o Ramadã anda pelas estações "
+                "e dá a volta no ano solar em cerca de 33 anos. A primeira revelação, por volta de 610, aconteceu na caverna do monte Hira, perto de Meca, numa noite de Ramadã "
+                "cuja data exata não se conhece."),
+    "popolvuh": ("O céu de então: no Popol Vuh, o mundo de antes não tinha sol, e a primeira aurora é anunciada pela estrela da manhã, Vênus, que os ancestrais K’iche’ veem "
+                 "antes de o Sol nascer. Os maias acompanhavam Vênus de perto: a tabela de Vênus do Códice de Dresden segue o ciclo de 584 dias do planeta e corrige o erro "
+                 "que ele acumula, uma correção que o historiador Gerardo Aldana (Universidade da Califórnia em Santa Bárbara, 2016) situa em Chichén Itzá, entre 800 e 1000 d.C."),
+    "exodo": ("O céu de então: o Êxodo (12,2) faz da Lua o relógio, este mês será para vocês o primeiro dos meses, e a ceia é na Lua cheia do dia 14. "
+              "Fora da Bíblia, a primeira menção a Israel é a estela do faraó Merneptah, de por volta de 1208 a.C. Em 2017, Colin Humphreys e Graeme Waddington "
+              "(Astronomy & Geophysics) propuseram que o Sol parado em Gibeon, no livro de Josué, que continua a história do Êxodo, fosse o eclipse anular de 30 de outubro "
+              "de 1207 a.C., o único visível em Canaã entre 1500 e 1050 a.C. É hipótese."),
+    "buda": ("O céu de então: na tradição zen, Siddhartha despertou de madrugada ao ver a estrela da manhã, Vênus, depois de uma noite inteira sentado; é a cena lembrada "
+             "no Rohatsu japonês, em 8 de dezembro. O Vesak junta nascimento, despertar e morte na Lua cheia de maio. O ano é incerto: a tradição Theravada conta a morte "
+             "do Buda em 544 ou 543 a.C., e muitos historiadores hoje preferem por volta de 400 a.C."),
+    "nowruz": ("O céu de então: em 15 de março de 1079, o sultão Malik Shah adotou o calendário Jalali, preparado por uma comissão de astrônomos da qual fazia parte "
+               "o poeta e matemático Omar Khayyam. Nele o ano começa no equinócio de março, como no calendário oficial do Irã de hoje, que descende dele."),
+    "diwali": ("O céu de então: a astrologia da Índia conta o zodíaco pelas estrelas (sideral), e a ocidental pelas estações (tropical). Calculando com o PyEphem, a estrela Spica, "
+               "que ancora o zodíaco sideral de Lahiri, ficava exatamente no começo de Libra tropical por volta do ano 285: os dois zodíacos coincidiam. "
+               "Nessa época, o Sol em Tula, onde a tradição o considera mais fraco, era o Sol logo depois do equinócio de setembro, quando no norte as noites passam a ser "
+               "mais longas que os dias. Hoje, pela precessão, os dois zodíacos estão separados por uns 24 graus."),
 }
-CEU_DINAMICO = {"inocentes", "natal", "pascoa"}  # aprovadas por Luís em 19/12/2026: homilia sem ano fixo + céu do ano calculado + céu de então
+CEU_DINAMICO = set(CEU_DE_ENTAO)  # aprovado por Luís em 19/12/2026 ("Quero", "Estender"): toda homilia com céu do ano calculado + céu de então
+CEU_SIDERAL = {"gita", "diwali", "buda"}  # tradições da Índia: signo sideral também
 
 
 HOMILIA_REGRAS = [  # (área, pedaço do título ou do uid, começo da data, chave em textos/homilias/homilias.json), aprovadas por Luís em 18/12/2026.
     # Cada texto cita o céu daquele ano, então vale só para a data em que foi escrito.
     ("chines", "Dongzhi", "2026-12-21", "tao"), ("judaico", "Tu BiShvat", "2027-01-23", "genesis"), ("judaico", "Pessach", "2027-04-22", "exodo"),
     ("islamico", "Laylat al-Qadr", "2027-03", "alcorao"), ("maia", "maia-8batz-", "2027-03-09", "popolvuh"), ("budista", "Vesak", "2027-05-20", "buda"),
-    ("persa", "persa-nowruz-2027", "2027-03", "nowruz"), ("hindu", "Diwali, a festa das luzes", "2027-10", "diwali")]  # festas aprovadas em 19/12/2026
+    ("persa", "persa-nowruz-", "2027-03", "nowruz"), ("hindu", "Diwali, a festa das luzes", "2027-10", "diwali")]  # festas aprovadas em 19/12/2026
 
 
 def com_homilia(aid, eventos):
-    """Põe a homilia em camadas na descrição dos eventos que têm uma (antes da linha Base, se houver)."""
+    """Põe a homilia em camadas na descrição dos eventos que têm uma (antes da linha Base, se houver).
+    Homilia dinâmica (CEU_DINAMICO) vale todo ano e ganha o céu daquele ano e o céu de então; as outras só na data em que foram escritas."""
     regras = [(trecho, data, chave) for a, trecho, data, chave in HOMILIA_REGRAS if a == aid and HOMILIAS.get(chave)]
     if not regras:
         return eventos
     for e in eventos:
         for trecho, data, chave in regras:
-            if ((trecho in e.get("titulo", "") or e.get("uid", "").startswith(trecho)) and e.get("inicio", "").startswith(data)
+            ini = e.get("inicio", "")
+            if ((trecho in e.get("titulo", "") or e.get("uid", "").startswith(trecho)) and (chave in CEU_DINAMICO or ini.startswith(data))
                     and "Homilia:" not in e.get("descricao", "")):
                 d, hom = e.get("descricao", ""), HOMILIAS[chave]
+                if chave in CEU_DINAMICO:
+                    hom += "\n\n" + ceu_do_ano(date.fromisoformat(ini[:10]), chave in CEU_SIDERAL) + "\n\n" + CEU_DE_ENTAO[chave]
                 i = d.rfind("\n\nBase:")
                 e["descricao"] = (d[:i] + "\n\n" + hom + d[i:]) if i >= 0 else (d + "\n\n" + hom).strip()
     return eventos
