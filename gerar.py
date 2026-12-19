@@ -1964,9 +1964,11 @@ def area_liturgia(reg):
     out = []
     def add(d, titulo, texto, chave, base="cômputo da Páscoa (dateutil), regra do Concílio de Niceia."):
         if INI <= d <= FIM_ANO:
-            hom = HOMILIAS.get(chave.replace("-br", "")) if d.year <= 2027 else None  # os textos citam o céu de 2026 e 2027
+            hom = HOMILIAS.get(chave.replace("-br", "")) if d.year <= 2027 or chave in CEU_DINAMICO else None  # textos fixos citam o céu de 2026 e 2027
             if hom:
                 texto += "\n\n" + hom
+            if chave in CEU_DINAMICO:
+                texto += "\n\n" + ceu_do_ano(d) + "\n\n" + CEU_DE_ENTAO[chave]
             out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
     BASE_BR = ("datas do calendário litúrgico católico no Brasil, conferidas no GCatholic (2026 a 2028); "
                "idade de cada festa: Enciclopédia Católica (New Advent) e Vatican News.")
@@ -2366,10 +2368,45 @@ def com_emoji(eventos, emoji):
     return [e if e.get("eco") else dict(e, titulo=f"{emoji} {e['titulo']}") for e in eventos]
 
 
+SIGNOS = ["Áries", "Touro", "Gêmeos", "Câncer", "Leão", "Virgem", "Libra", "Escorpião", "Sagitário", "Capricórnio", "Aquário", "Peixes"]
+
+
+def ceu_do_ano(d):
+    """O céu da noite do dia d, calculado todo ano: fase e brilho da Lua às 21h e o signo tropical do Sol."""
+    t = ephem.Date(datetime(d.year, d.month, d.day, 21, tzinfo=TZ).astimezone(timezone.utc))
+    lua = ephem.Moon(t)
+    ilum = round(lua.phase)
+    cresce = ephem.next_full_moon(t) < ephem.next_new_moon(t)
+    fase = "cheia" if ilum >= 97 else "nova" if ilum <= 3 else ("crescente" if cresce else "minguante")
+    signo = SIGNOS[int(lon_sol(t) // 30) % 12]
+    return (f"O céu deste ano: na noite de {d:%d/%m/%Y}, a Lua está {fase}, com {ilum}% do disco iluminado, "
+            f"e o Sol está em {signo} no zodíaco tropical (calculado pela Agenda com PyEphem).")
+
+
+# O céu de quando o fato teria acontecido, nos casos em que a data permite um cálculo. Datas de eclipses: catálogo da NASA
+# (Espenak e Meeus); conjunção de 7 a.C. e posição do equinócio: calculadas com PyEphem.
+CEU_DE_ENTAO = {
+    "inocentes": ("O céu de então: Flávio Josefo conta (Antiguidades Judaicas, livro 17) que houve um eclipse da Lua pouco antes da morte de Herodes, "
+                  "e é esse eclipse que os historiadores usam para datar o rei e, com ele, a infância de Jesus. Há dois candidatos no catálogo de eclipses da NASA: "
+                  "um parcial em 13 de março de 4 a.C., a data mais aceita, e um total em 10 de janeiro de 1 a.C. "
+                  "A matança dos meninos, se aconteceu, foi antes desse eclipse."),
+    "natal": ("O céu de então: em 7 a.C., Júpiter e Saturno passaram três vezes a cerca de um grau um do outro, em 29 de maio, 1º de outubro e 6 de dezembro, "
+              "na constelação de Peixes. Kepler propôs no século 17 que essa conjunção tripla fosse a estrela dos magos; é a hipótese mais conhecida, "
+              "ao lado de um cometa ou de uma nova, e nenhuma está provada. Pela precessão do eixo da Terra, foi também nessa época que o ponto do equinócio de março "
+              "saiu da constelação de Áries e entrou na de Peixes, onde ainda está: a chamada Era de Peixes, que Carl Jung ligou ao peixe como símbolo cristão."),
+    "pascoa": ("O céu de então: os evangelhos põem a crucificação perto da Páscoa judaica, que cai na Lua cheia, e os astrônomos calcularam as datas possíveis. "
+               "As mais citadas são 7 de abril do ano 30 e 3 de abril do ano 33. Em 3 de abril de 33 houve um eclipse parcial da Lua (catálogo da NASA), "
+               "e Colin Humphreys e Graeme Waddington (Nature, 1983) calcularam que a Lua teria nascido em Jerusalém ainda eclipsada, avermelhada, "
+               "o que eles ligam à Lua em sangue citada por Pedro em Atos 2,20. É hipótese, discutida entre historiadores."),
+}
+CEU_DINAMICO = {"inocentes", "natal", "pascoa"}  # aprovadas por Luís em 19/12/2026: homilia sem ano fixo + céu do ano calculado + céu de então
+
+
 HOMILIA_REGRAS = [  # (área, pedaço do título ou do uid, começo da data, chave em textos/homilias/homilias.json), aprovadas por Luís em 18/12/2026.
     # Cada texto cita o céu daquele ano, então vale só para a data em que foi escrito.
     ("chines", "Dongzhi", "2026-12-21", "tao"), ("judaico", "Tu BiShvat", "2027-01-23", "genesis"), ("judaico", "Pessach", "2027-04-22", "exodo"),
-    ("islamico", "Laylat al-Qadr", "2027-03", "alcorao"), ("maia", "maia-8batz-", "2027-03-09", "popolvuh"), ("budista", "Vesak", "2027-05-20", "buda")]
+    ("islamico", "Laylat al-Qadr", "2027-03", "alcorao"), ("maia", "maia-8batz-", "2027-03-09", "popolvuh"), ("budista", "Vesak", "2027-05-20", "buda"),
+    ("persa", "persa-nowruz-2027", "2027-03", "nowruz"), ("hindu", "Diwali, a festa das luzes", "2027-10", "diwali")]  # festas aprovadas em 19/12/2026
 
 
 def com_homilia(aid, eventos):
