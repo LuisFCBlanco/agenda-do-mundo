@@ -1,425 +1,5 @@
 [
  {
-  "area": "esporte",
-  "titulo": "Hadjar faz a primeira pole da carreira em Abu Dhabi",
-  "data": "2026-12-05",
-  "hora": "11:00",
-  "duracao_min": 60,
-  "descricao": "O francês Isack Hadjar, da Red Bull, colocou o carro na frente pela primeira vez na Fórmula 1, no circuito de Yas Marina, à frente de Antonelli e Russell. Entre os brasileiros, Bortoleto larga em 16º, depois de uma falha mecânica, e Rafael Câmara em 18º.",
-  "confianca": "agenda",
-  "fonte": "AFP, via O Tempo, 5 de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Edison faz uma máquina repetir a voz (1877)",
-  "data": "2026-12-06",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um cilindro com folha de estanho, uma agulha, uma manivela e, de repente, a máquina devolve os versos infantis que Thomas Edison tinha acabado de dizer. Em 6 de dezembro de 1877, na oficina de Menlo Park, o fonógrafo montado pelo mecânico John Kruesi funcionou. A voz fazia um diafragma vibrar, a agulha marcava a vibração em sulcos, e ao passar de novo pelo sulco ela movia o diafragma e refazia o som.",
-  "confianca": "agenda",
-  "fonte": "Thomas A. Edison Papers, Rutgers University; Library of Congress, History of the Cylinder Phonograph"
- },
- {
-  "area": "esporte",
-  "titulo": "Verstappen vence em Abu Dhabi na penúltima volta",
-  "data": "2026-12-06",
-  "hora": "10:00",
-  "duracao_min": 120,
-  "descricao": "A temporada acabou com ultrapassagem: Max Verstappen passou Oscar Piastri na penúltima volta em Yas Marina, com Kimi Antonelli, já campeão, em terceiro. Gabriel Bortoleto abandonou por falha hidráulica na segunda parada, e Rafael Câmara chegou em 15º, o melhor resultado dele em quatro corridas na categoria.",
-  "confianca": "agenda",
-  "fonte": "Mais Goiás, 6 de dezembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Palmeiras é penta da Copa do Brasil",
-  "data": "2026-12-06",
-  "hora": "16:00",
-  "duracao_min": 150,
-  "descricao": "Festa alviverde no Mané Garrincha: 2 a 1 no Grêmio, na primeira final em jogo único da competição. Flaco López, de pênalti, e Arias marcaram no primeiro tempo; Wallace descontou de cabeça na etapa final, e Vitor Roque ainda foi expulso antes do apito.",
-  "confianca": "agenda",
-  "fonte": "Metrópoles, 6 de dezembro de 2026 (atualizado em 7)"
- },
- {
-  "area": "dias",
-  "titulo": "Dia da Aviação Civil Internacional",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O avião que cruza o céu agora segue regras combinadas entre países: altitude, idioma do rádio, sinais da pista. Em 7 de dezembro de 1944, em Chicago, foi assinada a convenção que criou a base para a Organização da Aviação Civil Internacional, a OACI. A ONU reconheceu a data em 1996.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/51/33; OACI, International Civil Aviation Day"
- },
- {
-  "area": "historia",
-  "titulo": "A Terra vira uma bolinha azul na foto da Apollo 17 (1972)",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A imagem do planeta inteiro, redondo e iluminado, que aparece em camiseta e livro escolar, foi tirada em 7 de dezembro de 1972 pela tripulação da Apollo 17, horas depois da decolagem. Com o Sol às costas da nave, o disco apareceu todo aceso, com a África e a calota da Antártida visíveis. Foi a última viagem tripulada em que alguém pisou na Lua.",
-  "confianca": "agenda",
-  "fonte": "NASA, Apollo 17 Mission Overview e imagem AS17-148-22727"
- },
- {
-  "area": "materiais",
-  "titulo": "Patente da baquelite, o plástico que não derrete (1909)",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Aquele telefone preto e pesado da casa dos avós, o cabo de panela que não esquenta: muito disso era baquelite. Em 7 de dezembro de 1909, Leo Baekeland recebeu a patente do processo que cozinhava fenol e formaldeído sob calor e pressão. As moléculas se amarram numa rede tridimensional única, por isso a peça endurece de vez e não volta a amolecer.",
-  "confianca": "agenda",
-  "fonte": "US Patent 942,699, L. H. Baekeland, 7 de dezembro de 1909; American Chemical Society, National Historic Chemical Landmarks"
- },
- {
-  "area": "materiais",
-  "titulo": "Chuva derruba a venda de cimento em novembro",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Obra coberta de lona e betoneira parada: as fábricas venderam 5,3 milhões de toneladas de cimento em novembro, 4,4% menos que um ano antes. O sindicato do setor culpa a chuva prolongada, que interrompe concretagem, e o juro alto, que encarece o crédito imobiliário e faz construtora adiar lançamento. De janeiro a novembro foram 62 milhões de toneladas, quase o mesmo de 2025.",
-  "confianca": "agenda",
-  "fonte": "SNIC, resultados de novembro de 2026, via Agência iNFRA, 7 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Boletim Focus antes da semana do Copom",
-  "data": "2026-12-07",
-  "hora": "08:25",
-  "duracao_min": 30,
-  "descricao": "Às 8h25 de segunda o Banco Central publicou a pesquisa com bancos e consultorias, a última antes da reunião do Copom e a primeira depois da semana em que o PIB veio negativo. É o retrato do que o mercado esperava de inflação, juros e dólar quando os diretores se sentaram para decidir.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil, Relatório Focus; agenda Safras & Mercado de 7 a 11 de dezembro de 2026"
- },
- {
-  "area": "dias",
-  "titulo": "Dia da Justiça",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Fórum fechado e prazo processual parado: o 8 de dezembro é feriado no Judiciário. A data está na Lei 1.408, de 1951, e coincide com o dia de Nossa Senhora da Conceição, feriado municipal em várias cidades. Quem tem audiência ou protocolo para a semana precisa contar com isso.",
-  "confianca": "agenda",
-  "fonte": "Lei nº 1.408, de 9 de agosto de 1951"
- },
- {
-  "area": "historia",
-  "titulo": "Sonda Galileo pega impulso na Terra a caminho de Júpiter (1990)",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Para chegar a Júpiter, a Galileo voltou para casa. Em 8 de dezembro de 1990, a sonda passou a menos de mil quilômetros da Terra e saiu mais rápida do que entrou: a gravidade de um planeta em movimento pode ceder um pouco de velocidade a quem passa perto, sem gastar combustível. Foram necessárias uma passagem por Vênus e duas pela Terra até a chegada, em 1995.",
-  "confianca": "agenda",
-  "fonte": "NASA Jet Propulsion Laboratory, Galileo mission timeline"
- },
- {
-  "area": "materiais",
-  "titulo": "Os plásticos que conduzem eletricidade viram aula de Nobel (2000)",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Fio de luz é encapado de plástico justamente porque plástico isola. Em 8 de dezembro de 2000, em Estocolmo, Alan Heeger, Alan MacDiarmid e Hideki Shirakawa deram suas conferências Nobel mostrando a exceção: o poliacetileno dopado com iodo passa a conduzir, porque elétrons ganham caminho livre ao longo da cadeia de carbonos. Dessa família saíram telas orgânicas e camadas antiestáticas.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Prêmio de Química 2000, conferências de 8 de dezembro de 2000"
- },
- {
-  "area": "telas",
-  "titulo": "Only Murders in the Building leva o crime para Londres",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O trio de vizinhos podcasters de Steve Martin, Martin Short e Selena Gomez troca o prédio de Nova York por Londres na sexta temporada. Chegam dois episódios ao Disney+, e os seguintes saem às terças.",
-  "confianca": "agenda",
-  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
- },
- {
-  "area": "investidor",
-  "titulo": "Comércio quase não sai do lugar em outubro",
-  "data": "2026-12-08",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Mercado cheio, loja de móvel vazia: as vendas no varejo subiram só 0,1% de setembro para outubro. Sete das oito atividades caíram, e quem segurou o número foram supermercados, comida e bebida, com alta de 1,1%. Móveis e eletrodomésticos ficaram 13,6% abaixo de um ano antes, o tipo de compra que depende de crédito. No ano, o varejo cresce 1,7%.",
-  "confianca": "agenda",
-  "fonte": "IBGE, Pesquisa Mensal de Comércio, 8 de dezembro de 2026, via Agência Gov"
- },
- {
-  "area": "dias",
-  "titulo": "Dia de memória das vítimas de genocídio",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Neste dia, em 1948, a ONU aprovou a Convenção para a Prevenção e a Repressão do Crime de Genocídio, um ano depois dos julgamentos que expuseram a escala do Holocausto. A palavra era nova, criada pelo jurista Raphael Lemkin para nomear a tentativa de destruir um povo. A data lembra as vítimas e a obrigação de agir antes.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/69/323"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Internacional contra a Corrupção",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Obra parada, merenda que não chega, remédio em falta no posto: é onde o desvio aparece para quem não lê processo. A data marca a assinatura, em 2003, em Mérida, no México, da Convenção da ONU contra a Corrupção, da qual o Brasil faz parte.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/58/4; Decreto nº 5.687/2006"
- },
- {
-  "area": "historia",
-  "titulo": "A demonstração que mostrou o mouse ao mundo (1968)",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma plateia em San Francisco viu um homem mexer numa caixinha sobre a mesa e um ponto se mover na tela. Em 9 de dezembro de 1968, Douglas Engelbart apresentou de uma vez o mouse, as janelas, os links entre textos, a edição a quatro mãos e a videoconferência, ligados a um computador a dezenas de quilômetros dali. Quase tudo só chegou às casas décadas depois.",
-  "confianca": "agenda",
-  "fonte": "SRI International e Doug Engelbart Institute, registro da demonstração de 9 de dezembro de 1968"
- },
- {
-  "area": "telas",
-  "titulo": "Rauls: série brasileira sobre golpe virtual na Netflix",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem nunca recebeu mensagem pedindo um Pix urgente? Rauls acompanha Biel, que entra no mundo dos golpes pela internet para melhorar as finanças da família.",
-  "confianca": "agenda",
-  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
- },
- {
-  "area": "telas",
-  "titulo": "Maxton Hall chega à temporada final no Prime Video",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Ruby tenta provar que é inocente depois de ser suspensa, com a vaga em Oxford por um fio. É a terceira e última temporada do romance alemão de colégio de elite, com Harriet Herbig-Matten e Damian Hardung.",
-  "confianca": "agenda",
-  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
- },
- {
-  "area": "esporte",
-  "titulo": "Palmeiras vence o Toluca em Doha",
-  "data": "2026-12-09",
-  "hora": "14:00",
-  "duracao_min": 120,
-  "descricao": "Quarta à tarde de TV ligada no trabalho: 2 a 1 sobre o time mexicano, com gols de Flaco López no primeiro tempo e Ramon Sosa no segundo. Nicolás Castro fez o do Toluca. A vitória levou o Palmeiras à semifinal contra o Mamelodi Sundowns, da África do Sul.",
-  "confianca": "agenda",
-  "fonte": "Agência Brasil, 9 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Juros sobem nos Estados Unidos para até 4,25%",
-  "data": "2026-12-09",
-  "hora": "16:00",
-  "duracao_min": 30,
-  "descricao": "Por unanimidade, o banco central americano subiu a taxa em 0,25 ponto, para a faixa de 4% a 4,25% ao ano, porque os sinais de inflação ficaram mais fortes desde outubro. As projeções indicam mais aperto até o fim de 2027. Juro maior lá puxa dinheiro para títulos americanos e costuma encarecer o dólar aqui.",
-  "confianca": "agenda",
-  "fonte": "Federal Reserve, decisão de 9 de dezembro de 2026, via InfoMoney"
- },
- {
-  "area": "investidor",
-  "titulo": "Copom mantém a Selic em 13,75% ao ano",
-  "data": "2026-12-09",
-  "hora": "18:30",
-  "duracao_min": 30,
-  "descricao": "Prestação, cartão e rendimento da renda fixa ficam como estavam: a taxa segue em 13,75%, por decisão unânime, na última reunião do ano. O comunicado citou a guerra no Oriente Médio, que pressiona o petróleo, e os juros mais altos nas economias ricas; aqui dentro, vê a atividade perdendo força e o emprego começando a esfriar. A próxima reunião é em 26 e 27 de janeiro.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil, decisão de 9 de dezembro de 2026, via O Tempo"
- },
- {
-  "area": "dias",
-  "titulo": "Dia dos Direitos Humanos",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 10 de dezembro de 1948, em Paris, a Assembleia Geral da ONU proclamou a Declaração Universal dos Direitos Humanos: trinta artigos sobre vida, liberdade, julgamento justo, trabalho, escola e voto. Foi escrita logo depois da Segunda Guerra, para dizer que esses direitos não dependem da boa vontade de cada governo.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução 217 A (III) e 423 (V)"
- },
- {
-  "area": "economia",
-  "titulo": "Dólar salta para R$ 5,78 com pacote fiscal enfraquecido",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A placa da casa de câmbio mudou de patamar num dia: o dólar subiu 1,69%, para R$ 5,782. O Senado aprovou a emenda com mudanças que reduziram o corte de gastos (nas emendas parlamentares, a tesoura caiu de 30% para 10%), e lá fora a moeda americana se fortaleceu no mundo todo depois do dado de inflação dos EUA. No dia seguinte, recuou para R$ 5,75.",
-  "confianca": "agenda",
-  "fonte": "InfoMoney, fechamentos de 10 e 11 de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Entregues os primeiros prêmios Nobel (1901)",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No quinto aniversário da morte de Alfred Nobel, em 10 de dezembro de 1901, Wilhelm Röntgen recebeu o primeiro prêmio de Física pela descoberta dos raios X. A data virou ritual: é nela que os premiados do ano recebem as medalhas. Em 2026, entre eles estão Francis Halzen, na Física, pelo observatório de neutrinos IceCube na Antártida, e Henri Kagan e Kenso Soai, na Química.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, nobelprize.org; NC News, 13 de outubro de 2026, premiados de 2026"
- },
- {
-  "area": "materiais",
-  "titulo": "O transistor ganha o Nobel de Física (1956)",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Dentro do celular há bilhões de interruptores descendentes de uma peça feita com germânio. Em 10 de dezembro de 1956, William Shockley, John Bardeen e Walter Brattain receberam o Nobel pelo estudo dos semicondutores e pela descoberta do efeito transistor. Pequenas impurezas no cristal decidem por onde a corrente passa, e um sinal fraco passa a comandar um forte, sem válvula nem filamento aquecido.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Prêmio de Física 1956"
- },
- {
-  "area": "telas",
-  "titulo": "Talismã: mãe, filha e um concurso de talentos",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma dançarina pouco reconhecida pega a estrada do Rio ao Rio Grande do Sul com a filha de 6 anos, depois do infarto do pai. Quando a menina brilha num concurso infantil, as frustrações da mãe vêm à tona. Direção de Thaís Fujinaga, com Fernanda Chicolet e Stepan Nercessian.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
- },
- {
-  "area": "telas",
-  "titulo": "A Última Praia: um pastor contra o resort",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Sardenha, um pastor se recusa a vender a terra a um grupo que quer erguer um resort de luxo, e o povoado racha entre quem quer emprego e quem quer a praia como está. Riccardo Milani dirige a comédia inspirada em história real.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, 30 de novembro de 2026; Showmetech, 23 de novembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "O Sertão das Nossas Memórias, de Lúcia Murat",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O documentário percorre cerca de 2 mil quilômetros do Rio ao sertão da Bahia com sobreviventes que relatam um massacre da ditadura militar, no qual morreram Carlos Lamarca e José Campos Barreto. Comunidades da região homenageiam as vítimas todos os anos.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
- },
- {
-  "area": "telas",
-  "titulo": "Sobre Memória e Esquecimento: três mulheres atrás de respostas",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma vala comum dos anos 1970 num cemitério de São Paulo, um massacre policial dos anos 2000 e um laboratório forense ameaçado de fechar se cruzam no documentário de Ricardo Martensen. É sobre o trabalho de dar nome a ossos.",
-  "confianca": "agenda",
-  "fonte": "Ingresso.com, 30 de novembro de 2026; AdoroCinema, agenda de dezembro"
- },
- {
-  "area": "investidor",
-  "titulo": "Setor de serviços encolhe 0,3% em outubro",
-  "data": "2026-12-10",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Salão, frete, aplicativo e escritório movimentaram menos: o volume de serviços caiu 0,3% de setembro para outubro e ficou 1,3% abaixo de outubro de 2025, que teve dois dias úteis a mais. É o setor de maior peso na economia. No ano, ainda cresce 1,2%.",
-  "confianca": "agenda",
-  "fonte": "IBGE, Pesquisa Mensal de Serviços, 10 de dezembro de 2026, via Agência Gov"
- },
- {
-  "area": "agro",
-  "titulo": "EUA mantêm previsão de safra recorde de soja no Brasil",
-  "data": "2026-12-10",
-  "hora": "14:00",
-  "duracao_min": 30,
-  "descricao": "O relatório mensal do Departamento de Agricultura americano repetiu a aposta para o campo brasileiro: 186 milhões de toneladas de soja em 2026/27, contra 180,5 milhões no ciclo anterior, e 141 milhões de milho, abaixo dos 144,5 milhões do ano passado. Soja farta segura o preço do óleo e da ração; milho mais curto pesa na conta de quem cria frango e porco.",
-  "confianca": "agenda",
-  "fonte": "USDA, relatório WASDE de 10 de dezembro de 2026, via Reuters e CNN Brasil"
- },
- {
-  "area": "agro",
-  "titulo": "Tomate dispara 43% num mês",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O quilo na banca fez muita gente trocar a salada: o tomate subiu 43,36% em novembro e acumula 172% no ano. Segundo o IBGE, o clima atrasou a maturação e reduziu a oferta, e fruto que não amadurece não chega à feira. Cebola (18,4%) e carnes (3,5%) também subiram; leite longa vida e café moído baratearam um pouco.",
-  "confianca": "agenda",
-  "fonte": "IBGE, IPCA de novembro de 2026, divulgado em 11 de dezembro"
- },
- {
-  "area": "agro",
-  "titulo": "Diesel e gasolina cedem, gás de cozinha sobe",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No posto, a placa do diesel S-10 baixou para R$ 7,11 na média do país, contra R$ 7,19 na semana anterior, e a gasolina passou de R$ 6,47 para R$ 6,46. O botijão de 13 kg foi na direção contrária, para R$ 115,62. O diesel é o que mais interessa à feira: ele move o caminhão que traz a comida.",
-  "confianca": "agenda",
-  "fonte": "ANP, levantamento de preços da semana de 6 a 12 de dezembro de 2026, via Times Brasil e Canal Rural"
- },
- {
-  "area": "agro",
-  "titulo": "Boi e milho recuam na semana, soja sobe",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na porteira, a arroba do boi fechou a sexta em R$ 395, 0,6% abaixo da semana anterior, e a saca de milho em R$ 66,36, queda de 1,3%. A soja no porto de Paranaguá foi a R$ 166,59, alta de 0,7%. Milho mais barato alivia a ração de ave e porco; o boi nesse nível mantém a carne cara no açougue.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, fechamento de 11 de dezembro de 2026, via Canal Rural e SpaceMoney"
- },
- {
-  "area": "agro",
-  "titulo": "Café arábica se segura em R$ 1.656 e o robusta perde força",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O cafezinho ainda não tem motivo para grande mudança: a saca de arábica fechou a sexta em R$ 1.656,52, praticamente parada no mês. A de robusta, muito usada nos blends de mercado, caiu para R$ 815,59 e já recua 6,9% em dezembro. O açúcar cristal subiu para R$ 135,46 a saca de 50 kg.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicadores de 11 de dezembro de 2026, via Notícias Agrícolas e Brasil 61"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Internacional das Montanhas",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A água da torneira de muita gente começa num morro: é nas serras que a umidade sobe, esfria, vira chuva e alimenta as nascentes. A serra da Mantiqueira, por exemplo, abastece o sistema Cantareira. A ONU criou o dia para lembrar que proteger encosta é proteger rio.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/57/245; FAO, International Mountain Day"
- },
- {
-  "area": "energia",
-  "titulo": "Cantareira chega a 67%, contra 20% um ano atrás",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Represa com água na altura da vegetação, onde há um ano se via barranco: o sistema que abastece boa parte da Grande São Paulo marcou 67,06% na sexta, 4 pontos a mais em uma semana. Na mesma data de 2025 estava em 20,06%. As chuvas seguidas encharcaram as bacias, e solo úmido manda mais água para o reservatório.",
-  "confianca": "agenda",
-  "fonte": "Nível Água São Paulo, leitura de 11 de dezembro de 2026 (dados de Sabesp)"
- },
- {
-  "area": "historia",
-  "titulo": "O Protocolo de Kyoto é adotado (1997)",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Depois de uma negociação que virou a noite no Japão, os países aprovaram em 11 de dezembro de 1997 o primeiro acordo com metas obrigatórias de corte de gases de efeito estufa, voltado às nações industrializadas. A lógica era que quem mais tinha emitido desde a Revolução Industrial começasse primeiro. O acordo entrou em vigor em 2005 e abriu caminho para o de Paris, em 2015.",
-  "confianca": "agenda",
-  "fonte": "UNFCCC, secretaria da Convenção do Clima, histórico do Protocolo de Kyoto"
- },
- {
-  "area": "materiais",
-  "titulo": "Onnes conta em Estocolmo que a resistência sumiu (1913)",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um fio em que a corrente corre sem perder nada parecia impossível. Em 11 de dezembro de 1913, Heike Kamerlingh Onnes fez sua conferência Nobel sobre a matéria perto do zero absoluto: depois de liquefazer o hélio, ele viu a resistência elétrica do mercúrio desaparecer por volta de 4,2 kelvin. Essa supercondutividade é o que mantém os ímãs das máquinas de ressonância magnética.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Prêmio de Física 1913, conferência de 11 de dezembro"
- },
- {
-  "area": "telas",
-  "titulo": "Série sobre Justin Timberlake na Apple TV",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quatro partes de arquivo e entrevistas repassam três décadas de carreira, do grupo de adolescentes aos palcos solo. A direção é de Fisher Stevens.",
-  "confianca": "agenda",
-  "fonte": "Terra e O Tempo, 30 de novembro de 2026, lançamentos de dezembro"
- },
- {
-  "area": "investidor",
-  "titulo": "Inflação de novembro: 0,36%, com o tomate na frente",
-  "data": "2026-12-11",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Quem passou pela banca já sabia: a alimentação puxou o mês, com a maior alta do grupo desde abril de 2022. O IPCA foi de 0,36%, contra 0,14% em outubro, e chegou a 4,82% em 12 meses, acima do teto de 4,5% da meta. Passagem aérea (menos 9,57%) e gasolina (menos 0,65%) ajudaram a segurar o índice.",
-  "confianca": "agenda",
-  "fonte": "IBGE, IPCA de novembro de 2026, divulgado em 11 de dezembro"
- },
- {
   "area": "dias",
   "titulo": "Dia da Cobertura Universal de Saúde",
   "data": "2026-12-12",
@@ -438,6 +18,16 @@
   "descricao": "Alguns países prometem ficar fora das guerras dos outros e, por isso, costumam sediar conversas entre inimigos. A ONU marcou 12 de dezembro, data em que reconheceu em 1995 a neutralidade permanente do Turcomenistão, para falar de mediação e diplomacia preventiva.",
   "confianca": "agenda",
   "fonte": "Nações Unidas, resolução A/RES/71/275"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Palmeiras cai nos pênaltis para o Mamelodi Sundowns",
+  "data": "2026-12-12",
+  "hora": "14:00",
+  "duracao_min": 120,
+  "descricao": "Noite de sábado em Doha e um grito preso: 0 a 0 com o campeão africano e derrota por 5 a 4 nas cobranças. Quem vai encarar o PSG na final de quarta é o time sul-africano.",
+  "confianca": "agenda",
+  "fonte": "Jogos Futebol, ficha de Palmeiras x Mamelodi Sundowns, 12 de dezembro de 2026"
  },
  {
   "area": "historia",
@@ -460,16 +50,6 @@
   "fonte": "Nobel Prize Outreach, Prêmio de Química 1963, conferências de 12 de dezembro"
  },
  {
-  "area": "esporte",
-  "titulo": "Palmeiras cai nos pênaltis para o Mamelodi Sundowns",
-  "data": "2026-12-12",
-  "hora": "14:00",
-  "duracao_min": 120,
-  "descricao": "Noite de sábado em Doha e um grito preso: 0 a 0 com o campeão africano e derrota por 5 a 4 nas cobranças. Quem vai encarar o PSG na final de quarta é o time sul-africano.",
-  "confianca": "agenda",
-  "fonte": "Jogos Futebol, ficha de Palmeiras x Mamelodi Sundowns, 12 de dezembro de 2026"
- },
- {
   "area": "dias",
   "titulo": "Dia Nacional do Forró",
   "data": "2026-12-13",
@@ -488,16 +68,6 @@
   "descricao": "Formaturas e navios embandeirados nas bases navais marcam o aniversário do almirante Tamandaré, patrono da Marinha, nascido em Rio Grande (RS) em 13 de dezembro de 1807. A carreira dele atravessou as guerras da Independência e a do Paraguai.",
   "confianca": "agenda",
   "fonte": "Marinha do Brasil, biografia do Almirante Joaquim Marques Lisboa"
- },
- {
-  "area": "historia",
-  "titulo": "Tasman avista a Nova Zelândia (1642)",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Do convés, o que os marinheiros de Abel Tasman viram em 13 de dezembro de 1642 foi uma terra alta e montanhosa saindo do mar: a costa oeste da Ilha Sul. Foi o primeiro registro europeu da Nova Zelândia, onde os maoris já viviam havia séculos. O nome europeu veio depois, da província holandesa da Zelândia.",
-  "confianca": "agenda",
-  "fonte": "Te Ara, Encyclopedia of New Zealand, verbete European discovery of New Zealand"
  },
  {
   "area": "esporte",
@@ -530,6 +100,26 @@
   "fonte": "FIVB, tabela do Mundial de Clubes, via Itatiaia, Gazeta Web e Lance!, 7 a 12 de dezembro de 2026"
  },
  {
+  "area": "historia",
+  "titulo": "Tasman avista a Nova Zelândia (1642)",
+  "data": "2026-12-13",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Do convés, o que os marinheiros de Abel Tasman viram em 13 de dezembro de 1642 foi uma terra alta e montanhosa saindo do mar: a costa oeste da Ilha Sul. Foi o primeiro registro europeu da Nova Zelândia, onde os maoris já viviam havia séculos. O nome europeu veio depois, da província holandesa da Zelândia.",
+  "confianca": "agenda",
+  "fonte": "Te Ara, Encyclopedia of New Zealand, verbete European discovery of New Zealand"
+ },
+ {
+  "area": "agro",
+  "titulo": "Soja sobe 0,8% para R$ 142,65 e frango vivo cai 3,8% na semana",
+  "data": "2026-12-14",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na semana de 7 a 13 de dezembro, o produtor de soja recebeu em média R$ 142,65 por saca de 60 kg, alta de 0,80%, com Chicago praticamente parada a US$ 12,65 o bushel; o dólar médio subiu de R$ 5,60 para R$ 5,72, o que sustentou o preço em reais. Na mesa, a carne suína subiu 2,0% nas granjas e no atacado, enquanto o frango vivo recuou 3,8%. O etanol hidratado ficou em R$ 2,98 o litro (+0,57%).",
+  "confianca": "agenda",
+  "fonte": "Conab, acompanhamento de safra 7 a 13/12/2026, desempenho de mercado (14 de dezembro de 2026)"
+ },
+ {
   "area": "dias",
   "titulo": "Dia Nacional do Ministério Público",
   "data": "2026-12-14",
@@ -560,6 +150,26 @@
   "fonte": "Banco Central do Brasil, Relatório Focus; agenda Safras & Mercado, 11 de dezembro de 2026"
  },
  {
+  "area": "agro",
+  "titulo": "Conab e IBGE atualizam o tamanho da safra",
+  "data": "2026-12-15",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Às 9h saem duas contas do que o campo deve colher: a da Conab para 2026/27 e a do IBGE, com o segundo prognóstico para 2027. Em novembro a Conab falava em 366 milhões de toneladas de grãos, um recorde. Safra grande ajuda a segurar o preço do arroz à ração.",
+  "confianca": "agenda",
+  "fonte": "Conab e IBGE (LSPA), via agenda Safras & Mercado, 11 de dezembro de 2026"
+ },
+ {
+  "area": "agro",
+  "titulo": "IBGE conta quanto boi, frango, leite e ovo o país produziu",
+  "data": "2026-12-15",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "A bandeja do açougue e a cartela de ovos entram na estatística: às 9h saem as pesquisas trimestrais de abate de animais, leite, couro e ovos. Elas mostram se houve mais ou menos produto para vender, o que ajuda a explicar o preço.",
+  "confianca": "agenda",
+  "fonte": "IBGE, Pesquisas Trimestrais da Pecuária; agenda Safras & Mercado, 11 de dezembro de 2026"
+ },
+ {
   "area": "dias",
   "titulo": "Dia Nacional do Arquiteto e Urbanista",
   "data": "2026-12-15",
@@ -568,6 +178,16 @@
   "descricao": "A sombra de uma marquise, a calçada que dá para andar, a janela que ventila: tudo isso é projeto. A data é o aniversário de Oscar Niemeyer, nascido no Rio em 1907, autor dos palácios de Brasília.",
   "confianca": "agenda",
   "fonte": "Lei nº 13.627, de 16 de janeiro de 2018"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Brasileiros estreiam no Mundial de vôlei na Polônia",
+  "data": "2026-12-15",
+  "hora": "12:00",
+  "duracao_min": 390,
+  "descricao": "Saque no horário do almoço: o Vôlei Renata, de Campinas, abre contra o Ziraat Bankkart, da Turquia, às 12h. Às 16h30 é a vez do Sada Cruzeiro, que pega logo o Perugia, da Itália.",
+  "confianca": "agenda",
+  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
  },
  {
   "area": "historia",
@@ -591,33 +211,23 @@
  },
  {
   "area": "agro",
-  "titulo": "Conab e IBGE atualizam o tamanho da safra",
-  "data": "2026-12-15",
-  "hora": "09:00",
+  "titulo": "Café arábica cai a R$ 1.652,74 e o robusta perde 7,85% em dezembro",
+  "data": "2026-12-16",
+  "hora": null,
   "duracao_min": 30,
-  "descricao": "Às 9h saem duas contas do que o campo deve colher: a da Conab para 2026/27 e a do IBGE, com o segundo prognóstico para 2027. Em novembro a Conab falava em 366 milhões de toneladas de grãos, um recorde. Safra grande ajuda a segurar o preço do arroz à ração.",
+  "descricao": "Quem compra café na prateleira ainda não sente, mas na roça o saco ficou mais barato esta semana: o indicador Cepea/Esalq do arábica fechou a R$ 1.652,74 por saca de 60 kg em 16 de dezembro (-1,19% no dia), e o robusta a R$ 807,19, com queda de 7,85% no mês. Para o robusta, o Cepea aponta o avanço da colheita no Vietnã; no arábica, as vendas mais espaçadas dos produtores, por questões fiscais e oscilação de preço. As exportações brasileiras de novembro somaram 4,4 milhões de sacas.",
   "confianca": "agenda",
-  "fonte": "Conab e IBGE (LSPA), via agenda Safras & Mercado, 11 de dezembro de 2026"
+  "fonte": "Cepea/Esalq, indicadores de 16 de dezembro de 2026, via Brasil 61"
  },
  {
   "area": "agro",
-  "titulo": "IBGE conta quanto boi, frango, leite e ovo o país produziu",
-  "data": "2026-12-15",
-  "hora": "09:00",
+  "titulo": "Açúcar cristal sobe 3,65% em dezembro, a R$ 137,20 a saca",
+  "data": "2026-12-16",
+  "hora": null,
   "duracao_min": 30,
-  "descricao": "A bandeja do açougue e a cartela de ovos entram na estatística: às 9h saem as pesquisas trimestrais de abate de animais, leite, couro e ovos. Elas mostram se houve mais ou menos produto para vender, o que ajuda a explicar o preço.",
+  "descricao": "Na usina, a saca de açúcar cristal branco de 50 kg fechou a R$ 137,20 em 16 de dezembro, alta de 0,85% no dia e de 3,65% no acumulado do mês; no porto de Santos, o cristal saiu a R$ 137,76. O movimento aparece no preço do doce que sai da usina, mais que no do pacote no mercado.",
   "confianca": "agenda",
-  "fonte": "IBGE, Pesquisas Trimestrais da Pecuária; agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Brasileiros estreiam no Mundial de vôlei na Polônia",
-  "data": "2026-12-15",
-  "hora": "12:00",
-  "duracao_min": 390,
-  "descricao": "Saque no horário do almoço: o Vôlei Renata, de Campinas, abre contra o Ziraat Bankkart, da Turquia, às 12h. Às 16h30 é a vez do Sada Cruzeiro, que pega logo o Perugia, da Itália.",
-  "confianca": "agenda",
-  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
+  "fonte": "Cepea/Esalq, 16 de dezembro de 2026, via Brasil 61"
  },
  {
   "area": "dias",
@@ -628,6 +238,36 @@
   "descricao": "Quem prestou ou foi dispensado do serviço militar continua na reserva, disponível para convocação. A data é o aniversário de Olavo Bilac, nascido em 1865, poeta que fez campanha pelo serviço militar obrigatório.",
   "confianca": "agenda",
   "fonte": "Exército Brasileiro, Dia do Reservista; Decreto nº 58.222, de 1966"
+ },
+ {
+  "area": "economia",
+  "titulo": "Dólar fecha a R$ 5,77 depois de passar de R$ 5,80 de manhã",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O dólar abriu o dia acima de R$ 5,80 e terminou 16 de dezembro a R$ 5,77 (PTAX de R$ 5,7691, -0,31%). A reportagem cita os dados de atividade dos Estados Unidos (varejo, produção industrial e PMIs) e as tensões comerciais entre Brasil e EUA, com o governo avaliando retaliação.",
+  "confianca": "agenda",
+  "fonte": "Brasil 61, 16 de dezembro de 2026 (Reuters e CNN Brasil citadas na matéria); Banco Central, PTAX"
+ },
+ {
+  "area": "energia",
+  "titulo": "Cantareira chega a 68,5%, contra 20,1% um ano atrás",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A torneira em São Paulo voltou a ser assunto de conversa só quando a pressão cai, e em dezembro de 2026 ela quase não caiu: o Cantareira marcava 68,5% do volume útil em 13 de dezembro, e o Sistema Integrado Metropolitano, 74,7%. Há um ano, os dois estavam em 20,1% e 25,4%. A explicação foi a chuva: choveu em 23 dos 31 dias anteriores à medição, e setembro foi o mês mais chuvoso do ano na bacia (283,5 mm). A faixa de operação normal vale desde 1º de dezembro, mas o Cemaden lembra que a recuperação depende das chuvas de janeiro a março.",
+  "confianca": "agenda",
+  "fonte": "Sabesp, via NC News, 16 de dezembro de 2026 (dados de 13/12); Correio da Manhã, 14 de dezembro de 2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "PSG e Mamelodi Sundowns decidem a Copa Intercontinental",
+  "data": "2026-12-16",
+  "hora": "13:00",
+  "duracao_min": 120,
+  "descricao": "Quarta à tarde, do Catar: o campeão europeu enfrenta o time sul-africano que eliminou o Palmeiras. A bola rola às 13h de Brasília, no estádio Ahmad Bin Ali.",
+  "confianca": "agenda",
+  "fonte": "FIFA, tabela da Copa Intercontinental, via Agência Brasil, 9 de dezembro de 2026"
  },
  {
   "area": "historia",
@@ -670,16 +310,6 @@
   "fonte": "Foyer, estreias de dezembro, 1º de dezembro de 2026"
  },
  {
-  "area": "esporte",
-  "titulo": "PSG e Mamelodi Sundowns decidem a Copa Intercontinental",
-  "data": "2026-12-16",
-  "hora": "13:00",
-  "duracao_min": 120,
-  "descricao": "Quarta à tarde, do Catar: o campeão europeu enfrenta o time sul-africano que eliminou o Palmeiras. A bola rola às 13h de Brasília, no estádio Ahmad Bin Ali.",
-  "confianca": "agenda",
-  "fonte": "FIFA, tabela da Copa Intercontinental, via Agência Brasil, 9 de dezembro de 2026"
- },
- {
   "area": "historia",
   "titulo": "Os irmãos Wright voam por 12 segundos (1903)",
   "data": "2026-12-17",
@@ -688,6 +318,16 @@
   "descricao": "Vento frio na praia de Kitty Hawk, nos Estados Unidos, e uma máquina de madeira e pano sai do chão: em 17 de dezembro de 1903, Orville Wright voou 36 metros. No Brasil, a conversa sempre volta a Santos Dumont, que decolou o 14 Bis em Paris em 1906, diante do público e sem trilho de lançamento.",
   "confianca": "agenda",
   "fonte": "Smithsonian National Air and Space Museum, 1903 Wright Flyer"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Banco Central publica o Relatório de Política Monetária",
+  "data": "2026-12-17",
+  "hora": "08:00",
+  "duracao_min": 30,
+  "descricao": "Às 8h de quinta chegam as projeções do próprio Banco Central para inflação e crescimento, no último relatório do ano. É a régua para julgar se os juros ficam onde estão por muito tempo.",
+  "confianca": "agenda",
+  "fonte": "Banco Central do Brasil; agenda Safras & Mercado, 11 de dezembro de 2026"
  },
  {
   "area": "telas",
@@ -708,16 +348,6 @@
   "descricao": "Uma mulita tenta salvar a comunidade onde vive da falta de água. O filme é de Carol Sakura e Iuri Moreno, com Tainá Müller entre as vozes.",
   "confianca": "confirmar",
   "fonte": "Foyer, estreias de dezembro, 1º de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Banco Central publica o Relatório de Política Monetária",
-  "data": "2026-12-17",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Às 8h de quinta chegam as projeções do próprio Banco Central para inflação e crescimento, no último relatório do ano. É a régua para julgar se os juros ficam onde estão por muito tempo.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil; agenda Safras & Mercado, 11 de dezembro de 2026"
  },
  {
   "area": "dias",
@@ -790,6 +420,16 @@
   "fonte": "Nações Unidas, resolução A/RES/60/209"
  },
  {
+  "area": "esporte",
+  "titulo": "Final do Mundial de Clubes de vôlei masculino",
+  "data": "2026-12-20",
+  "hora": "14:00",
+  "duracao_min": 150,
+  "descricao": "Domingo à tarde com a taça em jogo em Częstochowa, na Polônia: a decisão começa às 14h de Brasília, depois da disputa do bronze às 10h30. Sada Cruzeiro e Vôlei Renata precisam passar pelos grupos e pela semifinal de sábado para estar lá.",
+  "confianca": "agenda",
+  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
+ },
+ {
   "area": "historia",
   "titulo": "Um reator nuclear acende quatro lâmpadas (1951)",
   "data": "2026-12-20",
@@ -800,13 +440,173 @@
   "fonte": "Idaho National Laboratory, Experimental Breeder Reactor I"
  },
  {
-  "area": "esporte",
-  "titulo": "Final do Mundial de Clubes de vôlei masculino",
-  "data": "2026-12-20",
-  "hora": "14:00",
-  "duracao_min": 150,
-  "descricao": "Domingo à tarde com a taça em jogo em Częstochowa, na Polônia: a decisão começa às 14h de Brasília, depois da disputa do bronze às 10h30. Sada Cruzeiro e Vôlei Renata precisam passar pelos grupos e pela semifinal de sábado para estar lá.",
+  "area": "historia",
+  "titulo": "A primeira palavra cruzada é publicada (1913)",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No suplemento de domingo do jornal New York World, o leitor encontrou um quadrado vazio, numerado, para preencher com pistas. Em 21 de dezembro de 1913, o jornalista Arthur Wynne publicou o que se considera a primeira palavra cruzada, chamada Word-Cross, num losango de 32 palavras. O passatempo pegou e foi virando fixo nos jornais.",
   "confianca": "agenda",
-  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
+  "fonte": "Library of Congress; Britannica, crossword puzzle"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Boletim Focus abre a semana do Natal",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Toda segunda-feira o Banco Central publica o Focus, a média das projeções de mercado para inflação, Selic, câmbio e PIB. Mostra como o mercado reagiu à Selic parada em 13,75% e à ata do Copom.",
+  "confianca": "agenda",
+  "fonte": "Banco Central do Brasil, calendário do Boletim Focus"
+ },
+ {
+  "area": "historia",
+  "titulo": "Röntgen radiografa a mão da esposa (1895)",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma mão em chapa fotográfica, com os ossos nítidos e o anel flutuando em volta de um dedo. Em 22 de dezembro de 1895, Wilhelm Röntgen fez a radiografia da mão da esposa, Anna Bertha, com os raios X que tinha descoberto semanas antes, em Würzburg. Os raios atravessam o tecido mole e são barrados pelo osso, que absorve mais. Em 1901 ele recebeu o primeiro Nobel de Física.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize, Wilhelm Conrad Röntgen, biographical; Deutsches Röntgen-Museum"
+ },
+ {
+  "area": "energia",
+  "titulo": "ANEEL anuncia a bandeira tarifária de janeiro",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A conta de luz de janeiro depende de um anúncio que a ANEEL faz sempre no fim do mês anterior. Pelo calendário divulgado pela agência, a bandeira de janeiro de 2027 é definida em 23 de dezembro. Dezembro está na bandeira verde, sem cobrança extra, e a bandeira de cada mês reflete o custo de gerar energia: reservatórios cheios, como os de São Paulo este mês, aliviam esse custo.",
+  "confianca": "agenda",
+  "fonte": "ANEEL, calendário de anúncio das bandeiras tarifárias 2026 (divulgado em 7 de janeiro de 2026); ANEEL, bandeira verde de dezembro de 2026"
+ },
+ {
+  "area": "historia",
+  "titulo": "\"A Visit from St. Nicholas\" aparece num jornal (1823)",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O poema que fixou o Papai Noel de trenó e renas, entrando pela chaminé, foi publicado de forma anônima em 23 de dezembro de 1823 no jornal Troy Sentinel, em Nova York, sob o título \"A Visit from St. Nicholas\". A autoria é atribuída a Clement Clarke Moore, embora ainda discutida. O texto deu nome às renas e popularizou a imagem do velhinho.",
+  "confianca": "agenda",
+  "fonte": "Library of Congress, \"A Visit from St. Nicholas\"; Troy Sentinel, 23 de dezembro de 1823"
+ },
+ {
+  "area": "investidor",
+  "titulo": "IPCA-15 de dezembro mede a prévia da inflação",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O IBGE divulga em 23 de dezembro o IPCA-15 de dezembro, a prévia da inflação que cobre cerca de 15 dias de um mês e 15 do outro e fecha o último trimestre do ano. No mesmo dia sai o IPCA-E do trimestre (outubro a dezembro). O IPCA de novembro foi de 0,36%, com o tomate na frente.",
+  "confianca": "agenda",
+  "fonte": "IBGE, calendário de indicadores conjunturais 2026 (hora da divulgação não consultada)"
+ },
+ {
+  "area": "materiais",
+  "titulo": "O transistor funciona pela primeira vez nos Bell Labs (1947)",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um pedaço de germânio, duas pontas de ouro e um sinal que saiu mais forte do que entrou. Em 23 de dezembro de 1947, John Bardeen e Walter Brattain mostraram a colegas dos Bell Labs, em Murray Hill, o transistor de contato, que amplificava um sinal elétrico sem válvula. O semicondutor deixa a corrente passar em condições controladas, e isso permitiu miniaturizar tudo, dos rádios ao chip de hoje.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize, Física 1956; Nokia Bell Labs, history of the transistor"
+ },
+ {
+  "area": "telas",
+  "titulo": "As Novas Desventuras de Cliff Booth e Se Eu Fosse Você 3 chegam em 23 de dezembro",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A semana do Natal tem dois lançamentos no mesmo dia: o filme As Novas Desventuras de Cliff Booth, na Netflix, e Se Eu Fosse Você 3, no Disney+.",
+  "confianca": "agenda",
+  "fonte": "O Vício, lançamentos em streaming de dezembro de 2026 (1º de dezembro); Critical Hits, Netflix em dezembro (18 de novembro de 2026)"
+ },
+ {
+  "area": "historia",
+  "titulo": "Apollo 8 faz a foto da Terra nascendo sobre a Lua (1968)",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na véspera de Natal de 1968, os três astronautas da Apollo 8 entraram em órbita lunar e viram uma Terra azul subindo sobre o horizonte cinzento. Bill Anders fez a foto \"Earthrise\" na quarta volta em torno da Lua, em 24 de dezembro. Era a primeira missão tripulada a deixar a órbita da Terra.",
+  "confianca": "agenda",
+  "fonte": "NASA, Apollo 8 mission overview; NASA History, Earthrise"
+ },
+ {
+  "area": "telas",
+  "titulo": "Jumanji: Mundo Real e mais dois filmes estreiam nos cinemas na véspera de Natal",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Jumanji: Mundo Real, de Jake Kasdan, lidera as estreias de 24 de dezembro. A programação traz também Victor, como Hugo, de Pascal Bonitzer, e Cinco Julias, de Matheus Souza.",
+  "confianca": "agenda",
+  "fonte": "AdoroCinema, agenda de estreias de dezembro de 2026"
+ },
+ {
+  "area": "telas",
+  "titulo": "Emily em Paris volta com a sexta temporada na Netflix",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A série chega à sexta temporada na véspera de Natal, de acordo com a programação da Netflix para dezembro.",
+  "confianca": "agenda",
+  "fonte": "Critical Hits, Netflix em dezembro de 2026; O Vício, lançamentos de dezembro de 2026"
+ },
+ {
+  "area": "dias",
+  "titulo": "Natal",
+  "data": "2026-12-25",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Comércio fechado, ruas vazias e mesa farta: o Natal é feriado nacional desde a Lei 662, de 1949, e marca o nascimento de Jesus no calendário cristão. A data de 25 de dezembro foi fixada pela tradição cristã a partir do século IV.",
+  "confianca": "agenda",
+  "fonte": "Lei federal 662, de 6 de abril de 1949"
+ },
+ {
+  "area": "historia",
+  "titulo": "Primeira conversa entre navegador e servidor web (1990)",
+  "data": "2026-12-25",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No dia de Natal de 1990, num escritório do CERN em Genebra, a página de teste apareceu na tela do computador NeXT de Tim Berners-Lee, vinda de outra máquina: o primeiro contato bem-sucedido entre cliente e servidor por HTTP. A rede de documentos ligados por links, a web, saía do papel naquela troca.",
+  "confianca": "agenda",
+  "fonte": "CERN, \"The birth of the Web\"; W3C, Tim Berners-Lee, \"Answers for Young People\""
+ },
+ {
+  "area": "telas",
+  "titulo": "Série de Harry Potter estreia no HBO Max no dia de Natal",
+  "data": "2026-12-25",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A nova série baseada nos livros de J. K. Rowling estreia em 25 de dezembro no HBO Max, segundo a programação de dezembro do site O Vício. No mesmo dia, a Netflix transmite ao vivo dois jogos da NFL de Natal: Bills x Broncos e Packers x Bears.",
+  "confianca": "agenda",
+  "fonte": "O Vício, lançamentos de dezembro de 2026; Critical Hits, Netflix em dezembro de 2026"
+ },
+ {
+  "area": "historia",
+  "titulo": "Os Curie anunciam o rádio (1898)",
+  "data": "2026-12-26",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Toneladas de pechblenda, um galpão frio em Paris e a pista de um brilho que o urânio sozinho não explicava. Em 26 de dezembro de 1898, Pierre e Marie Curie, com Gustave Bémont, comunicaram à Academia de Ciências de Paris a existência de um novo elemento muito radioativo, o rádio. A radioatividade, palavra inventada por Marie, rendeu o Nobel de Física de 1903 ao casal e a Becquerel.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize, Marie Curie, biographical; Académie des sciences, Comptes rendus, dezembro de 1898"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Internacional de Preparação para Epidemias",
+  "data": "2026-12-27",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A ONU instituiu 27 de dezembro como dia de lembrar que surtos se enfrentam antes de começarem: vigilância, vacinas, laboratórios e treinamento de equipes. A data foi criada pela Assembleia Geral em 2020, depois da pandemia de covid-19.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/74/306"
+ },
+ {
+  "area": "historia",
+  "titulo": "O Beagle parte com Darwin a bordo (1831)",
+  "data": "2026-12-27",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Depois de duas tentativas frustradas por mau tempo, o HMS Beagle deixou Plymouth em 27 de dezembro de 1831. A bordo ia o naturalista Charles Darwin, de 22 anos, para uma viagem de quase cinco anos que passou por Salvador, Rio de Janeiro e as ilhas Galápagos, e que o levou à ideia de seleção natural.",
+  "confianca": "agenda",
+  "fonte": "Darwin Online (darwin-online.org.uk), The Voyage of the Beagle; Natural History Museum, Londres"
  }
 ]
