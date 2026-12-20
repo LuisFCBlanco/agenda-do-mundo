@@ -1,202 +1,52 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Acauã gargalha e o sertão pensa em chuva",
-  "data": "2026-12-13",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "Antes de clarear, uma risada compassada sai de um galho alto: a-cau-ã, a-cau-ã, por minutos a fio. É um gavião de máscara preta (Herpetotheres cachinnans) que caça cobras, inclusive venenosas, protegido pelas escamas grossas das pernas. No sertão há quem diga que o canto chama chuva, há quem diga que anuncia mais seca. A ave canta para marcar território e conversar com o par, e dezembro, à espera das primeiras águas, é quando o povo mais presta atenção.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Herpetotheres cachinnans. Gravações no xeno-canto: https://xeno-canto.org/species/Herpetotheres-cachinnans (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Galo-de-campina de cabeça vermelha no terreiro",
-  "data": "2026-12-14",
-  "hora": "06:00",
-  "duracao_min": 30,
-  "descricao": "No chão de terra, um passarinho de capuz vermelho vivo, peito branco e costas cinzentas cata semente junto das galinhas. É o galo-de-campina (Paroaria dominicana), da Caatinga. Ele canta cedo, antes do calor apertar, e passa as horas quentes na sombra. O vermelho vem de pigmentos tirados da comida. Cantor bonito, sofre com a captura para gaiola, que é crime: o lugar de ouvir é o quintal aberto.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Paroaria dominicana. Gravações no xeno-canto: https://xeno-canto.org/species/Paroaria-dominicana (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Sebito só existe em Fernando de Noronha",
-  "data": "2026-12-15",
-  "hora": "06:30",
-  "duracao_min": 30,
-  "descricao": "Um passarinho pequeno, cinza e esverdeado, revira folha por folha a um braço de distância, sem a menor pressa de fugir. O sebito (Vireo gracilirostris) não vive em nenhum outro lugar do planeta além do arquipélago. Isolado, ficou de bico mais comprido e fino que o dos parentes do continente e come de inseto a néctar. Ilha pequena significa população pequena, e gato e rato trazidos por gente são o perigo.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Vireo gracilirostris. Gravações no xeno-canto: https://xeno-canto.org/species/Vireo-gracilirostris (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Soldadinho-do-araripe brilha perto das nascentes",
-  "data": "2026-12-16",
-  "hora": "07:00",
-  "duracao_min": 30,
-  "descricao": "Branco, preto e com um topete vermelho que desce até as costas, o macho aparece num galho baixo ao lado de uma fonte que escorre da serra. O soldadinho-do-araripe (Antilophia bokermanni) só existe nas encostas úmidas da Chapada do Araripe, no Cariri cearense, e vive o ano todo ali. Precisa de mata com água corrente, e a área onde ocorre se resume a uma faixa de 64 km, com cerca de 28 km². Proteger a nascente protege o pássaro e a torneira de quem mora abaixo.",
-  "confianca": "sazonal",
-  "fonte": "ICMBio (2025), Síntese de Estudos Técnicos: proposta de criação do Refúgio de Vida Silvestre do Soldadinho-do-araripe, https://www.gov.br/icmbio/pt-br/assuntos/criacao-de-unidades-de-conservacao/lista-de-consultas-publicas/SINTESE_Estudos_REVISSoldadinho.pdf. WikiAves, página da espécie Antilophia bokermanni. Gravações no xeno-canto: https://xeno-canto.org/species/Antilophia-bokermanni (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Araras-de-lear saem dos paredões atrás de comida",
-  "data": "2026-12-17",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "Ao nascer do sol, casais de um azul escuro, barulhentos, deixam os buracos nos paredões de arenito do Raso da Catarina e somem no rumo dos licurizais. A arara-azul-de-lear (Anodorhynchus leari) vive quase só disso: quebrar coquinho de licuri. Um estudo em Canudos e Euclides da Cunha registrou o cardápio mês a mês, e em dezembro entra a semente de pinhão-bravo, enquanto o licuri aparece mais de fevereiro a abril. Ver o bando voltar no fim da tarde é o outro espetáculo.",
-  "confianca": "sazonal",
-  "fonte": "Lima, D. M.; Tenório, S.; Gomes, K. (2014), Dieta por Anodorhynchus leari em palmeira de licuri na caatinga baiana, Atualidades Ornitológicas 178, https://repositorio.icmbio.gov.br/bitstream/cecav/2145/1/Atualidadesornitologicas-DietadeAraraAzuldeLear.pdf. WikiAves, página da espécie Anodorhynchus leari. Gravações no xeno-canto: https://xeno-canto.org/species/Anodorhynchus-leari (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Trinta-réis do norte mergulham em frente à praia",
-  "data": "2026-12-18",
+  "titulo": "Carcará anda a pé pelo sertão atrás do que sobrou",
+  "data": "2026-12-20",
   "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Aves brancas de asas finas e capuz escuro pairam sobre a arrebentação e se jogam de bico, uma atrás da outra, onde o cardume ferveu. São trinta-réis-boreais (Sterna hirundo), que nascem no hemisfério norte e passam o verão daqui no litoral brasileiro. Do Rio Grande do Norte ao Ceará, pousam em bancos de areia para descansar. Quem vê o bando concentrado sabe que há peixe miúdo ali, e os pescadores sabem também.",
+  "descricao": "Na beira de uma estrada de terra, uma ave de topete preto e rosto laranja caminha a passos largos entre as pedras, olhando o chão. É o carcará (Caracara plancus), um falcão que vive mais a pé do que no ar: come carniça, ovo, inseto e bicho pequeno. Quando o campo seca ou é queimado, aparece atrás do que ficou à mostra.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Sterna hirundo. Gravações no xeno-canto: https://xeno-canto.org/species/Sterna-hirundo (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "WikiAves, página da espécie Caracara plancus. Gravações no xeno-canto: https://xeno-canto.org/species/Caracara-plancus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Corrupião assobia do alto do mandacaru",
-  "data": "2026-12-19",
+  "titulo": "Fogo-apagou repete o próprio nome no terreiro",
+  "data": "2026-12-21",
   "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "Laranja e preto, pousado na ponta de um cacto, um pássaro solta notas claras e moduladas que dá vontade de responder. É o corrupião (Icterus jamacaii), também chamado de sofrê. Ele bebe néctar, come fruta e inseto, e muitas vezes aproveita o ninho de outra ave em vez de construir o seu. Os espinhos, que afastam quase todo mundo, são para ele um poleiro seguro e uma mesa.",
+  "descricao": "Uma pombinha de peito escamado canta de um fio ou cerca, pausada, o que o povo ouve como fogo-a-pagou, fogo-a-pagou, e voa baixo mostrando as asas ruivas. É o fogo-apagou (Columbina squammata), comum em terreiro, roça e beira de caatinga. Come sementes do chão, por isso a chuva que enche o capim melhora a mesa dele.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Icterus jamacaii. Gravações no xeno-canto: https://xeno-canto.org/species/Icterus-jamacaii (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "WikiAves, página da espécie Columbina squammata. Gravações no xeno-canto: https://xeno-canto.org/species/Columbina-squammata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "botanica",
-  "titulo": "Umbuzeiro se cobre de flor branca",
-  "data": "2026-12-13",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Casaca-de-couro cobre o poste de gravetos",
+  "data": "2026-12-22",
+  "hora": "06:30",
   "duracao_min": 30,
-  "descricao": "No meio da Caatinga pelada, uma copa baixa e larga aparece salpicada de branco, zunindo de inseto, antes de ter caído uma chuva de verdade. O umbuzeiro (Spondias tuberosa) guarda água em raízes inchadas e gasta essa poupança para florir cedo. A Conab resume o calendário: floração concentrada de dezembro a fevereiro, pico de frutos em fevereiro e colheita em geral de janeiro a maio. Quem cata umbu olha a flor agora para calcular o ano.",
+  "descricao": "Num poste ou numa árvore, um monte volumoso de gravetos entrelaçados chama a atenção, e perto dele duas aves de casaca marrom gritam juntas, uma respondendo a outra. A casaca-de-couro-da-caatinga (Pseudoseisura cristata) constrói ninho enorme de gravetos e usa a gritaria a dois para marcar o terreno. É espécie da Caatinga.",
   "confianca": "sazonal",
-  "fonte": "Conab (2026), Boletim Trimestral Sociobiomais: Umbu, edição 1/2026, https://www.gov.br/conab/pt-br/atuacao/sociobiodiversidade/boletins/boletins-1o-trimestre/boletim_umbu.pdf"
+  "fonte": "WikiAves, página da espécie Pseudoseisura cristata. Gravações no xeno-canto: https://xeno-canto.org/species/Pseudoseisura-cristata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "botanica",
-  "titulo": "Mangaba engorda nos tabuleiros de Sergipe",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nas árvores tortas de galhos pendentes, frutos verde-amarelados pintados de vermelho vão ganhando corpo, e as catadoras já fazem a ronda. A mangaba (Hancornia speciosa) solta um leite branco quando apanhada verde, e por isso se espera o fruto cair ou ceder ao toque. Em Sergipe há duas safras, e a de verão, a mais forte, vai de janeiro a março. O avanço de cerca sobre os pés é a queixa antiga de quem vive da coleta.",
-  "confianca": "sazonal",
-  "fonte": "Mota, D. M.; Silva Júnior, J. F.; Schmitz, H.; Rodrigues, R. F. A. (eds.) (2011), A mangabeira, as catadoras, o extrativismo, Embrapa, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/997982/1/livroEmbrapa-mangaba-OnLine-7.pdf"
- },
- {
-  "area": "botanica",
-  "titulo": "Flor do mandacaru abre depois que escurece",
-  "data": "2026-12-15",
-  "hora": "20:00",
-  "duracao_min": 30,
-  "descricao": "Uma flor branca, maior que a mão, se abre no lado de um cacto e de manhã já está murchando. Onde caiu chuva antes da hora, o mandacaru (Cereus jamacaru) responde assim, e no sertão isso é lido como bom sinal. A flor noturna, clara e de tubo comprido é feita para visitante de língua longa e voo no escuro, como as mariposas. Depois vem o fruto vermelho de polpa branca, que mata a sede de aves quando quase tudo secou.",
-  "confianca": "sazonal",
-  "fonte": "Rocha, E. A.; Machado, I. C.; Zappi, D. C. (2007), Floral biology and pollination of cacti in the Caatinga, Bradleya 25"
- },
- {
-  "area": "botanica",
-  "titulo": "Parreiras carregadas às margens do São Francisco",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Sob a latada, em Petrolina e Juazeiro, cachos pendem na altura da testa enquanto a tesoura trabalha. No sertão irrigado a videira (Vitis spp.) não tem inverno para mandar descansar: o produtor controla a água e a poda e marca quando quer colher, o que permite mirar as festas de fim de ano. Neste ano o IBGE calculava, em setembro, 806,1 mil toneladas em Pernambuco, 7,4% menos que em 2025, e 153,9 mil na Bahia, 50,9% mais.",
-  "confianca": "sazonal",
-  "fonte": "Movimento Econômico (21/10/2026), com dados do IBGE (LSPA de setembro de 2026), https://movimentoeconomico.com.br/agronegocio/2026/10/21/bahia-amplia-colheita-de-uva-em-509-e-nordeste-exporta-menos-ate-setembro/"
- },
- {
-  "area": "botanica",
-  "titulo": "Cheiro de caju maduro no litoral",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Debaixo da copa esparramada, o chão fica coalhado de cajus vermelhos e amarelos, e o cheiro chega antes da sombra. O que se chupa é o pedúnculo, o cabinho inchado; o fruto de verdade é a castanha pendurada embaixo. O cajueiro (Anacardium occidentale) floresce na seca, com céu aberto e pouca doença, e entrega a safra no segundo semestre. Em dezembro ela vai se despedindo no Ceará e no Rio Grande do Norte.",
-  "confianca": "sazonal",
-  "fonte": "Serrano, L. A. L.; Pessoa, P. F. A. P. (2016), Sistema de produção do caju, Embrapa Agroindústria Tropical"
- },
- {
-  "area": "botanica",
-  "titulo": "Vagem doce de algaroba forra o curral",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Cabras esticam o pescoço e catam no chão vagens amarelas, compridas, que estalam no dente. A algarobeira (Prosopis juliflora) veio das Américas secas, foi plantada no semiárido para dar sombra e ração e frutifica quando o pasto acabou. O açúcar da vagem faz dela reserva de estiagem. O lado ruim é que os animais espalham as sementes e a árvore toma as baixadas, sufocando a vegetação nativa.",
-  "confianca": "sazonal",
-  "fonte": "Ribaski, J. et al. (2009), Algaroba (Prosopis juliflora): árvore de uso múltiplo para a região semiárida brasileira, Comunicado Técnico 240, Embrapa Florestas"
- },
- {
-  "area": "botanica",
-  "titulo": "Coroa-de-frade oferece frutinhos cor-de-rosa",
-  "data": "2026-12-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Sobre a laje de pedra, um cacto redondo usa um gorro vermelho peludo, e dele brotam frutos rosados que parecem pimentinhas. A coroa-de-frade (gênero Melocactus) só começa a fazer esse gorro, o cefálio, depois de anos, e daí em diante o corpo para de crescer e toda a flor sai dali. Lagartos e aves comem os frutos e levam as sementes para outras frestas. Arrancar para vaso mata uma planta que demorou muito para chegar ali.",
-  "confianca": "sazonal",
-  "fonte": "Taylor, N.; Zappi, D. (2004), Cacti of Eastern Brazil, Royal Botanic Gardens, Kew"
- },
- {
-  "area": "entomologia",
-  "titulo": "Enxames deixam o sertão rumo ao litoral",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Aquele cortiço no oco da árvore amanhece vazio, e na cidade da costa aparece um cacho de abelhas pendurado no beiral. Na seca, sem flor e sem água, e atacadas por formigas, muitas colônias de abelha africanizada (Apis mellifera) largam tudo e vão embora. Um acompanhamento no Ceará viu os abandonos em Canindé se concentrarem de julho a outubro e voltarem com as chuvas. Dezembro é o intervalo: apiário do semiárido esperando inquilino. Enxame pendurado não se cutuca, chama-se quem sabe recolher.",
-  "confianca": "sazonal",
-  "fonte": "Freitas, B. M.; Sousa, R. M.; Bomfim, I. G. A. (2007), Absconding and migratory behaviors of feral Africanized honey bee colonies in NE Brazil, Acta Scientiarum Biological Sciences 29(4), https://periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/download/882/426"
- },
- {
-  "area": "entomologia",
-  "titulo": "Abelha que o cajueiro agradece",
-  "data": "2026-12-14",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Entre as flores miúdas do caju, uma abelha robusta e peluda passa rápido de cacho em cacho, mais depressa que a abelha de mel. É uma Centris (Centris tarsata). Num experimento, ela levou tanto quanto ou mais pólen ao lugar certo que a Apis, carregando-o na parte do corpo que encosta no estigma. Ela faz ninho em buracos já prontos na madeira, então deixar toco furado e mata ao lado do pomar é cuidar da safra de castanha.",
-  "confianca": "sazonal",
-  "fonte": "Freitas, B. M.; Paxton, R. J. (1998), A comparison of two pollinators: the introduced honey bee Apis mellifera and an indigenous bee Centris tarsata on cashew, Journal of Applied Ecology 35"
- },
- {
-  "area": "entomologia",
-  "titulo": "Mamangava preta bate ponto na flor do maracujá",
-  "data": "2026-12-15",
-  "hora": "12:00",
-  "duracao_min": 30,
-  "descricao": "Na cerca, ao meio-dia, um besourão barulhento se enfia debaixo dos pendões da flor do maracujá e sai com as costas amarelas de pólen. É a mamangava (Xylocopa). A flor é grande demais para abelha pequena encostar onde precisa, e o maracujazeiro azedo não aceita o próprio pólen: sem mamangava levando de um pé a outro, quase não há fruto. Ela fura madeira seca para morar, e um mourão velho no quintal serve.",
-  "confianca": "sazonal",
-  "fonte": "Camillo, E. (2003), Polinização do maracujá, Holos Editora"
- },
- {
-  "area": "entomologia",
-  "titulo": "Jandaíra entra pelo furo do cortiço",
-  "data": "2026-12-16",
+  "area": "avifauna",
+  "titulo": "Anu-branco bota o grupo todo no mesmo ninho",
+  "data": "2026-12-23",
   "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Na parede da casa, um caixote de madeira tem um furinho com borda de barro, e nele uma abelha pequena e listrada faz sentinela. É a jandaíra (Melipona subnitida), sem ferrão, criada no Rio Grande do Norte e no Ceará. Aguenta a Caatinga porque estoca mel e pólen quando há flor e reduz o ritmo na seca. Nesta altura do ano o criador evita abrir a caixa e tirar mel, para a família atravessar até as chuvas.",
+  "descricao": "Um bando de aves de cor de palha, com crista despenteada, atravessa o pasto em voo curto, de poste em poste, gritando. É o anu-branco (Guira guira). Vive em grupo e várias fêmeas põem ovos no mesmo ninho, que depois é cuidado por todos, uma criação em comum rara entre aves. Come inseto, lagarto e o que achar no pasto.",
   "confianca": "sazonal",
-  "fonte": "Bruening, H. (1990), Abelha jandaíra, Coleção Mossoroense; Imperatriz-Fonseca, V. L. et al. (orgs.) (2017), A abelha jandaíra no passado, no presente e no futuro, EdUFERSA"
+  "fonte": "WikiAves, página da espécie Guira guira. Gravações no xeno-canto: https://xeno-canto.org/species/Guira-guira (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "entomologia",
-  "titulo": "Barbeiro entra em casa nas noites secas",
-  "data": "2026-12-17",
-  "hora": "21:00",
-  "duracao_min": 30,
-  "descricao": "Um percevejo escuro, de bico dobrado sob a cabeça e bordas listradas, aparece na parede perto da cama ou atrás do monte de telhas do quintal. No semiárido, o Triatoma brasiliensis é o principal barbeiro dentro das casas, e os adultos aparecem sobretudo nos períodos mais secos, voando atrás de sangue e de luz. Ele pode transmitir a doença de Chagas. Não esmague com a mão: ponha num pote fechado e leve à vigilância em saúde do município.",
-  "confianca": "sazonal",
-  "fonte": "Bezerra, C. M. et al. (2020), Fast recovery of house infestation with Triatoma brasiliensis, PLoS Neglected Tropical Diseases, https://doi.org/10.1371/journal.pntd.0008404; Fidalgo, A. S. B. V. et al. (2018), Insect vectors of Chagas disease in Northeastern Brazil, Revista da Sociedade Brasileira de Medicina Tropical 51(2)"
- },
- {
-  "area": "entomologia",
-  "titulo": "Manga com bicho tem mosca por trás",
-  "data": "2026-12-18",
+  "area": "botanica",
+  "titulo": "Licuri alimenta a arara que não sai do raso da Catarina",
+  "data": "2026-12-24",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Ao partir a fruta madura, lá dentro se contorcem larvas brancas e a polpa em volta virou papa. Quem pôs os ovos foi uma mosca-das-frutas (gêneros Anastrepha e Ceratitis), que furou a casca dias antes. Com os quintais cheios de manga, há berçário sobrando. A larva sai, enterra-se no chão e vira a próxima geração, por isso catar e enterrar fundo a fruta caída corta o ciclo sem veneno. Nos pomares de exportação do São Francisco, o controle é vigiado com armadilhas.",
+  "descricao": "Debaixo de uma palmeira de licuri (Syagrus coronata) no sertão baiano há casca de coco aberta e, nos galhos, a arara-azul-de-lear vem comer. Num estudo no Raso da Catarina, observações de 33 horas registraram 275 frutos removidos por araras, dos quais 197 foram consumidos, e cada fruto levou em média 22,8 segundos para ser aberto e ter o miolo retirado. Para a ave, o licuri é o principal alimento, e ela funciona como predadora da palmeira, não como dispersora. O pico de frutificação do licuri vem em janeiro e fevereiro (informação de pesquisador citada no estudo), e de dezembro a fevereiro a arara também recorre ao pinhão-bravo (Jatropha pohliana), que o estudo registrou na dieta.",
   "confianca": "sazonal",
-  "fonte": "Malavasi, A.; Zucchi, R. A. (orgs.) (2000), Moscas-das-frutas de importância econômica no Brasil, Holos Editora"
+  "fonte": "Lima, D. M.; Tenório, S.; Gomes, K. (2014), Dieta por Anodorhynchus leari em palmeira de licuri na caatinga baiana, Atualidades Ornitológicas 178, p. 50-54, https://repositorio.icmbio.gov.br/bitstream/cecav/2145/1/Atualidadesornitologicas-DietadeAraraAzuldeLear.pdf"
  }
 ]
