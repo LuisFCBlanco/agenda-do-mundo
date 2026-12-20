@@ -1,202 +1,102 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Andorinhas-azuis lotam a árvore na hora de dormir",
-  "data": "2026-12-13",
-  "hora": "17:30",
+  "titulo": "Uirapuru-verdadeiro canta como flauta no chão da mata",
+  "data": "2026-12-20",
+  "hora": "05:50",
   "duracao_min": 30,
-  "descricao": "Perto do pôr do sol, uma nuvem de aves escuras rodopia sobre uma única árvore ou um feixe de fios em Manaus e desce de uma vez, num falatório que abafa o trânsito. São andorinhas-azuis (Progne subis), criadas na América do Norte, onde hoje é inverno e os insetos voadores somem. Aqui há comida no ar, e dormir aos milhares dilui o risco de cada uma virar jantar de gavião ou coruja. A volta é corrida: num estudo com rastreadores de luz, um indivíduo fez 7.500 km em 13 dias na primavera.",
+  "descricao": "Entre os troncos, ainda no escuro azulado da manhã, sobe uma melodia de notas limpas que parece flauta e some antes de terminar. Quem canta é um passarinho pequeno, de plumagem discreta, que vive perto do chão: o uirapuru-verdadeiro (Cyphorhinus arada). Na Amazônia a voz virou lenda de amuleto, mas a ave mesma quase ninguém vê, porque o sub-bosque fechado esconde o corpo e deixa o som correr. O melhor horário para ouvir é o início da manhã, com a mata ainda calma.",
   "confianca": "sazonal",
-  "fonte": "Stutchbury, B. J. M. et al. (2009), Tracking long-distance songbird migration by using geolocators, Science 323. WikiAves, página da espécie Progne subis. Gravações no xeno-canto: https://xeno-canto.org/species/Progne-subis (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "WikiAves, página da espécie Cyphorhinus arada. Gravações no xeno-canto: https://xeno-canto.org/species/Cyphorhinus-arada (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Águia-pescadora mergulha de pés no rio",
-  "data": "2026-12-14",
-  "hora": "07:00",
-  "duracao_min": 30,
-  "descricao": "Uma ave grande, branca por baixo e com uma máscara escura, para no ar batendo as asas sobre a água, fecha o corpo e cai com as garras na frente. Sai pesada, carregando um peixe virado de cabeça para a frente, o que corta a resistência do ar. A águia-pescadora (Pandion haliaetus) que se vê agora nos rios da Amazônia veio do hemisfério norte e passa aqui os meses de frio de lá. Com o rio ainda subindo devagar, praias e galhos secos na margem servem de mesa.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Pandion haliaetus. Gravações no xeno-canto: https://xeno-canto.org/species/Pandion-haliaetus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "O grito do cricrió atravessa a mata",
-  "data": "2026-12-15",
-  "hora": "05:40",
-  "duracao_min": 30,
-  "descricao": "Três sílabas assobiadas, fortes como apito, saem do meio das árvores e quase ninguém acha o dono: um pássaro cinzento, do tamanho de um sabiá, parado no sub-bosque. O cricrió (Lipaugus vociferans) é a voz que filmes usam para dizer que a cena é na selva. Os machos se juntam ao alcance do ouvido uns dos outros e disputam as fêmeas no gogó, sem plumagem vistosa, numa mata onde o som vai mais longe que a vista. A cantoria segue pelo ano e é mais fácil de ouvir de manhã.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Lipaugus vociferans. Gravações no xeno-canto: https://xeno-canto.org/species/Lipaugus-vociferans (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Ninhos de japiim balançam como bolsas",
-  "data": "2026-12-16",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Uma árvore isolada na beira do rio aparece cheia de sacolas de palha penduradas, com pássaros pretos de rabadilha amarela entrando, saindo e imitando tudo o que ouvem. É a colônia do japiim (Cacicus cela). Os ninhos costumam ficar perto de casas de marimbondo ou sobre a água, e a vizinhança brava afasta macacos e outros ladrões de ovo, como mostrou um estudo no Suriname. A fêmea tece sozinha, enquanto os machos se exibem e brigam ao redor.",
-  "confianca": "sazonal",
-  "fonte": "Feekes, F. (1981), Biology and colonial organization of two sympatric caciques in Suriname, Ardea 69. WikiAves, página da espécie Cacicus cela. Gravações no xeno-canto: https://xeno-canto.org/species/Cacicus-cela (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Cigana resmunga na beira do igarapé",
-  "data": "2026-12-17",
-  "hora": "07:30",
-  "duracao_min": 30,
-  "descricao": "Pendurada nos arbustos sobre a água, uma ave de crista espetada e olho vermelho em cara azul bufa e bate as asas sem jeito quando a canoa chega. A cigana (Opisthocomus hoazin) come folha e fermenta a comida no papo, como um boi faz no rúmen, o que lhe dá um cheiro forte e um voo curto. O filhote nasce com garras nas asas: se um predador se aproxima, pula na água e depois escala de volta até o ninho.",
-  "confianca": "sazonal",
-  "fonte": "Grajal, A. et al. (1989), Foregut fermentation in the hoatzin, a Neotropical leaf-eating bird, Science 245. WikiAves, página da espécie Opisthocomus hoazin. Gravações no xeno-canto: https://xeno-canto.org/species/Opisthocomus-hoazin (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "O lamento do urutau no escuro",
-  "data": "2026-12-18",
-  "hora": "20:00",
-  "duracao_min": 30,
-  "descricao": "Depois que anoitece vem uma sequência de notas tristes, descendo de tom, que arrepia quem não conhece. O dono é o urutau (Nyctibius griseus), que de dia vira um toco: estica o corpo na ponta de um galho seco, fecha os olhos amarelos e some na casca. À noite ele parte do poleiro, apanha mariposas e besouros com a boca enorme e volta para o mesmo lugar. Noite de lua é boa para ouvir, porque ele canta mais com claridade.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Nyctibius griseus. Gravações no xeno-canto: https://xeno-canto.org/species/Nyctibius-griseus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Tucano chama do galho mais alto",
-  "data": "2026-12-19",
+  "titulo": "Jacamim anda em bando e trombeteia no chão",
+  "data": "2026-12-21",
   "hora": "06:30",
   "duracao_min": 30,
-  "descricao": "No topo de uma árvore seca, com a luz ainda amarela, um tucano balança a cabeça para cima e para os lados soltando um assobio que carrega longe. É o tucano-grande-de-papo-branco (Ramphastos tucanus). O bico enorme é leve, oco por dentro com uma trama de osso, e alcança frutos em galhos finos que não aguentariam o peso da ave. Engolindo o fruto inteiro e largando o caroço longe, ele planta mata por onde passa.",
+  "descricao": "Um ronco grave, como trombeta abafada, atravessa a mata, e logo aparece um bando de aves do tamanho de galinha andando em fila, de pernas longas e dorso arqueado. São jacamins (Psophia crepitans), que passam o dia no chão catando fruto caído e inseto, e quase não voam. O ronco mantém o grupo junto onde a folhagem fecha a visão. Quem anda de manhã por trilha de terra firme tem mais chance de cruzar com eles.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Ramphastos tucanus. Gravações no xeno-canto: https://xeno-canto.org/species/Ramphastos-tucanus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "WikiAves, página da espécie Psophia crepitans. Gravações no xeno-canto: https://xeno-canto.org/species/Psophia-crepitans (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "botanica",
-  "titulo": "Manga cai no capô em Belém",
-  "data": "2026-12-13",
-  "hora": "10:00",
-  "duracao_min": 30,
-  "descricao": "Um estalo na lataria, uma fruta amarela rolando na avenida e alguém correndo para pegar antes do carro seguinte: é temporada nas mangueiras que fazem túnel sobre as ruas de Belém. A árvore (Mangifera indica) veio da Ásia e se deu tão bem no calor úmido que virou apelido da cidade. Segundo a professora Antônia Bronze, da Ufra, a safra por aqui vai de setembro a março. Quem estaciona na sombra aceita o risco.",
-  "confianca": "sazonal",
-  "fonte": "Diário do Pará (10/01/2025), Tempo de chuva também é de frutas saborosas, com Antônia Bronze (Ufra), https://diariodopara.com.br/belem/tempo-de-chuva-tambem-e-de-frutas-saborosas/"
- },
- {
-  "area": "botanica",
-  "titulo": "Açaí encarece com a safra no fim",
-  "data": "2026-12-14",
-  "hora": "12:00",
-  "duracao_min": 30,
-  "descricao": "Na batedeira da esquina, a placa do litro muda de número e o freguês pede o médio em vez do grosso. A colheita regional da palmeira (Euterpe oleracea) vai escasseando no fim do ano, e o fruto passa a vir de mais longe e mais caro. No último levantamento do Dieese do Pará encontrado, o de outubro, o litro do tipo médio em Belém custava R$ 26,87 e o grosso R$ 43,14, com a primeira alta depois de cinco meses de queda. Em doze meses, o médio ainda estava 4,1% mais barato e o grosso 7,8% mais caro.",
-  "confianca": "sazonal",
-  "fonte": "O Liberal (12/11/2026), Preço do açaí volta a subir em Belém após cinco meses de queda, com dados do Dieese/PA, https://www.oliberal.com/economia/preco-do-acai-volta-a-subir-em-belem-apos-cinco-meses-de-queda-1.1193411"
- },
- {
-  "area": "botanica",
-  "titulo": "Cupuaçu engorda no galho",
-  "data": "2026-12-15",
+  "area": "avifauna",
+  "titulo": "Martim-pescador-grande fura o espelho do rio",
+  "data": "2026-12-22",
   "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "No quintal, bolas compridas cor de ferrugem pendem do tronco e dos galhos grossos do cupuaçuzeiro, ainda presas. O fruto do Theobroma grandiflorum, parente do cacau, costuma cair sozinho quando amadurece, e por isso ninguém arranca: espera o baque. A safra forte, pela professora Antônia Bronze, da Ufra, vai de janeiro a abril, então quem vê o quintal carregado agora está a poucas semanas do suco.",
+  "descricao": "Um grito seco, como matraca, corre pela margem e uma ave de bico enorme e peito ferrugem sai do galho e mergulha de cabeça. O martim-pescador-grande (Megaceryle torquata) pesca de um poleiro sobre a água, de onde mira o peixe e cai quase na vertical. Ele nidifica em túneis cavados no barranco do rio, por isso gosta de margens de terra firme e de ribanceira.",
   "confianca": "sazonal",
-  "fonte": "Diário do Pará (10/01/2025), Tempo de chuva também é de frutas saborosas, com Antônia Bronze (Ufra), https://diariodopara.com.br/belem/tempo-de-chuva-tambem-e-de-frutas-saborosas/; Flora e Funga do Brasil, Theobroma grandiflorum, Jardim Botânico do Rio de Janeiro"
+  "fonte": "WikiAves, página da espécie Megaceryle torquata. Gravações no xeno-canto: https://xeno-canto.org/species/Megaceryle-torquata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "botanica",
-  "titulo": "Uxizeiro já trocou a flor pelo fruto miúdo",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem olha para cima numa das árvores altas de uxi não acha mais flor, só frutinhos verdes começando. O uxizeiro (Endopleura uchi) floresce no Pará em outubro e novembro e vai levar até fevereiro para soltar o primeiro caroço maduro, numa queda que se estende até maio. O fruto passa o tempo de chuva crescendo e chega ao chão com a terra molhada, boa para a semente. Quem coleta já marca as árvores que prometem.",
-  "confianca": "sazonal",
-  "fonte": "Shanley, P.; Carvalho, U., capítulo sobre o uxi em Shanley, P.; Medina, G. (eds.) (2005), Frutíferas e Plantas Úteis na Vida Amazônica, CIFOR/Imazon, https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/577253/1/frutiferas3.pdf"
- },
- {
-  "area": "botanica",
-  "titulo": "Muruci amarelo perfuma a feira",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na bacia da feirante, bolinhas amarelas do tamanho de uma azeitona soltam um cheiro forte, meio de queijo, que divide quem passa. É o muruci (Byrsonima crassifolia), que está entre as frutas do tempo de chuva no Pará e vira suco, sorvete e acompanhamento de farinha. O cheiro vem de compostos ácidos da polpa. Antes disso, a flor do muruci não dá néctar e sim óleo, que abelhas especializadas raspam para alimentar as crias.",
-  "confianca": "sazonal",
-  "fonte": "Diário do Pará (10/01/2025), https://diariodopara.com.br/belem/tempo-de-chuva-tambem-e-de-frutas-saborosas/; Rêgo, M. M. C.; Albuquerque, P. M. C. (2006), Polinização do murici, EDUFMA"
- },
- {
-  "area": "botanica",
-  "titulo": "Biribá rompe de maduro na mão",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma fruta amarela coberta de pontas, parecida com uma pinha grande, se abre com o dedo e mostra polpa branca e doce. O biribá (Annona mucosa) entra nas bancas com as chuvas. A casca escurece fácil com qualquer batida, por isso viaja mal e é mais fruta de quintal e de feira próxima do que de supermercado. A flor, carnuda e pouco aberta, é do tipo que atrai besouros, como é comum na família das pinhas.",
-  "confianca": "sazonal",
-  "fonte": "Diário do Pará (10/01/2025), https://diariodopara.com.br/belem/tempo-de-chuva-tambem-e-de-frutas-saborosas/; Flora e Funga do Brasil, Annona mucosa, Jardim Botânico do Rio de Janeiro"
- },
- {
-  "area": "botanica",
-  "titulo": "Camu-camu avermelha na beira da água",
-  "data": "2026-12-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Arbustos com os pés quase dentro do lago carregam frutinhas redondas que passam do verde ao vinho. O camu-camu (Myrciaria dubia) cresce em margens que alagam todo ano e precisa amadurecer antes que a enchente cubra os galhos; o que cai na água os peixes comem e espalham. A casca escura concentra o azedo, e a polpa é uma das fontes de vitamina C mais ricas que se conhecem. Está na lista das frutas do tempo de chuva da região.",
-  "confianca": "sazonal",
-  "fonte": "Diário do Pará (10/01/2025), https://diariodopara.com.br/belem/tempo-de-chuva-tambem-e-de-frutas-saborosas/; Yuyama, K.; Valente, J. P. (orgs.) (2011), Camu-camu, Editora CRV"
- },
- {
-  "area": "entomologia",
-  "titulo": "Zumbido grosso na copa da castanheira",
-  "data": "2026-12-13",
+  "area": "avifauna",
+  "titulo": "Pavãozinho abre as asas com olhos falsos",
+  "data": "2026-12-23",
   "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "De manhã cedo, lá no alto do castanhal, o ruído é de abelhas grandes, e flores amareladas caem no chão ao redor. A flor da castanheira (Bertholletia excelsa) tem um capuz fechado que só abelha forte levanta, como as mamangavas (Xylocopa) e as abelhas-das-orquídeas (Eulaema). Em Itacoatiara, no Amazonas, elas trabalham das 5h30 às 11h entre outubro e fevereiro. Sem essa visita não há ouriço, e por isso a castanha depende de mata em volta que alimente as abelhas no resto do ano.",
+  "descricao": "Na lama de um igarapé, uma ave de pescoço fino e pernas amarelas caminha devagar e, de repente, abre as asas e a cauda em leque, mostrando manchas que parecem um par de olhos enormes. É o pavãozinho-do-pará (Eurypyga helias). O desenho assusta quem se aproxima do ninho ou do próprio bicho e também entra na exibição para o par. Fora do susto, ele é tímido e discreto na beira da água rasa.",
   "confianca": "sazonal",
-  "fonte": "Santos, C. F.; Absy, M. L. (2012), Interactions between carpenter bees and orchid bees in flowers of Bertholletia excelsa, Acta Amazonica 42(1), https://scielo.br/j/aa/a/btPPccdy5dkCHz9mQYXmbvy/?lang=en"
+  "fonte": "WikiAves, página da espécie Eurypyga helias. Gravações no xeno-canto: https://xeno-canto.org/species/Eurypyga-helias (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
  },
  {
-  "area": "entomologia",
-  "titulo": "Torres de barro brotam no chão da mata",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Entre as folhas caídas sobem canudos de argila, alguns da altura de um palmo, outros bem maiores. Quem constrói é a ninfa de uma cigarra (Guyalna chlorogena), que passa a vida debaixo da terra sugando raízes e, no último ano, ergue a torre antes de virar adulta. Pesquisadores apontam que ela ajuda na proteção contra predadores e nas trocas de ar. Há registro de uma com 47 cm, enquanto em outros lugares as torres de cigarra costumam ter de 8 a 12 cm.",
-  "confianca": "sazonal",
-  "fonte": "Portal Amazônia (06/03/2026), Guyalna chlorogena, a cigarra que constrói torres na Amazônia, https://portalamazonia.com/meio-ambiente/cigarra-constroi-torres-amazonia/; Biernath, A., BBC News Brasil (27/10/2025), https://www.correiobraziliense.com.br/mundo/2025/10/7280000-como-camisinhas-ajudaram-a-estudar-cigarras-na-amazonia.html."
- },
- {
-  "area": "entomologia",
-  "titulo": "Borboleta azul pisca ao longo da trilha",
-  "data": "2026-12-15",
-  "hora": "10:00",
-  "duracao_min": 30,
-  "descricao": "Um lampejo azul metálico aparece, some e reaparece metros adiante, como se alguém acendesse e apagasse. É a morpho (Morpho menelaus): a face de cima das asas é azul, a de baixo é parda, e a cada batida o predador perde o alvo. O azul não é tinta. Vem de escamas com nervuras minúsculas que reforçam justamente a luz azul por interferência, o mesmo princípio das cores de uma bolha de sabão. Pousada de asas fechadas, ela vira folha seca.",
-  "confianca": "sazonal",
-  "fonte": "DeVries, P. J. (1987), The Butterflies of Costa Rica and Their Natural History, Princeton University Press; Vukusic, P. et al. (1999), Quantified interference and diffraction in single Morpho butterfly scales, Proceedings of the Royal Society B 266"
- },
- {
-  "area": "entomologia",
-  "titulo": "Abelhas verdes raspam perfume nas orquídeas",
-  "data": "2026-12-16",
+  "area": "avifauna",
+  "titulo": "Anhinga pesca de pescoço de cobra",
+  "data": "2026-12-24",
   "hora": "09:00",
   "duracao_min": 30,
-  "descricao": "Um inseto verde-metálico, veloz e barulhento, fica pairando diante de uma orquídea e esfrega as patas na flor sem beber nada. É um macho de abelha-das-orquídeas (gênero Euglossa e parentes). Ele recolhe substâncias cheirosas, guarda em bolsas nas pernas de trás e depois as usa na corte. Na troca, a flor cola no corpo dele um pacote de pólen que só vai se soltar em outra flor da mesma espécie. Algumas voam muitos quilômetros num dia, ligando plantas distantes.",
+  "descricao": "Um corpo escuro, sem nada à mostra além do pescoço fino e do bico pontudo, desliza na água de um lago: parece cobra nadando. É a anhinga (Anhinga anhinga), que mergulha atrás de peixe e o fisga com o bico. As penas encharcam com facilidade, o que ajuda a afundar, e por isso ela depois sobe num galho e abre as asas para secar ao sol. A cena se repete em lagos e margens de rio da região.",
   "confianca": "sazonal",
-  "fonte": "Dressler, R. L. (1982), Biology of the orchid bees (Euglossini), Annual Review of Ecology and Systematics 13; Janzen, D. H. (1971), Euglossine bees as long-distance pollinators of tropical plants, Science 171"
+  "fonte": "WikiAves, página da espécie Anhinga anhinga. Gravações no xeno-canto: https://xeno-canto.org/species/Anhinga-anhinga (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Ouriço de castanha desaba da copa",
+  "data": "2026-12-20",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um baque surdo no meio da mata, de coco pesado caindo de grande altura: é um ouriço de castanheira (Bertholletia excelsa) que se soltou. Em pontos do Pará os frutos maduros caem de dezembro a maio, e a Embrapa registra cerca de 14 meses entre a flor e o fruto maduro, por isso cachos de idades diferentes dividem a mesma árvore. Quem poliniza são abelhas de médio a grande porte, como mamangavas e abelhas-das-orquídeas (Bombus, Eulaema, Xylocopa). A cotia é apontada como a maior dispersora: enterra sementes e esquece algumas, e dali nasce a árvore nova. Perto de castanheira, em dezembro, não é boa ideia ficar embaixo da copa.",
+  "confianca": "sazonal",
+  "fonte": "Embrapa Informação Tecnológica, Espécies Arbóreas Brasileiras, v. 5: Castanha-da-Amazônia (Bertholletia excelsa), texto sobre floração, queda de frutos, polinizadores e dispersão"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Taperebá amarelo forra o chão no começo das chuvas",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Um cheiro doce e azedo de fruta madura sobe debaixo da árvore e o chão está salpicado de amarelo: é o taperebá, ou cajá (Spondias mombin). Em um estudo de sete anos em sistema agroflorestal no Pará, a floração foi mais intensa de agosto a novembro e a frutificação concentrou-se entre novembro e fevereiro, o que explica a fruta no auge agora.",
+  "confianca": "sazonal",
+  "fonte": "Rodrigues, J. D. B.; Alves, R. M.; Fernandes, J. R. Q. (2015), Estudo fenológico do taperebazeiro em sistema agroflorestal implantado no Estado do Pará, Embrapa Amazônia Oriental, Anais do 19º Seminário de Iniciação Científica, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1022743/1/Pibic201521.pdf"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Buriti carrega cachos que amadurecem a partir de janeiro",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nos brejos e veredas, a palmeira mais alta carrega cachos enormes de frutos escamosos ainda verdes e avermelhados: o buriti (Mauritia flexuosa). A Embrapa registra floração de abril a agosto e fruto 9 meses depois, e pela conta isso aponta para cachos maduros de janeiro a maio, de modo que dezembro é a véspera da safra. Os insetos, sobretudo besouros, polinizam, e roedores, aves e a água que carrega as sementes que flutuam espalham o buriti pelos alagados.",
+  "confianca": "sazonal",
+  "fonte": "Ferreira, M. G. R. (2005), Buriti (Mauritia flexuosa L.), folder, Embrapa Rondônia. Ferreira, M. G. R. et al. (2022), Mauritia flexuosa L.f. Buriti, in Coradin, L. et al. (eds.), Plantas para o Futuro: Região Norte, MMA, p. 1215-1226"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Patauá carrega cachos roxo-escuros",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Cachos pesados de frutos roxo-escuros aparecem na região e viram o vinho de patauá. Em estudo da Embrapa em Belém com 168 plantas do banco de germoplasma do patauá (Oenocarpus bataua), a safra apareceu como de outubro a fevereiro, e a floração teve pico em novembro.",
+  "confianca": "sazonal",
+  "fonte": "Brandão, C. P.; Oliveira, M. S. P. (2015), Avaliação das fenofases de floração e frutificação em acessos de patauazeiro (Oenocarpus bataua Mart.) nas condições de Belém, PA, Embrapa Amazônia Oriental, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1022671/1/Pibic201511.pdf"
  },
  {
   "area": "entomologia",
-  "titulo": "Tucandeira desce o tronco sozinha",
-  "data": "2026-12-17",
-  "hora": null,
+  "titulo": "Formigas de correição varrem a mata e as aves vêm atrás",
+  "data": "2026-12-25",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Uma formiga preta do tamanho de um dedo mindinho caminha devagar pela casca, e quem mora perto da mata avisa para não encostar. A tucandeira (Paraponera clavata) faz ninho na base de árvores e sobe à copa atrás de néctar e de presas. A ferroada dói por muitas horas, obra de uma toxina que atrapalha o desligamento dos nervos. Entre os Sateré-Mawé, o menino passa a homem vestindo luvas cheias delas, em ritual cantado.",
+  "descricao": "Uma faixa larga de formigas em marcha cobre o chão da mata, e acima dela aves como os arapaçus se agitam nos troncos, esperando o que foge. As formigas de correição (Eciton burchellii) caçam em coluna e levantam aranhas e outros bichos da serapilheira. Num estudo na Reserva 41, a cerca de 80 km ao norte de Manaus, sete colônias foram acompanhadas e a contagem de aranhas no chão caiu de 130 para 88 (32%) depois da passagem delas; as aves foram vistas capturando aranhas que subiam pelos troncos.",
   "confianca": "sazonal",
-  "fonte": "Botelho, J. B.; Weigel, V. A. C. M. (2011), Comunidade sateré-mawé Y'Apyrehyt: ritual e saúde na periferia urbana de Manaus, História, Ciências, Saúde-Manguinhos 18(3); Piek, T. et al. (1991), Poneratoxin, Comparative Biochemistry and Physiology 99C"
- },
- {
-  "area": "entomologia",
-  "titulo": "Jequitiranaboia assusta, mas não pica",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Grudado no tronco, um bicho com uma cabeça que parece amendoim, ou focinho de jacaré, faz a vizinhança se juntar com um pau na mão. É a jequitiranaboia (Fulgora laternaria), parente das cigarras. Diz a fama que sua picada mata, e é falso: a boca é um canudo para sugar seiva. Quando se sente ameaçada, abre as asas de trás e mostra duas manchas como olhos grandes, o que costuma bastar para um passarinho desistir. O melhor é deixar onde está.",
-  "confianca": "sazonal",
-  "fonte": "Costa-Neto, E. M.; Pacheco, J. M. (2003), Head of snake, wings of butterfly, and body of cicada: impressions of the lantern-fly in the village of Pedra Branca, Bahia State, Brazil, Journal of Ethnobiology 23(1)"
+  "fonte": "Vieira, R. S.; Höfer, H. (1998), Efeito do forrageamento de Eciton burchelli (Hymenoptera, Formicidae) sobre a araneofauna de liteira em uma floresta tropical de terra firme na Amazônia Central, Acta Amazonica 28(3), https://doi.org/10.1590/1809-43921998283351"
  }
 ]
