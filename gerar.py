@@ -187,6 +187,28 @@ def area_lua(reg):
 PLANETAS = [("Mercúrio", ephem.Mercury), ("Vênus", ephem.Venus), ("Marte", ephem.Mars),
             ("Júpiter", ephem.Jupiter), ("Saturno", ephem.Saturn)]
 
+# Longitude do Sol (J2000) no máximo de cada chuva, pelo calendário de chuvas de meteoros da IMO para 2027 (conferido em 21/12/2026).
+CHUVAS_LAMBDA = {"Líridas": 32.32, "Eta Aquáridas": 45.5, "Delta Aquáridas do Sul": 128.0, "Perseidas": 140.0,
+                 "Oriônidas": 208.0, "Leônidas": 235.27, "Geminídeas": 262.2}
+
+
+def lon_sol_j2000(t):
+    s = ephem.Sun(); s.compute(ephem.Date(t))
+    return math.degrees(ephem.Ecliptic(s, epoch=ephem.J2000).lon)
+
+
+def pico_chuva(lam, d):
+    """Instante em que o Sol chega à longitude lam (J2000) perto do dia d: é como a IMO dá o máximo de cada chuva."""
+    a, b = float(ephem.Date(datetime(d.year, d.month, d.day) - timedelta(days=4))), float(ephem.Date(datetime(d.year, d.month, d.day) + timedelta(days=4)))
+    for _ in range(40):
+        m = (a + b) / 2
+        if (lon_sol_j2000(m) - lam + 180) % 360 - 180 < 0:
+            a = m
+        else:
+            b = m
+    return local(ephem.Date(b))
+
+
 CHUVAS = [
     (4, 22, "Líridas", "Melhor no hemisfério norte; no hemisfério sul o radiante fica baixo no norte e aparecem poucos meteoros. Melhor depois das 3h."),
     (5, 6, "Eta Aquáridas", "Uma das melhores chuvas do hemisfério sul. Olhe para o leste nas duas horas antes do amanhecer. São grãos deixados pelo cometa Halley."),
@@ -260,10 +282,12 @@ def area_ceu(reg):
             lua = ephem.Moon(); lua.compute(ephem.Date(t2.astimezone(timezone.utc)))
             ilum = round(lua.phase)
             cond = "Lua quase ausente, boa noite para ver." if ilum < 30 else ("Lua forte atrapalha bastante." if ilum > 70 else "Lua atrapalha um pouco.")
-            out.append(ev(f"ceu-chuva-{nome}-{ano}", f"Chuva de meteoros {nome}", d, descricao=
+            q = pico_chuva(CHUVAS_LAMBDA[nome], d)
+            out.append(ev(f"ceu-chuva-{nome}-{ano}", f"Chuva de meteoros {nome}", q, q + timedelta(minutes=30), descricao=
                           f"{texto}\n\nLua {ilum}% iluminada na madrugada seguinte: {cond}\n"
-                          f"Data de pico aproximada: varia cerca de um dia de ano para ano.\n\nBase: calendário de chuvas da International Meteor Organization; Lua calculada com PyEphem.",
-                          dia_todo=True))
+                          f"Pico previsto: {q:%d/%m} às {hm(q)} aqui, quando o Sol chega à longitude {br(CHUVAS_LAMBDA[nome], 2).rstrip('0').rstrip(',')}°. "
+                          "A taxa fica alta por algumas horas antes e depois, e vale olhar na madrugada mais próxima, com o radiante alto.\n\n"
+                          "Base: longitude solar do máximo no calendário de chuvas de meteoros da International Meteor Organization; Sol e Lua calculados com PyEphem."))
     return out + area_eclipses(reg) + area_paradas(reg)
 
 
