@@ -832,7 +832,7 @@ def gita_jayanti():
                                   "Cai no Mokshada Ekadashi, o 11º dia da Lua crescente do mês Margashirsha; moksha é libertação. "
                                   "Em Kurukshetra, no estado de Haryana, há leitura contínua do texto, e muitos devotos jejuam.\n\n"
                                   "Data pelo nascer do sol em Nova Délhi; algumas tradições contam um dia depois.\n\n"
-                                  + (HOMILIAS["gita"] + "\n\n" + ceu_do_ano(d, True) + "\n\n" + CEU_DE_ENTAO["gita"] + "\n\n" if HOMILIAS.get("gita") else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
+                                  + (HOMILIAS["gita"] + "\n\n" + ceu_completo("gita", d) + "\n\n" if HOMILIAS.get("gita") else "") + "Base: posições do Sol e da Lua com PyEphem, ayanamsa de Lahiri aproximado."))
                 break
     return out
 
@@ -1990,7 +1990,7 @@ def area_liturgia(reg):
             if hom:
                 texto += "\n\n" + hom
                 if k in CEU_DINAMICO:
-                    texto += "\n\n" + ceu_do_ano(d, k in CEU_SIDERAL) + "\n\n" + CEU_DE_ENTAO[k]
+                    texto += "\n\n" + ceu_completo(k, d)
             out.append(ev(f"lit-{chave}-{d:%Y}", titulo, d, dia_todo=True, descricao=texto + "\n\nBase: " + base))
     BASE_BR = ("datas do calendário litúrgico católico no Brasil, conferidas no GCatholic (2026 a 2028); "
                "idade de cada festa: Enciclopédia Católica (New Advent) e Vatican News.")
@@ -2479,6 +2479,68 @@ CEU_DE_ENTAO = {
 CEU_DINAMICO = set(CEU_DE_ENTAO)  # aprovado por Luís em 19/12/2026 ("Quero", "Estender"): toda homilia com céu do ano calculado + céu de então
 CEU_SIDERAL = {"gita", "diwali", "buda"}  # tradições da Índia: signo sideral também
 
+# A Lua de então, para comparar com a deste ano (porcentagens calculadas com PyEphem em 19/12/2026, ou fixas pela regra da festa).
+LUA_DE_ENTAO = {
+    "quinta": "na noite da ceia, nas duas datas possíveis (anos 30 e 33), a Lua estava cheia, com mais de 99%",
+    "ascensao": "nas Ascensões das datas mais citadas (anos 30 e 33), a Lua era uma foice com menos de 10%",
+    "pedro-paulo": "na noite em que começou o incêndio de Roma, em 64, a Lua tinha mais de 90%",
+    "pascoa": "nos domingos de Páscoa das datas mais citadas, a Lua tinha 92% (ano 30) ou 98% (ano 33)",
+    "exodo": "na ceia do Êxodo, no dia 14 do primeiro mês, a regra põe a Lua cheia",
+    "genesis": "no 15 de Shevat, contado a partir da Lua crescente vista pelas testemunhas, a Lua estava cheia",
+    "buda": "na Lua cheia em que a tradição põe o nascimento, o despertar e a morte do Buda, a Lua estava inteira",
+    "diwali": "na Lua nova do mês Kartika, a noite da festa não tem Lua",
+    "gita": "no Ekadashi, o 11º dia da Lua crescente, a Lua passa de três quartos",
+    "alcorao": "na 27ª noite de um mês que começa na primeira Lua crescente, a conta tradicional espera uma Lua minguante e fina",
+}
+
+
+def _sep(a, b):
+    return math.degrees(float(ephem.separation(a, b)))
+
+
+def comparacao(chave, d):
+    """Frase que compara o céu deste ano com o céu de então, calculada para a data d."""
+    t = ephem.Date(datetime(d.year, d.month, d.day, 21, tzinfo=TZ).astimezone(timezone.utc))
+    frases = []
+    if chave in LUA_DE_ENTAO:
+        frases.append(f"Compare: {LUA_DE_ENTAO[chave]}; nesta noite ela tem {round(ephem.Moon(t).phase)}%.")
+    if chave == "natal":
+        j, sa = ephem.Jupiter(t), ephem.Saturn(t)
+        frases.append(f"Compare: neste Natal, Júpiter e Saturno estão a {round(_sep(j, sa))} graus um do outro no céu; em 7 a.C. chegaram a cerca de 1 grau.")
+    if chave == "tao":
+        s0 = ephem.next_solstice(ephem.Date(datetime(d.year, 12, 1)))
+        sol, phi = ephem.Sun(s0), ephem.FixedBody()
+        phi._ra, phi._dec, phi._epoch = "18:45:39.4", "-26:59:27", ephem.J2000  # phi Sagittarii, primeira estrela da Dou
+        phi.compute(s0)
+        dif = math.degrees(float(phi.ra) - float(sol.ra)) * math.cos(float(phi.dec))
+        frases.append(f"Compare: no solstício deste ano o Sol fica uns {round(dif)} graus antes da primeira estrela da Dou; em 240 a.C. ele estava dentro dela.")
+    if chave == "anunciacao":
+        eq = local(ephem.next_equinox(ephem.Date(datetime(d.year, 3, 1))))
+        frases.append(f"Compare: neste ano o equinócio de março foi em {eq:%d/%m} às {hm(eq)}, e não no 25 de março do calendário de Júlio César.")
+    if chave == "candelaria":
+        for tt, k in cruzamentos(45, ate=date(d.year, 3, 1)):
+            q = local(tt)
+            if k == 7 and q.year == d.year:  # 315°: meio do caminho entre o solstício de dezembro e o equinócio de março
+                frases.append(f"Compare: neste ano o Sol chega ao meio do caminho em {q:%d/%m} às {hm(q)}; no ano 30 chegava por volta de 5 de fevereiro.")
+    if chave == "nowruz":
+        eq = local(ephem.next_equinox(ephem.Date(datetime(d.year, 3, 1))))
+        te = eq.astimezone(TEERA)
+        frases.append(f"Compare: neste ano o equinócio é às {hm(eq)} de {eq:%d/%m} aqui, {hm(te)} em Teerã, e a regra do calendário Jalali de 1079 ainda decide o dia do ano novo.")
+    if chave in ("popolvuh", "buda"):
+        v, so = ephem.Venus(t), ephem.Sun(t)
+        along = (math.degrees(float(ephem.Ecliptic(v).lon) - float(ephem.Ecliptic(so).lon)) + 180) % 360 - 180
+        if abs(along) < 10:
+            frases.append("Nesta data Vênus está perto demais do Sol para ser vista.")
+        else:
+            frases.append(f"Nesta data Vênus aparece como estrela {'da manhã, antes do nascer do Sol' if along < 0 else 'da tarde, depois do pôr do Sol'}.")
+    return " ".join(frases)
+
+
+def ceu_completo(chave, d):
+    """O céu deste ano, a comparação com o céu de então e o céu de então."""
+    comp = comparacao(chave, d)
+    return ceu_do_ano(d, chave in CEU_SIDERAL) + (" " + comp if comp else "") + "\n\n" + CEU_DE_ENTAO[chave]
+
 
 HOMILIA_REGRAS = [  # (área, pedaço do título ou do uid, começo da data, chave em textos/homilias/homilias.json), aprovadas por Luís em 18/12/2026.
     # Cada texto cita o céu daquele ano, então vale só para a data em que foi escrito.
@@ -2500,7 +2562,7 @@ def com_homilia(aid, eventos):
                     and "Homilia:" not in e.get("descricao", "")):
                 d, hom = e.get("descricao", ""), HOMILIAS[chave]
                 if chave in CEU_DINAMICO:
-                    hom += "\n\n" + ceu_do_ano(date.fromisoformat(ini[:10]), chave in CEU_SIDERAL) + "\n\n" + CEU_DE_ENTAO[chave]
+                    hom += "\n\n" + ceu_completo(chave, date.fromisoformat(ini[:10]))
                 i = d.rfind("\n\nBase:")
                 e["descricao"] = (d[:i] + "\n\n" + hom + d[i:]) if i >= 0 else (d + "\n\n" + hom).strip()
     return eventos
