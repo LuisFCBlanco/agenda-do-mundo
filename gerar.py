@@ -32,6 +32,7 @@ def log(msg):
 
 # ---------------------------------------------------------------- utilidades
 def hm(dt):
+    dt = dt + timedelta(seconds=30)  # minuto mais próximo, igual ao horário do evento
     return f"{dt.hour}h{dt.minute:02d}"
 
 
@@ -49,8 +50,9 @@ def ev(uid, titulo, inicio, fim=None, descricao="", dia_todo=False):
         d = inicio if isinstance(inicio, date) and not isinstance(inicio, datetime) else inicio.date()
         return {"uid": uid, "titulo": titulo, "dia_todo": True, "inicio": d.isoformat(),
                 "fim": (d + timedelta(days=1)).isoformat(), "descricao": descricao}
-    inicio = inicio.replace(second=0, microsecond=0)
-    fim = (fim or inicio + timedelta(minutes=15)).replace(second=0, microsecond=0)
+    arred = lambda t: (t + timedelta(seconds=30)).replace(second=0, microsecond=0)  # minuto mais próximo, não o de baixo
+    inicio = arred(inicio)
+    fim = arred(fim) if fim else inicio + timedelta(minutes=15)
     return {"uid": uid, "titulo": titulo, "dia_todo": False, "inicio": inicio.isoformat(),
             "fim": fim.isoformat(), "descricao": descricao}
 
@@ -716,8 +718,9 @@ TERMOS = ["Equinócio da primavera (Chunfen)", "Claridade pura (Qingming)", "Chu
 
 
 def lon_sol(t):
+    """Longitude eclíptica aparente do Sol (com aberração e nutação), a que dá o instante oficial de solstícios e equinócios."""
     s = ephem.Sun(); s.compute(ephem.Date(t))
-    return math.degrees(ephem.Ecliptic(s, epoch=ephem.Date(t)).lon)
+    return math.degrees(ephem.Ecliptic(ephem.Equatorial(s.g_ra, s.g_dec, epoch=ephem.Date(t))).lon)
 
 
 def cruzamentos(passo, desloc=0.0, ate=None):
