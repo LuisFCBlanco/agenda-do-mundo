@@ -1,102 +1,62 @@
 [
  {
   "area": "campo",
-  "titulo": "Soja em 92% no Tocantins e em 36% no Pará",
-  "data": "2026-12-08",
+  "titulo": "Em Santarém, a soja ainda espera para ser semeada",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No Tocantins quase não falta talhão para a plantadeira, enquanto no Pará a maior parte da área ainda estava sem semente quando saiu o número da Conab: 92% plantados de um lado, 36% do outro. A diferença segue o calendário da chuva, que chega em épocas distintas dentro do próprio Pará, um estado grande o bastante para estar plantando numa ponta e esperando na outra.",
+  "descricao": "Enquanto o Brasil já tem 94,1% da soja no chão, no Baixo Amazonas paraense o trator segue parado: em Santarém a semeadura não começou. O calor e a falta de chuva atrasaram a primeira safra na região, e a semente precisa de solo úmido por alguns dias seguidos para germinar. Em Paragominas, a chuva fraca também limita a implantação.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Arroz do Tocantins chega à metade da área semeada",
-  "data": "2026-12-08",
+  "titulo": "Chuva demais alaga arroz irrigado recém-semeado no Tocantins",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Nas várzeas tocantinenses, metade da área prevista de arroz já recebeu semente. Ali o cultivo é em terreno plano e alagável, onde a água da estação chuvosa faz parte do trabalho: a lâmina sobre o solo abafa o mato que competiria com a planta e evita variações bruscas de temperatura junto à raiz.",
+  "descricao": "No Tocantins, os aguaceiros de dezembro deixaram poças fora do lugar em lavouras de arroz irrigado semeadas há pouco: a água acima do nível planejado cobre a plântula e atrapalha o estabelecimento. A soja do estado vai melhor, com chuva regular, boa nodulação (as raízes já abrigam as bactérias que fixam nitrogênio) e parte das lavouras em floração.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Ceia na Grande Belém: bacalhau 27% mais caro que há um ano",
-  "data": "2026-12-11",
+  "titulo": "Pará colhe arroz irrigado e já semeia o de sequeiro",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na prateleira de Belém, o quilo do bacalhau saithe que custava R$ 96,28 no fim do ano passado aparece a R$ 122,19. A pesquisa do DIEESE, feita de 7 a 10 de dezembro, também achou a uva Itália 23,6% mais cara, a pera 20,3% e a maçã argentina 20,2%. Para quem quer gastar menos, o frango comum saía a partir de R$ 12,45 o quilo.",
+  "descricao": "No Pará convivem duas etapas do arroz: o irrigado está em colheita, com áreas ainda em maturação, e o de sequeiro começou a ser semeado no Sudeste e no Sudoeste do estado, onde a chuva de dezembro permite entrar com a semeadora. A soja está em fase vegetativa e, em parte, em floração.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cantata de Natal na Igreja de São Benedito, em Bragança",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 60,
+  "descricao": "Na véspera de Natal, o coral canta dentro da igreja do padroeiro de Bragança, no nordeste paraense, a poucos dias da festa que reúne os marujos. O horário não foi divulgado.",
   "confianca": "agenda",
-  "fonte": "DIEESE/PA, pesquisa de 7 a 10/12/2026, conforme Brasil em Folhas e DOL, 11/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Açaí na entressafra pesa no almoço paraense",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na porta do batedor, a placa com o preço do litro é lida com mais atenção nesta época. Com as chuvas, os cachos maduros rareiam nas várzeas próximas, o fruto passa a viajar mais até a cidade e, perecível como é, chega caro. No fim de 2025 o litro do açaí médio em Belém estava em R$ 28,77, segundo o DIEESE.",
-  "confianca": "sazonal",
-  "fonte": "DIEESE/PA, levantamento de dezembro de 2025, conforme Rádio Unama, 15/01/2026"
+  "fonte": "Prefeitura de Bragança, programação da Festividade de São Benedito, publicada em O Liberal em 11/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Pastorinhas caminham para Belém no anfiteatro do Curro Velho",
-  "data": "2026-12-13",
-  "hora": "19:30",
-  "duracao_min": 90,
-  "descricao": "No bairro do Telégrafo, o anfiteatro do Curro Velho recebe o auto Pastorinhas a caminho de Belém, seguido de dança, com entrada gratuita. A pastorinha é um teatro cantado do ciclo natalino: grupos de pastoras seguem em cortejo até o presépio, e no Pará o trocadilho com o nome da capital vem de graça.",
+  "titulo": "Cantata de Natal na Orla do Rio Caeté, em Bragança",
+  "data": "2026-12-25",
+  "hora": null,
+  "duracao_min": 60,
+  "descricao": "No dia de Natal a música sai da igreja e vai para a orla do Rio Caeté, onde a cidade se reúne ao ar livre. O horário não foi divulgado.",
   "confianca": "agenda",
-  "fonte": "Secom Pará e Fundação Cultural do Pará, conforme RBTV, 12/12/2026"
+  "fonte": "Prefeitura de Bragança, programação da Festividade de São Benedito, publicada em O Liberal em 11/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Marujada de São Benedito toma Bragança até o dia 26",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 120,
-  "descricao": "Saias rodadas e chapéus cobertos de fitas começam a aparecer pelas ruas de Bragança, no nordeste do Pará. A Marujada é a festa de São Benedito em que as mulheres comandam, sob a liderança da capitoa, com danças, leilão e procissão. Nasceu há mais de dois séculos ligada à devoção de pessoas negras escravizadas e é patrimônio cultural do Brasil pelo IPHAN desde 2024.",
-  "confianca": "confirmar",
-  "fonte": "Concertação pela Amazônia, agenda da Festividade do Glorioso São Benedito, 18 a 26/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Cortejo dos Tambores e Arraial do Pavulagem em Bragança",
-  "data": "2026-12-19",
+  "titulo": "Procissão de São Benedito abre o dia solene da Marujada, em Bragança",
+  "data": "2026-12-26",
   "hora": null,
   "duracao_min": 240,
-  "descricao": "Tambores de vários grupos se juntam nas ruas de Bragança para o Cortejo de São Benedito, com as Marujadas de Bragança e de Primavera, e depois o arrastão do Arraial do Pavulagem, grupo de Belém conhecido pelos chapéus de fita e pelo boi. Na orla do rio Caeté ficam a feira e as oficinas de cerâmica, dança e artesanato.",
+  "descricao": "A Marujada de São Benedito é a festa mais tradicional de Bragança, organizada pela Irmandade do Glorioso São Benedito, fundada em 1798 (Diário do Pará, 26/12/2023). A prefeitura marca a procissão em homenagem ao santo para este dia; a programação cita ainda a chegada das comitivas dos Campos e da Colônia, a ladainha e apresentações da Marujada e da Cavalhada, sem data e hora para cada uma.",
   "confianca": "agenda",
-  "fonte": "Prefeitura de Bragança, conforme O Liberal (conteúdo de marca), 11/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Parque Cesamar, em Palmas, acende o Natal com música e palhaço",
-  "data": "2026-12-19",
-  "hora": "18:00",
-  "duracao_min": 180,
-  "descricao": "No fim da tarde, famílias de Palmas entram no Parque Cesamar pelo túnel iluminado. Sábado tem Alex Santos às 18h, o Grupo Zurá de danças urbanas às 19h e o espetáculo do palhaço Batatinha Frita às 20h, de graça. O parque funciona melhor à noite nesta época, quando o calor cede.",
-  "confianca": "agenda",
-  "fonte": "Fundação Cultural de Palmas, conforme Portal O Norte, 07/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Missa campal no Belém Luz",
-  "data": "2026-12-20",
-  "hora": "18:00",
-  "duracao_min": 120,
-  "descricao": "Em Belém, o domingo do programa Belém Luz tem missa ao ar livre a partir das 18h. A celebração campal leva o altar para fora da igreja, costume das grandes festas religiosas da cidade, e nesta semana de dezembro convém contar com a chance de chuva.",
-  "confianca": "agenda",
-  "fonte": "Prefeitura de Belém, programação do Belém Luz, conforme Cada Minuto, 11/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Vila de Natal na Nova Doca, em Belém",
-  "data": "2026-12-21",
-  "hora": "19:00",
-  "duracao_min": 180,
-  "descricao": "A Nova Doca, no Reduto, amanhece comum e à noite vira vila de Natal, com cantatas do Coro Musical de Belém e espetáculos para crianças no parque linear, a partir das 19h e de graça. O espaço segue aberto em várias noites até o dia 27.",
-  "confianca": "agenda",
-  "fonte": "Prefeitura de Belém, programação Belém Encantada, conforme O Liberal, 13/12/2026"
+  "fonte": "Prefeitura de Bragança, programação da Festividade de São Benedito, publicada em O Liberal em 11/12/2026; Diário do Pará, 26/12/2023"
  }
 ]

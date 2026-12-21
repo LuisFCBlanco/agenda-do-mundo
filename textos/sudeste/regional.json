@@ -1,102 +1,72 @@
 [
  {
   "area": "campo",
-  "titulo": "Minas e São Paulo terminam de plantar a soja",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nos campos mineiros e paulistas a soja já está toda no chão: a Conab marca 100% nos dois estados. Daqui em diante o que decide a safra é a chuva, sobretudo quando as vagens estiverem enchendo, lá pelo começo do ano.",
-  "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Milho de Minas em 97% da área semeada",
-  "data": "2026-12-08",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Sobra pouco chão sem milho em Minas: 97,1% da primeira safra já foi semeada. O grão plantado agora atravessa o verão no campo e precisa de água principalmente no pendoamento, quando um veranico custa espigas falhadas.",
-  "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Manga e abacaxi puxam a banca de fruta na Ceagesp",
+  "titulo": "Soja e milho de Minas e São Paulo estão plantados",
   "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Manga palmer e tommy, abacaxi pérola e havaí chegam em volume ao maior entreposto de São Paulo, junto com melancia, morango e banana. O calor do fim do ano amadurece depressa e concentra açúcar, e a oferta grande costuma ajudar o preço.",
+  "descricao": "A semeadura de soja e milho em São Paulo e Minas está concluída. Em São Paulo as lavouras mais adiantadas já estão em floração e enchimento de grãos.",
   "confianca": "sazonal",
-  "fonte": "Ceagesp, Seção de Economia e Desenvolvimento, conforme WebTV Paracatu, 05/12/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Batata e pimentão entre as hortaliças mais em conta de dezembro",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Sacos de batata e caixas de pimentão verde, amarelo e vermelho estão entre as compras que a Ceagesp indica para gastar menos neste mês. A explicação é a oferta maior do verão: com mais mercadoria disputando o mesmo comprador, o preço cede.",
-  "confianca": "sazonal",
-  "fonte": "Ceagesp, conforme WebTV Paracatu, 05/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Coral da Osesp canta no vão do MASP",
+  "titulo": "Triângulo Mineiro e Alto Paranaíba tem chuva demais para pulverizar",
   "data": "2026-12-14",
-  "hora": "18:30",
-  "duracao_min": 60,
-  "descricao": "No fim da tarde de segunda, o vão livre do MASP, na Avenida Paulista, vira sala de concerto de graça, com o Coral da Osesp regido por Kaique Stumpf. Quem sai do trabalho para no caminho.",
-  "confianca": "agenda",
-  "fonte": "Agenda Viva SP, conforme Jornal Meu Bairro Liberdade, 09/12/2026"
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Triângulo e no Alto Paranaíba o excesso de chuva atrasa as aplicações: o pulverizador não entra com solo encharcado nem com folha molhada. Já no Noroeste de Minas a escassez restringe as lavouras.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
  },
  {
-  "area": "cultura",
-  "titulo": "Concerto à luz de velas na Praia de Botafogo",
+  "area": "campo",
+  "titulo": "Norte de Minas e norte capixaba com pouca água",
   "data": "2026-12-15",
-  "hora": "18:00",
-  "duracao_min": 90,
-  "descricao": "Velas acesas na esplanada da FGV, de frente para a enseada de Botafogo, no Rio, para o concerto Candlelight da série de Natal Concertos na Enseada. A entrada é gratuita.",
-  "confianca": "agenda",
-  "fonte": "FGV Arte, Concertos na Enseada, conforme Aurora Cultural, 27/11/2026"
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O Norte de Minas tem restrição hídrica, o Noroeste do estado recebeu baixo volume de chuva em dezembro (atenção ao milho e à soja de sequeiro), e no norte do Espírito Santo os volumes foram inexpressivos.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Coros cantam das janelas no Centro de Vitória",
-  "data": "2026-12-18",
-  "hora": "19:00",
+  "titulo": "Missa do Galo na Catedral Metropolitana do Rio, com Dom Orani Tempesta",
+  "data": "2026-12-24",
+  "hora": "18:00",
+  "duracao_min": 90,
+  "descricao": "A Missa do Galo da Arquidiocese do Rio é celebrada na Catedral de São Sebastião, na Avenida República do Chile, 245, no Centro, presidida pelo cardeal Dom Orani Tempesta.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese do Rio, conforme Diário do Rio, 14/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Missa solene de Natal na Catedral do Rio",
+  "data": "2026-12-25",
+  "hora": "10:00",
+  "duracao_min": 90,
+  "descricao": "Na manhã de Natal a Catedral Metropolitana, no Centro do Rio, celebra a missa solene presidida pelo cardeal Dom Orani Tempesta.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese do Rio, conforme Diário do Rio, 14/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Temporada de Réveillon do Rio começa antes do Natal",
+  "data": "2026-12-23",
+  "hora": null,
   "duracao_min": 60,
-  "descricao": "Na Praça Costa Pereira, é preciso olhar para cima: os coralistas se espalham pelas janelas do Triplex Vermelho e a cantata desce até a praça, de graça. É um jeito de levar gente de volta ao centro da cidade à noite.",
+  "descricao": "A programação oficial do fim de ano da cidade abre em 23 de dezembro e vai até 3 de janeiro de 2027.",
   "confianca": "agenda",
-  "fonte": "Folha Vitória, guia de Natal 2026, atualizado em 09/12/2026"
+  "fonte": "Prefeitura do Rio, conforme Agência Brasil, 19/11/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Cantatas no coreto da Praça da Liberdade, em BH",
-  "data": "2026-12-19",
-  "hora": "17:00",
+  "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão em Copacabana, no primeiro Encontro de Natal",
+  "data": "2026-12-26",
+  "hora": null,
   "duracao_min": 180,
-  "descricao": "Corais se revezam no coreto da Praça da Liberdade entre as luzes e a vila de Natal: o sábado reúne o coral da escola de música Ecos, o do Instituto São Rafael, o Puer Singers e outros, a partir das 17h, sem ingresso.",
+  "descricao": "Show gratuito na Praia de Copacabana, no Palco Rio, com os três sambistas, na programação de fim de ano da Prefeitura. O horário não foi divulgado, e a Agência Brasil fala em expectativa de meio milhão de pessoas.",
   "confianca": "agenda",
-  "fonte": "Programação do Natal da Mineiridade 2026, conforme Itatiaia, 01/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Cortejo do Papai Noel e águas dançantes no Ibirapuera",
-  "data": "2026-12-19",
-  "hora": "17:30",
-  "duracao_min": 210,
-  "descricao": "Perto dos portões 9 e 10 do Ibirapuera, o Papai Noel desfila às 17h30 e, depois que escurece, uma cortina de água serve de tela para projeções, com sessões às 19h30, 20h30 e 21h30. A grande árvore pode ser visitada por dentro das 19h às 23h, de graça.",
-  "confianca": "agenda",
-  "fonte": "Programação da Árvore de Natal do Ibirapuera 2026, conforme NC News, 05/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Concerto de Natal no Palácio das Artes, em BH",
-  "data": "2026-12-20",
-  "hora": "18:00",
-  "duracao_min": 90,
-  "descricao": "A Orquestra Sinfônica de Minas Gerais, o Coral Lírico e o Coral Infantojuvenil dividem o palco do Grande Teatro do Palácio das Artes, com ingressos a partir de R$ 15.",
-  "confianca": "agenda",
-  "fonte": "Fundação Clóvis Salgado, conforme AgendaBH, dezembro de 2026"
+  "fonte": "Prefeitura do Rio, conforme Diário do Rio, 19/11/2026, e Agência Brasil, 19/11/2026"
  }
 ]

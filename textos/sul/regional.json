@@ -1,72 +1,92 @@
 [
  {
   "area": "campo",
-  "titulo": "Soja em 98% no Paraná e 84% no Rio Grande do Sul",
-  "data": "2026-12-08",
+  "titulo": "Trigo gaúcho 99% colhido e abaixo do esperado",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No Paraná quase toda a soja já está plantada, enquanto no Rio Grande do Sul ainda há lavoura por abrir. O gaúcho costuma semear mais tarde, e parte da soja entra onde há pouco estava o trigo colhido.",
+  "descricao": "A colheita do trigo no Rio Grande do Sul está em 99% da área, com produtividade abaixo da expectativa inicial: grãos chochos e avariados. No Paraná a colheita terminou, mas com qualidade prejudicada pela chuva na maturação, e em Santa Catarina 93,9% da área monitorada foi colhida, com perdas.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Santa Catarina ainda tem um quinto da soja por plantar",
-  "data": "2026-12-08",
+  "titulo": "Soja gaúcha quase toda semeada, com atraso na Campanha",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Com 79,8% da área semeada, Santa Catarina anda atrás dos vizinhos. Em novembro a Conab já apontava que o excesso de umidade tinha comprometido o estabelecimento das lavouras: com o solo encharcado, a máquina não entra e a semente corre o risco de apodrecer.",
+  "descricao": "Na Campanha e no sul do Rio Grande do Sul a soja entra tarde porque o solo estava seco; no estado, a semeadura se aproxima da conclusão.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026; Conab, Boletim de Monitoramento Agrícola de novembro, 27/11/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Arroz gaúcho com 99% semeados e milho do Paraná plantado",
-  "data": "2026-12-08",
+  "titulo": "Santa Catarina ainda semeia soja em dezembro",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A semente de arroz já está em praticamente toda a área prevista no Rio Grande do Sul, e o milho de primeira safra terminou de ser plantado no Paraná. No estado gaúcho, o milho chegava a 92%.",
+  "descricao": "Em Santa Catarina persistem atrasos na semeadura, depois de semanas de chuva em excesso, e há ressemeadura pontual no Meio-Oeste.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Pêssego de Pelotas chega escasso neste dezembro",
-  "data": "2026-12-16",
+  "titulo": "Milho gaúcho 93% plantado e adiantado frente ao ano passado",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A banca de pêssego da região sul gaúcha tem menos fruta que no ano passado. Em novembro a Emater estimava quebra de 70% em Pelotas, com cerca de 10 mil toneladas, depois de chuva e granizo em agosto atingirem os pomares na época em que a planta define a safra. A queda também reduz o serviço nas fábricas de compota.",
+  "descricao": "No Rio Grande do Sul a semeadura do milho de primeira safra está em 93% da área, adiantada em relação à safra anterior. No Paraná está concluída, com 76% das lavouras em boas condições. O arroz gaúcho está praticamente todo semeado, e em Santa Catarina o plantio terminou com replantios onde a chuva forte lavou.",
   "confianca": "sazonal",
-  "fonte": "Emater/RS-Ascar, estimativa de novembro de 2026, conforme Canal Rural e Click Petróleo e Gás, 16/11/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Auto de Natal mudo no Largo da Catedral, em Florianópolis",
-  "data": "2026-12-17",
-  "hora": "19:00",
-  "duracao_min": 90,
-  "descricao": "Diante da Catedral, o nascimento de Jesus é encenado sem uma palavra, só com gestos e a Banda de Música da Polícia Militar. No mesmo começo de noite, a caravana iluminada atravessa a ponte Hercílio Luz rumo à Beira-Mar Norte, a partir das 20h30.",
-  "confianca": "agenda",
-  "fonte": "Programação do Natal Floripa 2026, conforme Floripa.com e Correio SC, novembro e dezembro de 2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Desfile de Natal na Beira-Mar Continental",
-  "data": "2026-12-20",
+  "titulo": "Grande Concerto de Natal no Guairão, em Curitiba",
+  "data": "2026-12-22",
   "hora": "20:00",
   "duracao_min": 90,
-  "descricao": "Carros alegóricos iluminados passam pela Beira-Mar Continental, no lado de Florianópolis que fica fora da ilha. É o segundo grande desfile da temporada na cidade, pensado para quem mora do outro lado da ponte.",
+  "descricao": "Coro e orquestra no Teatro Guaíra, sob regência do maestro Norton Morozowicz. Ingressos pela plataforma Diskingressos.",
   "confianca": "agenda",
-  "fonte": "Programação do Natal Floripa 2026, conforme Floripa.com e Correio SC, novembro e dezembro de 2026"
+  "fonte": "Prefeitura de Curitiba, programação do Natal de Curitiba 2026, publicada em 27/10/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Nativitaten canta o Natal sobre a água em Gramado",
-  "data": "2026-12-21",
-  "hora": "20:00",
+  "titulo": "Lumina, o Natal da Família Madalosso, em Santa Felicidade",
+  "data": "2026-12-22",
+  "hora": "19:30",
   "duracao_min": 90,
-  "descricao": "Em Gramado, vozes e efeitos de água e luz contam o nascimento de Jesus ao ar livre, no Serra Park. O espetáculo faz parte do Natal Luz e tem ingresso pago, e vale levar agasalho porque a serra esfria à noite.",
+  "descricao": "Superprodução natalina na Avenida Manoel Ribas, 5.875, com música, teatro, circo, chegada do Papai Noel e balé aéreo a 20 metros de altura. Entrada gratuita; também em 23/12.",
   "confianca": "agenda",
-  "fonte": "Programação do Natal Luz 2026, conforme Passeios.org, atualizado em 12/12/2026"
+  "fonte": "Prefeitura de Curitiba, programação do Natal de Curitiba 2026, publicada em 27/10/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Abrace o Mundo nas escadarias da UFPR, em Curitiba",
+  "data": "2026-12-22",
+  "hora": "20:00",
+  "duracao_min": 60,
+  "descricao": "Espetáculo da Fundação Cultural de Curitiba sobre um menino que quer saber como o Papai Noel entrega presentes a todas as crianças. Entrada gratuita.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura de Curitiba, programação do Natal de Curitiba 2026, publicada em 27/10/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Show de Águas no Parque Tingui, em Curitiba",
+  "data": "2026-12-23",
+  "hora": "20:00",
+  "duracao_min": 60,
+  "descricao": "Espetáculo com água, projeções e cerca de 40 artistas, apresentado de 23 a 29 de dezembro às 20h. Entrada gratuita.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura de Curitiba, programação do Natal de Curitiba 2026, publicada em 27/10/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Última noite do Porto Alegre Encantada, no Parque Harmonia",
+  "data": "2026-12-23",
+  "hora": "19:30",
+  "duracao_min": 120,
+  "descricao": "O Natal do Parque Harmonia encerra a temporada (3 a 23/12): corais, feira e acendimento da árvore de 11 metros entre 19h30 e 20h. A Área Encantos de Natal é gratuita.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura de Porto Alegre, 20/10/2026"
  }
 ]

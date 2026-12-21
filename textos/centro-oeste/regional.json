@@ -1,92 +1,72 @@
 [
  {
   "area": "campo",
-  "titulo": "Soja plantada: Mato Grosso 100%, Mato Grosso do Sul 99%, Goiás 98%",
-  "data": "2026-12-08",
+  "titulo": "Mato Grosso começa a colher soja na segunda quinzena de dezembro",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A plantadeira já pode ir para o galpão em Mato Grosso, e falta um fio de área em Mato Grosso do Sul e Goiás. Terminar cedo importa além da soja: quanto antes ela sai do campo, mais chuva sobra para o milho de segunda safra que entra no mesmo chão.",
+  "descricao": "Em Mato Grosso a soja está enchendo grãos, com expectativa de boa produtividade, e a colheita pontual das lavouras mais adiantadas pode começar na segunda quinzena de dezembro. As chuvas regulares e bem distribuídas do mês ajudam o enchimento.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Canal Rural, 08/12/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Arroz em 80% da área em Goiás e 37% em Mato Grosso",
-  "data": "2026-12-08",
+  "titulo": "Chuva impede Mato Grosso do Sul de terminar a soja",
+  "data": "2026-12-14",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Em Goiás a maior parte do arroz já está semeada, e em Mato Grosso pouco mais de um terço, segundo os números da Conab: 80% contra 37,2%. O calendário muda conforme o sistema de cultivo e o momento em que cada região tem água no solo.",
+  "descricao": "No Mato Grosso do Sul as chuvas recorrentes não deixam concluir a semeadura da soja nem fazer os tratos. No sul do estado houve abortamento de flores e queda de vagens, e há registros pontuais de ferrugem-asiática, doença de fungo que se espalha com umidade.",
   "confianca": "sazonal",
-  "fonte": "Conab, progresso de safra, conforme Click Petróleo e Gás, 08/12/2026"
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "No atacado de Brasília, limão taiti cai de R$ 180 para R$ 80 a caixa",
-  "data": "2026-12-06",
+  "titulo": "Goiás tem soja enchendo grãos e milho praticamente plantado",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A caixa do limão taiti que valia R$ 180 passou a R$ 80 na Ceasa do Distrito Federal, entre 12 de novembro e 2 de dezembro. O chuchu foi de R$ 50 para R$ 35. Com a chuva, o limoeiro enche os frutos de suco e a oferta cresce. São preços de atacado: na feira o quilo sai por outro valor.",
-  "confianca": "agenda",
-  "fonte": "Ceasa-DF, conforme Deu Bom! Brasília, 06/12/2026"
+  "descricao": "Em Goiás as lavouras de soja semeadas mais cedo já estão em enchimento de grãos, com bom vigor, e a semeadura do milho está praticamente concluída. O arroz irrigado do Vale do Araguaia está com a semeadura quase fechada.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "campo",
-  "titulo": "Quiabo, jiló, goiaba e melancia na safra para a ceia do DF",
-  "data": "2026-12-19",
+  "titulo": "Arroz de Mato Grosso passa da metade semeada",
+  "data": "2026-12-15",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na feira de sábado do entreposto de Brasília há pilhas de quiabo, jiló, vagem e pimentão ao lado de melancia, melão, goiaba e abacaxi. Estão na lista da Ceasa-DF do que é da época: plantas de calor, que respondem rápido à combinação de sol forte e água das chuvas, e por isso tendem a pesar menos no bolso.",
+  "descricao": "A semeadura do arroz em Mato Grosso ultrapassou a metade da área prevista, no mesmo mês em que a soja do estado entra em colheita pontual.",
   "confianca": "sazonal",
-  "fonte": "Ceasa-DF, lista de 16 alimentos da safra, conforme Deu Bom! Brasília, 06/12/2026"
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
  },
  {
   "area": "cultura",
-  "titulo": "Ônibus de graça leva os bairros de Cuiabá ao Natal Iluminado",
-  "data": "2026-12-16",
-  "hora": "18:30",
-  "duracao_min": 180,
-  "descricao": "No começo da noite, ônibus saem de bairros como Pedregal, Cidade Alta e Santa Amália rumo ao Parque Novo Mato Grosso, onde há luzes, brinquedos e Papai Noel sem cobrança. A volta é às 21h30, e a cada dia da semana a rota atende outros bairros.",
-  "confianca": "agenda",
-  "fonte": "Prefeitura de Cuiabá, conforme Conheça Mato Grosso, dezembro de 2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Almoço de Natal nos restaurantes comunitários do DF",
-  "data": "2026-12-17",
-  "hora": "11:00",
-  "duracao_min": 180,
-  "descricao": "A fila do almoço nos restaurantes comunitários do Distrito Federal tem cardápio de festa nesta quinta, das 11h às 14h. Esses restaurantes servem refeição a preço baixo o ano inteiro, e o almoço especial leva a ceia a quem talvez não a tivesse.",
-  "confianca": "agenda",
-  "fonte": "Governo do DF, programação de Natal 2026, conforme Deu Bom! Brasília, 01/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Quebra-Nozes de graça em Taguatinga",
-  "data": "2026-12-19",
-  "hora": "16:00",
-  "duracao_min": 180,
-  "descricao": "Bailarinas e soldado de madeira aparecem no meio do shopping, em Taguatinga, com sessões às 16h e às 18h. O balé de Tchaikovsky estreou em São Petersburgo em 1892 e virou presença de dezembro no mundo todo porque sua história se passa numa noite de Natal.",
-  "confianca": "agenda",
-  "fonte": "Taguatinga Shopping, conforme Deu Bom! Brasília, 01/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Cidade do Natal ocupa a Vila Morena, em Campo Grande",
-  "data": "2026-12-19",
-  "hora": "19:00",
-  "duracao_min": 180,
-  "descricao": "Parque de diversões, apresentações infantis e shows de graça juntam gente na Vila Morena à noite. A Cidade do Natal fica aberta até o dia 27 e divide o espaço com o feirão de habitação da prefeitura.",
-  "confianca": "agenda",
-  "fonte": "Prefeitura de Campo Grande, conforme A Crítica, 02/12/2026"
- },
- {
-  "area": "cultura",
-  "titulo": "Natal do Bem no Centro Cultural Oscar Niemeyer, em Goiânia",
-  "data": "2026-12-19",
+  "titulo": "Natal do Cerrado em Pirenópolis: Natal na Savana e show de João Marcelo",
+  "data": "2026-12-22",
   "hora": "20:00",
   "duracao_min": 120,
-  "descricao": "A esplanada do Oscar Niemeyer fica acesa e o coreto tem duas apresentações: Uma Outra História de Natal às 20h e o Duo Legato, com clássicos natalinos, às 21h. A entrada é gratuita.",
+  "descricao": "Na Vila de Natal do Largo da Matriz, em Pirenópolis, a noite tem Natal na Savana às 20h e o Show de Natal João Marcelo às 21h. Entrada gratuita; o Natal do Cerrado segue até 6 de janeiro de 2027.",
   "confianca": "agenda",
-  "fonte": "Programação do Natal do Bem 2026, conforme Gazeta Culturismo, atualizada em 13/11/2026"
+  "fonte": "Natal do Cerrado, conforme Mais Goiás, 16/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "O Nascimento do Rei, no Natal do Cerrado de Pirenópolis",
+  "data": "2026-12-23",
+  "hora": "21:00",
+  "duracao_min": 60,
+  "descricao": "Às 21h, depois de Mickey em um Sonho de Natal (20h), sobe ao palco da Vila de Natal do Largo da Matriz O Nascimento do Rei. Entrada gratuita.",
+  "confianca": "agenda",
+  "fonte": "Natal do Cerrado, conforme Mais Goiás, 16/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cidade do Natal fecha em Campo Grande com show de Flávio Vitor Jr.",
+  "data": "2026-12-27",
+  "hora": null,
+  "duracao_min": 120,
+  "descricao": "A Cidade do Natal, na Vila Morena, nos altos da Avenida Afonso Pena, funciona de 9 a 27 de dezembro com decoração, casa do Papai Noel e presépio, e encerra com show de Flávio Vitor Jr. O horário não foi divulgado.",
+  "confianca": "agenda",
+  "fonte": "A Crítica de Campo Grande, 03/12/2026"
  }
 ]
