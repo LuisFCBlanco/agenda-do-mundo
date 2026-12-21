@@ -7,6 +7,7 @@ from datetime import date
 
 CFG = json.load(open("config.json", encoding="utf-8"))
 AREAS = {a["id"]: a["escopo"] for a in CFG["areas"]}
+NACIONAL_TAMBEM = {a["id"] for a in CFG["areas"] if a.get("nacional_tambem")}
 PROIBIDO_TITULO = ("janela de", "período de", "periodo de", "início de", "inicio de", "pico de", "fim de")
 
 problemas = []
@@ -25,7 +26,7 @@ for caminho in sys.argv[1:]:
             problemas.append(f"{onde}: área desconhecida {area!r}")
         elif AREAS[area] == "local":
             problemas.append(f"{onde}: área {area} é calculada por cidade e não aceita texto")
-        elif (AREAS[area] == "nacional") != (escopo == "brasil"):
+        elif (AREAS[area] == "nacional" or (area in NACIONAL_TAMBEM and escopo == "brasil")) != (escopo == "brasil"):
             problemas.append(f"{onde}: área {area} ({AREAS[area]}) no escopo errado {escopo}")
         for campo in ("titulo", "data", "descricao", "fonte", "confianca"):
             if not x.get(campo):
