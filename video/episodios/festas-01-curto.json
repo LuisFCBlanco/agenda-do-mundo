@@ -1,0 +1,94 @@
+{
+ "id": "festas-01-curto",
+ "serie": "Festas: A volta ao mundo em festas",
+ "selo": "FESTAS · capítulo 1 de 8",
+ "capitulo": 1,
+ "titulo": "A noite que escorregou",
+ "postar_em": "2026-12-24",
+ "proximo": "2026-12-28",
+ "ritmo": 0.83,
+ "cor": [
+  239,
+  193,
+  90
+ ],
+ "acorde": "quente",
+ "fontes": "Santa Luzia e a noite mais longa até 1753: Universidade de Linköping e ScienceNorway. Atraso do calendário juliano, cerca de 11 minutos por ano: cálculo da Agenda. Roteiro e revisão na aba Festas do Doc Agenda do Mundo: planejamento por série.",
+ "capa": {
+  "cena": 0,
+  "t": 2.0,
+  "titulo": "Por que a Suécia festeja no dia errado?",
+  "sub": "Santa Luzia e os onze minutos"
+ },
+ "cenas": [
+  {
+   "visual": "vela",
+   "falas": [
+    {
+     "texto": "Na Suécia, dia 13 de dezembro é festa da noite mais longa do ano.",
+     "voz": "Na Suécia, dia treze de dezembro é festa da noite mais longa do ano."
+    }
+   ]
+  },
+  {
+   "visual": "calendario",
+   "troca_na_fala": 0,
+   "chip": "8 dias de erro?",
+   "chip_na_fala": 1,
+   "antes": [
+    "13",
+    "a noite de Luzia",
+    "festa na Suécia"
+   ],
+   "depois": [
+    "21",
+    "a noite mais longa",
+    "o solstício"
+   ],
+   "falas": [
+    {
+     "texto": "Só que a noite mais longa cai no dia 21.",
+     "voz": "Só que a noite mais longa cai no dia vinte e um."
+    },
+    {
+     "texto": "Oito dias de erro."
+    }
+   ]
+  },
+  {
+   "visual": "carta",
+   "carta": {
+    "titulo": "o erro do calendário",
+    "valor": "11 min",
+    "sub": "por ano, durante mil anos"
+   },
+   "falas": [
+    {
+     "texto": "Ou não era erro."
+    },
+    {
+     "texto": "A culpa é de onze minutos que ninguém percebeu por mil anos."
+    }
+   ]
+  },
+  {
+   "visual": "fecho",
+   "fecho": {
+    "proximo": "Episódio 1 no YouTube",
+    "quando": "quinta, 24/12",
+    "sobre": "de um túmulo de 5 mil anos até Goiás",
+    "pedido": "mandar",
+    "pedido_na_fala": 1,
+    "pedido_texto": "Manda pra quem se chama Luzia"
+   },
+   "falas": [
+    {
+     "texto": "A investigação inteira, de um túmulo de cinco mil anos até uma cidade de Goiás, está no YouTube."
+    },
+    {
+     "texto": "Manda pra quem se chama Luzia."
+    }
+   ]
+  }
+ ]
+}

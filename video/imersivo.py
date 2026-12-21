@@ -418,7 +418,9 @@ def _cy_legenda(d, texto, f, larg_max=1500, base=1048):
 
 
 def quadros(ep, cenas, total, so=None):
+    import descida
     f_leg = fonte(44)
+    ctrs = descida.contadores(cenas)
     preto = Image.new("RGBA", (HW, HH), (0, 0, 0, 255))
     n = int(total * FPS)
     for k in (sorted(so) if so else range(n)):
@@ -446,4 +448,7 @@ def quadros(ep, cenas, total, so=None):
                 of = suave(t, f["ini"] - 0.08, f["ini"] + 0.08) * (1 - suave(t, f["fim"] + 0.02, f["fim"] + 0.15))
                 caixa_texto(d, f["texto"], f_leg, HW / 2, _cy_legenda(d, f["texto"], f_leg), CLARO, (0, 0, 0, 150), of, 1500)
         d.text((HW - 40, 40), "Agenda do Mundo", font=fonte(26, False), anchor="ra", fill=(235, 235, 230, 110))
+        ctr, anima = ctrs[i]
+        if ctr:
+            descida.contador(d, {"contador": ctr}, tl if anima else 99.0)
         yield img.convert("RGB").tobytes()

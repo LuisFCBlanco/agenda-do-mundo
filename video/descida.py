@@ -5,7 +5,7 @@ contador fixo no canto que avança a cada capítulo, pergunta do capítulo sobre
 número grande em ouro com uma linha pequena embaixo, texto de 3 a 4 palavras em caixa alta,
 nome popular riscado e corte em camadas com a medida dentro do desenho.
 
-Toda cena aceita "contador" no JSON, por exemplo
+Toda cena aceita "contador" no JSON (o imersivo.py desenha; sem um, fica o da cena anterior), por exemplo
     "contador": {"de": 0, "para": 1940, "unidade": "M", "rotulo": "profundidade"}
     "contador": {"texto": "2° N", "rotulo": "latitude"}
 O número anda de "de" até "para" no primeiro segundo e meio da cena.
@@ -45,8 +45,27 @@ def contador(d, cena, tl):
         u = suave(tl, 0.2, 1.7)
         v = c.get("de", c["para"]) + (c["para"] - c.get("de", c["para"])) * u
         valor = f"{_milhar(v)} {c.get('unidade', '')}".strip()
-    d.text((70, 58), c.get("rotulo", "").upper(), font=fonte(26, False), fill=CINZA + (int(230 * o),))
-    d.text((68, 92), valor, font=fonte(64), fill=OURO + (int(255 * o),))
+    # canto de cima à direita, abaixo da marca: o canto esquerdo é da legenda de lugar
+    d.text((HW - 40, 92), c.get("rotulo", "").upper(), font=fonte(26, False), anchor="ra", fill=CINZA + (int(230 * o),))
+    d.text((HW - 40, 124), valor, font=fonte(64), anchor="ra", fill=OURO + (int(255 * o),))
+
+
+def contadores(cenas):
+    """Contador de cada cena: o dela ou, sem um, o último mostrado (parado no valor final),
+    para o relógio da descida nunca sumir da tela. Devolve [(contador, anima)]."""
+    saida, ultimo = [], None
+    for c in cenas:
+        if c.get("contador"):
+            ultimo = c["contador"]
+            saida.append((ultimo, True))
+        elif ultimo:
+            fixo = {"rotulo": ultimo.get("rotulo", "")}
+            fixo["texto"] = ultimo["texto"] if "texto" in ultimo else \
+                f"{_milhar(ultimo['para'])} {ultimo.get('unidade', '')}".strip()
+            saida.append((fixo, False))
+        else:
+            saida.append((None, False))
+    return saida
 
 
 def _bloco(d, texto, f, cy, cor, o, larg=1500, passo=None):
@@ -65,7 +84,6 @@ def c_capitulo(cena, tl, dur, ctx):
     if cena.get("pista"):
         d.text((HW / 2, 400), cena["pista"].upper(), font=fonte(40), anchor="mm", fill=OURO + (int(255 * o),))
     _bloco(d, cena.get("pergunta", ""), fonte(96), 540, CLARO, o)
-    contador(d, cena, tl)
     return img
 
 
@@ -82,7 +100,6 @@ def c_numero(cena, tl, dur, ctx):
         t0 = marca(ctx, cena.get("escala_na_fala", 1))
         oe = suave(tl, t0, t0 + 0.6)
         _bloco(d, cena["escala"], fonte(40), 780, CINZA, oe, 1300)
-    contador(d, cena, tl)
     return img
 
 
@@ -104,7 +121,6 @@ def c_tela(cena, tl, dur, ctx):
             d.line((x0, 478, x0 + (larg + 40) * u, 478), fill=OURO + (255,), width=12)
         oc = suave(tl, t0 + 0.4, t0 + 1.0)
         _bloco(d, cena.get("correcao", "").upper(), fonte(64), 650, OURO, oc, 1500)
-    contador(d, cena, tl)
     return img
 
 
@@ -140,7 +156,6 @@ def c_corte(cena, tl, dur, ctx):
     d.ellipse((xm - 16, y - 16, xm + 16, y + 16), fill=OURO + (255,))
     if cena.get("rotulo_marcador"):
         d.text((xm + 30, y), cena["rotulo_marcador"].upper(), font=fonte(32), anchor="lm", fill=OURO + (255,))
-    contador(d, cena, tl)
     return img
 
 
