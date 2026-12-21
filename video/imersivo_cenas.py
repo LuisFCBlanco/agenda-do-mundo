@@ -805,3 +805,6 @@ NOVAS = {
     "salto": c_salto, "mexico": c_mexico, "posadas": c_posadas, "yalda": c_yalda, "luziania": c_luziania,
     "orbita": c_orbita, "proximo": c_proximo,
 }
+
+from descida import DESCIDA   # noqa: E402  (cenas genéricas do formato descida, 21/12/2026)
+NOVAS.update(DESCIDA)
