@@ -88,6 +88,24 @@ def observador(reg, horizonte="0"):
     return o
 
 
+def por_do_sol(reg, d):
+    """Pôr do sol do dia d na cidade reg (borda de cima do Sol no horizonte, com refração, como nas tabelas), no fuso dela."""
+    o = observador(reg, "-0:34")
+    o.date = meio_dia_utc(d)
+    return local(o.next_setting(ephem.Sun()))
+
+
+def ao_por_do_sol(reg, uid, titulo, d, descricao, base):
+    """Festa de tradição em que o dia começa ao anoitecer: o evento começa no pôr do sol da véspera, na cidade."""
+    v = d - timedelta(days=1)
+    try:
+        q = por_do_sol(reg, v)
+    except (ephem.AlwaysUpError, ephem.NeverUpError):
+        return ev(uid, titulo, d, dia_todo=True, descricao=f"{descricao}\n\n{base}")
+    return ev(uid, titulo, q, q + timedelta(hours=1), descricao=
+              f"{descricao}\nComeça ao pôr do sol de {v:%d/%m}, às {hm(q)} aqui, e vai até o pôr do sol de {d:%d/%m}.\n\n{base}")
+
+
 def meio_dia_utc(d):
     return datetime(d.year, d.month, d.day, 12, tzinfo=TZ).astimezone(timezone.utc)
 
@@ -361,7 +379,7 @@ def area_eclipses(reg):
                 out.append(ev(f"eclipse-sol-{quando:%Y%m%d}", titulo, ini, fim, desc + "\n\nBase: posições do Sol e da Lua calculadas com PyEphem para esta cidade; a borda da faixa varia alguns quilômetros com o relevo, então confira num mapa de eclipse antes de viajar."))
             else:
                 desc = f"{base}\n\nDe {reg['nome']} ele não aparece: aqui o Sol está abaixo do horizonte ou a sombra da Lua passa longe. Máximo para a Terra às {hm(quando)} de {quando:%d/%m}."
-                out.append(ev(f"eclipse-sol-{quando:%Y%m%d}", f"{nome} (não visível daqui)", quando.date(), dia_todo=True,
+                out.append(ev(f"eclipse-sol-{quando:%Y%m%d}", f"{nome} (não visível daqui)", quando, quando + timedelta(minutes=15),
                               descricao=desc + "\n\nBase: PyEphem."))
         else:
             o = observador(reg); o.date = ephem.Date(e["max"])
@@ -403,10 +421,10 @@ def area_paradas(reg):
                 else:
                     tit, frase = f"{nome} para e começa a andar para trás no céu", f"{nome} começa o movimento retrógrado: por algumas semanas ele anda para oeste contra as estrelas."
                 tipo = "interno" if nome in ("Mercúrio", "Vênus") else "externo"
-                out.append(ev(f"ceu-parada-{nome}-{q:%Y%m%d}", tit, q.date(), dia_todo=True, descricao=
+                out.append(ev(f"ceu-parada-{nome}-{q:%Y%m%d}", tit, q, descricao=
                               f"{frase} Nada muda no planeta: o que muda é o ponto de vista daqui.\n\n{PARADAS_TXT[tipo]}\n\n"
                               f"Os astrônomos antigos levaram séculos para explicar esse laço: Ptolomeu usou círculos dentro de círculos; Copérnico mostrou que basta pôr o Sol no centro.\n\n"
-                              f"Base: longitude eclíptica de {nome} calculada com PyEphem, dia a dia."))
+                              f"Momento exato: {q:%d/%m} às {hm(q)}.\n\nBase: longitude eclíptica de {nome} calculada com PyEphem."))
             ant = agora
     return out
 
@@ -432,7 +450,7 @@ def area_perielio(reg):
             if INI <= q.date() <= FIM_ANO:
                 out.append(ev(f"sol-{'perielio' if perto else 'afelio'}-{q:%Y%m%d}",
                               f"{'Periélio: a Terra no ponto mais perto do Sol' if perto else 'Afélio: a Terra no ponto mais longe do Sol'}",
-                              q.date(), dia_todo=True, descricao=
+                              q, descricao=
                               f"Às {hm(q)} de {q:%d/%m}, a Terra passa a {br(km / 1e6, 1)} milhões de km do Sol. "
                               + ("É em janeiro, no meio do verão do sul e do inverno do norte: prova de que a estação não vem da distância, e sim da inclinação do eixo. "
                                  "Perto do Sol a Terra também anda mais rápido, e por isso o verão do sul é uns quatro dias mais curto que o do norte."
@@ -675,10 +693,10 @@ def area_judaico(reg):
                 except ValueError:
                     continue
                 if INI <= d <= FIM_ANO:
-                    out.append(ev(f"jud-{titulo}-{d:%Y}", titulo, d, dia_todo=True, descricao=
-                                  f"{texto}\n\nNo calendário judaico o dia começa ao pôr do sol, então a festa começa na noite anterior a esta data.\n"
-                                  "O calendário é lunissolar: os meses seguem a Lua e um 13º mês entra 7 vezes a cada 19 anos para manter as festas na estação certa.\n\n"
-                                  "Base: conversão do calendário hebraico (convertdate)."))
+                    out.append(ao_por_do_sol(reg, f"jud-{titulo}-{d:%Y}", titulo, d,
+                                             f"{texto}\n\nO calendário é lunissolar: os meses seguem a Lua e um 13º mês entra 7 vezes a cada 19 anos para manter as festas na estação certa. "
+                                             "O dia judaico começa ao anoitecer.",
+                                             "Base: conversão do calendário hebraico (convertdate); pôr do sol da cidade calculado com PyEphem."))
     return list({e["uid"]: e for e in out}.values())
 
 
@@ -688,7 +706,7 @@ ISLAMICO = [(1, 1, "Ano-novo islâmico", "Primeiro de Muharram, que marca a Hég
             (9, 1, "Começa o Ramadã", "Mês de jejum do nascer ao pôr do sol. A refeição que quebra o jejum ao anoitecer se chama iftar."),
             (9, 27, "Laylat al-Qadr, a Noite do Destino", "A noite em que, para a tradição, o Alcorão começou a ser revelado a Maomé; a surata 97 diz que ela vale mais que mil meses. "
              "O texto não fixa a data: os ditos do profeta a põem numa das noites ímpares dos últimos dez dias do Ramadã, e a 27ª é a mais observada. "
-             "Como o dia islâmico começa ao pôr do sol, a vigília é na noite anterior a esta data."),
+             "Como o dia islâmico começa ao pôr do sol, a vigília é a noite que abre esse dia."),
             (10, 1, "Eid al-Fitr", "Festa do fim do Ramadã: oração da manhã, roupas novas, visitas e doações."),
             (12, 10, "Eid al-Adha", "Festa do Sacrifício, no auge da peregrinação a Meca, lembrando Abraão."),]
 
@@ -701,11 +719,11 @@ def area_islamico(reg):
         for mes, dia, titulo, texto in ISLAMICO:
             d = date(*islamic.to_gregorian(ano_h, mes, dia))
             if INI <= d <= FIM_ANO:
-                out.append(ev(f"isl-{mes}-{dia}-{ano_h}", titulo, d, dia_todo=True, descricao=
-                              f"{texto}\n\nO calendário islâmico é puramente lunar: 12 meses de 29 ou 30 dias, cerca de 11 dias mais curto que o nosso ano, "
-                              "então cada festa anda pelas estações ao longo de 33 anos.\n"
-                              "Data estimada pelo calendário tabular: o início real depende de avistar a Lua crescente e pode variar um ou dois dias conforme o país.\n\n"
-                              "Base: calendário hijri tabular (convertdate)."))
+                out.append(ao_por_do_sol(reg, f"isl-{mes}-{dia}-{ano_h}", titulo, d,
+                                         f"{texto}\n\nO calendário islâmico é puramente lunar: 12 meses de 29 ou 30 dias, cerca de 11 dias mais curto que o nosso ano, "
+                                         "então cada festa anda pelas estações ao longo de 33 anos. O dia islâmico começa ao anoitecer.\n"
+                                         "Data estimada pelo calendário tabular: o início real depende de avistar a Lua crescente e pode variar um ou dois dias conforme o país.",
+                                         "Base: calendário hijri tabular (convertdate); pôr do sol da cidade calculado com PyEphem."))
     return out
 
 
@@ -1098,7 +1116,8 @@ def area_vedico(reg):
                           "Base: posições do Sol e da Lua calculadas com PyEphem; zodíaco sideral com ayanamsa de Lahiri aproximado."))
             for alvo, lado in ((11, "Shukla"), (26, "Krishna")):
                 if tt == alvo and ant != alvo or (ant is not None and ant < alvo < tt and tt - ant < 3):
-                    out.append(ev(f"ved-ekadashi-{d:%Y%m%d}", f"Ekadashi ({lado})", d, dia_todo=True, descricao=
+                    out.append(ev(f"ved-ekadashi-{d:%Y%m%d}", f"Ekadashi ({lado})", q, q + timedelta(minutes=30), descricao=
+                                  f"O jejum vai do nascer do sol de hoje, às {hm(q)} aqui, ao nascer do sol de amanhã.\n"
                                   "Décimo primeiro dia de cada metade do mês lunar, dia de jejum para muitos hindus, sobretudo devotos de Vishnu: "
                                   "a tradição evita grãos e feijões e reserva o dia para oração e quietude. Acontece duas vezes por mês.\n\n"
                                   "A ciência estudou o jejum intermitente em geral, com efeitos sobre a sensibilidade à insulina descritos em ensaios clínicos; "
@@ -1456,7 +1475,7 @@ def area_budista(reg):
                 continue
             if fase == "Lua cheia" and q.month == 5 and q.year not in vesak:
                 vesak.add(q.year)
-                out.append(ev(f"bud-vesak-{q.year}", "Vesak (dia de Buda)", q.date(), dia_todo=True, descricao=
+                out.append(ev(f"bud-vesak-{q.year}", "Vesak (dia de Buda)", q, descricao=
                               "Na Lua cheia de maio, budistas lembram o nascimento, a iluminação e a morte do Buda, que para a tradição Theravada aconteceram no mesmo dia do ano. "
                               "Templos se enchem de lanternas e oferendas, e muitos fazem caridade e soltam animais. "
                               "A ONU reconhece o Dia do Vesak desde 1999; alguns países asiáticos calculam a data pelo próprio calendário lunar e podem celebrar em outro dia.\n\n"
@@ -1464,7 +1483,7 @@ def area_budista(reg):
                 continue
             if q.date() > FIM:
                 continue
-            out.append(ev(f"bud-upo-{q:%Y%m%d}", f"Uposatha ({fase})", q.date(), dia_todo=True, descricao=
+            out.append(ev(f"bud-upo-{q:%Y%m%d}", f"Uposatha ({fase})", q, descricao=
                           "Uposatha vem do sânscrito upavasatha, observância, dia de jejum: nos dias de Lua nova, cheia e dos quartos, "
                           "budistas leigos vão ao templo, ouvem ensinamentos e muitos assumem oito preceitos, como não comer depois do meio-dia. "
                           + ("Nas luas nova e cheia, os monges se reúnem para recitar o Patimokkha, as regras da comunidade. " if maior else "")
@@ -1577,24 +1596,23 @@ def area_bahai(reg):
                   (lua + timedelta(days=2), "Nascimento de Bahá'u'lláh", "Segundo dos Nascimentos Gêmeos: Bahá'u'lláh nasceu em Teerã, em 1817.")]
         for d, titulo, texto in santos:
             if INI <= d <= FIM_ANO:
-                out.append(ev(f"bahai-{d:%Y%m%d}", titulo, d, dia_todo=True, descricao=
-                              f"{texto} É um dos nove dias santos em que os bahá'ís não trabalham.\nComeça no pôr do sol de {d - timedelta(days=1):%d/%m}.\n\n{BAHAI_BASE}\n\n"
-                              "Base: equinócio, Lua nova e pôr do sol em Teerã calculados com PyEphem."))
+                out.append(ao_por_do_sol(reg, f"bahai-{d:%Y%m%d}", titulo, d, f"{texto} É um dos nove dias santos em que os bahá'ís não trabalham.",
+                                         f"{BAHAI_BASE}\n\nBase: equinócio, Lua nova e pôr do sol em Teerã (que fixam o dia) e na cidade calculados com PyEphem."))
         for m in range(2, 20):
             d = ala if m == 19 else dia(m, 1)
             if not (INI <= d <= FIM):
                 continue
             nome, sentido = BAHAI_MESES[m - 1]
             extra = ("Começa o jejum: 19 dias sem comer nem beber do nascer ao pôr do sol, para quem tem de 15 a 70 anos e está com saúde.\n" if m == 19 else "")
-            out.append(ev(f"bahai-mes-{d:%Y%m%d}", f"Festa de 19 dias: mês de {nome} ({sentido})", d, dia_todo=True, descricao=
-                          f"{extra}A comunidade se reúne no primeiro dia de cada mês para orar, discutir os assuntos dela e confraternizar.\nComeça no pôr do sol de {d - timedelta(days=1):%d/%m}.\n\n"
-                          f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã calculados com PyEphem."))
+            out.append(ao_por_do_sol(reg, f"bahai-mes-{d:%Y%m%d}", f"Festa de 19 dias: mês de {nome} ({sentido})", d,
+                                     f"{extra}A comunidade se reúne no primeiro dia de cada mês para orar, discutir os assuntos dela e confraternizar.",
+                                     f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã (que fixam o dia) e na cidade calculados com PyEphem."))
         ha = dia(18, 19) + timedelta(days=1)
         if INI <= ha <= FIM:
-            out.append(ev(f"bahai-ha-{ha:%Y%m%d}", "Ayyám-i-Há (dias intercalares)", ha, dia_todo=True, descricao=
-                          f"Dias de Há, a letra que vale 5 no alfabeto árabe: os {(ala - ha).days} dias entre os meses de Mulk e 'Alá', até {ala - timedelta(days=1):%d/%m}, "
-                          "dedicados a presentes, hospitalidade e caridade antes do jejum.\n\n"
-                          f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã calculados com PyEphem."))
+            out.append(ao_por_do_sol(reg, f"bahai-ha-{ha:%Y%m%d}", "Ayyám-i-Há (dias intercalares)", ha,
+                                     f"Dias de Há, a letra que vale 5 no alfabeto árabe: os {(ala - ha).days} dias entre os meses de Mulk e 'Alá', até {ala - timedelta(days=1):%d/%m}, "
+                                     "dedicados a presentes, hospitalidade e caridade antes do jejum.",
+                                     f"{BAHAI_BASE}\n\nBase: equinócio e pôr do sol em Teerã (que fixam o dia) e na cidade calculados com PyEphem."))
     return out
 
 
