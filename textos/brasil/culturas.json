@@ -1,276 +1,6 @@
 [
  {
   "area": "biologia",
-  "titulo": "Uma cobra guardada desde 1965 era de uma espécie que ninguém tinha descrito",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Num frasco de coleção, uma cobra mexicana esperou décadas com o nome errado. Ela agora se chama Thamnophis citlaltepetl, em referência ao nome indígena do vulcão Pico de Orizaba, e vive nas florestas de neblina de Hidalgo e Veracruz. A equipe juntou anatomia e DNA (cerca de 5% de diferença para a parente mais próxima, em dois genes mitocondriais) e achou outros seis exemplares. Coleção de museu funciona assim: o bicho fica ali até alguém fazer a pergunta certa.",
-  "confianca": "agenda",
-  "fonte": "Kutok e colegas, ZooKeys 1299, 2026 (doi.org/10.3897/zookeys.1299.200673); divulgação da University of Illinois em sciencedaily.com/releases/2026/12/261207182458.htm"
- },
- {
-  "area": "biologia",
-  "titulo": "21 vespas de Darwin novas de uma vez",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Aquela vespinha fina, de antenas compridas, que passeia pela folhagem pode ser de uma espécie sem nome. Uma revisão do gênero Cisaris descreveu 21 espécies de uma só tacada. São icneumonídeos, o grupo das vespas de Darwin, conhecidas por pôr ovos em outros insetos, o que as torna freios naturais de populações. Nomear é o primeiro passo para saber o que se perde quando uma mata some.",
-  "confianca": "agenda",
-  "fonte": "Ranjith, Quicke, Priyadarsanan, Hebert e Butcher, European Journal of Taxonomy 1137, 2026 (doi.org/10.5852/ejt.2026.1137.3372)"
- },
- {
-  "area": "biologia",
-  "titulo": "Missouri apresenta 12 plantas novas, de uma orquídea do Peru a uma erva de corredeira em Camarões",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Tem árvore de uns 30 metros em Madagascar que só agora ganhou nome, e já criticamente ameaçada: Schizolaena impressa. O Jardim Botânico do Missouri reuniu doze das espécies que seus cientistas descreveram em 2026, entre elas a orquídea Ponthieva ravenii, do Peru, uma trepadeira brasileira (Cuspidaria dulciflora) e um maracujá sem folhas da Colômbia e do Equador, Passiflora aphylla. A instituição diz descrever cerca de 200 plantas novas por ano.",
-  "confianca": "agenda",
-  "fonte": "Missouri Botanical Garden, Discover + Share, 11/12/2026 (discoverandshare.org/2026/12/11/12-new-plant-species-described-by-missouri-botanical-garden-scientists-in-2026)"
- },
- {
-  "area": "biologia",
-  "titulo": "Um maracujá novo da Colômbia entra para a lista: Passiflora caduca",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A flor do maracujazeiro, com aquela coroa de filamentos que parece enfeite, rende parentes que a botânica ainda está contando. Mais um acaba de ser descrito na Colômbia, a Passiflora caduca. O gênero interessa à mesa e à conservação: parentes silvestres guardam variedade genética que pode ajudar o maracujá cultivado a resistir a doenças e a secas.",
-  "confianca": "agenda",
-  "fonte": "MacDougal e Hernández, Phytotaxa 788(2), 2026 (doi.org/10.11646/phytotaxa.788.2.7), via novataxa.blogspot.com/2026/12/passiflora.html"
- },
- {
-  "area": "biologia",
-  "titulo": "Começa a contagem de aves de Natal, a ciência cidadã que vem desde 1900",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Gente agasalhada, de binóculo no pescoço, anotando cada passarinho antes do café: é a 127ª Christmas Bird Count da Audubon, que vai de 14 de dezembro a 5 de janeiro. São mais de 2.800 círculos de 24 km de diâmetro, do Canadá à América do Sul, e participar é de graça (inscrição em christmasbirdcount.org). Como o método se repete há mais de um século, dá para medir quais aves estão sumindo.",
-  "confianca": "agenda",
-  "fonte": "National Audubon Society, 3/12/2026 (audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community)"
- },
- {
-  "area": "geociencias",
-  "titulo": "O vulcão Awu, na Indonésia, sobe de alerta e a zona proibida aumenta",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem mora na ilha de Sangihe, no norte da Indonésia, passou a ter um limite novo: nada de chegar a menos de 4 km da cratera do Awu. O órgão indonésio de vulcões elevou o alerta para 3, numa escala que vai até 4, em 6 de dezembro, e no dia seguinte ampliou a área de exclusão. No mesmo boletim, o Semeru teve fluxos piroclásticos e voos desviados, e o Sheveluch, na Rússia, lançou cinzas a 11 km de altitude.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian Global Volcanism Program e USGS, Weekly Volcanic Activity Report de 3 a 9/12/2026 (volcano.si.edu/reports_weekly.cfm)"
- },
- {
-  "area": "geociencias",
-  "titulo": "O Velociraptor famoso pode ter sido quatro bichos diferentes",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O predador que o cinema fez do tamanho de um homem era, na vida real, um animal pequeno e emplumado do deserto de Gobi, e talvez não um só. Um estudo comparou estatisticamente os fósseis atribuídos a Velociraptor mongoliensis e concluiu que ali há quatro espécies, três delas novas: Velociraptor galtuul, Velociraptor djadokhtari e Pterolestes fenex, esta de um gênero novo.",
-  "confianca": "agenda",
-  "fonte": "Napoli e colegas, PNAS, 7/12/2026 (doi.org/10.1073/pnas.2614968123); National Geographic, 7/12/2026"
- },
- {
-  "area": "geociencias",
-  "titulo": "Nyana, o crânio quase inteiro de um avô dos dinossauros gigantes",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um crânio tão completo que dá para estudar osso por osso saiu das rochas do Cabo Oriental, na África do Sul, perto da fronteira com o Lesoto. Batizado Nyana rooiwalensis, é um sauropodomorfo de cerca de 210 milhões de anos, parente antigo dos pescoçudos. Devia pesar uns 400 kg e morreu jovem: os ossos mostram no máximo duas linhas de crescimento, que se leem como os anéis de uma árvore.",
-  "confianca": "agenda",
-  "fonte": "University of the Witwatersrand, 11/12/2026, sobre artigo na Royal Society Open Science (wits.ac.za/news/latest-news/opinion/2026/2026-12)"
- },
- {
-  "area": "geociencias",
-  "titulo": "Kīlauea, no Havaí, deve voltar a jorrar lava",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Brilho forte nas duas bocas da cratera à noite e lava transbordando em golfadas: o Kīlauea dá os sinais do 58º episódio de chafarizes desta erupção. O observatório havaiano apontava em 13 de dezembro a janela de 13 a 15. O vulcão funciona como panela de pressão: o magma reenche o reservatório, o chão do cume incha (medido por inclinômetros) e a válvula abre.",
-  "confianca": "confirmar",
-  "fonte": "USGS Hawaiian Volcano Observatory, boletim de 13/12/2026, via watchers.news/2026/12/13/kilauea-episode-58-forecast-window-summit-inflation"
- },
- {
-  "area": "geociencias",
-  "titulo": "O dia em que o monte Fuji entrou em erupção pela última vez, em 1707",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Imagine Tóquio amanhecendo escura, com vários centímetros de cinza nas ruas. Foi o que viu a cidade, então Edo, a cerca de 100 km da montanha, quando o Fuji explodiu em 16 de dezembro de 1707, poucas semanas depois de um grande terremoto. A erupção de Hōei durou até fevereiro de 1708 e é a mais recente do vulcão. Para as lavouras, a cinza significou fome e rios entupidos.",
-  "confianca": "agenda",
-  "fonte": "Hōei eruption, Wikipedia (en.wikipedia.org/wiki/H%C5%8Dei_eruption)"
- },
- {
-  "area": "ciencia",
-  "titulo": "A semana em que a matemática recebeu teoremas sem as provas",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um pesquisador publica no próprio site 41 enunciados formais, entre eles a conjectura abc, e os colegas ficam com o resultado anunciado e a demonstração por ver. Foi o que fez Levent Alpöge, da Anthropic, em 7 de dezembro, em meio a uma série de resultados obtidos com inteligência artificial. A abc trata de como somas e fatores primos se relacionam. Enquanto as provas não saem e são examinadas, vale como anúncio.",
-  "confianca": "agenda",
-  "fonte": "Quanta Magazine, The AI Avalanche Continues to Sweep Over Math, 11/12/2026 (quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211)"
- },
- {
-  "area": "ciencia",
-  "titulo": "Bóson de Higgs virando dois múons: a pista mais forte até agora",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Acontece em cerca de uma a cada 5 mil desintegrações do Higgs, e o experimento ATLAS, no CERN, está conseguindo enxergar. Somando os dados de duas fases do LHC, o sinal chegou a 4,3 sigmas, o que os físicos chamam de evidência (descoberta pede 5). Importa porque testa se o campo de Higgs dá massa também às partículas da segunda família, como o múon, do jeito que a teoria prevê.",
-  "confianca": "agenda",
-  "fonte": "ATLAS Collaboration, CERN, dezembro de 2026 (atlas.cern/Updates/Briefing/Higgs-dimuon-Run3)"
- },
- {
-  "area": "ciencia",
-  "titulo": "Sai o avanço do ano da revista Physics World",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nêutrons e prótons são colados por glúons, e agora há quem diga ter visto uma bola feita quase só dessa cola. A candidata a glueball do experimento BESIII, na China, é um dos dez finalistas do prêmio de avanço do ano da Physics World, ao lado de relógios nucleares, ressonância magnética multiplexada e um grande estado de gato de Schrödinger. O vencedor é anunciado em 17 de dezembro.",
-  "confianca": "confirmar",
-  "fonte": "Physics World, lista de finalistas de 2026, resumida em science.report (12/12/2026)"
- },
- {
-  "area": "ciencia",
-  "titulo": "O núcleo do átomo se parte numa bancada em Berlim, 1938",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma mesa de madeira, parafina, fios e frascos: com esse equipamento Otto Hahn e Fritz Strassmann bombardearam urânio com nêutrons em meados de dezembro de 1938 e acharam bário, um elemento com pouco mais da metade do peso. A explicação veio de Lise Meitner e Otto Frisch: o núcleo tinha se dividido, liberando uma energia enorme. Dali saíram os reatores e a bomba.",
-  "confianca": "agenda",
-  "fonte": "American Institute of Physics, Physics Today, The discovery of nuclear fission (physicstoday.aip.org/features/the-discovery-of-nuclear-fission)"
- },
- {
-  "area": "tecnologia",
-  "titulo": "OpenAI lança o GPT-6.3 Astra",
-  "data": "2026-12-11",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem abriu o ChatGPT na sexta em um plano pago começou a receber um modelo novo. O GPT-6.3 Astra entrou em liberação gradual no ChatGPT, no Codex e na API, um mês depois do 6.2, de que o próprio Sam Altman admitiu haver reclamações. O ritmo mostra a disputa apertada entre os laboratórios de inteligência artificial.",
-  "confianca": "agenda",
-  "fonte": "Fortune, 11/12/2026 (fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not)"
- },
- {
-  "area": "tecnologia",
-  "titulo": "O primeiro transistor amplifica um sinal, 1947",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um pedacinho de germânio, dois contatos de ouro e uma mola: parecia gambiarra, e amplificava o sinal cerca de cem vezes. John Bardeen e Walter Brattain fizeram o aparelho funcionar nos Bell Labs em 16 de dezembro de 1947 e o mostraram à chefia uma semana depois. Sem calor, sem tubo de vidro e cada vez menor, o transistor é o que está aos bilhões dentro do seu telefone.",
-  "confianca": "agenda",
-  "fonte": "Physics Today, Demonstration of the transistor (physicstoday.aip.org/news/demonstration-of-the-transistor); Computer History Museum"
- },
- {
-  "area": "tecnologia",
-  "titulo": "Os irmãos Wright voam com motor, 1903",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Vento frio, areia e uma engenhoca de madeira e pano em Kitty Hawk, na Carolina do Norte: em 17 de dezembro de 1903, Orville Wright ficou 12 segundos no ar. No quarto voo do dia, Wilbur chegou a 59 segundos. O segredo estava menos no motor do que no controle, porque os dois tinham aprendido a torcer as asas para equilibrar o avião.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian National Air and Space Museum, 1903 Wright Flyer (si.edu/object/1903-wright-flyer%3Anasm_A19610048000)"
- },
- {
-  "area": "tecnologia",
-  "titulo": "Ariane 6 lança satélite de tempo Metop-SG B1 da Guiana Francesa",
-  "data": "2026-12-17",
-  "hora": "21:36",
-  "duracao_min": 30,
-  "descricao": "Clarão sobre a floresta de Kourou às 21h36: o foguete Ariane 62 leva ao espaço um satélite europeu de meteorologia, para uma órbita de cerca de 800 km que passa perto dos polos. A separação é prevista para pouco mais de uma hora depois. Medidas de satélites assim alimentam os modelos que fazem a previsão do tempo.",
-  "confianca": "confirmar",
-  "fonte": "Arianespace, comunicado de 25/11/2026, voo VA272 (newsroom.arianespace.com)"
- },
- {
-  "area": "musica",
-  "titulo": "Beethoven é batizado em Bonn, 1770",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Basta assobiar quatro notas, três curtas e uma longa, para alguém completar a Quinta. O registro na paróquia de São Remígio, em Bonn, diz que o menino Ludwig foi batizado em 17 de dezembro de 1770. O dia do nascimento não ficou anotado, e por isso o aniversário costuma ser lembrado no dia 16.",
-  "confianca": "agenda",
-  "fonte": "Cidade de Bonn, registro de batismo de Beethoven (bonn.de/bonn-erleben/beethoven/beethovens-taufeintrag.php)"
- },
- {
-  "area": "musica",
-  "titulo": "Sexta de discos: trilha de Werwulf, South Arcade e Vybz Kartel",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Três estreias para gostos bem diferentes chegam às plataformas: a trilha de Robin Carolan para o filme Werwulf, o álbum Welcome 2 the Real World, da banda South Arcade, e The Sun, do jamaicano Vybz Kartel. Dezembro costuma ter poucos lançamentos grandes, porque as vendas de fim de ano favorecem catálogo e coletânea.",
-  "confianca": "confirmar",
-  "fonte": "List of 2026 albums (July to December), Wikipedia, consultada em 13/12/2026"
- },
- {
-  "area": "musica",
-  "titulo": "Édith Piaf nasce em 1915",
-  "data": "2026-12-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma mulher miúda de vestido preto, parada diante do microfone, enchendo um teatro inteiro com a voz: essa é a imagem que ficou de Édith Piaf, nascida em Paris em 19 de dezembro de 1915. Cantou na rua antes de chegar aos palcos, e de La Vie en rose a Non, je ne regrette rien virou a voz da canção francesa.",
-  "confianca": "agenda",
-  "fonte": "Biography.com, Édith Piaf (biography.com/musicians/edith-piaf)"
- },
- {
-  "area": "letras",
-  "titulo": "Estreante brasileiro ganha o Prêmio Caminhos e sai em três continentes",
-  "data": "2026-12-09",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Um romance que ainda nem virou livro já tem editora no Brasil, em Angola e em Portugal. É Ninguém mata o soberano, de Túlio Pires Bragança, escolhido entre 20 finalistas estreantes na cerimônia de 9 de dezembro, em São Paulo. A publicação nos três países está prevista para 2027.",
-  "confianca": "agenda",
-  "fonte": "Publishing Perspectives, 4/12/2026 (publishingperspectives.com/2026/12/the-winner-of-a-brazilian-literary-prize-for-debut-authors-will-reach-three-continents)"
- },
- {
-  "area": "letras",
-  "titulo": "Miguel D'Alte vence o Prêmio José Saramago",
-  "data": "2026-12-10",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Casa dos Bicos, em Lisboa, onde fica a fundação do escritor, saiu o nome do português Miguel D'Alte, com o romance O lugar onde tudo se desvanece, escolhido entre 426 obras. Leva 40 mil euros e publicação em Portugal e no Brasil.",
-  "confianca": "agenda",
-  "fonte": "PublishNews, 10/12/2026 (publishnews.com.br/materias/2026/12/10/miguel-dalte-premio)"
- },
- {
-  "area": "letras",
-  "titulo": "Jane Austen faz 251 anos",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Alguém relendo Orgulho e Preconceito no ônibus, sorrindo sozinho com uma frase sobre solteiros ricos, é cena comum mais de dois séculos depois. Jane Austen nasceu em 16 de dezembro de 1775, em Steventon, na Inglaterra, e a casa onde viveu em Chawton, hoje museu, costuma comemorar a data. Sua ironia sobre dinheiro e casamento segue fácil de reconhecer.",
-  "confianca": "agenda",
-  "fonte": "Jane Austen's House, Chawton (janeaustens.house)"
- },
- {
-  "area": "letras",
-  "titulo": "O Quebra-Nozes no Theatro Municipal do Rio",
-  "data": "2026-12-16",
-  "hora": "19:00",
-  "duracao_min": 30,
-  "descricao": "Flocos de neve dançando no palco enquanto lá fora faz calor de dezembro. O balé com música de Tchaikovsky está em temporada no Municipal do Rio até 27 de dezembro, com sessões de 16 a 19 às 19h e no dia 20 às 17h. A obra estreou em São Petersburgo em 1892 e virou ritual de fim de ano no mundo todo. Confira ingressos na bilheteria antes de ir.",
-  "confianca": "confirmar",
-  "fonte": "Miscelana, The Nutcracker 2026, 2/12/2026 (miscelana.com/2026/12/02/the-nutcracker-2026-from-rio-de-janeiro-to-tokyo)"
- },
- {
-  "area": "gastronomia",
-  "titulo": "Lichia e cereja chegam caras para o Natal em Fortaleza",
-  "data": "2026-12-07",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O quilo da lichia a 70 reais faz muita gente levar só um punhado. No atacado da Ceasa do Ceará, em Maracanaú, ela custava o dobro de dezembro de 2025, e a caixa de 5 kg de cereja passou de 250 para 400 reais (alta de 60%). Há alívio em outras pontas da ceia: a maçã importada caiu 30% e a noz sem casca, 20%. O pêssego nacional ficou estável, a 20 reais o quilo.",
-  "confianca": "agenda",
-  "fonte": "GCMais, 7/12/2026, com dados da Ceasa-CE (gcmais.com.br/noticias/2026/12/07/lichia-dobra-de-preco-e-cereja-fica-60-mais-cara-na-ceasa-ce-para-o-natal)"
- },
- {
-  "area": "gastronomia",
-  "titulo": "Começam as Posadas no México, com ponche no fogo",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O cheiro de tejocote, cana e canela subindo da panela avisa que a rua vai ter festa. De 16 a 24 de dezembro, as famílias mexicanas refazem em nove noites a busca de Maria e José por hospedagem, quebram piñatas e servem ponche navideño, pozole e empanadas doces. A bebida quente faz sentido: é quando as noites esfriam no planalto, e as frutas do ponche estão na safra.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian Center for Folklife and Cultural Heritage, Foodways and Holidays: Las Posadas (folklife.si.edu/magazine/foodways-holidays-las-posadas)"
- },
- {
-  "area": "biologia",
   "titulo": "O peixe dado como extinto que apareceu numa rede, 1938",
   "data": "2026-12-22",
   "hora": null,
@@ -328,5 +58,245 @@
   "descricao": "Quem abre o caderno de passatempos e rói a tampa da caneta procurando uma palavra de cinco letras repete um gesto que começou num domingo de 1913. Em 21 de dezembro, o suplemento Fun do jornal New York World publicou o quebra-cabeça de Arthur Wynne: uma grade em forma de losango, sem casas pretas, com pistas diretas.\n\nWynne chamou a invenção de word-cross, e o nome acabou invertido para cross-word, ao que tudo indica por um erro de composição na oficina do jornal. O prazer do jogo está no cruzamento: cada resposta certa entrega letras para outra, e a dúvida de uma linha se resolve pela coluna.",
   "confianca": "agenda",
   "fonte": "Guinness World Records, 'First crossword puzzle'; Smithsonian Magazine, Greg Daugherty, 16/12/2013"
+ },
+ {
+  "area": "biologia",
+  "titulo": "O primeiro mamífero terrestre novo dos EUA em mais de 80 anos não pesa mais que uma moeda",
+  "data": "2026-12-18",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma musaranha de uns 7 centímetros, que não pesa mais que uma moeda de dez centavos de dólar, caiu numa armadilha de insetos nas montanhas San Juan, no sudoeste do Colorado, em 2012. Quatorze anos depois, a bióloga Christy McCain, da Universidade do Colorado em Boulder, a apresenta como espécie nova: Sorex miipuvuchi, nome que vem da palavra ute para \"minúsculo\". O que separa a espécie das parentes é o crânio e o padrão dos dentes, e os testes genéticos reforçam. Só nove exemplares existem até agora, o que pode indicar que é rara, e o estado de conservação ainda é desconhecido.",
+  "confianca": "agenda",
+  "fonte": "Christy McCain (CU Boulder), conforme CNN Newsource/KUSA, 18/12/2026 (azfamily.com/2026/12/18/see-first-new-land-mammal-species-us-be-discovered-more-than-80-years). Periódico e ano da descrição não informados na reportagem"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Os esqueletos de Homo naledi seriam todos de fêmeas, e a ciência discute o porquê",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Mais de 20 esqueletos foram tirados de uma caverna sul-africana desde 2013, e agora proteínas do esmalte dos dentes de 20 indivíduos sugerem que todos eram fêmeas. A equipe propõe que a espécie enterrava seus mortos de modo diferente conforme o sexo. A revista Science colocou o estudo entre os dez avanços do ano, e a própria reportagem registra que a interpretação é contestada: ausência de machos numa caverna não prova um costume.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Com a idade, o cérebro troca suas células de defesa por células vindas do sangue",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Dois estudos com cérebros humanos, feitos em autópsias, mostraram que a microglia, a guarda imunológica do cérebro, vai sendo substituída aos poucos por células que nascem no sangue. Em pessoas com 80 anos ou mais, a microglia do hipocampo parece vir toda de fora do cérebro. Ninguém sabe ainda se a troca ajuda ou atrapalha, e é essa pergunta que torna o achado interessante para quem estuda envelhecimento e Alzheimer.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Darwin zarpa de Plymouth no Beagle, 1831",
+  "data": "2026-12-27",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Depois de adiamentos por mau tempo, o HMS Beagle largou de Plymouth em 27 de dezembro de 1831 com o jovem Charles Darwin a bordo, na viagem de quase cinco anos que o levou à América do Sul, aos Galápagos e de volta. Ele ia como naturalista e companhia do capitão FitzRoy. O que viu nas aves, nos fósseis e nas ilhas alimentou, décadas depois, A origem das espécies.",
+  "confianca": "agenda",
+  "fonte": "Darwin Correspondence Project, Cambridge (darwinproject.ac.uk/voyage-beagle); History.com, This Day in History, 27 de dezembro"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O gelo mais antigo já extraído da Antártida guarda ar de 1,2 milhão de anos atrás",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma equipe europeia trouxe da Antártida um testemunho de gelo que cobre 1,2 milhão de anos, e as bolhas de ar presas nele são amostras da atmosfera de cada época. Há cerca de 950 mil anos o CO2 caiu a 170 ppm, menos da metade do nível de hoje, e ficou baixo o bastante, por tempo suficiente, para explicar o primeiro ciclo glacial de 100 mil anos. A Science o incluiu entre os dez avanços de 2026.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O Sheveluch, na Rússia, chega ao código vermelho por cinco horas",
+  "data": "2026-12-16",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na madrugada de 16 de dezembro, uma explosão no vulcão Sheveluch, em Kamchatka, lançou cinzas a cerca de 10 km de altitude, e o código de aviação subiu a vermelho às 00h33, para voltar a laranja às 05h37 (horário local do boletim). É o nível usado quando há ameaça direta a aeronaves. No mesmo boletim semanal, o italiano Stromboli teve dois transbordamentos de lava e o Kanlaon, nas Filipinas, uma erupção moderadamente explosiva.",
+  "confianca": "agenda",
+  "fonte": "KVERT, Smithsonian Global Volcanism Program e USGS, Weekly Volcanic Activity Report de 10 a 16/12/2026 (volcano.si.edu/reports_weekly.cfm)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Kīlauea jorra por quase seis horas no episódio 58 e não há data para o 59",
+  "data": "2026-12-14",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Fontes de lava de uns 150 metros (500 pés) subiram da boca norte da cratera Halemaʻumaʻu, no Havaí, entre cerca das 22h de 13 de dezembro e 4h23 de 14 de dezembro, horário local: 5 horas e 58 minutos no total. Cobriram cerca de metade do piso da cratera com aproximadamente 5 milhões de metros cúbicos de lava. As fontes ficaram uns 25% mais baixas que as do episódio 57 (23 de novembro, cerca de 200 m). O observatório diz que outro episódio é provável nas próximas semanas, mas ainda sem janela de previsão.",
+  "confianca": "agenda",
+  "fonte": "USGS Hawaiian Volcano Observatory, Activity Notice de 14/12/2026 (volcanoes.usgs.gov/hans-public); Smithsonian/USGS Weekly Volcanic Activity Report de 10 a 16/12/2026"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Earthrise: a Terra nasce sobre a Lua diante da Apollo 8, 1968",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na véspera de Natal de 1968, na quarta volta em torno da Lua, os astronautas da Apollo 8 viram a Terra surgir sobre o horizonte lunar, e Bill Anders fotografou a cena. A imagem, a Earthrise, mostra um planeta pequeno, azul e sozinho num fundo preto, e ajudou a dar forma ao movimento ambiental. Naquela noite a tripulação leu o início do Gênesis em transmissão para a Terra.",
+  "confianca": "agenda",
+  "fonte": "NASA, Apollo 8 Christmas Eve Broadcast (nssdc.gsfc.nasa.gov/planetary/lunar/apollo8_xmas.html) e This Week in NASA History: Apollo 8 captures Earthrise, 24/12/1968"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "O terremoto de Sumatra e Andaman, magnitude 9,1, faz 22 anos",
+  "data": "2026-12-26",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A ruptura de uma falha de subducção no oceano Índico, em 26 de dezembro de 2004, foi um dos maiores terremotos já registrados e gerou o tsunami que atravessou toda a bacia do oceano. Terremotos desse porte ocorrem onde uma placa mergulha sob outra, e a ruptura se estende por centenas de quilômetros de falha.",
+  "confianca": "agenda",
+  "fonte": "USGS, M 9.1 Sumatra-Andaman 2004 (earthquake.usgs.gov/learn/today/index.php?day=26&month=12)"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "O glueball ganha novo reforço: uma partícula feita só de glúons",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Os prótons e nêutrons são feitos de quarks presos por glúons, e a teoria prevê que os glúons também possam se juntar sem nenhum quark, formando o glueball. Em julho, a colaboração internacional BESIII, em Pequim, mostrou que a partícula candidata X(2370) decai de um jeito que não combina com o esperado para partículas com quarks, o que a Science tratou como evidência chave da natureza de glueball. A revista incluiu o resultado entre os dez avanços do ano.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Dois relógios nucleares de tório-229 funcionam pela primeira vez",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em vez de medir o tempo pelo salto de um elétron, como nos relógios atômicos, o relógio nuclear usa uma transição dentro do núcleo do tório-229. Equipes independentes na Universidade de Tsinghua, na China, e na TU Wien, na Áustria, construíram versões funcionais. A precisão ainda não supera a dos melhores relógios ópticos, mas já foram usados para procurar matéria escura. A Science o listou entre os dez avanços de 2026.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Os \"pequenos pontos vermelhos\" do Webb: buracos negros embrulhados em gás",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Centenas de objetos compactos e muito brilhantes, vistos pelo telescópio espacial James Webb em épocas de mais de 12 bilhões de anos atrás, intrigam os astrônomos. A explicação favorita é que sejam buracos negros supermassivos envoltos em gás denso, e eles quase somem quando o universo chega a 1 bilhão de anos. A Science os incluiu na lista dos dez avanços do ano.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Marie e Pierre Curie anunciam o rádio, 1898",
+  "data": "2026-12-26",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em 26 de dezembro de 1898, Pierre e Marie Curie, com Gustave Bémont, comunicaram à Academia de Ciências de Paris a existência de um elemento novo, muito mais radioativo que o urânio: o rádio. Para separá-lo, o casal processou toneladas de resíduo de minério, e o isolamento do metal puro levou ainda anos. O nome vem do latim radius, raio, pela luz que o material emite.",
+  "confianca": "agenda",
+  "fonte": "AIP History, The Curies discover radium (history.aip.org/exhibits/curie/discover.htm); Live Science, Science history, 26/12/1898"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "A Science escolhe a inteligência artificial na matemática como avanço do ano",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A revista Science deu seu prêmio de avanço de 2026 ao impacto da IA na pesquisa matemática, depois de uma enxurrada de provas a partir de setembro. Duas empresas disseram ter refutado uma conjectura de 27 anos da ciência da computação teórica, e uma delas jogou 722 manuscritos gerados por IA na internet numa só noite. A própria Science avisa que ainda não está claro quantos desses resultados vão resistir ao escrutínio dos matemáticos.",
+  "confianca": "agenda",
+  "fonte": "Science, 17/12/2026, conforme CGTN (news.cgtn.com, 18/12/2026) e Science and Technology Daily, 18/12/2026"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "Interfaces cérebro-máquina saem do laboratório e vão para a casa dos pacientes",
+  "data": "2026-12-17",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Pessoas com paralisia grave já digitam, trabalham à distância e se comunicam por interfaces cérebro-computador. Um paciente com esclerose lateral amiotrófica usa o sistema em casa há mais de ano e meio. Um único conjunto de eletrodos consegue captar sinais tanto de fala quanto de movimento. A Science listou a área entre os dez avanços de 2026.",
+  "confianca": "agenda",
+  "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "No Natal de 1990, a Web já tinha navegador, servidor e página",
+  "data": "2026-12-25",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quando o ano de 1990 acabou, Tim Berners-Lee, no CERN, em Genebra, tinha os três pilares da World Wide Web funcionando: o protocolo HTTP, a linguagem HTML e o primeiro navegador-editor, rodando num computador NeXT que também servia a primeira página. Só dentro do CERN, no início. Em 1991 a Web saiu para fora do laboratório.",
+  "confianca": "agenda",
+  "fonte": "CERN, A short history of the Web (home.cern/science/computing/birth-web/short-history-web) e CERN Timeline, The world's first browser/editor, website and server go live (timeline.web.cern.ch/node/398)"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "Feynman convida a física a descer ao mundo pequeno, 1959",
+  "data": "2026-12-29",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em 29 de dezembro de 1959, num jantar da Sociedade Americana de Física no Caltech, Richard Feynman deu a palestra There's Plenty of Room at the Bottom. Perguntou por que não escrever os 24 volumes da Enciclopédia Britânica na cabeça de um alfinete e propôs manipular átomos um a um. A fala é lembrada como a semente da nanotecnologia, décadas antes da área ter nome.",
+  "confianca": "agenda",
+  "fonte": "Caltech, There's Plenty of Room at the Bottom (authors.library.caltech.edu/53057)"
+ },
+ {
+  "area": "musica",
+  "titulo": "Beethoven faz a estreia da Quinta e da Sexta sinfonias numa noite gelada, 1808",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Theater an der Wien, em Viena, em 22 de dezembro de 1808, o público passou uma noite inteira num teatro sem aquecimento para ouvir, num mesmo concerto, as estreias da Quinta e da Sexta sinfonias, do Quarto Concerto para Piano e da Fantasia Coral, tudo regido ou tocado por Beethoven. Os músicos tinham ensaiado pouco, e a Fantasia Coral parou no meio e recomeçou. Hoje a Quinta é provavelmente a sinfonia mais famosa do mundo.",
+  "confianca": "agenda",
+  "fonte": "Elbphilharmonie, Beethoven's 1808 Academy Concert (elbphilharmonie.de/en/archive/beethoven-akademie-1808/10120); History.com, This Day in History, 22 de dezembro"
+ },
+ {
+  "area": "musica",
+  "titulo": "Stille Nacht é cantada pela primeira vez numa igreja austríaca, 1818",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na noite de 24 de dezembro de 1818, na igreja de São Nicolau, em Oberndorf, perto de Salzburgo, o padre Joseph Mohr e o organista Franz Xaver Gruber cantaram Stille Nacht com violão, porque, segundo a tradição, o órgão estava com defeito. A letra é de Mohr, a melodia de Gruber.",
+  "confianca": "agenda",
+  "fonte": "Stille Nacht Gesellschaft, History of the song (stillenacht.at/en/history-of-the-song); History Today, The First Performance of Silent Night"
+ },
+ {
+  "area": "letras",
+  "titulo": "Os irmãos Lumière cobram ingresso pelo primeiro cinema, Paris, 1895",
+  "data": "2026-12-28",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Num porão do Grand Café, no Boulevard des Capucines, em Paris, 33 pessoas pagaram um franco, em 28 de dezembro de 1895, para ver filmes de cerca de um minuto, entre eles a saída dos operários da fábrica Lumière. É a data tradicional da primeira sessão pública paga de cinema. Conta a lenda que o público recuou na cadeira diante do trem que chega à estação.",
+  "confianca": "agenda",
+  "fonte": "History.com, This Day in History, 28 de dezembro; National Geographic, How the Lumière brothers invented the movies"
+ },
+ {
+  "area": "letras",
+  "titulo": "Chega às livrarias Carl e o livro anarquista de receitas, de Matt Dinniman",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O novo livro de Matt Dinniman sai no Brasil pela HarperCollins no dia 22 de dezembro, entre os lançamentos de fim de ano listados pelo jornal Correio. Quem passa pela livraria na semana do Natal também encontra outros títulos de dezembro de editoras como Record, Intrínseca e Arqueiro.",
+  "confianca": "agenda",
+  "fonte": "Correio (Salvador), Quer dar livros de presente no Natal? Veja 33 lançamentos de dezembro, 1/12/2026 (correio24horas.com.br)"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "A noite dos rabanetes: Oaxaca esculpe o Natal em raízes",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Zócalo de Oaxaca, no México, figuras esculpidas em rabanete (cenas natalinas, animais, santos) ficam expostas numa feira que começa à tarde e premia as melhores à noite. A Noche de Rábanos existe desde 1897 e, segundo a imprensa local, reúne em 2026 mais de 100 participantes e 40 toneladas de rabanete. A entrada é livre.",
+  "confianca": "confirmar",
+  "fonte": "Pixidia, Noche de Rábanos Oaxaca 2026, atualizado em 18/12/2026, citando SDP Noticias e Vanguardia (pixidia.com/es/noche-de-rabanos-oaxaca-2026-fechas-horarios)"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "Rabanada: o pão amanhecido que atravessou dois mil anos até a ceia",
+  "data": "2026-12-24",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A fatia de pão dourada, que vira doce na ceia, não nasceu em Portugal: o livro de receitas romano atribuído a Apício, De re coquinaria, já descreve pão branco molhado em leite, passado em ovo, frito em óleo e coberto de mel. Na Idade Média a técnica se espalhou pela Europa, como o pain perdu francês e a torrija espanhola, e chegou ao Brasil com a colonização portuguesa. A origem do nome não é consenso: o dicionário Priberam a liga a rábano, mas não há registro que explique a ligação.",
+  "confianca": "agenda",
+  "fonte": "Apício, De re coquinaria, receita 296 (tradução LacusCurtius, Universidade de Chicago); Jornal do Brasil, 8/12/2026 (jb.com.br/editorias/2026/12/08/rabanada-natal-origem-portugal-nome.html)"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "A ceia de seis pessoas custa a partir de R$ 353 em novembro, 2,2% menos que um ano antes",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Os dados são de novembro: pela pesquisa da Neogrid sobre notas fiscais do varejo, dez de 14 itens típicos da ceia ficaram mais baratos que em novembro de 2025. O peru caiu 9,5%, para R$ 31,71, mas ainda custa 25,4% mais que em 2024, e o bacalhau, a R$ 153,83 o quilo, subiu 26,4% sobre 2024. As castanhas tiveram a maior alta do ano, 9,3%. Quem compra na véspera vê o preço da banca, que varia por loja e cidade.",
+  "confianca": "agenda",
+  "fonte": "Neogrid, via Agência O Globo e InfoMoney, 6/12/2026 (infomoney.com.br/consumo/ceia-de-natal-2026-veja-o-que-ficou-mais-caro-e-o-que-esta-mais-em-conta). Dados de novembro de 2026"
  }
 ]
