@@ -299,9 +299,11 @@ function aleatorioEstavel(s) { // código curto e fixo para o mesmo título: o U
 }
 
 // Corta as áreas pela densidade: em cada dia ficam os primeiros eventos na ordem de prioridade da pessoa.
+// Evento com homilia nunca é cortado: é o texto principal da Agenda naquele dia, e não conta no limite.
 function corta(porArea, densidade) {
   const max = DENSIDADE[densidade || "cheia"], usados = {}, out = [];
   for (const evs of porArea) for (const e of evs) {
+    if (/Homilia/.test(valorDe(e.bloco, "DESCRIPTION"))) { out.push(e); continue; }
     usados[e.dia] = (usados[e.dia] || 0) + 1;
     if (usados[e.dia] <= max) out.push(e);
   }

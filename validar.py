@@ -12,6 +12,8 @@ PROIBIDO_TITULO = ("janela de", "período de", "periodo de", "início de", "inic
 problemas = []
 for caminho in sys.argv[1:]:
     escopo = caminho.replace("\\", "/").split("/")[-2]
+    if escopo == "homilias":  # textos/homilias guarda as homilias por evento (dicionário), revisadas com revisar.py
+        continue
     itens = json.load(open(caminho, encoding="utf-8"))
     if not isinstance(itens, list):
         problemas.append(f"{caminho}: precisa ser uma lista JSON")
