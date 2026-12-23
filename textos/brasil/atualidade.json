@@ -1,92 +1,92 @@
 [
  {
   "area": "economia",
-  "titulo": "Ata do Copom esfria a aposta em corte e Bolsa cai pela quarta vez seguida",
-  "data": "2026-12-15",
+  "titulo": "Bolsa sobe 1,41% e passa de 167 mil pontos; dólar fica em R$ 5,65",
+  "data": "2026-12-21",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Quem abriu o aplicativo da corretora no fim da terça viu mais vermelho: o Ibovespa caiu 0,66%, aos 162.466 pontos, na mínima do dia, e o dólar ficou praticamente parado em R$ 5,771. A ata divulgada de manhã explica a manutenção da Selic em 13,75%: a inflação ao consumidor voltou a acelerar, as expectativas para prazos longos seguem acima da meta de 3% e a economia perde ritmo. O Banco Central não deu data para voltar a cortar. Juro alto por mais tempo encarece o crédito e tira atrativo das ações. Lá fora o dia também foi ruim, com o índice S&P 500, de Nova York, em queda de 1,30%.",
+  "descricao": "Na segunda antes do Natal, o painel da corretora amanheceu verde e fechou assim: Ibovespa em 167.388,40 pontos, alta de 1,41%, e dólar à vista a R$ 5,6551, queda de 0,07%. O fechamento da sexta tinha sido 165.061,41 pontos. Segundo o Exame, o movimento acompanhou o otimismo lá fora, a recuperação das ações de tecnologia nos Estados Unidos e a alta do petróleo, que ajudou a Petrobras. O dólar cedeu junto com a moeda americana no exterior e com o volume menor de negócios antes do feriado, e dia de pouca gente negociando costuma exagerar tanto a alta quanto a queda.",
   "confianca": "agenda",
-  "fonte": "Banco Central, ata do Copom de 15 de dezembro de 2026, via Agência Brasil (O Repórter) e Diário do Sudoeste, 15 de dezembro de 2026"
+  "fonte": "Exame, Ibovespa hoje, fechamento de 21 de dezembro de 2026; Borainvestir/B3, fechamento de 18 de dezembro de 2026"
  },
  {
   "area": "economia",
-  "titulo": "Bolsa sobe 0,70% com bancos e interrompe quatro quedas; dólar fica perto de R$ 5,77",
-  "data": "2026-12-16",
+  "titulo": "Boletim Focus sobe a inflação esperada de 2027 para 5,38% e baixa o PIB do ano que vem",
+  "data": "2026-12-21",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Depois de quatro pregões no vermelho, o painel da quarta fechou verde: Ibovespa a 163.610 pontos, alta de 0,70%, puxado pela recuperação dos bancos e pelas ações de tecnologia em Nova York. O dólar quase não saiu do lugar, perto de R$ 5,77, com o mercado ainda atento às contas públicas e à tramitação do Orçamento de 2027. O respiro não devolve tudo: na sexta, dia 11, o índice tinha fechado em 165.174 pontos.",
+  "descricao": "Toda segunda de manhã o Banco Central publica o que cerca de uma centena de bancos e consultorias espera para a economia, e este foi o último Focus antes do Natal. A mediana para o IPCA de 2026 ficou em 5,20%, igual à semana anterior, e a de 2027 subiu de 5,32% para 5,38%, ainda bem acima da meta de 3%. A previsão de crescimento do PIB de 2027 caiu de 0,70% para 0,60%, e a de 2026, de 1,70% para 1,69%. Para o fim de 2027, o mercado passou a apostar numa Selic de 12,75% ao ano, ante 13% antes, e no dólar de fim de 2026 a R$ 5,68, ante R$ 5,60. São medianas de opinião do mercado, não projeção do Banco Central.",
   "confianca": "agenda",
-  "fonte": "SpaceMoney, Diário do Sudoeste e Misto Brasil, fechamento de 16 de dezembro de 2026; Paraná Shop, fechamento de 11 de dezembro de 2026"
+  "fonte": "Banco Central, Boletim Focus de 21 de dezembro de 2026, via Exame, 21 de dezembro de 2026"
+ },
+ {
+  "area": "economia",
+  "titulo": "Bolsa cai 0,86% com Vale, bancos e restrição americana a chips; dólar fecha em R$ 5,65",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem olhou o painel na terça viu o Ibovespa oscilar entre 164.591 e 167.336 pontos e terminar em 165.944,87, queda de 0,86%, devolvendo parte da alta do dia anterior. O dólar comercial quase não se mexeu: R$ 5,6547, recuo de 0,02%. O recuo veio das ações da Vale e dos grandes bancos e do mau humor das bolsas lá fora, onde novas restrições dos Estados Unidos à exportação de chips avançados para a China pesaram sobre as empresas de tecnologia. A Petrobras subiu com o petróleo. O volume financeiro do dia foi de R$ 21,2 bilhões.",
+  "confianca": "agenda",
+  "fonte": "Borainvestir/B3, Ibovespa fecha em queda de 0,86% e dólar fica em R$ 5,65, 22 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Boi gordo começa a semana em R$ 394,55 a arroba, com frigorífico comprando pouco",
-  "data": "2026-12-14",
+  "titulo": "Boi gordo fecha a semana em R$ 393,55 a arroba, com poucos negócios antes do Natal",
+  "data": "2026-12-18",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No curral, a conversa da segunda foi de pouca pressa: parte dos frigoríficos nem voltou às compras, e outros já têm animais garantidos até a primeira semana de janeiro. O indicador de São Paulo fechou a R$ 394,55 por arroba, recuo de 0,11% no dia e de 0,89% em dezembro. Sem disputa pelo gado, o preço escorrega devagar (no dia 4 estava em R$ 397,50). No açougue, mudança de arroba demora semanas para aparecer, então não conte com picanha mais barata por causa disso.",
+  "descricao": "No curral, a semana terminou com pouca conversa e menos negócio: o indicador do boi gordo de São Paulo fechou a sexta a R$ 393,55 por arroba à vista, queda de 0,16% no dia e de 1,14% em dezembro. Na semana, o preço caiu em 89% das praças acompanhadas, com recuo médio de 0,93%. O mercado espera a evolução das escalas de abate, o interesse dos frigoríficos e o escoamento da carne, e a liquidez baixa pelos dias úteis a menos por causa do Natal. No balcão do açougue, mudança de arroba leva semanas para chegar, então a ceia não muda por causa dela.",
   "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicador do boi gordo de 14 de dezembro de 2026, via Canal Rural, 15 de dezembro de 2026"
+  "fonte": "Cepea/Esalq, indicador do boi gordo de São Paulo de 18 de dezembro de 2026, via Notícias Agrícolas, 21 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Café arábica volta a subir e vai a R$ 1.672,57 a saca, enquanto o conilon cai",
-  "data": "2026-12-15",
+  "titulo": "Bezerro e boi magro seguem caros: criador precisa de 9,37 arrobas para comprar um bezerro",
+  "data": "2026-12-18",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Os dois cafés que se misturam no coador andam em direções opostas. A saca de arábica fechou a terça a R$ 1.672,57, alta de 1,09% no dia e cerca de 3,4% acima do dia 4. O robusta (conilon) caiu para R$ 811,99 e já perde 7,30% em dezembro. O arábica acompanhou a alta em Nova York, onde ele é negociado, e o robusta seguiu pressionado em Londres. Para quem compra pó, a diferença importa porque as marcas combinam os dois grãos, e o repasse ao supermercado costuma levar meses.",
+  "descricao": "Enquanto o preço do boi gordo escorrega, quem repõe o rebanho continua pagando caro: o bezerro de Mato Grosso do Sul fechou a R$ 3.689,29 a cabeça (alta de 0,29% em dezembro) e o boi magro de São Paulo, a R$ 4.832,02 (alta de 1,99% em dezembro). Na conta do pecuarista, isso são cerca de 9,37 arrobas de boi gordo para um bezerro e 12,28 arrobas para um boi magro. Arroba de venda em queda e animal de reposição em alta apertam a margem de quem engorda, e é o que costuma segurar a oferta de gado nos meses seguintes.",
   "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicadores do café de 15 de dezembro de 2026, via Brasil 61, 15 de dezembro de 2026; comparação com o indicador de 4 de dezembro de 2026"
+  "fonte": "Cepea/Esalq, indicadores do bezerro (MS) e do boi magro (SP) de 18 de dezembro de 2026, via Notícias Agrícolas, 21 de dezembro de 2026"
  },
  {
   "area": "agro",
-  "titulo": "Diesel S10 recua para R$ 7,11 o litro, mas o botijão de gás sobe para R$ 115,62",
-  "data": "2026-12-12",
+  "titulo": "Diesel S10 cai para R$ 7,05 e gás de cozinha sobe para R$ 116,06 na semana de 13 a 19 de dezembro",
+  "data": "2026-12-18",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No posto, oito centavos a menos no diesel; na revenda de gás, alguns a mais no botijão. A média da ANP para a semana de 6 a 12 de dezembro ficou em R$ 7,11 no diesel S10 (queda de 1,11%), R$ 6,46 na gasolina (quase estável) e R$ 115,62 no botijão de 13 kg (alta de 0,44%). Como caminhão leva quase tudo até a feira e o mercado, o diesel pesa no frete dos alimentos. Num tanque de 500 litros, a diferença da semana dá R$ 40.",
+  "descricao": "No posto, o litro do diesel S10 ficou seis centavos mais barato, e na revenda o botijão de 13 kg ficou 44 centavos mais caro. A média nacional da ANP para a semana de 13 a 19 de dezembro foi de R$ 7,05 no diesel S10 (queda de 0,84%, de R$ 7,11), R$ 6,45 na gasolina comum (queda de 0,15%, de R$ 6,46) e R$ 116,06 no botijão (alta de 0,38%, de R$ 115,62). O Norte tem o gás mais caro, R$ 125,17, e o Sudeste, o mais barato, R$ 113,09. Como o caminhão leva quase tudo até a feira, o diesel entra no frete dos alimentos: num tanque de 500 litros, seis centavos dão R$ 30.",
   "confianca": "agenda",
-  "fonte": "ANP, Levantamento de Preços de Combustíveis e GLP, semana de 6 a 12 de dezembro de 2026, via Canal Rural/Estadão Conteúdo e Times Brasil, 11 de dezembro de 2026"
+  "fonte": "ANP, Levantamento de Preços de Combustíveis e GLP, semana de 13 a 19 de dezembro de 2026, via Estadão Conteúdo/Eixos e Times Brasil, 18 de dezembro de 2026"
  },
  {
   "area": "investidor",
-  "titulo": "Banco Central publica o Relatório de Política Monetária às 8h",
-  "data": "2026-12-17",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Antes de a Bolsa abrir na quinta, sai o documento trimestral em que o Banco Central mostra para onde acha que vão a inflação e a atividade. Vem dois dias depois da ata que não marcou data para cortar a Selic, e na última reunião a projeção para a inflação de 2026 estava em 5,5%. O leitor atento procura a trajetória dos próximos trimestres: quanto mais longe da meta de 3%, mais tempo o juro tende a ficar parado.",
-  "confianca": "agenda",
-  "fonte": "Money Times e BPMoney, agendas de 13 de dezembro de 2026; Banco Central, comunicado do Copom de 9 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Banco da Inglaterra (9h) e Banco Central Europeu (10h15) decidem juros",
-  "data": "2026-12-17",
+  "titulo": "IBGE divulga o IPCA-15 de dezembro às 9h, a prévia da inflação do ano",
+  "data": "2026-12-23",
   "hora": "09:00",
   "duracao_min": 30,
-  "descricao": "A manhã de quinta tem duas decisões em pouco mais de uma hora. A expectativa publicada é de alta de 0,25 ponto nas duas: a taxa inglesa iria de 4,00% para 4,25%, e a de depósito da zona do euro, de 2,50% para 2,75%. Às 10h45 a presidente do BCE, Christine Lagarde, explica a decisão. Juro subindo em países ricos, depois da alta nos Estados Unidos na semana passada, faz o investidor exigir mais para deixar dinheiro em países como o Brasil.",
+  "descricao": "Às 9h sai a prévia da inflação oficial, que mede a variação de preços do mês até a metade de dezembro e é o último termômetro grande do ano antes do IPCA fechado, em janeiro. A conta de supermercado e de passagem de fim de ano costuma pesar nele. A mediana do Focus para o IPCA de 2026 é de 5,20%, contra a meta de 3%. O valor divulgado não foi conferido nesta passada: confira no site do IBGE.",
   "confianca": "agenda",
-  "fonte": "Boletim Nacional, Money Times e BPMoney, agendas de 13 de dezembro de 2026"
+  "fonte": "Agenda econômica da semana do Natal, BP Money, 20 de dezembro de 2026, e NC News, 21 de dezembro de 2026; Banco Central, Boletim Focus de 21 de dezembro de 2026"
  },
  {
   "area": "investidor",
-  "titulo": "Banco do Japão decide juros na virada de quinta para sexta",
-  "data": "2026-12-18",
-  "hora": "00:00",
+  "titulo": "Estados Unidos divulgam PIB do terceiro trimestre e inflação PCE de novembro às 10h30",
+  "data": "2026-12-23",
+  "hora": "10:30",
   "duracao_min": 30,
-  "descricao": "Enquanto o Brasil dorme, Tóquio anuncia sua taxa, por volta da meia-noite, com expectativa de alta de 1,25% para 1,50% ao ano. A coletiva vem às 3h30. O Japão passou décadas com dinheiro quase de graça, e muita gente tomava emprestado em iene para aplicar onde o juro é maior, inclusive no real. Cada alta lá encarece essa operação e pode fazer o dinheiro voltar para casa, mexendo no câmbio aqui.",
+  "descricao": "Na véspera do feriado, saem juntos o PIB americano do terceiro trimestre (terceira estimativa) e o índice de preços PCE de novembro, o preferido do Fed para medir inflação, além de gastos pessoais e pedidos de bens duráveis. O dólar e a Bolsa brasileira costumam reagir aos juros americanos, que dependem desse tipo de número. A agenda lista ainda o fluxo cambial estrangeiro no Brasil às 14h30.",
   "confianca": "agenda",
-  "fonte": "Boletim Nacional e BPMoney, agendas de 13 de dezembro de 2026"
+  "fonte": "BP Money, agenda econômica da semana de 20 a 25 de dezembro de 2026; NC News, agenda econômica de 21 de dezembro de 2026"
  },
  {
   "area": "investidor",
-  "titulo": "Contas externas de novembro saem às 8h30 de sexta",
-  "data": "2026-12-18",
-  "hora": "08:30",
+  "titulo": "B3 não abre nos dias 24 e 25 de dezembro e volta na segunda, 28",
+  "data": "2026-12-24",
+  "hora": null,
   "duracao_min": 30,
-  "descricao": "O Banco Central abre na sexta o extrato do país com o resto do mundo: quanto entrou e saiu em comércio, serviços, juros, lucros e investimento. No mês anterior, o investimento direto somou US$ 9,09 bilhões, mais que o dobro do déficit de US$ 3,97 bilhões nas transações correntes. Essa folga importa para o dólar, porque dinheiro que entra para abrir ou ampliar negócio costuma ficar, ao contrário do que vem só para aproveitar juro.",
+  "descricao": "Quem tem ordem de compra ou venda precisa saber: não haverá sessão de negociação na B3 na quinta, 24, nem na sexta, 25, e a bolsa também fecha em 31 de dezembro e 1º de janeiro. Os mercados funcionam normalmente de 28 a 30 de dezembro e voltam em 4 de janeiro de 2027. Na véspera de Natal, o registro de títulos do agronegócio vai até 12h e o Sistema do Balcão B3, até 13h.",
   "confianca": "agenda",
-  "fonte": "Boletim Nacional, agenda de 14 a 18 de dezembro de 2026; Banco Central, estatísticas do setor externo"
+  "fonte": "B3, Confira o funcionamento da B3 nos feriados de Natal e Ano Novo, 2 de dezembro de 2026"
  }
 ]
