@@ -4,6 +4,29 @@ Nenhum texto ou vídeo da Agenda do Mundo ou da Lder vai para o Luís aprovar se
 
 A revisão existe porque um erro pequeno, como dar o Batismo do Senhor de 2027 em 11/1 quando o calendário calcula 10/1, chega ao público como se fosse fato, e quem lê não tem como saber.
 
+## Júri de públicos (roteiro, antes desta revisão)
+
+Roteiro de vídeo passa antes por um júri de quatro leitores, simulados por IA, que leem só as falas, sem saber quem fez nem o que o Luís já elogiou. A ordem importa: o júri é onde o texto mais muda, e conferir na fonte uma fala que ainda vai ser reescrita é trabalho jogado fora.
+
+| Jurado | Quem é | O que pega | Nota |
+| --- | --- | --- | --- |
+| Leigo | Brasileiro comum, nunca estudou o tema, ouve uma vez no celular sem voltar | Nó, porquê que atrapalha, promessa sem resposta, contradição | A menor de quatro: elos que ele reconta certo; responde ao título com as palavras dele; 10 menos 2 por nó grave e 0,5 por nó leve; promessas cumpridas, menos 3 por contradição |
+| Especialista | O oposto do leigo, na área exata do episódio | Erro de fato e imprecisão | 10 menos 3 por erro e 1 por imprecisão |
+| Coringa | Quem vive aquilo de dentro, um por série (abaixo) | Ofensa, retrato errado, o que é certo no livro e errado na vida | 10 menos 3 por ofensa ou erro e 1 por incômodo |
+| Jurado Luís | Os pedidos que o Luís já fez, com a data de cada um | Fidelidade ao que já foi pedido | 10 menos 3 por regra dura quebrada e 1 por pedido de forma não cumprido |
+
+Vale a menor das quatro notas, nunca a média, porque a média esconde um erro de fato atrás de uma boa clareza. Com 8 ou mais, o roteiro pode ser gravado. Curiosidade que não atrapalha não tira ponto.
+
+**Coringa de cada série:** Tradições, quem vive a fé (o devoto da tradição do episódio); Ciência, quem faz com as mãos (ourives, técnico de laboratório); O Céu, quem vai olhar dali (o observador no Brasil); A Natureza, quem vive do lugar (catador, pescador, agricultor); Trabalho e Safra, quem recebe (assalariado e quem vive da safra); Arte e História, quem faz a festa ou a arte; O Corpo, quem sente no corpo, ou o praticante quando o episódio entra numa tradição de cuidado.
+
+**Jurado Luís, regras duras (menos 3 cada):** número ou afirmação que ele não pode defender; mapa sem coordenada conferida ou lugar sem ser localizado de cima para baixo (Brasil, estado, região, vizinhas, nome popular, feriados, texto com tempo de ler); data de saída sem motivo no próprio dia; versão que encolheu (simples não é curto, o que sai é realocado); imagem parada mais de 2 a 4 s ou repetida; travessão ou lugar pessoal do autor.
+
+**Jurado Luís, pedidos de forma (menos 1 cada):** porquê de tudo, sem ponta solta; do que todo mundo já ouviu ao que quase ninguém sabe; história e não lista; qual céu, ciclo, calendário, acordo e lugar; o que mudou e o que se conservou; o material e o ser humano; a Lua do ano na abertura e a do próximo no fecho; fecho no que muda para quem assiste; idade, desenvolvimento e críticas de cada ideia; tradição nos próprios termos antes da ciência; etimologia de termo estrangeiro; o olhar da figura, a versão contada na região e as camadas mais antigas; a data em camadas (céu, corpo, natureza viva, mente); dado estranho traduzido para o dia a dia; cada parte se fecha sozinha e mostra a próxima; o longo primeiro, curtos saindo dele.
+
+O Jurado Luís só cobra o que já foi pedido. Coisa nova que nenhuma regra cobre sai marcada "sem regra" e vira pergunta para o Luís. Os quatro jurados não substituem gente de verdade: se o vídeo prende até o fim e se alguém mandaria para outra pessoa, só gente responde.
+
+Depois do júri, todo erro que o Especialista apontou vai para o Checador, que confere na fonte antes de mudar a fala. Depois da montagem, um juiz julga o vídeo (no máximo duas voltas) e o Jurado Luís passa de novo, porque mapa, ritmo e duração só aparecem montados. A seção Revisão entregue ao Luís traz as quatro notas.
+
 ## Como fazer
 
 1. Rode o relatório automático no arquivo do texto:
