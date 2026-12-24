@@ -2222,7 +2222,7 @@ def area_reservatorios(reg):
 SELO = {"sazonal": "", "agenda": "", "confirmar": "Data provável: confira antes de contar com ela."}
 
 
-def textos(escopo, aid):
+def textos(escopo, aid, desde=None):
     """Eventos escritos pelas tarefas semanais em textos/<escopo>/*.json para a área aid."""
     pasta = RAIZ / "textos" / escopo
     out = []
@@ -2237,7 +2237,7 @@ def textos(escopo, aid):
                 if x.get("area") != aid or not x.get("titulo") or not x.get("descricao"):
                     continue
                 d = date.fromisoformat(str(x["data"]))
-                if not (INI <= d <= FIM):
+                if not ((desde or INI) <= d <= FIM):
                     continue
                 selo = SELO.get(x.get("confianca"), "")
                 desc = x["descricao"].strip() + (f"\n\n{selo}" if selo else "") + (f"\n\nFonte: {x['fonte']}" if x.get("fonte") else "") + \
@@ -2756,6 +2756,10 @@ def pauta_da_semana(por_lugar, dias=8):
 # para quem escreve o roteiro ler só o que precisa. Aqui entram também as áreas calculadas (Lua, céu, calendários,
 # Ayurveda), que a pauta da semana deixa de fora; as locais usam uma cidade de referência.
 SERIE_LUGAR = "sao-paulo"
+# Safra, preço e boletim valem por dias, mas ficam na data em que saíram, às vezes antes da janela do calendário.
+# Entram em "recentes", com essa data à vista, para ninguém contar um número antigo como se fosse do dia.
+RECENTES = ("campo", "agro", "economia")
+RECENTES_DIAS = 14
 SERIES = {"Culturas e tradições": "Tradições", "Céu, espaço e tempo": "Céu", "Natureza": "Natureza",
           "Ciência e tecnologia": "Ciência", "Economia e trabalho": "Trabalho e Safra", "Corpo e saúde": "Corpo",
           "Artes, lazer e história": "Arte e História"}
@@ -2774,6 +2778,15 @@ def pauta_por_serie(por_lugar, locais, dias=8):
         velho.unlink()
     serie = {a["id"]: SERIES[a["grupo"]] for a in CFG["areas"]}
     nomes = {"brasil": "Brasil", **CFG["macros"]}
+    recentes, desde = {}, HOJE - timedelta(days=RECENTES_DIAS)
+    for aid in RECENTES:
+        for lugar in nomes:
+            for e in textos(lugar, aid, desde):
+                if e["inicio"][:10] < HOJE.isoformat():
+                    recentes.setdefault(serie[aid], []).append({"data": e["inicio"][:10], "area": aid, "lugar": nomes[lugar],
+                                                                "titulo": e["titulo"], "texto": e["descricao"]})
+    for itens in recentes.values():
+        itens.sort(key=lambda x: x["data"], reverse=True)
     for n in range(dias):
         d = HOJE + timedelta(days=n)
         out, vistos = {s: [] for s in SERIES.values()}, set()
@@ -2786,8 +2799,8 @@ def pauta_por_serie(por_lugar, locais, dias=8):
                     out[serie[aid]].append({"area": aid, "lugar": nomes.get(lugar, "cálculo para São Paulo"),
                                             "titulo": e["titulo"], "texto": e["descricao"]})
         (pasta / f"{d}.json").write_text(json.dumps(
-            {"dia": d.isoformat(), "lua": lua_da_noite(d), "series": out,
-             "sem_assunto": [s for s, itens in out.items() if not itens]}, ensure_ascii=False, indent=1), encoding="utf-8")
+            {"dia": d.isoformat(), "lua": lua_da_noite(d), "series": out, "recentes": recentes,
+             "sem_assunto": [s for s, itens in out.items() if not itens and not recentes.get(s)]}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"[pauta por série] {dias} dias")
 
 
