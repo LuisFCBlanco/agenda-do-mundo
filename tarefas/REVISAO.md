@@ -15,7 +15,7 @@ Roteiro de vídeo passa antes por um júri de quatro leitores, simulados por IA,
 | Coringa | Quem vive aquilo de dentro, um por série (abaixo) | Ofensa, retrato errado, o que é certo no livro e errado na vida | 10 menos 3 por ofensa ou erro e 1 por incômodo |
 | Jurado Luís | Os pedidos que o Luís já fez, com a data de cada um | Fidelidade ao que já foi pedido | 10 menos 3 por regra dura quebrada e 1 por pedido de forma não cumprido |
 
-Vale a menor das quatro notas, nunca a média, porque a média esconde um erro de fato atrás de uma boa clareza. Com 8 ou mais, o roteiro pode ser gravado. Curiosidade que não atrapalha não tira ponto.
+O júri roda em todo roteiro de vídeo. Vale a menor das quatro notas, nunca a média, porque a média esconde um erro de fato atrás de uma boa clareza. A meta é 9. Se a menor nota ficar entre 8 e 9, o roteiro passa por mais uma volta de correção; se não subir, grava com 8, que é o mínimo. Curiosidade que não atrapalha não tira ponto.
 
 **Coringa de cada série:** Tradições, quem vive a fé (o devoto da tradição do episódio); Ciência, quem faz com as mãos (ourives, técnico de laboratório); O Céu, quem vai olhar dali (o observador no Brasil); A Natureza, quem vive do lugar (catador, pescador, agricultor); Trabalho e Safra, quem recebe (assalariado e quem vive da safra); Arte e História, quem faz a festa ou a arte; O Corpo, quem sente no corpo, ou o praticante quando o episódio entra numa tradição de cuidado.
 
