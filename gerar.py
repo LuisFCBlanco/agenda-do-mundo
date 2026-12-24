@@ -2651,7 +2651,7 @@ def main():
             por_lugar.setdefault(mid, {})[area["id"]] = gerar_area(area, lugar, mid, catalogo)
     gslug = {g: unicodedata.normalize("NFKD", g).encode("ascii", "ignore").decode().lower().replace(",", "").replace(" ", "-") for g in CFG["grupos"]}
     catalogo["grupos_id"] = gslug
-    livro_areas = {}
+    livro_areas, areas_serie = {}, {}
     for reg in CFG["regioes"]:
         tudo, grupos, daqui = [], {}, []
         for area in CFG["areas"]:
@@ -2665,6 +2665,8 @@ def main():
                 evs = []
             if reg["id"] == LIVRO_CFG["lugar"]:
                 livro_areas[area["id"]] = evs
+            if reg["id"] == SERIE_LUGAR and area["escopo"] == "local":
+                areas_serie[area["id"]] = evs
             evs = com_emoji(evs, area["emoji"])
             if area["id"] in SO_DAQUI:
                 evs = [dict(e, titulo=f"{reg['nome']}: {e['titulo']}") for e in evs]
@@ -2696,6 +2698,10 @@ def main():
     (RAIZ / "falhas.txt").write_text("\n".join(falhas), encoding="utf-8")
     (RAIZ / "docs" / "catalogo.json").write_text(json.dumps(catalogo, ensure_ascii=False, indent=1), encoding="utf-8")
     pauta_da_semana(por_lugar)
+    try:
+        pauta_por_serie(por_lugar, areas_serie)
+    except Exception as ex:  # a pauta nunca pode derrubar os calendários
+        log(f"[pauta por série] não saiu: {type(ex).__name__}: {ex}")
     livro_reg = next((r for r in CFG["regioes"] if r["id"] == LIVRO_CFG["lugar"]), None)
     if livro_reg:
         try:
@@ -2744,6 +2750,45 @@ def pauta_da_semana(por_lugar, dias=8):
         linhas += [f"- **{d:%d/%m} · {x['lugar']} · {x['titulo']}**", f"  {corpo}", ""]
     (RAIZ / "docs" / "pauta-da-semana.md").write_text("\n".join(linhas), encoding="utf-8")
     log(f"[pauta] {len(itens)} assuntos de {HOJE} a {ate}")
+
+
+# As sete séries de vídeo são os sete grupos do config.json. Cada dia vira um arquivo pequeno, já separado por série,
+# para quem escreve o roteiro ler só o que precisa. Aqui entram também as áreas calculadas (Lua, céu, calendários,
+# Ayurveda), que a pauta da semana deixa de fora; as locais usam uma cidade de referência.
+SERIE_LUGAR = "sao-paulo"
+SERIES = {"Culturas e tradições": "Tradições", "Céu, espaço e tempo": "Céu", "Natureza": "Natureza",
+          "Ciência e tecnologia": "Ciência", "Economia e trabalho": "Trabalho e Safra", "Corpo e saúde": "Corpo",
+          "Artes, lazer e história": "Arte e História"}
+
+
+def lua_da_noite(d):
+    """A Lua às 20h de Brasília: quanto está acesa e a distância, para a abertura dos vídeos."""
+    m = ephem.Moon(ephem.Date(datetime(d.year, d.month, d.day, 23)))
+    return {"acesa_pct": round(m.phase), "distancia_km": round(m.earth_distance * ephem.meters_per_au / 1000)}
+
+
+def pauta_por_serie(por_lugar, locais, dias=8):
+    pasta = RAIZ / "docs" / "pauta"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for velho in pasta.glob("*.json"):
+        velho.unlink()
+    serie = {a["id"]: SERIES[a["grupo"]] for a in CFG["areas"]}
+    nomes = {"brasil": "Brasil", **CFG["macros"]}
+    for n in range(dias):
+        d = HOJE + timedelta(days=n)
+        out, vistos = {s: [] for s in SERIES.values()}, set()
+        for lugar, areas in [*por_lugar.items(), (SERIE_LUGAR, locais)]:
+            for aid, evs in areas.items():
+                for e in evs:
+                    if e["inicio"][:10] != d.isoformat() or (aid, e["titulo"]) in vistos:
+                        continue
+                    vistos.add((aid, e["titulo"]))
+                    out[serie[aid]].append({"area": aid, "lugar": nomes.get(lugar, "cálculo para São Paulo"),
+                                            "titulo": e["titulo"], "texto": e["descricao"]})
+        (pasta / f"{d}.json").write_text(json.dumps(
+            {"dia": d.isoformat(), "lua": lua_da_noite(d), "series": out,
+             "sem_assunto": [s for s, itens in out.items() if not itens]}, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"[pauta por série] {dias} dias")
 
 
 # ---------------------------------------------------------------- O livro do dia
