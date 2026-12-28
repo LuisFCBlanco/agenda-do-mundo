@@ -298,5 +298,105 @@
   "descricao": "Os dados são de novembro: pela pesquisa da Neogrid sobre notas fiscais do varejo, dez de 14 itens típicos da ceia ficaram mais baratos que em novembro de 2025. O peru caiu 9,5%, para R$ 31,71, mas ainda custa 25,4% mais que em 2024, e o bacalhau, a R$ 153,83 o quilo, subiu 26,4% sobre 2024. As castanhas tiveram a maior alta do ano, 9,3%. Quem compra na véspera vê o preço da banca, que varia por loja e cidade.",
   "confianca": "agenda",
   "fonte": "Neogrid, via Agência O Globo e InfoMoney, 6/12/2026 (infomoney.com.br/consumo/ceia-de-natal-2026-veja-o-que-ficou-mais-caro-e-o-que-esta-mais-em-conta). Dados de novembro de 2026"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Um gato novo nos Andes, um fungo do tamanho de um abacaxi e um polvo a 1.800 metros",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Entre as espécies que a Science News escolheu como as melhores do ano está um gato de pelagem manchada que ninguém havia separado dos parentes: Leopardus tilcayo, dos Andes centrais, descrito como o primeiro gato vivo novo em mais de cem anos (o anterior é de 1923). Chegou à ciência por acaso: um animal criado como bicho de estimação foi levado a um santuário, e geneticistas o incluíram numa análise da família dos gatos-tigre.\n\nA lista tem ainda Dianjunus rex, fungo do sudoeste da China com corpos de frutificação do tamanho de um abacaxi e tentáculos de até 50 centímetros acima do solo, possivelmente o maior entre os ascomicetos, e Microeledone galapagensis, polvo do tamanho de uma palma de mão encontrado a cerca de 1.800 metros de profundidade num monte submarino das Galápagos. Em todos os casos, o que levou tanto tempo para ser visto foi o lugar onde viviam, ou o fato de se parecerem demais com um parente conhecido até alguém olhar o DNA.",
+  "confianca": "agenda",
+  "fonte": "Allie Skalnik, Science News, 'We loved meeting these 6 species this year', 23/12/2026 (sciencenews.org/article/new-species-discovered-2026-best-2026)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Merapi, em Java, solta 14 fluxos piroclásticos em dois dias",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Nas encostas do Merapi, na Ilha de Java, a lava desce em avalanches de rocha incandescente quase o dia inteiro: foram até 31 por dia, chegando a 2 quilômetros pelos vales Sat/Putih e Krasak. Entre 19/12 às 06:56 e 21/12 às 05:41, o observatório indonésio contou 14 fluxos piroclásticos, nuvens de gás e cinza quentes que correm pelo vale, e o pico veio na noite de 20/12, com quatro fluxos de até 2,5 quilômetros.\n\nO nível de alerta está em 3 de 4, e a recomendação é ficar de 3 a 7 quilômetros do cume, conforme o lado da montanha.",
+  "confianca": "agenda",
+  "fonte": "Smithsonian Global Volcanism Program / USGS, Weekly Volcanic Activity Report de 17 a 23/12/2026, com dados do PVMBG (Indonésia), volcano.si.edu/reports_weekly.cfm"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Semeru lança coluna de cinza de 1,5 km e um lahar desce o rio na semana",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Em Java Oriental, o Semeru passou a semana expelindo colunas de cinza de 100 a 1.200 metros sobre o cume, e em 22/12 às 06:37 (horário local) uma delas chegou a 1,5 quilômetro e foi levada para norte e nordeste. Em 18/12, três horas de sinal sísmico (das 12:00 às 18:00) registraram um lahar, a corrente de lama de cinza e água de chuva que desce o vale como concreto fresco. Em 19/12 foi detectado um fluxo piroclástico, sem confirmação visual.\n\nO alerta está no nível 3 de 4, com 5 quilômetros de exclusão em torno da cratera Jonggring Saloko e faixas ao longo do rio Kobokan.",
+  "confianca": "agenda",
+  "fonte": "Smithsonian Global Volcanism Program / USGS, Weekly Volcanic Activity Report de 17 a 23/12/2026, com dados do PVMBG (Indonésia), volcano.si.edu/reports_weekly.cfm"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Piazzi vê uma estrela fraca que se mexe e descobre Ceres, 1801",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Na primeira noite do século 19, o astrônomo italiano Giuseppe Piazzi anotou um pontinho de luz que não estava no seu mapa e tomou por mais uma estrela fraca. No dia seguinte, o ponto tinha mudado de lugar. Em 24 de janeiro de 1801, Piazzi já tinha certeza de que observava um corpo do Sistema Solar, e não uma estrela.\n\nEm 2006, a União Astronômica Internacional o reclassificou como planeta anão, o que Ceres é até hoje.",
+  "confianca": "agenda",
+  "fonte": "EarthSky, 'Jan. 1, 1801: Discovery of Ceres' (earthsky.org/space/jan-1-1801-discovery-of-ceres); MacTutor, University of St Andrews, 'On this day: 1st January' (mathshistory.st-andrews.ac.uk)"
+ },
+ {
+  "area": "geociencias",
+  "titulo": "Quadrantídeas: chuva de meteoros do ano nasce de um asteroide",
+  "data": "2027-01-04",
+  "hora": "00:30",
+  "duracao_min": 20,
+  "descricao": "Na madrugada de 4 de janeiro, com a Lua já fina de minguante e sem atrapalhar o céu, quem sair de casa antes do amanhecer pode contar cerca de 100 meteoros por hora no melhor momento. A previsão da EarthSky é de pico às 03:30 UTC, ou seja, 00:30 em Brasília, e estimativas de pico podem variar um pouco.\n\nA origem é um corpo pouco comum para uma chuva de meteoros: o asteroide 2003 EH1, possível cometa extinto ou dormente, e não um cometa em atividade. Os grãos que ele deixou pelo caminho queimam na atmosfera quando a Terra cruza essa trilha, todo início de janeiro. A Lua nova vem logo depois, em 7 de janeiro às 20:24 UTC.",
+  "confianca": "agenda",
+  "fonte": "EarthSky, '2027 Quadrantid meteor shower', 18/12/2026 (earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower)"
+ },
+ {
+  "area": "tecnologia",
+  "titulo": "CES 2027 abre a imprensa em Las Vegas, com IA, robôs e carros",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "A semana do CES começa para a imprensa na segunda e terça (4 e 5 de janeiro), no Mandalay Bay, e a exposição abre ao público do setor na quarta, 6 de janeiro, às 10h no horário de Las Vegas, até sábado, 9. A programação anunciada gira em torno de inteligência artificial e robótica, mobilidade conectada e o CES Foundry, dedicado à IA que age por conta própria (agentic AI), no Fontainebleau de 6 a 8 de janeiro.\n\nNo dia 6 há keynotes da CTA, da Stellantis, da Waymo e da Lenovo, esta no Sphere. O que se mostra ali costuma indicar o que as fabricantes vão tentar vender no ano, e por isso as conferências de imprensa de 6 e 7 de janeiro valem mais como pista de rumo do que como lançamento pronto.",
+  "confianca": "agenda",
+  "fonte": "CES, Dates and Hours (ces.tech/plan-your-visit/dates-and-hours); audioXPress, 'CES 2027 Returns January 6-9', 08/10/2026"
+ },
+ {
+  "area": "musica",
+  "titulo": "Sokhiev rege pela primeira vez o Concerto de Ano Novo de Viena",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Quem ligar a TV na manhã do Ano-Novo, na Europa, vai ouvir os Strauss de sempre numa sala dourada coberta de flores. A Filarmônica de Viena convidou pela primeira vez o regente Tugan Sokhiev para a edição de 2027. O programa de exibição da PBS lista peças de Johann Strauss II, Josef Strauss, Johann Strauss pai, Hellmesberger Jr., Fahrbach Jr., Chaminade e Tchaikovsky.\n\nNos Estados Unidos, o concerto estreia na PBS (Great Performances) em 1º de janeiro, às 21h pelo horário do leste, e vai ao streaming em 2 de janeiro. Hugh Bonneville apresenta pelo décimo e último ano, o coro Vienna Girls Choir participa pela primeira vez e o Balé da Ópera de Viena também dança.",
+  "confianca": "confirmar",
+  "fonte": "Wiener Philharmoniker, 'The New Year's Concert 2027 will be conducted by Tugan Sokhiev' (wienerphilharmoniker.at); PBS Great Performances, 'From Vienna: The New Year's Celebration 2027'"
+ },
+ {
+  "area": "letras",
+  "titulo": "Frankenstein, Drácula e Luzes da Cidade entram em domínio público nos EUA",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "No primeiro minuto de 2027, qualquer pessoa nos Estados Unidos pode legalmente exibir, copiar e adaptar obras publicadas em 1931: os filmes Frankenstein, de James Whale, Drácula, de Tod Browning, e Luzes da Cidade (City Lights), de Charlie Chaplin; os romances Sanctuary, de William Faulkner, e The Good Earth, de Pearl S. Buck; e o livro infantil Histoire de Babar, de Jean de Brunhoff.\n\nA liberação vale só para o que saiu em 1931: do monstro, o filme de Whale e não as versões e personagens posteriores; de 'Minnie the Moocher', de Cab Calloway, a composição e não as gravações da época. O Vagabundo de Chaplin continua protegido como marca.",
+  "confianca": "agenda",
+  "fonte": "The Public Domain Review, 'What Will Enter the Public Domain in 2027?'; Mental Floss, 'Books, movies, music entering the public domain in 2027', 25/11/2026"
+ },
+ {
+  "area": "letras",
+  "titulo": "Brecht, A. A. Milne e Robert Walser: autores mortos em 1956 passam a domínio público",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Em 1º de janeiro de 2027, os textos de quem morreu em 1956 deixam de ter dono nos países que protegem a obra por 70 anos após a morte, entre eles Reino Unido, Austrália, Rússia, quase toda a União Europeia e boa parte da América do Sul. Entram o dramaturgo Bertolt Brecht, A. A. Milne, que escreveu Ursinho Puff, o escritor suíço Robert Walser, o humorista Max Beerbohm e, nas artes, Jackson Pollock e Marie Laurencin.\n\nÉ a regra do 'vida mais 70', e o prazo vira de uma vez na virada do ano. Na China e em boa parte da África e da Ásia a regra é de 50 anos, e ali entram os mortos de 1976, como Agatha Christie, Benjamin Britten e Martin Heidegger.",
+  "confianca": "agenda",
+  "fonte": "The Public Domain Review, 'What Will Enter the Public Domain in 2027?' (publicdomainreview.org/features/entering-the-public-domain/2027)"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "Toshikoshi soba: o macarrão que se come para atravessar o ano, no Japão",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 20,
+  "descricao": "Na noite de 31 de dezembro, em casas e restaurantes japoneses, uma tigela de soba fumegante é o jantar de quem quer entrar bem no ano. Toshikoshi quer dizer 'passagem de ano', e os dois motivos mais citados são a forma comprida do fio, que simboliza longevidade, e o fato de a massa de trigo-sarraceno se partir fácil na mordida, o que representa cortar as dificuldades que ficaram para trás.\n\nA mesma noite tem o joya no kane, as 108 badaladas do sino dos templos budistas, uma para cada um dos pecados terrenos. Nos três primeiros dias do ano vêm as caixas empilhadas do osechi, em que cada alimento carrega um augúrio de sorte ou de boa colheita.",
+  "confianca": "agenda",
+  "fonte": "Japan National Tourism Organization, 'New Year food traditions' (japan.travel); Nippon.com, 'Omisoka: Ringing Out the Year in Japan' (nippon.com/en/nipponblog/m00060)"
  }
 ]
