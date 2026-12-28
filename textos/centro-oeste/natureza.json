@@ -1,72 +1,202 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Tuiuiú pesca de bico aberto na água rasa",
-  "data": "2026-12-20",
-  "hora": "07:30",
+  "titulo": "Seriema canta no alto de um cupinzeiro e bate cobra na pedra",
+  "data": "2026-12-29",
+  "hora": "05:30",
   "duracao_min": 30,
-  "descricao": "Uma ave de quase 1,5 m, de pescoço preto e colar vermelho, avança devagar pela água rasa com o bico grosso entreaberto na superfície. É o tuiuiú (Jabiru mycteria), ave-símbolo do Pantanal. Ele pesca no tato: quando o bico encosta num peixe, fecha de uma vez.",
+  "descricao": "No fim da madrugada, no campo sujo do Cerrado, uma ave de pernas compridas e crista de penas sobe num cupinzeiro ou toco e solta uma série de gritos rápidos, que se ouvem a mais de um quilômetro. É a seriema (Cariama cristata), caçadora de cobras, lagartos e insetos. Segura a presa pelo bico e a bate no chão ou na pedra até quebrar. O ninho é uma plataforma de gravetos numa árvore baixa, e no começo do ano os filhotes ainda estão no ninho.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Jabiru mycteria. Gravações no xeno-canto: https://xeno-canto.org/species/Jabiru-mycteria (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da seriema; xeno-canto, gravações de seriema: https://xeno-canto.org/species/Cariama-cristata (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Quero-quero ataca em voo rasante quem chega perto",
-  "data": "2026-12-21",
-  "hora": "17:00",
-  "duracao_min": 30,
-  "descricao": "No gramado ou na beira do pasto, uma ave de topete e esporão grita quero-quero! e parte direto contra a cabeça de quem passa. O quero-quero (Vanellus chilensis) tem o ninho no chão, sem proteção, e o único jeito de defender ovo e filhote é intimidar. Tem esporões nas asas, e o grito serve de alarme para o campo todo.",
+  "titulo": "Arara-canindé cruza o buritizal em casal e nidifica no oco de árvore velha",
+  "data": "2026-12-30",
+  "hora": "06:00",
+  "duracao_min": 40,
+  "descricao": "De manhã, sobre o buritizal, um casal de araras azul e amarelo passa gritando, voando sempre perto, com as asas quase se tocando. É a arara-canindé (Ara ararauna), que dorme em grupos nas palmeiras e nidifica em ocos de troncos velhos, como o do manduvi no Pantanal. Faz casal por muitos anos, e a perda de árvores velhas com oco limita o número de ninhos. Come frutos de palmeiras e sementes duras que quebra com o bico forte.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Vanellus chilensis. Gravações no xeno-canto: https://xeno-canto.org/species/Vanellus-chilensis (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da arara-canindé; xeno-canto, gravações de arara-canindé: https://xeno-canto.org/species/Ara-ararauna (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Ema macho cuida dos ovos de várias fêmeas",
-  "data": "2026-12-22",
-  "hora": "07:00",
+  "titulo": "Curicaca grita antes da chuva e anda pelo campo molhado atrás de larvas",
+  "data": "2026-12-31",
+  "hora": "16:00",
   "duracao_min": 30,
-  "descricao": "Uma ave alta, de pescoço longo e correndo de asas meio abertas, cruza o campo com filhotes listrados atrás. É a ema (Rhea americana), e o macho é quem choca os ovos e conduz a ninhada. Várias fêmeas põem no mesmo ninho, e é o pai que fica no cuidado. Em campo aberto, a ema prefere correr a voar.",
+  "descricao": "No fim da tarde, num campo aberto de Goiás, uma ave cinza e de bico curvo grita em dupla antes de começar a chover, e o povo diz que ela chama a chuva. É a curicaca (Theristicus caudatus), que depois da chuva caminha em bandos pelo pasto úmido, enfiando o bico na terra mole atrás de larvas e minhocas. Faz sentido que ela fique ativa antes e depois da chuva: com o solo molhado, o alimento fica fácil.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Rhea americana. Gravações no xeno-canto: https://xeno-canto.org/species/Rhea-americana (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da curicaca; xeno-canto, gravações de curicaca: https://xeno-canto.org/species/Theristicus-caudatus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Gralha-do-campo anda em bando e grita no cerradão",
-  "data": "2026-12-23",
-  "hora": "07:30",
-  "duracao_min": 30,
-  "descricao": "Um bando de aves azuladas, de topete preto, passa de árvore em árvore berrando no cerrado. É a gralha-do-campo (Cyanocorax cristatellus), do Cerrado. Come fruto, inseto, ovo e filhote de outras aves, e a gritaria avisa o bando e espanta intrusos.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Cyanocorax cristatellus. Gravações no xeno-canto: https://xeno-canto.org/species/Cyanocorax-cristatellus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
- },
- {
-  "area": "avifauna",
-  "titulo": "Tucano-toco usa o bico como radiador",
-  "data": "2026-12-24",
+  "titulo": "Pica-pau-do-campo bica o chão e os cupinzeiros do campo sujo",
+  "data": "2027-01-01",
   "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Um bico laranja enorme, com uma mancha preta na ponta, pousa no galho e fica imóvel ao sol. O tucano-toco (Ramphastos toco) usa o bico para se refrescar: pesquisadores mostraram, com câmera térmica, que o fluxo de sangue nele muda e dissipa calor do corpo. No calor úmido do Cerrado e do Pantanal, esse radiador trabalha o dia todo.",
+  "descricao": "No primeiro dia do ano, no campo aberto, um pica-pau claro com garganta preta anda no chão como uma galinha, a cabeça virando para os lados, e bica um cupinzeiro. É o pica-pau-do-campo (Colaptes campestris), um dos poucos pica-paus que se alimenta mais no solo do que nas árvores. Come formigas e cupins com a língua comprida e pegajosa, e as árvores esparsas do Cerrado servem de posto de vigia.",
   "confianca": "sazonal",
-  "fonte": "Tattersall, G. J.; Andrade, D. V.; Abe, A. S. (2009), Heat exchange from the toucan bill reveals a controllable vascular thermal radiator, Science 325. WikiAves, página da espécie Ramphastos toco. Gravações no xeno-canto: https://xeno-canto.org/species/Ramphastos-toco (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do pica-pau-do-campo; xeno-canto, gravações de pica-pau-do-campo: https://xeno-canto.org/species/Colaptes-campestris (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Coruja-buraqueira espia da boca da toca e atrai besouros com esterco",
+  "data": "2027-01-02",
+  "hora": "18:00",
+  "duracao_min": 30,
+  "descricao": "No fim da tarde, num gramado de beira de estrada do Distrito Federal, uma coruja de pernas longas fica de pé na boca de uma toca, balança a cabeça e fixa o olhar. É a coruja-buraqueira (Athene cunicularia), que aproveita buracos feitos por tatus e outros animais e cava mais fundo. Um estudo na Flórida mostrou que a espécie espalha esterco na entrada para atrair besouros, que ela come. Os filhotes ficam na boca da toca e o grito é um chiado de alarme.",
+  "confianca": "sazonal",
+  "fonte": "Levey, D. J. et al. (2004), Use of dung as a tool by burrowing owls, Nature 431:39; WikiAves, ficha da coruja-buraqueira; xeno-canto, gravações de coruja-buraqueira: https://xeno-canto.org/species/Athene-cunicularia (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Beija-flor-tesoura espanta aves maiores da flor que defende",
+  "data": "2027-01-03",
+  "hora": "07:00",
+  "duracao_min": 30,
+  "descricao": "Numa árvore florida de quintal em Cuiabá, um beija-flor azul-escuro, de cauda longa e aberta em tesoura, mergulha atrás de outro pássaro bem maior e o expulsa da flor. É o beija-flor-tesoura (Eupetomena macroura), famoso por brigar com tudo o que se aproxima das flores de que se alimenta. A cauda comprida dá manobrabilidade, e o bater de asas rápido paira no ar, com gasto alto de energia. Por isso precisa defender um lugar com muito néctar.",
+  "confianca": "sazonal",
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do beija-flor-tesoura; xeno-canto, gravações de beija-flor-tesoura: https://xeno-canto.org/species/Eupetomena-macroura (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Sabiá-do-campo imita outros cantos do alto de um poste",
+  "data": "2027-01-04",
+  "hora": "06:00",
+  "duracao_min": 30,
+  "descricao": "De manhã, no alto de um poste ou arbusto no campo aberto de Mato Grosso do Sul, uma ave cinza e branca canta um repertório sem fim, com trechos de outras aves misturados. É o sabiá-do-campo (Mimus saturninus), parente dos sábios-imitadores. Defende território cantando, e o repertório grande indica um macho experiente. O ninho em forma de tigela fica em arbusto baixo, e os dois cuidam dos filhotes.",
+  "confianca": "sazonal",
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do sabiá-do-campo; xeno-canto, gravações de sabiá-do-campo: https://xeno-canto.org/species/Mimus-saturninus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Tesourinha pousa no arame com a cauda de fita enquanto o Cerrado chove",
+  "data": "2027-01-05",
+  "hora": "16:00",
+  "duracao_min": 30,
+  "descricao": "Num fio de cerca do campo cerrado, uma ave cinza com a cabeça escura e uma cauda longa em tesoura abre e fecha a cauda ao pousar e voa para pegar um inseto no ar. É a tesourinha (Tyrannus savana), que passa o fim do ano no Cerrado para reproduzir e depois volta para o norte da América do Sul. Em bandos, percorre os campos atrás de insetos que saem com a chuva.",
+  "confianca": "sazonal",
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da tesourinha; xeno-canto, gravações de tesourinha: https://xeno-canto.org/species/Tyrannus-savana (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "botanica",
-  "titulo": "Araticum maduro amolece no cerrado de Goiás e do DF",
-  "data": "2026-12-25",
+  "titulo": "Pequi maduro cai no chão do Cerrado e ninguém o colhe da árvore",
+  "data": "2026-12-29",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma fruta grande, de casca verde-escura marcada e polpa amarela e doce, cai no chão do cerrado e perfuma o caminho: o araticum (Annona crassiflora). Em observação em Planaltina (DF) e Cabeceiras (GO), a frutificação foi de novembro a março, e outro estudo em 14 áreas de Goiás cita fevereiro e março como época natural. Na floração, o furão-da-flor (Telemus chapadanus) é praga que ataca a flor, o que reduz a safra.",
+  "descricao": "No chão do cerrado goiano, debaixo da árvore de copa larga, o fruto verde-amarelado do pequi, do tamanho de uma laranja, está caído e cheira forte. O pequi (Caryocar brasiliense) só é colhido depois de cair, porque o fruto maduro se solta sozinho. As flores abrem de noite e são visitadas por morcegos, que levam o pólen, e meses depois vem o fruto. A polpa amarela, comida cozida com arroz ou frango, cobre um caroço cheio de espinhos finos.",
   "confianca": "sazonal",
-  "fonte": "Sousa-Silva, J. C.; Rios, M. N. S.; Franzon, R. C. (2014), Fenologia de Annona crassiflora em Planaltina, DF e Cabeceiras, GO, 65º Congresso Nacional de Botânica, Embrapa Cerrados. Braga Filho, J. R. et al. (2009), Produção de frutos e caracterização de ambientes de ocorrência de plantas nativas de araticum no Cerrado de Goiás, Revista Brasileira de Fruticultura 31(2), 461-473"
+  "fonte": "Gribel, R. & Hay, J. D. (1993), Pollination ecology of Caryocar brasiliense in Central Brazil cerrado, Journal of Tropical Ecology 9:199-211; Embrapa Cerrados, documentos sobre o pequizeiro"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Murici amarelo adoça o campo e as abelhas de óleo visitam suas flores",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No campo cerrado, o murici (Byrsonima) tem frutos amarelos, pequenos e redondos, de cheiro forte, e as flores amarelas têm glândulas que fazem óleo, em vez de néctar. É o óleo que atrai abelhas especializadas. O fruto amadurece no começo do ano, e aves e mamíferos o comem e deixam as sementes longe. As folhas cobrem os campos abertos, e a árvore é pequena, de casca grossa, adaptada ao fogo.",
+  "confianca": "sazonal",
+  "fonte": "Vogel, S. (1974), Ölblumen und ölsammelnde Bienen, Tropische und subtropische Pflanzenwelt 7:285-547; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Byrsonima"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Bocaiuva amadurece no fim do ano e a palmeira espinhenta enche o chão de cocos",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Debaixo de uma palmeira de tronco coberto de espinhos pretos em Mato Grosso do Sul, os frutos redondos, marrom-amarelados, caíram e racharam. A bocaiuva (Acrocomia aculeata) amadurece no fim do ano, e a polpa fibrosa e doce é comida in natura ou virar farinha. O caroço duro guarda uma amêndoa oleosa, e animais como a cutia o enterram e esquecem. A palmeira é cada vez mais estudada pelo óleo.",
+  "confianca": "sazonal",
+  "fonte": "Lorenzi, H., Noblick, L. R., Kahn, F. & Ferreira, E. (2010), Flora brasileira Lorenzi: Arecaceae (palmeiras), Instituto Plantarum; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Acrocomia aculeata"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Jenipapo cai do pé escuro e solta o suco que tinge de azul-preto",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Debaixo do jenipapeiro, no cerrado de Goiás ou do Pantanal, o fruto marrom-esverdeado do tamanho de uma maçã grande está mole e escuro, e a polpa cheira forte. O jenipapo (Genipa americana) só é colhido depois de cair. O suco do fruto verde, ao contato com a pele, forma um pigmento azul-escuro que dura dias, e povos indígenas o usam para pintar o corpo. A polpa madura é comida e vira licor.",
+  "confianca": "sazonal",
+  "fonte": "Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Genipa americana; Embrapa, documentos sobre o jenipapeiro"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Lobeira dá o fruto grande de que o lobo-guará depende no Cerrado",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No pasto sujo do Cerrado, um arbusto de espinhos e flores roxas leva bolas verdes do tamanho de uma maçã, as lobeiras. A lobeira (Solanum lycocarpum) é o alimento principal do lobo-guará, que também a come e planta as sementes ao defecar. As flores são polinizadas por abelhas grandes que vibram o corpo para soltar o pólen. Por isso, onde há lobeira, o lobo-guará tem comida.",
+  "confianca": "sazonal",
+  "fonte": "Dietz, J. M. (1984), Ecology and social organization of the maned wolf, Smithsonian Contributions to Zoology 392; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Solanum lycocarpum"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Camalote flutua em ilhas verdes na lagoa do Pantanal com flor lilás",
+  "data": "2027-01-03",
+  "hora": "08:00",
+  "duracao_min": 30,
+  "descricao": "Numa baía do Pantanal, ilhas de plantas flutuantes verdes se movem com o vento, e em cima delas se abrem flores lilás. O camalote (Eichhornia) vive boiando, com bolsas de ar nos pecíolos, e quando a cheia chega as ilhas são levadas pelo rio, abrigando peixes e aves. As flores abrem na estação das águas, e a planta se espalha rápido por rebrotes.",
+  "confianca": "sazonal",
+  "fonte": "Pott, V. J. & Pott, A. (2000), Plantas aquáticas do Pantanal, Embrapa; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Eichhornia"
  },
  {
   "area": "entomologia",
-  "titulo": "Larvas acendem os cupinzeiros do cerrado à noite",
-  "data": "2026-12-26",
-  "hora": "20:30",
+  "titulo": "Espuma branca nos capins marca onde a cigarrinha suga a seiva",
+  "data": "2026-12-29",
+  "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Num campo escuro de cerrado, pontos verdes brilham nos montes de cupim, como lâmpadas de festa. Quem acende são larvas de um besouro, Pyrearinus termitilluminans, que ficam na boca do ninho de cupim e usam a luz para atrair o que voa. Um levantamento publicado em 2023 por Vadim Viviani e colegas registrou 51 espécies de besouros bioluminescentes, com 35 no Parque Nacional das Emas, e viu declínio da diversidade nas áreas de fazenda ao redor, onde soja e cana substituíram pasto e cerrado. O espetáculo está mais raro do que há três décadas.",
+  "descricao": "Nos pastos de Mato Grosso do Sul, os caules do capim aparecem cobertos de uma espuma branca, como cuspe. Dentro dela está a ninfa da cigarrinha-das-pastagens, que suga a seiva do xilema e fabrica a espuma para não secar e escapar de inimigos. Com as chuvas do fim do ano, os ovos que ficaram parados na seca eclodem, e os adultos aparecem. O capim amarelece e é uma das principais pragas das pastagens do Centro-Oeste.",
   "confianca": "sazonal",
-  "fonte": "Agência FAPESP (André Julião, 11/12/2023), Em 30 anos, besouros bioluminescentes tiveram redução de diversidade no Cerrado, sobre Viviani, V. R. et al., Annals of the Entomological Society of America, doi 10.1093/aesa/saad029, https://agencia.fapesp.br/50429"
+  "fonte": "Valério, J. R. (2009), Cigarrinhas-das-pastagens, Embrapa Gado de Corte (Campo Grande), Documentos"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Mamangava zumbe sobre a lobeira e sacode o pólen para fora da flor",
+  "data": "2026-12-30",
+  "hora": "10:00",
+  "duracao_min": 30,
+  "descricao": "Na flor roxa da lobeira, uma abelha grande e peluda prende a flor com as mandíbulas, e um zumbido agudo sai dela. É a mamangava (Xylocopa), que vibra os músculos do voo sem bater as asas. A flor só solta o pólen por poros pequenos nas anteras, e a vibração faz o pólen sair como pó. Esse tipo de polinização é chamado de polinização por vibração, e funciona com poucas abelhas.",
+  "confianca": "sazonal",
+  "fonte": "Buchmann, S. L. (1983), Buzz pollination in angiosperms, em Jones, C. E. & Little, R. J. (eds), Handbook of Experimental Pollination Biology, Van Nostrand Reinhold"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Abelha Centris raspa o óleo das flores de murici e leva para o ninho",
+  "data": "2026-12-31",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Numa flor de murici, uma abelha robusta e peluda abre as patas, passa pelas glândulas amarelas e sai com as patas molhadas. É uma abelha do gênero Centris, que coleta óleo em vez de néctar e o mistura ao pólen para alimentar as larvas. A flor e a abelha evoluíram juntas: a flor oferece óleo em glândulas, e a abelha, com patas com pelos de esponja, é a única que consegue colher. O pólen gruda no corpo dela e vai para a flor seguinte.",
+  "confianca": "sazonal",
+  "fonte": "Vogel, S. (1974), Ölblumen und ölsammelnde Bienen, Tropische und subtropische Pflanzenwelt 7:285-547"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Cupins alados, as aleluias, saem do cupinzeiro depois da chuva e as aves os caçam",
+  "data": "2027-01-01",
+  "hora": "17:00",
+  "duracao_min": 40,
+  "descricao": "Depois de uma chuva pesada, os cupinzeiros do campo soltam uma nuvem de insetos de asas brancas, as aleluias, que as aves, morcegos e lagartos caçam. São os reis e rainhas de cupins em revoada: saem do ninho com a chuva, perdem as asas ao pousar e formam casais para fundar uma nova colônia. Os cupinzeiros de Cornitermes cumulans são tão grandes que servem de abrigo e de posto de vigia para muitos outros animais do Cerrado.",
+  "confianca": "sazonal",
+  "fonte": "Redford, K. H. (1984), The termitaria of Cornitermes cumulans (Isoptera, Termitidae) and their role in determining a potential keystone species, Biotropica 16:112-119"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Jataí defende a entrada de cera com guardas e coloca mel no oco do pau",
+  "data": "2027-01-02",
+  "hora": "07:30",
+  "duracao_min": 30,
+  "descricao": "Num oco de poste de cerca de uma fazenda de Goiás, um tubinho de cera amarelo serve de porta, e na boca ficam abelhinhas paradas, de guarda. É a jataí (Tetragonisca angustula), abelha sem ferrão pequena, de mel claro, que cria colônias em ocos. As guardas conferem quem entra pelo cheiro e atacam invasores. O mel da jataí é pouco, claro e de sabor suave, e a criação de abelhas sem ferrão cresce como atividade no Centro-Oeste.",
+  "confianca": "sazonal",
+  "fonte": "Nogueira-Neto, P. (1997), Vida e criação de abelhas indígenas sem ferrão, Editora Nogueirapis"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Libélulas saem da água ao amanhecer e deixam a casca da ninfa no capim",
+  "data": "2027-01-03",
+  "hora": "06:00",
+  "duracao_min": 30,
+  "descricao": "Ao amanhecer, num caule de capim na beira de uma lagoa do Pantanal, uma casca marrom vazia está grudada, e ao lado uma libélula nova, de asas ainda molhadas, seca ao sol. A ninfa vive anos na água, caçando girinos e larvas, e sobe de madrugada para trocar de pele e virar adulta, longe dos peixes. Com a água da chuva, as lagoas enchem e a emergência aumenta. O adulto passa a caçar mosquitos no ar.",
+  "confianca": "sazonal",
+  "fonte": "Lencioni, F. A. A. (2005), Damselflies of Brazil: an illustrated identification guide, vol. 1, All Print Editora"
  }
 ]

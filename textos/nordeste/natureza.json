@@ -1,52 +1,202 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Carcará anda a pé pelo sertão atrás do que sobrou",
-  "data": "2026-12-20",
-  "hora": "08:00",
+  "titulo": "Galo-de-campina canta da cerca no começo das chuvas da Caatinga",
+  "data": "2026-12-29",
+  "hora": "05:30",
   "duracao_min": 30,
-  "descricao": "Na beira de uma estrada de terra, uma ave de topete preto e rosto laranja caminha a passos largos entre as pedras, olhando o chão. É o carcará (Caracara plancus), um falcão que vive mais a pé do que no ar: come carniça, ovo, inseto e bicho pequeno. Quando o campo seca ou é queimado, aparece atrás do que ficou à mostra.",
+  "descricao": "Na cerca de arame de uma fazenda sertaneja, ainda na penumbra, uma ave de cabeça vermelha e crista arrepiada assobia em frases repetidas. É o galo-de-campina (Paroaria dominicana), também chamado cardeal-do-nordeste, espécie típica da Caatinga, do Piauí e Ceará até a Bahia e o norte de Minas. Com as primeiras chuvas o sertão reverdece, aparecem sementes e insetos, e os casais ocupam território e começam a construir ninho em arbustos espinhosos. O canto de manhã avisa os vizinhos de quem está onde.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Caracara plancus. Gravações no xeno-canto: https://xeno-canto.org/species/Caracara-plancus (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do galo-de-campina; xeno-canto, gravações de galo-de-campina: https://xeno-canto.org/species/Paroaria-dominicana (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Fogo-apagou repete o próprio nome no terreiro",
-  "data": "2026-12-21",
+  "titulo": "Corrupião tece o ninho-bolsa e canta de flor em flor no sertão",
+  "data": "2026-12-30",
   "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "Uma pombinha de peito escamado canta de um fio ou cerca, pausada, o que o povo ouve como fogo-a-pagou, fogo-a-pagou, e voa baixo mostrando as asas ruivas. É o fogo-apagou (Columbina squammata), comum em terreiro, roça e beira de caatinga. Come sementes do chão, por isso a chuva que enche o capim melhora a mesa dele.",
+  "descricao": "Numa árvore de copa aberta do agreste, uma ave preta e alaranjada, de máscara preta no rosto, assobia uma melodia clara e sai atrás de flores. É o corrupião (Icterus jamacaii), também chamado sofrê, símbolo da Caatinga. O ninho é uma bolsa funda de fibra, pendurada na ponta de um galho, onde as cobras não alcançam. Alimenta-se de frutos, insetos e do néctar das flores, e quando pega o néctar, às vezes leva pólen no rosto e poliniza a flor. No cativeiro, imita o canto de outros pássaros, e isso alimentou o tráfico.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Columbina squammata. Gravações no xeno-canto: https://xeno-canto.org/species/Columbina-squammata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do corrupião; xeno-canto, gravações de corrupião: https://xeno-canto.org/species/Icterus-jamacaii (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Casaca-de-couro cobre o poste de gravetos",
-  "data": "2026-12-22",
-  "hora": "06:30",
+  "titulo": "Jacucaca grita em coro ao amanhecer nas matas secas do semiárido",
+  "data": "2026-12-31",
+  "hora": "05:30",
   "duracao_min": 30,
-  "descricao": "Num poste ou numa árvore, um monte volumoso de gravetos entrelaçados chama a atenção, e perto dele duas aves de casaca marrom gritam juntas, uma respondendo a outra. A casaca-de-couro-da-caatinga (Pseudoseisura cristata) constrói ninho enorme de gravetos e usa a gritaria a dois para marcar o terreno. É espécie da Caatinga.",
+  "descricao": "No fim da madrugada, no meio da Caatinga fechada, vários gritos fortes respondem uns aos outros, quase ao mesmo tempo. É a jacucaca (Penelope jacucaca), um jacu grande, de pescoço fino com papo vermelho, endêmico da Caatinga e do Cerrado vizinho. Come frutos e folhas e espalha sementes de árvores da mata seca. Vive em casais e pequenos grupos, e é considerada vulnerável a extinção pela lista global da IUCN por causa da caça e da perda de mata.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Pseudoseisura cristata. Gravações no xeno-canto: https://xeno-canto.org/species/Pseudoseisura-cristata (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "IUCN Red List, Penelope jacucaca (Vulnerável); Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da jacucaca; xeno-canto, gravações de jacucaca: https://xeno-canto.org/species/Penelope-jacucaca (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "avifauna",
-  "titulo": "Anu-branco bota o grupo todo no mesmo ninho",
-  "data": "2026-12-23",
+  "titulo": "João-de-barro amassa lama molhada da chuva e levanta a casa de barro no poste",
+  "data": "2027-01-01",
   "hora": "07:00",
-  "duracao_min": 30,
-  "descricao": "Um bando de aves de cor de palha, com crista despenteada, atravessa o pasto em voo curto, de poste em poste, gritando. É o anu-branco (Guira guira). Vive em grupo e várias fêmeas põem ovos no mesmo ninho, que depois é cuidado por todos, uma criação em comum rara entre aves. Come inseto, lagarto e o que achar no pasto.",
+  "duracao_min": 40,
+  "descricao": "Depois de uma chuva, um casal desce até a poça do sertão, enche o bico de barro e voa para o poste de luz da rua, onde a casa de forno vai crescendo. O João-de-barro (Furnarius rufus) só trabalha com barro mole, e as chuvas do fim do ano dão o material. A casa tem uma divisória interna, e a entrada fica de costas para o vento. O casal continua junto por muitos anos, e às vezes outra espécie ocupa a casa vazia.",
   "confianca": "sazonal",
-  "fonte": "WikiAves, página da espécie Guira guira. Gravações no xeno-canto: https://xeno-canto.org/species/Guira-guira (cada gravação traz sua licença Creative Commons; as marcadas NC ou ND são só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do joão-de-barro; xeno-canto, gravações de joão-de-barro: https://xeno-canto.org/species/Furnarius-rufus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Periquito-da-caatinga cava o ninho dentro do cupinzeiro na árvore",
+  "data": "2027-01-02",
+  "hora": "06:00",
+  "duracao_min": 40,
+  "descricao": "Ao amanhecer, um bando verde e barulhento atravessa a Caatinga, e os periquitos entram em fila num buraco de uma bola escura na árvore: o cupinzeiro. É o periquito-da-caatinga (Eupsittula cactorum), que cava o ninho no próprio ninho dos cupins e come frutos de cactos, como o mandacaru e o xiquexique. O cupinzeiro é macio de cavar e mantém o interior mais fresco que o ar de fora, no calor do sertão. O barulho do bando cobre quilômetros.",
+  "confianca": "sazonal",
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do periquito-da-caatinga; xeno-canto, gravações de periquito-da-caatinga: https://xeno-canto.org/species/Eupsittula-cactorum (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Guará colore a tarde dos mangues do Maranhão e do Piauí",
+  "data": "2027-01-03",
+  "hora": "17:30",
+  "duracao_min": 40,
+  "descricao": "No fim da tarde, nos mangues do litoral do Maranhão e do Piauí, bandos de aves vermelho-vivo cruzam o céu em V até as árvores onde vão dormir. É o guará (Eudocimus ruber), cuja cor vem do que ele come: caranguejos e crustáceos têm carotenoides que a ave deposita nas penas. Sem esse alimento, ela perde a cor. O guará procura comida com o bico curvo enfiado na lama e dorme em grupos para se proteger de predadores.",
+  "confianca": "sazonal",
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do guará; xeno-canto, gravações de guará: https://xeno-canto.org/species/Eudocimus-ruber (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Maçarico-de-papo-vermelho descansa nas lamas do Maranhão depois de voar do Ártico",
+  "data": "2027-01-04",
+  "hora": "08:00",
+  "duracao_min": 40,
+  "descricao": "Na maré baixa, numa praia de lama do litoral do Maranhão, bandos de aves cinzentas, de bico reto e pernas curtas, correm junto à água. O maçarico-de-papo-vermelho (Calidris canutus rufa) se reproduz no Ártico canadense e passa o verão do Sul na ponta da América do Sul, com paradas em pontos do litoral brasileiro. Cada parada é decisiva: eles engordam em poucas semanas antes do próximo voo. A espécie está ameaçada, e o ICMBio/CEMAVE acompanha as áreas de descanso no Brasil.",
+  "confianca": "sazonal",
+  "fonte": "ICMBio/CEMAVE, Plano de Ação Nacional para a Conservação das Aves Limícolas Migratórias; WikiAves, ficha do maçarico-de-papo-vermelho; xeno-canto, gravações de maçarico-de-papo-vermelho: https://xeno-canto.org/species/Calidris-canutus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Soldadinho-do-araripe vive colado às nascentes da chapada do Ceará",
+  "data": "2027-01-05",
+  "hora": "06:00",
+  "duracao_min": 30,
+  "descricao": "No pé da Chapada do Araripe, onde a água mina da pedra e a mata fica fechada e úmida, um macho branco, de coroa vermelha, pousa baixo e canta. É o soldadinho-do-araripe (Antilophia bokermanni), descoberto só em 1996 e em perigo crítico de extinção pela IUCN. Vive numa faixa pequena de mata em volta das nascentes do Crato, no sul do Ceará, e sem a água da chapada a espécie não existe. A proteção das nascentes é o que mantém a ave.",
+  "confianca": "sazonal",
+  "fonte": "IUCN Red List, Antilophia bokermanni (Criticamente em Perigo); ICMBio, Plano de Ação Nacional para a conservação do soldadinho-do-araripe; WikiAves, ficha do soldadinho-do-araripe; xeno-canto, gravações de soldadinho-do-araripe: https://xeno-canto.org/species/Antilophia-bokermanni (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
  },
  {
   "area": "botanica",
-  "titulo": "Licuri alimenta a arara que não sai do raso da Catarina",
-  "data": "2026-12-24",
+  "titulo": "Umbu amadurece no sertão e a árvore guarda água nas raízes",
+  "data": "2026-12-29",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Debaixo de uma palmeira de licuri (Syagrus coronata) no sertão baiano há casca de coco aberta e, nos galhos, a arara-azul-de-lear vem comer. Num estudo no Raso da Catarina, observações de 33 horas registraram 275 frutos removidos por araras, dos quais 197 foram consumidos, e cada fruto levou em média 22,8 segundos para ser aberto e ter o miolo retirado. Para a ave, o licuri é o principal alimento, e ela funciona como predadora da palmeira, não como dispersora. O pico de frutificação do licuri vem em janeiro e fevereiro (informação de pesquisador citada no estudo), e de dezembro a fevereiro a arara também recorre ao pinhão-bravo (Jatropha pohliana), que o estudo registrou na dieta.",
+  "descricao": "Na beira da estrada do semiárido, as bolinhas amarelo-esverdeadas do umbu caem no chão e o povo recolhe aos baldes. O umbuzeiro (Spondias tuberosa) perde as folhas na seca e rebrota com a primeira chuva, e a safra vem do fim do ano até março, segundo a Embrapa Semiárido. Nas raízes ele guarda água e reservas em xilopódios, como batatas, e por isso sobrevive ao sertão. A fruta se vende em feiras e vira umbuzada e geleia.",
   "confianca": "sazonal",
-  "fonte": "Lima, D. M.; Tenório, S.; Gomes, K. (2014), Dieta por Anodorhynchus leari em palmeira de licuri na caatinga baiana, Atualidades Ornitológicas 178, p. 50-54, https://repositorio.icmbio.gov.br/bitstream/cecav/2145/1/Atualidadesornitologicas-DietadeAraraAzuldeLear.pdf"
+  "fonte": "Embrapa Semiárido (Petrolina), documentos sobre o umbuzeiro; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Spondias tuberosa"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Mandacaru abre a flor branca só uma noite e murcha de manhã",
+  "data": "2026-12-30",
+  "hora": "21:00",
+  "duracao_min": 40,
+  "descricao": "Num dia quente, o cacto de braços compridos fecha o dia com botões grossos; à noite, a flor branca grande, de perfume forte, se abre inteira, e ao amanhecer está caída. O mandacaru (Cereus jamacaru) floresce de noite porque seus visitantes são noturnos: morcegos e mariposas grandes. Cada flor vive uma única noite, e quando o fruto vermelho amadurece, as aves comem a polpa e espalham as sementes. Em época de seca, o povo queima os espinhos para dar o cacto ao gado.",
+  "confianca": "sazonal",
+  "fonte": "Taylor, N. P. & Zappi, D. C. (2004), Cacti of Eastern Brazil, Royal Botanic Gardens, Kew; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Cereus jamacaru"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Cajueiro fecha a safra do litoral, com a castanha pendurada fora da fruta",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nos cajueiros do litoral cearense, potiguar e piauiense, os caju amarelos e vermelhos maduros pendem dos galhos, cada um com a castanha cinzenta pendurada embaixo. O que se come como fruta é o pedúnculo inchado, o falso fruto; o fruto verdadeiro é a castanha. A safra principal do litoral vai do segundo semestre até o início do ano, segundo a Embrapa Agroindústria Tropical, e termina com a chegada das chuvas fortes. A castanha só se come depois de assada, porque o óleo da casca queima a pele.",
+  "confianca": "sazonal",
+  "fonte": "Embrapa Agroindústria Tropical (Fortaleza), documentos sobre o cajueiro; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Anacardium occidentale"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Mangaba cai madura no chão dos tabuleiros de Sergipe e da Bahia",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Debaixo da mangabeira, nos tabuleiros de Sergipe, a fruta amarela com pintas avermelhadas está caída; quem a colhe verde acaba com um sabor ruim, e o leite grudento da casca suja os dedos. A mangabeira (Hancornia speciosa) é polinizada por mariposas-esfinge que visitam as flores à noite e por insetos diurnos. A fruta só fica boa depois de cair, e o extrativismo da mangaba, feito principalmente por mulheres, sustenta famílias da costa.",
+  "confianca": "sazonal",
+  "fonte": "Darrault, R. O. & Schlindwein, C. (2005), Limited fruit production in Hancornia speciosa and pollination by nocturnal and diurnal insects, Biotropica 37:381-388; Embrapa Tabuleiros Costeiros, documentos sobre a mangabeira"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Catingueira floresce de amarelo dias depois da primeira chuva",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Depois de uma chuva boa no sertão, a Caatinga cinzenta fica verde em poucos dias, e a catingueira (Cenostigma pyramidale) cobre os galhos de flores amarelas. A árvore passa meses sem folhas na seca, e a chuva é o sinal para brotar e florescer, porque a água só então garante o material para as folhas e frutos. As flores são visitadas por abelhas, e a árvore dá folhas, flores e vagens ao gado.",
+  "confianca": "sazonal",
+  "fonte": "Maia, G. N. (2004), Caatinga: árvores e arbustos e suas utilidades, D&Z Computação Gráfica; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Cenostigma pyramidale"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Coroa-de-frade abre pequenas flores no topo do cacto da Caatinga",
+  "data": "2027-01-03",
+  "hora": "08:00",
+  "duracao_min": 30,
+  "descricao": "Entre as pedras da Caatinga baiana, um cacto redondo, como uma bola, tem no alto uma coroa de pelos avermelhados, e dela saem flores rosadas minúsculas. A coroa-de-frade (Melocactus) concentra as flores nessa estrutura chamada cefálio, e o cacto para de crescer em altura quando floresce. Beija-flores visitam as flores, segundo estudos na Chapada Diamantina. O cacto armazena água no corpo e vive onde quase nenhuma outra planta sobrevive.",
+  "confianca": "sazonal",
+  "fonte": "Colaço, T. L. et al. (2006), Biologia floral de Melocactus glaucescens e M. paucispinus (Cactaceae), Chapada Diamantina, Bahia, Revista Brasileira de Botânica 29; Taylor, N. P. & Zappi, D. C. (2004), Cacti of Eastern Brazil, Kew"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Jandaíra voa cedo de tronco oco para colher o pólen que a chuva trouxe",
+  "data": "2026-12-29",
+  "hora": "07:30",
+  "duracao_min": 30,
+  "descricao": "Pela manhã, na fresta de um tronco oco do sertão, uma abelhinha preta sai e entra num tubo de cera, o caixote de madeira do meliponicultor. É a jandaíra (Melipona subnitida), abelha sem ferrão da Caatinga, que guarda mel claro e muito perfumado. As chuvas do fim do ano trazem flores de que ela depende, e a colônia aproveita para engrossar. É polinizadora importante da Caatinga, e o mel das jandaíras sustenta famílias do Rio Grande do Norte, do Ceará e da Paraíba.",
+  "confianca": "sazonal",
+  "fonte": "Kerr, W. E., Carvalho, G. A. & Nascimento, V. A. (1996), Abelha uruçu: biologia, manejo e conservação, Fundação Acangaú"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Tanajuras alçam voo em nuvem depois da chuva e viram farofa no Recôncavo",
+  "data": "2026-12-30",
+  "hora": "16:30",
+  "duracao_min": 40,
+  "descricao": "Depois da chuva, a terra de um formigueiro se abre e sai uma revoada de formigas grandes, de asas finas e abdômen gordo, com crianças correndo atrás delas na rua. São as tanajuras (Atta sexdens), as fêmeas aladas das saúvas, em voo nupcial. O solo molhado deixa a rainha cavar o novo ninho, e a saída de todas as colônias juntas aumenta a chance de cruzamento. Na Bahia, o abdômen gordo vira farofa de tanajura, prato tradicional do Recôncavo.",
+  "confianca": "sazonal",
+  "fonte": "Della Lucia, T. M. C. (ed., 1993), As formigas cortadeiras, Folha de Viçosa; Hölldobler, B. & Wilson, E. O. (1990), The Ants, Harvard University Press"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Nuvens de borboletas amarelas atravessam o sertão atrás das chuvas",
+  "data": "2026-12-31",
+  "hora": "10:00",
+  "duracao_min": 40,
+  "descricao": "Num dia de sol depois da chuva, na estrada do sertão, centenas de borboletas amarelas voam todas na mesma direção, a poucos metros do chão. São borboletas dos gêneros Phoebis e Aphrissa, que migram em massa quando a chuva faz brotar as plantas de que as lagartas se alimentam. O movimento segue um sentido definido e dura dias, e as borboletas pousam nas poças para beber água e sais. É um dos maiores movimentos de insetos no Nordeste.",
+  "confianca": "sazonal",
+  "fonte": "Williams, C. B. (1930), The migration of butterflies, Oliver & Boyd"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Cochonilha-do-carmim cobre a palma de algodão branco e solta tinta vermelha ao esmagar",
+  "data": "2027-01-01",
+  "hora": "09:00",
+  "duracao_min": 30,
+  "descricao": "Nas raquetes da palma forrageira, em Pernambuco e na Paraíba, tufos brancos parecidos com algodão grudam nos espinhos, e quem os amassa tira dos dedos uma tinta vermelho-sangue. São as cochonilhas (Dactylopius), insetos que sugam a seiva da palma e produzem ácido carmínico, que as protege de formigas e outros predadores. A cochonilha-do-carmim (D. opuntiae) é praga que dizimou a palma, e outra espécie do gênero é a fonte do corante carmim.",
+  "confianca": "sazonal",
+  "fonte": "Eisner, T., Nowicki, S., Goetz, M. & Meinwald, J. (1980), Red cochineal dye (carminic acid): its role in nature, Science 208:1039-1042; Embrapa Semiárido, documentos sobre a cochonilha-do-carmim da palma forrageira"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Rola-bosta empurra a bola de esterco de costas depois das chuvas",
+  "data": "2027-01-02",
+  "hora": "07:00",
+  "duracao_min": 30,
+  "descricao": "No pasto do sertão, depois da chuva, um besouro preto empurra uma bola de esterco, andando de costas, com as patas de trás. É o rola-bosta (Scarabaeinae, como o gênero Canthon), que modela a bola de estrume fresco e a enterra longe da pilha, para alimentar a larva. Ao enterrar o esterco, ele arejam o solo, devolvem nutrientes e levam ao fundo sementes e ovos de parasitas. A chuva amolece o chão e a atividade aumenta.",
+  "confianca": "sazonal",
+  "fonte": "Halffter, G. & Matthews, E. G. (1966), The natural history of dung beetles of the subfamily Scarabaeinae, Folia Entomológica Mexicana 12-14:1-312"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Mariposa-esfinge paira diante do mandacaru ao anoitecer com a língua enrolada",
+  "data": "2027-01-03",
+  "hora": "20:00",
+  "duracao_min": 30,
+  "descricao": "Ao anoitecer, na caatinga baiana, uma mariposa grande paira diante da flor branca do mandacaru, batendo as asas tão rápido que só se vê um borrão, e estende uma língua comprida como um fio. É uma mariposa-esfinge (Sphingidae), que bebe néctar em pleno ar, sem pousar. A língua, enrolada em espiral, desenrola até ficar mais longa que o corpo, e chega ao néctar no fundo da flor. Na troca, ela leva o pólen de uma flor para outra.",
+  "confianca": "sazonal",
+  "fonte": "Haber, W. A. & Frankie, G. W. (1989), A tropical hawkmoth community: Costa Rican dry forest Sphingidae, Biotropica 21:155-172; Taylor, N. P. & Zappi, D. C. (2004), Cacti of Eastern Brazil, Kew"
  }
 ]
