@@ -8,4 +8,8 @@ Arquivo por região: `textos/<região>/natureza.json`, para as regiões indicada
 | botanica | 1 por dia | Espécie florindo ou frutificando agora na região, quem a poliniza ou dispersa, por que floresce nesta época. |
 | entomologia | 1 por dia | Inseto ativo na estação (revoada de cupim e içá, cigarra, vaga-lume, abelhas nativas, borboletas), com a função ecológica. |
 
+Cada item responde a uma pergunta de época: por que esta espécie, nesta região, neste mês? Abra uma fonte que diga o mês e o lugar (a ficha da espécie na Embrapa, um estudo de fenologia, o WikiAves) e escreva a partir dela. Florada em setembro na ficha não vira fruto maduro em janeiro no texto, e o que vale para Mato Grosso do Sul não vale sozinho para Goiás. Se nenhuma fonte aberta der o mês, troque a espécie ou conte só o que a fonte sustenta.
+
+Cubra todos os dias da janela, hoje incluído, nas três áreas.
+
 Confiança `sazonal`. Fonte específica: guia ou artigo com autor e ano, WikiAves, Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Embrapa, ICMBio.

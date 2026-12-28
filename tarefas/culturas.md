@@ -5,7 +5,9 @@ Arquivo: `textos/brasil/culturas.json`. Cada área é uma cultura: a de quem viv
 - **Inércia:** o que se repete e se mantém. Datas que a cultura guarda (aniversário de uma descoberta, dia de um santo padroeiro do ofício, o prêmio que sai todo ano nesta época), ciclos e tradições.
 - **Atualidade:** o que é novo nesta semana, com data e fonte verificáveis: descoberta publicada, lançamento, evento, competição.
 
-Valem para o mundo todo, então escreva sem supor que o leitor está no Brasil, e diga o lugar quando o fato tiver lugar.
+Valem para o mundo todo, então escreva sem supor que o leitor está no Brasil, e diga o lugar quando o fato tiver lugar. Hora em Brasília, e no céu diga de que hemisfério se vê.
+
+Antes de escolher uma data de aniversário, confira se `nacional.json` já a tem: ela só entra aqui se não estiver lá.
 
 Ordem de prioridade (se o teto de itens chegar, pare aqui e deixe o resto para a semana seguinte):
 

@@ -51,32 +51,60 @@
  },
  {
   "area": "cultura",
-  "titulo": "101ª Corrida Internacional de São Silvestre, na Avenida Paulista",
-  "data": "2026-12-31",
-  "hora": "08:05",
-  "duracao_min": 180,
-  "descricao": "Na manhã de 31 de dezembro, milhares de corredores tomam a Avenida Paulista na 101ª Corrida Internacional de São Silvestre, de 15 km, com largada entre as ruas Frei Caneca e Augusta e chegada em frente à Fundação Cásper Líbero. A elite masculina larga às 8h05, e o trecho mais duro é a subida da Brigadeiro Luís Antônio, depois do km 13. A prova é organizada pela Fundação Cásper Líbero.",
-  "confianca": "agenda",
-  "fonte": "Gazeta Esportiva (data, 15 km e organização): https://www.gazetaesportiva.com/?p=3864193; Revista Oeste (horários e percurso): https://revistaoeste.com/esporte/sao-silvestre-2026-horario-percurso-quantos-km-premiacao-onde-assistir/"
- },
- {
-  "area": "cultura",
-  "titulo": "Réveillon do Rio: Copacabana, 12 palcos e 2.027 drones",
+  "titulo": "Réveillon do Rio: Copacabana, 13 palcos e 2.027 drones",
   "data": "2026-12-31",
   "hora": "18:00",
   "duracao_min": 360,
-  "descricao": "Em Copacabana, o Palco Rio, em frente ao Copacabana Palace, começa às 18h e tem Djavan e Simone Mendes antes da meia-noite, quando vêm 12 minutos de fogos (24 mil tiros, 19 balsas) e cerca de 10 minutos de show com 2.027 drones. São mais de 70 atrações em 13 palcos gratuitos, e os horários dos palcos fora de Copacabana ainda não estão confirmados pela Riotur.",
+  "descricao": "Em Copacabana, o Palco Rio, em frente ao Copacabana Palace, começa às 18h e tem Djavan e Simone Mendes antes da meia-noite, quando vêm 12 minutos de fogos (24 mil disparos, de 19 balsas) e cerca de 10 minutos de show com 2.027 drones. A cidade tem 13 palcos gratuitos e mais de 70 atrações. Quem for a um palco fora de Copacabana deve conferir o horário dele no site da Riotur.",
   "confianca": "agenda",
-  "fonte": "Diário do Rio, 22/12/2026 (página da prefeitura não abriu): https://diariodorio.com/agenda/2026/12/22/de-copacabana-a-sepetiba-veja-quem-vai-cantar-no-reveillon-2027-do-rio.html"
+  "fonte": "Riotur, planejamento operacional do Réveillon 2027: https://www.riotur.rio/noticias/prefeitura-do-rio-planejamento-operacional-encontro-de-natal-rio-reveillon-2027; Diário do Rio, 22/12/2026 (atrações)"
  },
  {
   "area": "cultura",
-  "titulo": "Réveillon da Paulista: 14 horas de shows e 16 minutos de fogos silenciosos",
+  "titulo": "Réveillon da Paulista: shows das 13h à madrugada e 16 minutos de fogos silenciosos",
   "data": "2026-12-31",
-  "hora": null,
+  "hora": "13:00",
   "duracao_min": 840,
-  "descricao": "Na Avenida Paulista, a Prefeitura de São Paulo prepara a virada com 14 horas de shows e 16 minutos de queima de fogos silenciosos, com nomes como Alcione, Jão, Joelma, Lauana Prado, Péricles e Baby do Brasil. Os horários por palco não foram conferidos nesta execução.",
+  "descricao": "A Avenida Paulista vira pista de show no dia 31, com palco na altura do número 2.355. A ordem anunciada: 13h Flavio Vitor, 14h30 Frei Gilson, 15h45 Padre Marcelo Rossi, 17h20 Lauana Prado, 18h40 Joelma, 20h Jão, 22h Alcione e 23h20 Péricles, com Márcio Art, Salgadinho e Netinho de Paula. À meia-noite são 16 minutos de fogos silenciosos, e Baby do Brasil fecha a partir da 1h40.",
   "confianca": "confirmar",
-  "fonte": "Prefeitura de São Paulo, nota 'Réveillon da Paulista terá 14 horas de shows e 16 minutos de queima de fogos silenciosos', 17/12/2026 (título lido na busca; página não abriu): https://prefeitura.sp.gov.br/web/sampa-news/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos; Catraca Livre (atrações): https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/"
+  "fonte": "Prefeitura de São Paulo, via Correio da Manhã, 17/12/2026, e Catraca Livre, 22/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Virada da Pampulha, em Belo Horizonte, com Exaltasamba e fogos de baixo ruído",
+  "data": "2026-12-31",
+  "hora": "18:00",
+  "duracao_min": 420,
+  "descricao": "A virada gratuita de Belo Horizonte é na Pampulha, das 18h à 1h. O Exaltasamba sobe ao palco às 22h, e às 23h50 começa o espetáculo da virada, com fogos de baixo ruído.",
+  "confianca": "agenda",
+  "fonte": "Agência Minas, programação da Virada da Pampulha, dezembro de 2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Vitória vira o ano em Camburi e na Ilha das Caieiras",
+  "data": "2026-12-31",
+  "hora": "21:00",
+  "duracao_min": 240,
+  "descricao": "Na Praia de Camburi, a Pele Morena toca às 21h e Netto Brito às 23h, com 14 minutos de fogos à meia-noite. Na Ilha das Caieiras, a festa é de samba e pagode: Samba Crioulo às 21h e Kamisa 10 às 23h. Tudo gratuito.",
+  "confianca": "agenda",
+  "fonte": "Folha Vitória, sobre a programação da Prefeitura de Vitória, dezembro de 2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Minas: soja vai bem, mas pulgão e lagarta já apareceram",
+  "data": "2026-12-29",
+  "hora": null,
+  "descricao": "A soja mineira cresce com vigor. No Triângulo e no Alto Paranaíba, o produtor já encontra pulgões, e no Noroeste, lagartas. É a hora de andar pela lavoura e contar: a praga achada cedo custa uma aplicação, e a achada tarde já comeu a folha que ia encher o grão.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola, período de 1 a 15/12/2026, via Revista Amazônia, 24/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Em São Paulo, a umidade põe a ferrugem da soja no radar",
+  "data": "2026-12-30",
+  "hora": null,
+  "descricao": "Dias úmidos seguidos deixam a folha da soja molhada por horas, e é disso que o fungo da ferrugem-asiática precisa para germinar. Por isso a Conab pede atenção às lavouras paulistas neste fim de dezembro. A doença faz a planta perder folhas antes da hora, e sem folha o grão não enche.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola, período de 1 a 15/12/2026, via Revista Amazônia, 24/12/2026"
  }
 ]

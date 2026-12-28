@@ -7,7 +7,7 @@
   "duracao_min": 40,
   "descricao": "Nas árvores que se debruçam sobre a água da várzea, um bando de aves de crista arrepiada e olho azul sacode os galhos, grunhindo e chiando como porta velha. É a cigana (Opisthocomus hoazin), que vive atada à margem dos rios do Pará, do Amazonas e do Amapá. Come quase só folhas, e para digerir isso fermenta o alimento no papo, como um boi: o papo enorme empurra o esterno e faz a ave voar mal e cheirar forte. Os filhotes têm garras nas asas, se jogam na água quando o ninho é ameaçado e sobem de volta pelos galhos agarrando como lagartixas.",
   "confianca": "sazonal",
-  "fonte": "Grajal, A. et al. (1989), Foregut fermentation in the hoatzin, Science 245:1236-1238; WikiAves, ficha da cigana; xeno-canto, gravações de cigana: https://xeno-canto.org/species/Opisthocomus-hoazin (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Grajal, A. et al. (1989), Foregut fermentation in the hoatzin, Science 245:1236-1238; WikiAves, ficha da cigana; Som (só para ouvir): https://xeno-canto.org/species/Opisthocomus-hoazin"
  },
  {
   "area": "avifauna",
@@ -17,7 +17,7 @@
   "duracao_min": 40,
   "descricao": "Uma árvore alta, de copa aberta, carrega dezenas de bolsas de fibra penduradas nas pontas dos galhos, e em volta um alvoroço de aves pretas com rabo e dorso amarelos e olho azul-claro. É o japiim (Cacicus cela), que nidifica em colônia e canta um repertório que mistura o próprio assobio com vozes copiadas de outras aves e de outros bichos. Cada fêmea tece a sua bolsa, e a colônia inteira se defende junta: muitos olhos avisam quando aparece um gavião. Ocorre no Pará, Amazonas, Amapá, Rondônia e Acre.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do japiim; xeno-canto, gravações de japiim: https://xeno-canto.org/species/Cacicus-cela (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do japiim; Som (só para ouvir): https://xeno-canto.org/species/Cacicus-cela"
  },
  {
   "area": "avifauna",
@@ -27,17 +27,17 @@
   "duracao_min": 30,
   "descricao": "No fim da madrugada, de cima das copas mais altas da terra firme, vem um latido repetido que muita gente confunde com bicho de chão. É o tucano-grande-de-papo-branco (Ramphastos tucanus), com peito branco-amarelado, bico enorme e canto em série de notas secas. Ele engole frutos inteiros e solta as sementes longe da árvore de origem, e por isso planta a floresta onde as árvores-mãe não alcançariam. Vive em casais ou grupos pequenos, na Amazônia.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do tucano-grande-de-papo-branco; xeno-canto, gravações de tucano-grande-de-papo-branco: https://xeno-canto.org/species/Ramphastos-tucanus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do tucano-grande-de-papo-branco; Som (só para ouvir): https://xeno-canto.org/species/Ramphastos-tucanus"
  },
  {
   "area": "avifauna",
-  "titulo": "Cujubim anuncia o primeiro dia do ano com o próprio nome na copa",
+  "titulo": "Cujubim bate as asas como matraca antes de o sol nascer",
   "data": "2027-01-01",
   "hora": "05:00",
   "duracao_min": 30,
-  "descricao": "Antes do sol, da copa de uma árvore de fruto, um som de asas batendo e um grito de três sílabas que dá nome à ave: cu-ju-bim. É o cujubim (Pipile cujubi), uma ave grande, de garganta azulada e crista branca, parente dos jacus. Ele passa o dia de galho em galho comendo frutos e brotos e deixa as sementes espalhadas por onde pousa, e o canto ao amanhecer marca território no meio da mata fechada. É de caça fácil, por isso sumiu de áreas onde se caça muito.",
+  "descricao": "Antes do sol, da copa de uma árvore de fruto, sai um barulho de matraca: é o cujubim (Aburria cujubi) voando de uma árvore a outra e batendo as asas com força, que é o jeito dele de avisar que aquele pedaço de mata tem dono. É uma ave grande, parente dos jacus, de crista clara e com uma pele nua e colorida na garganta, que mistura vermelho e azul conforme a região. Passa o dia comendo frutos e deixa as sementes espalhadas por onde pousa. É de caça fácil, por isso some primeiro onde se caça muito.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do cujubim; xeno-canto, gravações de cujubim: https://xeno-canto.org/species/Pipile-cujubi (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do cujubim; Som (só para ouvir): https://xeno-canto.org/species/Pipile-cujubi"
  },
  {
   "area": "avifauna",
@@ -47,7 +47,7 @@
   "duracao_min": 40,
   "descricao": "No fim da tarde, um casal passa gritando por cima do açaizal, voando baixo e rápido, de asas pontudas e verde-escuras. É o maracanã-guaçu (Ara severus), papagaio de testa castanha e ombro vermelho que anda pelos palmeirais da Amazônia atrás dos frutos de buriti, açaí e outras palmeiras. Quebra a casca dura com o bico forte e o interior gorduroso dá a energia do voo. Faz ninho em ocos de palmeiras mortas, e costuma voltar todo ano ao mesmo oco.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do maracanã-guaçu; xeno-canto, gravações de maracanã-guaçu: https://xeno-canto.org/species/Ara-severus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do maracanã-guaçu; Som (só para ouvir): https://xeno-canto.org/species/Ara-severus"
  },
  {
   "area": "avifauna",
@@ -67,7 +67,7 @@
   "duracao_min": 30,
   "descricao": "De noite, da beira do rio ou da clareira, vem uma lamúria descendente de notas longas, que o povo chama de choro de alma. É o urutau (Nyctibius griseus), uma ave noturna que de dia fica parada na ponta de um toco, bico apontado para cima, com a plumagem igual à casca do galho. Caça de tocaia: voa do poleiro, pega um besouro ou mariposa em pleno ar e volta ao mesmo toco. Ocorre da Amazônia ao Sul do país, e põe um único ovo direto na fenda do tronco.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do urutau; xeno-canto, gravações de urutau: https://xeno-canto.org/species/Nyctibius-griseus (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha do urutau; Som (só para ouvir): https://xeno-canto.org/species/Nyctibius-griseus"
  },
  {
   "area": "avifauna",
@@ -75,44 +75,44 @@
   "data": "2027-01-05",
   "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Num capão de embaúba na beira da estrada, um bando de aves vermelho-aveludadas, com a base do bico prateada, desce sobre as espigas dos frutos. É a pipira-vermelha (Ramphocelus carbo), uma das aves mais comuns de toda a Amazônia e arredores, da Roraima ao Maranhão. As fêmeas são marrom-avermelhadas, e os machos ganham o vermelho vivo com pigmentos de carotenoides. Come frutos e insetos e espalha as sementes de espécies pioneiras que fecham clareiras.",
+  "descricao": "Num capão de embaúba na beira da estrada, um bando de aves vermelho-aveludadas, com a base do bico prateada, desce sobre as espigas dos frutos. É a pipira-vermelha (Ramphocelus carbo), uma das aves mais comuns de toda a Amazônia e arredores, de Roraima ao Maranhão. As fêmeas são marrom-avermelhadas, e os machos ganham o vermelho vivo com pigmentos de carotenoides. Come frutos e insetos e espalha as sementes de espécies pioneiras que fecham clareiras.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da pipira-vermelha; xeno-canto, gravações de pipira-vermelha: https://xeno-canto.org/species/Ramphocelus-carbo (licença a conferir em cada gravação; se tiver NC ou ND, só para ouvir)"
+  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da pipira-vermelha; Som (só para ouvir): https://xeno-canto.org/species/Ramphocelus-carbo"
  },
  {
   "area": "botanica",
-  "titulo": "Cupuaçu maduro cai sozinho no chão dos quintais e roças do Pará",
-  "data": "2026-12-29",
+  "titulo": "Cupuaçu entra na safra: o fruto maduro cai sozinho nos quintais do Pará",
+  "data": "2027-01-04",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No chão sob o cupuaçuzeiro, o fruto marrom e felpudo, do tamanho de uma bola de rúgbi, deixa um cheiro de chocolate azedo e perfumado. O cupuaçu (Theobroma grandiflorum) se colhe do chão, porque o fruto maduro se solta sozinho e o que sai verde da árvore tem sabor fraco. As flores abriram meses antes, polinizadas por insetos pequenos, e agora o fruto termina de amadurecer na estação chuvosa. A polpa ácida e cheirosa é a isca para os bichos que espalham a semente. A safra vai até o começo do ano.",
+  "descricao": "No chão sob o cupuaçuzeiro, o fruto marrom e felpudo, do tamanho de uma bola de rúgbi, deixa um cheiro de chocolate azedo e perfumado. O cupuaçu (Theobroma grandiflorum) se colhe do chão, porque o fruto maduro se solta sozinho e o que sai verde da árvore tem sabor fraco. As flores abriram meses antes, polinizadas por insetos pequenos, e o fruto termina de amadurecer na estação chuvosa. O forte da safra é de fevereiro a abril, então janeiro é a hora dos primeiros. A polpa ácida e cheirosa é a isca para os bichos que espalham a semente.",
   "confianca": "sazonal",
   "fonte": "Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Theobroma grandiflorum; Embrapa Amazônia Oriental, Sistema de produção do cupuaçuzeiro"
  },
  {
   "area": "botanica",
-  "titulo": "Bacuri começa a cair no Pará e no Maranhão com casca grossa e polpa branca",
-  "data": "2026-12-30",
+  "titulo": "Bacuri começa a cair com as chuvas no Pará e no Maranhão",
+  "data": "2027-01-01",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Debaixo de uma árvore alta de copa fechada, no meio da pastagem do nordeste paraense ou do Maranhão, o fruto amarelo, de casca grossa, bate no chão e se parte. O bacuri (Platonia insignis) floresce na estação seca, de folhas caídas, e o fruto leva meses para ficar pronto, por isso a queda coincide com as chuvas. A casca grossa guarda uma polpa branca e azeda, famosa em sorvete e doce. A coleta é do chão.",
+  "descricao": "Debaixo de uma árvore alta, no meio do pasto do nordeste paraense ou do Maranhão, o fruto amarelo de casca grossa bate no chão. É o começo: o bacuri (Platonia insignis) cai de janeiro a junho, com o forte em fevereiro e março. A árvore floresce na seca, e quem leva o pólen são aves, como periquitos e saíras, atrás do néctar. A casca grossa guarda uma polpa branca e azeda, famosa em sorvete e doce. A coleta é do chão, porque o fruto maduro se solta sozinho.",
   "confianca": "sazonal",
   "fonte": "Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Platonia insignis; Embrapa Amazônia Oriental, documentos sobre o bacurizeiro"
  },
  {
   "area": "botanica",
-  "titulo": "Pupunha cozida na brasa dá o primeiro fruto da safra no Amazonas",
-  "data": "2026-12-31",
+  "titulo": "Pupunha chega ao fim da safra no Solimões, e ainda dá para achar na feira",
+  "data": "2026-12-29",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na feira, os cachos laranja-avermelhados de pupunha aparecem no fim do ano ao lado do tacho de água fervente. A pupunheira (Bactris gasipaes) frutifica forte entre o fim do ano e o início das chuvas, e o fruto cru irrita a boca: precisa cozinhar, em água com sal, até a polpa ficar farinhenta. As flores são polinizadas por pequenos besouros (gorgulhos), que vivem dentro delas. Os povos amazônicos selecionaram a espécie por milênios, e hoje a variedade com muito amido e pouco óleo domina as feiras.",
+  "descricao": "Na feira, os cachos laranja-avermelhados de pupunha ficam ao lado do tacho de água fervente. Na região do Solimões, a pupunheira (Bactris gasipaes) dá fruto principalmente de setembro a dezembro, então estes são os últimos cachos da leva. O fruto cru irrita a boca: precisa cozinhar, em água com sal, até a polpa ficar farinhenta. As flores são polinizadas por pequenos besouros (gorgulhos), que vivem dentro delas. Os povos amazônicos selecionaram a espécie por milênios, e hoje a variedade com muito amido e pouco óleo domina as feiras.",
   "confianca": "sazonal",
   "fonte": "Mora-Urpí, J., Weber, J. C. & Clement, C. R. (1997), Peach palm, Bactris gasipaes Kunth, IPGRI; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Bactris gasipaes"
  },
  {
   "area": "botanica",
   "titulo": "Embaúba se enche de frutos-espiga e abriga formigas dentro do tronco oco",
-  "data": "2027-01-01",
+  "data": "2026-12-31",
   "hora": null,
   "duracao_min": 30,
   "descricao": "Na beira da estrada e nas clareiras da Amazônia, a árvore de folhas grandes como mãos abertas, com o tronco branco-acinzentado, carrega espigas verdes que viram dedos de frutos. A embaúba (Cecropia) é a primeira árvore a ocupar o terreno limpo: cresce rápida e vive com formigas Azteca dentro do tronco oco, que ganham casa e comida na base das folhas e defendem a árvore contra as trepadeiras. Morcegos, aves e preguiças comem os frutos e espalham as sementes pela mata.",
@@ -121,11 +121,11 @@
  },
  {
   "area": "botanica",
-  "titulo": "Ingá-de-metro derrama vagens com polpa branca e algodoada no começo do ano",
-  "data": "2027-01-02",
+  "titulo": "Ingá-de-metro fecha a florada na Amazônia, e depois dela vêm as vagens",
+  "data": "2026-12-30",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "No beiral dos quintais e nas margens dos rios, as vagens do ingá pendem verdes, compridas e sulcadas, e quem abre uma encontra a polpa branca e doce com cheiro de algodão. O ingá (Inga edulis) é uma leguminosa que fixa nitrogênio no solo com bactérias nas raízes, e por isso é plantada em sistemas agroflorestais. O fruto amadurece com as chuvas, e a polpa doce é o prêmio para macacos, morcegos e aves, que engolem a semente grande e a deixam longe da árvore.",
+  "descricao": "No beiral dos quintais e na margem dos rios, o ingá (Inga edulis) termina a florada, que no Amazonas vai de setembro a dezembro. As flores parecem pincéis brancos: o que se vê são os fios que carregam o pólen. Depois delas vêm as vagens verdes, compridas e sulcadas, com uma polpa branca e doce que parece algodão. É por ela que macacos e aves pegam a semente e a largam longe da árvore. O ingá também fixa nitrogênio no solo com bactérias nas raízes, e por isso é plantado no meio de outras culturas.",
   "confianca": "sazonal",
   "fonte": "Pennington, T. D. (1997), The genus Inga: botany, Royal Botanic Gardens, Kew; Flora e Funga do Brasil (Jardim Botânico do Rio de Janeiro), Inga edulis"
  },

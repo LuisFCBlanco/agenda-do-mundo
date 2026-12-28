@@ -50,16 +50,6 @@
   "fonte": "Wikipedia, 'Giacomo Puccini' (nascimento e datas das estreias)"
  },
  {
-  "area": "letras",
-  "titulo": "Sai num jornal de Nova York a primeira palavra cruzada, 1913",
-  "data": "2026-12-21",
-  "hora": null,
-  "duracao_min": 20,
-  "descricao": "Quem abre o caderno de passatempos e rói a tampa da caneta procurando uma palavra de cinco letras repete um gesto que começou num domingo de 1913. Em 21 de dezembro, o suplemento Fun do jornal New York World publicou o quebra-cabeça de Arthur Wynne: uma grade em forma de losango, sem casas pretas, com pistas diretas.\n\nWynne chamou a invenção de word-cross, e o nome acabou invertido para cross-word, ao que tudo indica por um erro de composição na oficina do jornal. O prazer do jogo está no cruzamento: cada resposta certa entrega letras para outra, e a dúvida de uma linha se resolve pela coluna.",
-  "confianca": "agenda",
-  "fonte": "Guinness World Records, 'First crossword puzzle'; Smithsonian Magazine, Greg Daugherty, 16/12/2013"
- },
- {
   "area": "biologia",
   "titulo": "O primeiro mamífero terrestre novo dos EUA em mais de 80 anos não pesa mais que uma moeda",
   "data": "2026-12-18",
@@ -90,16 +80,6 @@
   "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
  },
  {
-  "area": "biologia",
-  "titulo": "Darwin zarpa de Plymouth no Beagle, 1831",
-  "data": "2026-12-27",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Depois de adiamentos por mau tempo, o HMS Beagle largou de Plymouth em 27 de dezembro de 1831 com o jovem Charles Darwin a bordo, na viagem de quase cinco anos que o levou à América do Sul, aos Galápagos e de volta. Ele ia como naturalista e companhia do capitão FitzRoy. O que viu nas aves, nos fósseis e nas ilhas alimentou, décadas depois, A origem das espécies.",
-  "confianca": "agenda",
-  "fonte": "Darwin Correspondence Project, Cambridge (darwinproject.ac.uk/voyage-beagle); History.com, This Day in History, 27 de dezembro"
- },
- {
   "area": "geociencias",
   "titulo": "O gelo mais antigo já extraído da Antártida guarda ar de 1,2 milhão de anos atrás",
   "data": "2026-12-17",
@@ -128,16 +108,6 @@
   "descricao": "Fontes de lava de uns 150 metros (500 pés) subiram da boca norte da cratera Halemaʻumaʻu, no Havaí, entre cerca das 22h de 13 de dezembro e 4h23 de 14 de dezembro, horário local: 5 horas e 58 minutos no total. Cobriram cerca de metade do piso da cratera com aproximadamente 5 milhões de metros cúbicos de lava. As fontes ficaram uns 25% mais baixas que as do episódio 57 (23 de novembro, cerca de 200 m). O observatório diz que outro episódio é provável nas próximas semanas, mas ainda sem janela de previsão.",
   "confianca": "agenda",
   "fonte": "USGS Hawaiian Volcano Observatory, Activity Notice de 14/12/2026 (volcanoes.usgs.gov/hans-public); Smithsonian/USGS Weekly Volcanic Activity Report de 10 a 16/12/2026"
- },
- {
-  "area": "geociencias",
-  "titulo": "Earthrise: a Terra nasce sobre a Lua diante da Apollo 8, 1968",
-  "data": "2026-12-24",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na véspera de Natal de 1968, na quarta volta em torno da Lua, os astronautas da Apollo 8 viram a Terra surgir sobre o horizonte lunar, e Bill Anders fotografou a cena. A imagem, a Earthrise, mostra um planeta pequeno, azul e sozinho num fundo preto, e ajudou a dar forma ao movimento ambiental. Naquela noite a tripulação leu o início do Gênesis em transmissão para a Terra.",
-  "confianca": "agenda",
-  "fonte": "NASA, Apollo 8 Christmas Eve Broadcast (nssdc.gsfc.nasa.gov/planetary/lunar/apollo8_xmas.html) e This Week in NASA History: Apollo 8 captures Earthrise, 24/12/1968"
  },
  {
   "area": "geociencias",
@@ -180,16 +150,6 @@
   "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
  },
  {
-  "area": "ciencia",
-  "titulo": "Marie e Pierre Curie anunciam o rádio, 1898",
-  "data": "2026-12-26",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 26 de dezembro de 1898, Pierre e Marie Curie, com Gustave Bémont, comunicaram à Academia de Ciências de Paris a existência de um elemento novo, muito mais radioativo que o urânio: o rádio. Para separá-lo, o casal processou toneladas de resíduo de minério, e o isolamento do metal puro levou ainda anos. O nome vem do latim radius, raio, pela luz que o material emite.",
-  "confianca": "agenda",
-  "fonte": "AIP History, The Curies discover radium (history.aip.org/exhibits/curie/discover.htm); Live Science, Science history, 26/12/1898"
- },
- {
   "area": "tecnologia",
   "titulo": "A Science escolhe a inteligência artificial na matemática como avanço do ano",
   "data": "2026-12-17",
@@ -210,26 +170,6 @@
   "fonte": "Science, edição dos 10 avanços de 2026, divulgada em 17/12/2026, conforme Science and Technology Daily (stdaily.com/web/gdxw/2026-12/18/content_631723.html) e CGTN, 18/12/2026"
  },
  {
-  "area": "tecnologia",
-  "titulo": "No Natal de 1990, a Web já tinha navegador, servidor e página",
-  "data": "2026-12-25",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quando o ano de 1990 acabou, Tim Berners-Lee, no CERN, em Genebra, tinha os três pilares da World Wide Web funcionando: o protocolo HTTP, a linguagem HTML e o primeiro navegador-editor, rodando num computador NeXT que também servia a primeira página. Só dentro do CERN, no início. Em 1991 a Web saiu para fora do laboratório.",
-  "confianca": "agenda",
-  "fonte": "CERN, A short history of the Web (home.cern/science/computing/birth-web/short-history-web) e CERN Timeline, The world's first browser/editor, website and server go live (timeline.web.cern.ch/node/398)"
- },
- {
-  "area": "tecnologia",
-  "titulo": "Feynman convida a física a descer ao mundo pequeno, 1959",
-  "data": "2026-12-29",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 29 de dezembro de 1959, num jantar da Sociedade Americana de Física no Caltech, Richard Feynman deu a palestra There's Plenty of Room at the Bottom. Perguntou por que não escrever os 24 volumes da Enciclopédia Britânica na cabeça de um alfinete e propôs manipular átomos um a um. A fala é lembrada como a semente da nanotecnologia, décadas antes da área ter nome.",
-  "confianca": "agenda",
-  "fonte": "Caltech, There's Plenty of Room at the Bottom (authors.library.caltech.edu/53057)"
- },
- {
   "area": "musica",
   "titulo": "Beethoven faz a estreia da Quinta e da Sexta sinfonias numa noite gelada, 1808",
   "data": "2026-12-22",
@@ -248,16 +188,6 @@
   "descricao": "Na noite de 24 de dezembro de 1818, na igreja de São Nicolau, em Oberndorf, perto de Salzburgo, o padre Joseph Mohr e o organista Franz Xaver Gruber cantaram Stille Nacht com violão, porque, segundo a tradição, o órgão estava com defeito. A letra é de Mohr, a melodia de Gruber.",
   "confianca": "agenda",
   "fonte": "Stille Nacht Gesellschaft, History of the song (stillenacht.at/en/history-of-the-song); History Today, The First Performance of Silent Night"
- },
- {
-  "area": "letras",
-  "titulo": "Os irmãos Lumière cobram ingresso pelo primeiro cinema, Paris, 1895",
-  "data": "2026-12-28",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Num porão do Grand Café, no Boulevard des Capucines, em Paris, 33 pessoas pagaram um franco, em 28 de dezembro de 1895, para ver filmes de cerca de um minuto, entre eles a saída dos operários da fábrica Lumière. É a data tradicional da primeira sessão pública paga de cinema. Conta a lenda que o público recuou na cadeira diante do trem que chega à estação.",
-  "confianca": "agenda",
-  "fonte": "History.com, This Day in History, 28 de dezembro; National Geographic, How the Lumière brothers invented the movies"
  },
  {
   "area": "letras",
@@ -330,44 +260,34 @@
   "fonte": "Smithsonian Global Volcanism Program / USGS, Weekly Volcanic Activity Report de 17 a 23/12/2026, com dados do PVMBG (Indonésia), volcano.si.edu/reports_weekly.cfm"
  },
  {
-  "area": "ciencia",
-  "titulo": "Piazzi vê uma estrela fraca que se mexe e descobre Ceres, 1801",
-  "data": "2027-01-01",
-  "hora": null,
-  "duracao_min": 20,
-  "descricao": "Na primeira noite do século 19, o astrônomo italiano Giuseppe Piazzi anotou um pontinho de luz que não estava no seu mapa e tomou por mais uma estrela fraca. No dia seguinte, o ponto tinha mudado de lugar. Em 24 de janeiro de 1801, Piazzi já tinha certeza de que observava um corpo do Sistema Solar, e não uma estrela.\n\nEm 2006, a União Astronômica Internacional o reclassificou como planeta anão, o que Ceres é até hoje.",
-  "confianca": "agenda",
-  "fonte": "EarthSky, 'Jan. 1, 1801: Discovery of Ceres' (earthsky.org/space/jan-1-1801-discovery-of-ceres); MacTutor, University of St Andrews, 'On this day: 1st January' (mathshistory.st-andrews.ac.uk)"
- },
- {
   "area": "geociencias",
-  "titulo": "Quadrantídeas: chuva de meteoros do ano nasce de um asteroide",
+  "titulo": "Quadrântidas: pico na madrugada de 4 de janeiro, mas quase fora da vista do Brasil",
   "data": "2027-01-04",
   "hora": "00:30",
   "duracao_min": 20,
-  "descricao": "Na madrugada de 4 de janeiro, com a Lua já fina de minguante e sem atrapalhar o céu, quem sair de casa antes do amanhecer pode contar cerca de 100 meteoros por hora no melhor momento. A previsão da EarthSky é de pico às 03:30 UTC, ou seja, 00:30 em Brasília, e estimativas de pico podem variar um pouco.\n\nA origem é um corpo pouco comum para uma chuva de meteoros: o asteroide 2003 EH1, possível cometa extinto ou dormente, e não um cometa em atividade. Os grãos que ele deixou pelo caminho queimam na atmosfera quando a Terra cruza essa trilha, todo início de janeiro. A Lua nova vem logo depois, em 7 de janeiro às 20:24 UTC.",
+  "descricao": "A primeira grande chuva de meteoros do ano tem pico previsto para 00h30 de 4 de janeiro em Brasília, e quem está no hemisfério norte, em céu escuro, pode ver mais de 100 meteoros por hora. No Brasil é diferente: o ponto do céu de onde eles parecem sair fica muito ao norte, e por isso só aparecem alguns, pouco antes de amanhecer. A Lua fina de minguante não atrapalha.\n\nA origem é um corpo pouco comum para uma chuva de meteoros: o asteroide 2003 EH1, que pode ser um cometa apagado. Os grãos que ele deixou pelo caminho queimam na atmosfera quando a Terra cruza essa trilha, todo início de janeiro.",
   "confianca": "agenda",
   "fonte": "EarthSky, '2027 Quadrantid meteor shower', 18/12/2026 (earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower)"
  },
  {
   "area": "tecnologia",
-  "titulo": "CES 2027 abre a imprensa em Las Vegas, com IA, robôs e carros",
+  "titulo": "CES 2027: a Waymo abre as palestras em Las Vegas na véspera da feira",
   "data": "2027-01-05",
-  "hora": null,
-  "duracao_min": 20,
-  "descricao": "A semana do CES começa para a imprensa na segunda e terça (4 e 5 de janeiro), no Mandalay Bay, e a exposição abre ao público do setor na quarta, 6 de janeiro, às 10h no horário de Las Vegas, até sábado, 9. A programação anunciada gira em torno de inteligência artificial e robótica, mobilidade conectada e o CES Foundry, dedicado à IA que age por conta própria (agentic AI), no Fontainebleau de 6 a 8 de janeiro.\n\nNo dia 6 há keynotes da CTA, da Stellantis, da Waymo e da Lenovo, esta no Sphere. O que se mostra ali costuma indicar o que as fabricantes vão tentar vender no ano, e por isso as conferências de imprensa de 6 e 7 de janeiro valem mais como pista de rumo do que como lançamento pronto.",
+  "hora": "23:30",
+  "duracao_min": 75,
+  "descricao": "A maior feira de eletrônicos do mundo começa para o público do setor na quarta, 6 de janeiro, às 10h de Las Vegas (15h em Brasília), e vai até sábado, 9. Os dois dias antes, 4 e 5, são só da imprensa. Na terça, 5, às 23h30 de Brasília, a Waymo, dos carros sem motorista, faz a primeira palestra principal. No dia 6 falam a CTA, que organiza a feira, com a Warner Music, a Qualcomm e a Lenovo, esta dentro da Sphere.\n\nOs temas anunciados são inteligência artificial, robótica e carros conectados. O que aparece ali costuma mostrar o que os fabricantes vão tentar vender no ano, e nem tudo chega às lojas.",
   "confianca": "agenda",
-  "fonte": "CES, Dates and Hours (ces.tech/plan-your-visit/dates-and-hours); audioXPress, 'CES 2027 Returns January 6-9', 08/10/2026"
+  "fonte": "CES, Dates and Hours e Keynotes (ces.tech); audioXPress, CES 2027 Returns January 6-9, 08/10/2026"
  },
  {
   "area": "musica",
   "titulo": "Sokhiev rege pela primeira vez o Concerto de Ano Novo de Viena",
   "data": "2027-01-01",
-  "hora": null,
-  "duracao_min": 20,
-  "descricao": "Quem ligar a TV na manhã do Ano-Novo, na Europa, vai ouvir os Strauss de sempre numa sala dourada coberta de flores. A Filarmônica de Viena convidou pela primeira vez o regente Tugan Sokhiev para a edição de 2027. O programa de exibição da PBS lista peças de Johann Strauss II, Josef Strauss, Johann Strauss pai, Hellmesberger Jr., Fahrbach Jr., Chaminade e Tchaikovsky.\n\nNos Estados Unidos, o concerto estreia na PBS (Great Performances) em 1º de janeiro, às 21h pelo horário do leste, e vai ao streaming em 2 de janeiro. Hugh Bonneville apresenta pelo décimo e último ano, o coro Vienna Girls Choir participa pela primeira vez e o Balé da Ópera de Viena também dança.",
-  "confianca": "confirmar",
-  "fonte": "Wiener Philharmoniker, 'The New Year's Concert 2027 will be conducted by Tugan Sokhiev' (wienerphilharmoniker.at); PBS Great Performances, 'From Vienna: The New Year's Celebration 2027'"
+  "hora": "07:15",
+  "duracao_min": 150,
+  "descricao": "Às 11h15 de Viena, 7h15 em Brasília, a Filarmônica de Viena toca o Concerto de Ano Novo numa sala dourada coberta de flores, o Musikverein. É a primeira vez de Tugan Sokhiev na regência. O programa lembra os 200 anos do nascimento de Josef Strauss e traz pela primeira vez uma obra da francesa Cécile Chaminade. No bis, a tradição manda O Danúbio Azul e a Marcha Radetzky, com o público batendo palmas no ritmo. A transmissão vai para mais de 150 países.",
+  "confianca": "agenda",
+  "fonte": "Wiener Philharmoniker, The New Year's Concert 2027 will be conducted by Tugan Sokhiev (wienerphilharmoniker.at); Visiting Vienna, New Year's Concert (horário e transmissão)"
  },
  {
   "area": "letras",
@@ -385,9 +305,9 @@
   "data": "2027-01-01",
   "hora": null,
   "duracao_min": 20,
-  "descricao": "Em 1º de janeiro de 2027, os textos de quem morreu em 1956 deixam de ter dono nos países que protegem a obra por 70 anos após a morte, entre eles Reino Unido, Austrália, Rússia, quase toda a União Europeia e boa parte da América do Sul. Entram o dramaturgo Bertolt Brecht, A. A. Milne, que escreveu Ursinho Puff, o escritor suíço Robert Walser, o humorista Max Beerbohm e, nas artes, Jackson Pollock e Marie Laurencin.\n\nÉ a regra do 'vida mais 70', e o prazo vira de uma vez na virada do ano. Na China e em boa parte da África e da Ásia a regra é de 50 anos, e ali entram os mortos de 1976, como Agatha Christie, Benjamin Britten e Martin Heidegger.",
+  "descricao": "Em 1º de janeiro de 2027, os textos de quem morreu em 1956 deixam de ter dono nos países que protegem a obra por 70 anos após a morte, entre eles Brasil, Reino Unido, Austrália, Rússia, quase toda a União Europeia e boa parte da América do Sul. Entram o dramaturgo Bertolt Brecht, A. A. Milne, que escreveu Ursinho Puff, o escritor suíço Robert Walser, o humorista Max Beerbohm e, nas artes, Jackson Pollock e Marie Laurencin.\n\nÉ a regra do 'vida mais 70', e o prazo vira de uma vez na virada do ano. A tradução tem dono próprio: um Brecht em português só fica livre quando o tradutor também tiver morrido há mais de 70 anos. Na China e em boa parte da África e da Ásia a regra é de 50 anos, e ali entram os mortos de 1976, como Agatha Christie, Benjamin Britten e Martin Heidegger.",
   "confianca": "agenda",
-  "fonte": "The Public Domain Review, 'What Will Enter the Public Domain in 2027?' (publicdomainreview.org/features/entering-the-public-domain/2027)"
+  "fonte": "The Public Domain Review, 'What Will Enter the Public Domain in 2027?' (publicdomainreview.org/features/entering-the-public-domain/2027); Brasil: Lei 9.610/1998, art. 41"
  },
  {
   "area": "gastronomia",
@@ -398,5 +318,59 @@
   "descricao": "Na noite de 31 de dezembro, em casas e restaurantes japoneses, uma tigela de soba fumegante é o jantar de quem quer entrar bem no ano. Toshikoshi quer dizer 'passagem de ano', e os dois motivos mais citados são a forma comprida do fio, que simboliza longevidade, e o fato de a massa de trigo-sarraceno se partir fácil na mordida, o que representa cortar as dificuldades que ficaram para trás.\n\nA mesma noite tem o joya no kane, as 108 badaladas do sino dos templos budistas, uma para cada um dos pecados terrenos. Nos três primeiros dias do ano vêm as caixas empilhadas do osechi, em que cada alimento carrega um augúrio de sorte ou de boa colheita.",
   "confianca": "agenda",
   "fonte": "Japan National Tourism Organization, 'New Year food traditions' (japan.travel); Nippon.com, 'Omisoka: Ringing Out the Year in Japan' (nippon.com/en/nipponblog/m00060)"
+ },
+ {
+  "area": "biologia",
+  "titulo": "A lei que ajudou a salvar a águia-careca faz 53 anos (1973)",
+  "data": "2026-12-28",
+  "hora": null,
+  "descricao": "A ave do brasão americano quase sumiu do próprio país. Em 28 de dezembro de 1973, os Estados Unidos assinaram o Endangered Species Act, que protege por lei as espécies ameaçadas e cuida da recuperação delas. No aniversário de 40 anos, em 2013, a lei cobria mais de 2.100 animais e plantas, e 31 espécies já tinham se recuperado, entre elas a águia-careca e o jacaré-americano.",
+  "confianca": "agenda",
+  "fonte": "U.S. Fish and Wildlife Service, Endangered Species Act turns 40 on December 28"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Newton faz aniversário em dois dias diferentes, 1642 e 1643",
+  "data": "2027-01-04",
+  "hora": null,
+  "descricao": "Os livros ingleses dizem que Isaac Newton nasceu no Natal de 1642, e o calendário que usamos hoje diz 4 de janeiro de 1643. É o mesmo dia. A Inglaterra ainda seguia o calendário juliano, que estava dez dias atrasado em relação ao gregoriano, já adotado em boa parte da Europa. A diferença vem do tamanho do ano: o juliano contava 365 dias e 6 horas, uns 11 minutos a mais do que a Terra leva de um equinócio de março ao outro, e em séculos esses minutos viram dias.",
+  "confianca": "agenda",
+  "fonte": "Encyclopaedia Britannica, Isaac Newton (25/12/1642, 4/1/1643 no novo estilo); MacTutor, University of St Andrews, Isaac Newton"
+ },
+ {
+  "area": "gastronomia",
+  "titulo": "Doze uvas à meia-noite: um costume que nasceu nas ruas de Madri",
+  "data": "2026-12-31",
+  "hora": null,
+  "descricao": "Doze badaladas, doze uvas, uma para cada mês: em Madri a multidão come no ritmo do relógio da Puerta del Sol. Muita gente conta que o costume nasceu em 1909, quando produtores com uva sobrando venderam cachos da sorte. Só que jornais espanhóis já falavam dele em 1882, quando madrilenhos foram para a praça zombar, comendo uva também, dos burgueses que faziam isso com champanhe na ceia. A safra de 1909 pode ter só espalhado o que já existia. De lá o costume chegou a Portugal e à América Latina, o Brasil incluído.",
+  "confianca": "agenda",
+  "fonte": "National Geographic Brasil, Ano Novo: por que se come uvas na celebração de virada do ano?, atualizado em 26/12/2025"
+ },
+ {
+  "area": "musica",
+  "titulo": "Nasce Pablo Casals, que estudou doze anos antes de tocar Bach em público (1876)",
+  "data": "2026-12-29",
+  "hora": null,
+  "descricao": "Numa pilha de partituras, um rapaz de Vendrell, perto de Barcelona, achou as suítes de Bach para violoncelo sozinho, que quase ninguém tocava como música de concerto. Pablo Casals, nascido em 29 de dezembro de 1876, estudou aquelas páginas por doze anos antes de se sentir pronto para mostrá-las ao público. Um violoncelo faz quase sempre uma nota de cada vez, e as suítes fazem o ouvido completar o acompanhamento que não está lá. Hoje elas são o centro do repertório de todo violoncelista.",
+  "confianca": "agenda",
+  "fonte": "Interlude, On This Day, 29 December: Pablo Casals Was Born"
+ },
+ {
+  "area": "biologia",
+  "titulo": "Último dia da Contagem de Natal, em que gente comum conta as aves das Américas",
+  "data": "2027-01-05",
+  "hora": null,
+  "descricao": "Desde 14 de dezembro, dezenas de milhares de voluntários saem com binóculo e caderneta, cada grupo num círculo de 24 km de largura, e anotam todas as aves que encontram. É a 127ª Contagem de Natal da Audubon, que termina hoje. Começou em 1900 em 25 lugares dos Estados Unidos e do Canadá e hoje tem mais de 2.800 círculos, até a América do Sul. Contar os mesmos lugares todo ano, do mesmo jeito, é o que permite ver uma espécie sumir ou mudar de endereço: um estudo de 2019 com esses dados mostrou a perda de quase 3 bilhões de aves na América do Norte desde 1970.",
+  "confianca": "agenda",
+  "fonte": "National Audubon Society, 127th Christmas Bird Count"
+ },
+ {
+  "area": "ciencia",
+  "titulo": "Galileu desenha Netuno sem saber que era um planeta (1612)",
+  "data": "2026-12-28",
+  "hora": null,
+  "descricao": "Na noite de 27 para 28 de dezembro de 1612, Galileu desenhava as luas de Júpiter e marcou no caderno um pontinho ao fundo, como se fosse mais uma estrela. Era Netuno. Um mês depois, em janeiro de 1613, o ponto apareceu de novo num desenho dele. Um planeta se denuncia porque anda entre as estrelas, mas Netuno anda tão devagar que passou por estrela. O mundo só foi saber que ele existia em 1846, quando a conta de onde ele deveria estar veio antes do telescópio.",
+  "confianca": "agenda",
+  "fonte": "Space.com, Neptune discovery (observações de 27/28 de dezembro de 1612 e 28/29 de janeiro de 1613); Discover Magazine, sobre o estudo de David Jamieson, 2009"
  }
 ]

@@ -1,15 +1,5 @@
 [
  {
-  "area": "economia",
-  "titulo": "Dólar fecha a R$ 5,6551 em dia de pouca liquidez",
-  "data": "2026-12-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Segunda-feira antes do Natal, mesa de operação quase vazia: o dólar à vista fechou em R$ 5,6551, queda de 0,07%, e o Ibovespa subiu 1,41%, a 167.388,40 pontos. A Reuters atribui o dólar à baixa liquidez da véspera de Natal e à fraqueza da moeda americana no exterior, e a bolsa ao bom humor das bolsas dos Estados Unidos. Na sexta anterior, o dólar havia fechado em R$ 5,6603, com perda de 1,57% na semana.",
-  "confianca": "agenda",
-  "fonte": "Reuters via Forbes Brasil, 21/12/2026; Agência Estado via Correio Braziliense, 18/12/2026"
- },
- {
   "area": "historia",
   "titulo": "A primeira palavra cruzada é publicada (1913)",
   "data": "2026-12-21",
@@ -18,16 +8,6 @@
   "descricao": "No suplemento de domingo do jornal New York World, o leitor encontrou um quadrado vazio, numerado, para preencher com pistas. Em 21 de dezembro de 1913, o jornalista Arthur Wynne publicou o que se considera a primeira palavra cruzada, chamada Word-Cross, num losango de 32 palavras. O passatempo pegou e foi virando fixo nos jornais.",
   "confianca": "agenda",
   "fonte": "Library of Congress; Britannica, crossword puzzle"
- },
- {
-  "area": "investidor",
-  "titulo": "Boletim Focus abre a semana do Natal",
-  "data": "2026-12-21",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Toda segunda-feira o Banco Central publica o Focus, a média das projeções de mercado para inflação, Selic, câmbio e PIB. Mostra como o mercado reagiu à Selic parada em 13,75% e à ata do Copom.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil, calendário do Boletim Focus"
  },
  {
   "area": "agro",
@@ -91,13 +71,13 @@
  },
  {
   "area": "energia",
-  "titulo": "ANEEL anuncia a bandeira tarifária de janeiro",
+  "titulo": "Bandeira verde em janeiro: a conta de luz abre 2027 sem taxa extra",
   "data": "2026-12-23",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A conta de luz de janeiro depende de um anúncio que a ANEEL faz sempre no fim do mês anterior. Pelo calendário divulgado pela agência, a bandeira de janeiro de 2027 é definida em 23 de dezembro. Dezembro está na bandeira verde, sem cobrança extra, e a bandeira de cada mês reflete o custo de gerar energia: reservatórios cheios, como os de São Paulo este mês, aliviam esse custo.",
+  "descricao": "Quem abrir a conta de luz de janeiro não vai achar cobrança extra: a ANEEL manteve a bandeira verde, que está em vigor desde outubro. A bandeira mostra quanto custa gerar energia no mês. Com chuva e reservatórios em bom nível, as hidrelétricas dão conta de mais consumo e o país liga menos termelétricas, que queimam combustível e saem mais caras.",
   "confianca": "agenda",
-  "fonte": "ANEEL, calendário de anúncio das bandeiras tarifárias 2026 (divulgado em 7 de janeiro de 2026); ANEEL, bandeira verde de dezembro de 2026"
+  "fonte": "ANEEL, bandeira tarifária de janeiro de 2027, via Exame, 24/12/2026; ANEEL, calendário de anúncio das bandeiras tarifárias de 2026"
  },
  {
   "area": "historia",
@@ -108,16 +88,6 @@
   "descricao": "O poema que fixou o Papai Noel de trenó e renas, entrando pela chaminé, foi publicado de forma anônima em 23 de dezembro de 1823 no jornal Troy Sentinel, em Nova York, sob o título \"A Visit from St. Nicholas\". A autoria é atribuída a Clement Clarke Moore, embora ainda discutida. O texto deu nome às renas e popularizou a imagem do velhinho.",
   "confianca": "agenda",
   "fonte": "Library of Congress, \"A Visit from St. Nicholas\"; Troy Sentinel, 23 de dezembro de 1823"
- },
- {
-  "area": "investidor",
-  "titulo": "IPCA-15 de dezembro mede a prévia da inflação",
-  "data": "2026-12-23",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O IBGE divulga em 23 de dezembro o IPCA-15 de dezembro, a prévia da inflação que cobre cerca de 15 dias de um mês e 15 do outro e fecha o último trimestre do ano. No mesmo dia sai o IPCA-E do trimestre (outubro a dezembro). O IPCA de novembro foi de 0,36%, com o tomate na frente.",
-  "confianca": "agenda",
-  "fonte": "IBGE, calendário de indicadores conjunturais 2026 (hora da divulgação não consultada)"
  },
  {
   "area": "materiais",
@@ -235,9 +205,9 @@
   "data": "2026-12-28",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma sala no subsolo do Grand Café, em Paris, e gente pagando um franco para ver a imagem de operários saindo de uma fábrica se mexer na parede. Foi em 28 de dezembro de 1895, a primeira sessão pública com ingresso do cinematógrafo de Auguste e Louis Lumière. O aparelho filmava, revelava e projetava com o mesmo mecanismo, e por ser leve podia ir para a rua, o que ajudou o cinema a se espalhar pelo mundo em poucos anos.",
+  "descricao": "Uma sala no subsolo do Grand Café, em Paris, e gente pagando ingresso para ver cenas curtas da vida comum se mexerem na parede. Foi em 28 de dezembro de 1895, a primeira sessão pública com ingresso do cinematógrafo de Auguste e Louis Lumière. O mesmo aparelho filmava, servia para copiar o filme e projetava, trocando a lente e o compartimento da película: uma máquina só bastava para fazer e mostrar cinema.",
   "confianca": "agenda",
-  "fonte": "Institut Lumière, histórico da primeira exibição pública, 28 de dezembro de 1895"
+  "fonte": "La Cinémathèque française, The Lumière Cinématographe (Google Arts & Culture); History.com, This Day in History, 28 de dezembro"
  },
  {
   "area": "historia",
@@ -247,7 +217,7 @@
   "duracao_min": 30,
   "descricao": "Uma plateia de físicos no Caltech ouviu, em 29 de dezembro de 1959, que daria para escrever a Enciclopédia Britânica inteira na cabeça de um alfinete. Richard Feynman fez essa conta na palestra \"There's Plenty of Room at the Bottom\", na reunião anual da Sociedade Americana de Física, e apontou que nada nas leis da física impede de manipular átomos um a um. A fala é lembrada como a semente da nanotecnologia.",
   "confianca": "agenda",
-  "fonte": "Richard Feynman, There's Plenty of Room at the Bottom, palestra de 29/12/1959, publicada em Engineering and Science, Caltech, fevereiro de 1960"
+  "fonte": "Caltech, There's Plenty of Room at the Bottom, palestra de 29/12/1959 na reunião anual da American Physical Society, publicada em Engineering and Science, v. 23, n. 5, fevereiro de 1960 (authors.library.caltech.edu/53057)"
  },
  {
   "area": "investidor",
@@ -255,19 +225,19 @@
   "data": "2026-12-30",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "A bolsa abre normalmente em 30 de dezembro e fecha para negociação em 31 de dezembro e 1º de janeiro. Em 31 de dezembro funcionam só alguns serviços: registro de operações de títulos do agronegócio até 12h e Balcão B3 até 13h.",
+  "descricao": "Quem precisa comprar ou vender ações ainda em 2026 tem até quarta, 30 de dezembro: a B3 não abre para negociação na quinta, 31, nem na sexta, 1º de janeiro, e volta na segunda, 4. Em 31 de dezembro funcionam só alguns serviços: registro de títulos do agronegócio até 12h e Balcão B3 até 13h.",
   "confianca": "agenda",
   "fonte": "B3, calendário de funcionamento de fim de ano, notícia de 2 de dezembro de 2026"
  },
  {
   "area": "esporte",
-  "titulo": "101ª Corrida de São Silvestre na Avenida Paulista",
+  "titulo": "101ª São Silvestre: largadas a partir das 7h25 na Avenida Paulista",
   "data": "2026-12-31",
-  "hora": "07:40",
+  "hora": "07:25",
   "duracao_min": 300,
-  "descricao": "Antes das oito da manhã do último dia do ano, a Paulista fecha para a prova de 15 km, com largada e chegada na própria avenida. A elite feminina sai às 07h40, a masculina às 08h05 e o pelotão geral a partir das 08h08. O tempo limite é de 3 horas e a transmissão está prevista na TV Globo e na TV Gazeta. A prova esgotou as inscrições.",
+  "descricao": "Antes das oito da manhã do último dia do ano, a Paulista fecha para os 15 km da São Silvestre. A largada é entre as ruas Frei Caneca e Augusta, e a chegada, em frente ao prédio da Fundação Cásper Líbero, no número 900. O trecho mais duro é a subida da Brigadeiro Luís Antônio, depois do km 13. Os cadeirantes saem às 7h25, a elite feminina às 7h40, a masculina às 8h05 e o pelotão geral a partir das 8h08. O percurso fecha às 12h50, e as inscrições estão esgotadas. Por causa do calor em São Paulo, a organização marcou para segunda, 28, às 18h, o aviso sobre eventuais mudanças. TV Globo e TV Gazeta transmitem.",
   "confianca": "confirmar",
-  "fonte": "Revista Oeste, São Silvestre 2026: horário, percurso e onde assistir, 23/12/2026 (horários de largada e transmissão ainda sujeitos a confirmação da organização)"
+  "fonte": "Gazeta Esportiva (data, percurso e organização), 14/10/2026; Portal Viu, 24/12/2026, e Revista Oeste, 23/12/2026 (horários); A Gazeta, 27/12/2026 (aviso sobre o calor)"
  },
  {
   "area": "historia",
@@ -275,9 +245,9 @@
   "data": "2026-12-31",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na noite de 31 de dezembro de 1879, os visitantes que desceram do trem em Menlo Park, em Nova Jersey, encontraram a rua e o laboratório de Thomas Edison iluminados por lâmpadas elétricas. Era a primeira demonstração pública do sistema de lâmpadas incandescentes, em que um filamento fino de carbono esquenta até brilhar dentro de uma ampola sem ar, onde não pega fogo.",
+  "descricao": "Apesar do tempo ruim, centenas de pessoas desceram em Menlo Park, em Nova Jersey, na noite de 31 de dezembro de 1879, e a ferrovia pôs trens extras. Vinte lâmpadas elétricas iluminavam a rua que levava à estação e algumas casas vizinhas. Era a demonstração pública do sistema de Thomas Edison: um filamento de papel carbonizado, em forma de ferradura, esquenta até brilhar dentro de uma ampola sem ar, onde não tem oxigênio para queimar.",
   "confianca": "agenda",
-  "fonte": "Thomas A. Edison Papers, Rutgers University, cronologia de Menlo Park, 31 de dezembro de 1879"
+  "fonte": "Thomas A. Edison Papers, Rutgers University, Demonstrating the New Light; The Henry Ford, Paper Horseshoe Filament Lamp Used at New Year's Eve Demonstration, 1879"
  },
  {
   "area": "dias",
@@ -295,9 +265,9 @@
   "data": "2027-01-01",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na primeira noite do século XIX, o padre Giuseppe Piazzi, em Palermo, notou um ponto fraco que mudava de lugar entre as estrelas fixas, em 1º de janeiro de 1801. Era Ceres, que ocupava justamente a lacuna que os astrônomos esperavam preencher entre Marte e Júpiter. Foi chamado de planeta, depois de asteroide e, desde 2006, é classificado como planeta anão.",
+  "descricao": "Na primeira noite do século XIX, 1º de janeiro de 1801, o padre Giuseppe Piazzi fazia um catálogo de estrelas em Palermo e anotou um ponto fraco que não estava no mapa. Nas noites seguintes, o ponto tinha mudado de lugar. Era Ceres, justamente na lacuna em que os astrônomos esperavam um planeta, entre Marte e Júpiter. Foi chamado de cometa, de planeta, depois de asteroide e, desde 2006, é classificado como planeta anão.",
   "confianca": "agenda",
-  "fonte": "NASA Solar System Exploration, Ceres: descoberta por Giuseppe Piazzi em 1º de janeiro de 1801"
+  "fonte": "NASA/JPL, Ceres: Keeping Well-Guarded Secrets for 215 Years; EarthSky, Jan. 1, 1801: Discovery of Ceres"
  },
  {
   "area": "telas",
@@ -306,8 +276,8 @@
   "hora": null,
   "duracao_min": 120,
   "descricao": "Quem quer começar o ano com susto tem opção na Netflix a partir de 1º de janeiro. A história de adolescentes perseguidos por um segredo vem da franquia que nasceu com o filme de 1997, baseado no romance de Lois Duncan, de 1973.",
-  "confianca": "confirmar",
-  "fonte": "Mundo Conectado, lançamentos da Netflix em janeiro de 2027, 17/12/2026"
+  "confianca": "agenda",
+  "fonte": "O Vício, tudo o que chega à Netflix em janeiro de 2027; Agora RN, programação da Netflix de janeiro de 2027"
  },
  {
   "area": "esporte",
@@ -315,9 +285,9 @@
   "data": "2027-01-02",
   "hora": "12:45",
   "duracao_min": 120,
-  "descricao": "O campo de grama em Rio Preto e em Franca enche de garotos de 17 e 18 anos. Na abertura da Copa São Paulo de Futebol Júnior, que vai até 25 de janeiro com 128 times: América-SP x Athletic-MG às 12h45 e Grêmio x Araucária-PR às 15h, no Teixeirão, em São José do Rio Preto, e Atlético-MG x Ponte Preta às 19h, no Lanchão, em Franca.",
-  "confianca": "confirmar",
-  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+  "descricao": "Janeiro é o mês em que o torcedor conhece os garotos da base. A Copa São Paulo de Futebol Júnior começa com três jogos de times conhecidos e vai até 25 de janeiro, com 128 clubes em 32 grupos: América-SP x Athletic-MG às 12h45 e Grêmio x Araucária-PR às 15h, no Teixeirão, em São José do Rio Preto, e Atlético-MG x Ponte Preta às 19h, no Lanchão, em Franca.",
+  "confianca": "agenda",
+  "fonte": "Federação Paulista de Futebol, tabela da primeira fase da Copinha 2027, publicada em 15/12/2026 (a FPF ainda pode mudar datas e horários); transmissão: Revista Oeste, 21/12/2026"
  },
  {
   "area": "historia",
@@ -325,7 +295,7 @@
   "data": "2027-01-02",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Em 2 de janeiro de 1959, a União Soviética lançou a Luna 1, a primeira sonda a escapar da gravidade da Terra. Ela passou pela Lua dois dias depois, a cerca de 6 mil quilômetros da superfície, e seguiu para uma órbita em torno do Sol. Errou o alvo de impacto, mas mediu o vento solar e mostrou que a Lua não tem campo magnético global.",
+  "descricao": "Em 2 de janeiro de 1959, a União Soviética lançou a Luna 1, a primeira sonda a escapar da gravidade da Terra. Ela passou pela Lua dois dias depois, a cerca de 6 mil quilômetros da superfície, e seguiu para uma órbita em torno do Sol. Errou o alvo de impacto, mas fez as primeiras medidas diretas do vento solar e não detectou campo magnético na Lua.",
   "confianca": "agenda",
   "fonte": "NASA NSSDCA, Luna 1 (1959-012A), dados da missão"
  },
@@ -336,8 +306,8 @@
   "hora": "11:00",
   "duracao_min": 120,
   "descricao": "Sorocaba amanhece com torcida de camisa preta e branca no Walter Ribeiro. Pelo Grupo 8, o Corinthians enfrenta o Cerrado-GO às 11h, com transmissão da Record.",
-  "confianca": "confirmar",
-  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+  "confianca": "agenda",
+  "fonte": "Federação Paulista de Futebol, tabela da primeira fase da Copinha 2027, publicada em 15/12/2026 (a FPF ainda pode mudar datas e horários); transmissão: Revista Oeste, 21/12/2026"
  },
  {
   "area": "esporte",
@@ -346,8 +316,8 @@
   "hora": "19:00",
   "duracao_min": 120,
   "descricao": "À noite em Araras, no estádio Hermínio Ometto, o Santos abre o Grupo 18 diante do Itabaiana-SE, às 19h, com transmissão da CazéTV.",
-  "confianca": "confirmar",
-  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+  "confianca": "agenda",
+  "fonte": "Federação Paulista de Futebol, tabela da primeira fase da Copinha 2027, publicada em 15/12/2026 (a FPF ainda pode mudar datas e horários); transmissão: Revista Oeste, 21/12/2026"
  },
  {
   "area": "dias",
@@ -366,8 +336,8 @@
   "hora": "19:00",
   "duracao_min": 120,
   "descricao": "Em São Carlos, no Luisão, o São Paulo começa o Grupo 15 contra o Quixadá-CE às 19h, com transmissão da CazéTV.",
-  "confianca": "confirmar",
-  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+  "confianca": "agenda",
+  "fonte": "Federação Paulista de Futebol, tabela da primeira fase da Copinha 2027, publicada em 15/12/2026 (a FPF ainda pode mudar datas e horários); transmissão: Revista Oeste, 21/12/2026"
  },
  {
   "area": "historia",
@@ -380,34 +350,14 @@
   "fonte": "NASA/JPL, Mars Exploration Rover Spirit, dados do pouso e da missão"
  },
  {
-  "area": "investidor",
-  "titulo": "B3 volta a negociar depois do feriado de Ano Novo",
-  "data": "2027-01-04",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A B3 retoma as atividades na segunda-feira, 4 de janeiro de 2027, depois de dois dias sem negociação.",
-  "confianca": "agenda",
-  "fonte": "B3, calendário de funcionamento de fim de ano, notícia de 2 de dezembro de 2026"
- },
- {
-  "area": "investidor",
-  "titulo": "Boletim Focus da primeira semana do ano",
-  "data": "2027-01-04",
-  "hora": "08:30",
-  "duracao_min": 30,
-  "descricao": "O Banco Central divulga toda segunda-feira o Focus, que resume o que bancos e consultorias esperam para inflação, juros, câmbio e PIB. É a primeira leitura de 2027 sobre essas projeções.",
-  "confianca": "confirmar",
-  "fonte": "Banco Central do Brasil, Relatório de Mercado (Focus), divulgação semanal às segundas"
- },
- {
   "area": "telas",
-  "titulo": "Sítio do Pica-pau Amarelo estreia série na Netflix",
+  "titulo": "Sítio do Picapau Amarelo chega à Netflix",
   "data": "2027-01-04",
   "hora": null,
   "duracao_min": 60,
-  "descricao": "Dona Benta, Narizinho, Pedrinho e Emília voltam à tela em série da Netflix prevista para 4 de janeiro. Os personagens foram criados por Monteiro Lobato (1882-1948) e já passaram por várias gerações de adaptações na TV brasileira.",
-  "confianca": "confirmar",
-  "fonte": "Mundo Conectado, lançamentos da Netflix em janeiro de 2027, 17/12/2026"
+  "descricao": "Dona Benta, Narizinho, Pedrinho e Emília entram no catálogo da Netflix em 4 de janeiro, como série. Os personagens foram criados por Monteiro Lobato (1882-1948) e já passaram por várias gerações de adaptações na TV brasileira.",
+  "confianca": "agenda",
+  "fonte": "O Vício, tudo o que chega à Netflix em janeiro de 2027; Agora RN, programação da Netflix de janeiro de 2027"
  },
  {
   "area": "esporte",
@@ -416,8 +366,8 @@
   "hora": "21:00",
   "duracao_min": 120,
   "descricao": "Na Arena Crefisa, em Barueri, o Palmeiras abre o Grupo 25 contra o Pinheiro-MA às 21h, com transmissão da CazéTV.",
-  "confianca": "confirmar",
-  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+  "confianca": "agenda",
+  "fonte": "Federação Paulista de Futebol, tabela da primeira fase da Copinha 2027, publicada em 15/12/2026 (a FPF ainda pode mudar datas e horários); transmissão: Revista Oeste, 21/12/2026"
  },
  {
   "area": "historia",
@@ -425,8 +375,98 @@
   "data": "2027-01-05",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Nas bancas de Viena, em 5 de janeiro de 1896, o jornal Die Presse trouxe na primeira página que um professor de Würzburg fotografava ossos através da carne. A notícia, vinda do artigo que Wilhelm Röntgen enviara aos colegas no ano-novo, correu o mundo em dias e, em semanas, hospitais já usavam a técnica para localizar balas e fraturas.",
+  "descricao": "Nas bancas de Viena, em 5 de janeiro de 1896, o jornal Die Presse trouxe na primeira página que um professor de Würzburg fotografava ossos através da carne. O jornal soube por acaso: Wilhelm Röntgen tinha mandado as fotos a colegas, uma delas foi mostrada numa noite de sábado, e um físico que estava lá contou ao pai, que era o editor. A manchete saiu no dia seguinte. Ainda em 1896 médicos já usavam os raios para achar balas e fraturas.",
   "confianca": "agenda",
-  "fonte": "Deutsches Röntgen-Museum, cronologia da descoberta dos raios X, 1895 e 1896"
+  "fonte": "Nobel Prize, Physics 1901, Perspectives: A helping hand from the media; Deutsches Röntgen-Museum, Die Presse, 5/1/1896 (Google Arts & Culture)"
+ },
+ {
+  "area": "energia",
+  "titulo": "ONS prevê 8,1% mais consumo de energia em janeiro, com o Sudeste em 63,3% de armazenamento",
+  "data": "2026-12-26",
+  "hora": null,
+  "descricao": "Ventilador e ar-condicionado ligados ao mesmo tempo no país inteiro aparecem na conta do operador do sistema: o ONS projeta carga de 91.850 megawatts médios em janeiro, 8,1% acima de janeiro de 2026. A água para gerar essa energia está desigual. Os reservatórios do Sul devem chegar a 68,2% da capacidade, os do Sudeste/Centro-Oeste a 63,3%, os do Nordeste a 57,8% e os do Norte a 47,2%. No Nordeste e no Norte, a água que entra nos rios está em 30% e 40% da média histórica.",
+  "confianca": "agenda",
+  "fonte": "ONS, Programa Mensal da Operação, semana de 26/12/2026 a 1/1/2027, via Paranoá Energia, 27/12/2026"
+ },
+ {
+  "area": "historia",
+  "titulo": "Nasce em Bombaim o autor de O Livro da Selva (1865)",
+  "data": "2026-12-30",
+  "hora": null,
+  "descricao": "Mogli, o menino criado por lobos, foi escrito por alguém que nasceu na Índia e aprendeu cedo a ouvir histórias de lá. Rudyard Kipling nasceu em 30 de dezembro de 1865 em Bombaim, hoje Mumbai, então sob domínio britânico, e publicou O Livro da Selva em 1894. Em 1907, aos 41 anos, recebeu o Nobel de Literatura. A mesma obra que encanta crianças é lida hoje também pelo que carrega da visão de mundo do império.",
+  "confianca": "agenda",
+  "fonte": "Nobel Prize, Rudyard Kipling, facts e biographical"
+ },
+ {
+  "area": "historia",
+  "titulo": "Uma sonda pousa pela primeira vez no lado oculto da Lua (2019)",
+  "data": "2027-01-03",
+  "hora": null,
+  "descricao": "A Lua mostra sempre a mesma face para a Terra, e do outro lado nenhum sinal de rádio chega direto aqui. Em 3 de janeiro de 2019, às 02h26 UTC (ainda 2 de janeiro à noite no Brasil), a sonda chinesa Chang'e 4 pousou lá, na cratera Von Kármán, coisa que nenhum país tinha feito. Para conversar com ela, a China pôs antes em órbita um satélite, o Queqiao, que repassa os sinais.",
+  "confianca": "agenda",
+  "fonte": "The Planetary Society, China successfully lands Chang'e-4 on far side of Moon, 2/1/2019"
+ },
+ {
+  "area": "investidor",
+  "titulo": "IGP-M às 8h e desemprego às 9h: a terça dos últimos números do ano",
+  "data": "2026-12-29",
+  "hora": "08:00",
+  "descricao": "Quem tem aluguel corrigido pelo IGP-M descobre às 8h quanto o índice da FGV subiu em dezembro e fecha a conta do ano. Às 9h, o IBGE divulga a taxa de desemprego do trimestre encerrado em novembro.",
+  "confianca": "agenda",
+  "fonte": "InfoMoney, calendário econômico da última semana de 2026, com FGV e IBGE"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Ata do Fed às 16h e contas públicas de novembro",
+  "data": "2026-12-30",
+  "hora": "16:00",
+  "descricao": "Às 8h30 o Banco Central mostra o resultado das contas públicas de novembro, e no mesmo dia, sem hora marcada, sai o Caged, com as vagas formais criadas no mês. Às 16h, o Fed publica a ata da reunião de dezembro. Os juros americanos mexem com o dólar aqui porque decidem quanto rende deixar o dinheiro lá fora.",
+  "confianca": "agenda",
+  "fonte": "InfoMoney, calendário econômico da última semana de 2026"
+ },
+ {
+  "area": "telas",
+  "titulo": "Estreias da virada: Scarlet, Covarde, A Mulher ao Lado e mais quatro filmes",
+  "data": "2026-12-31",
+  "hora": null,
+  "descricao": "Quem for ao cinema no último dia do ano encontra sete estreias. Tem animação japonesa com Scarlet, de Mamoru Hosoda, e para as crianças Angry Birds 3. O belga Lukas Dhont lança Covarde, e o chileno Matías Rojas Valencia, Uivo de Inverno. Do Brasil chegam A Mulher ao Lado, de Bárbara Paz, Os Corretores, de Andrucha Waddington, e Ary, de André Weller.",
+  "confianca": "agenda",
+  "fonte": "AdoroCinema, agenda de estreias, 31/12/2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "CSN assina a venda de uma siderúrgica alemã por 550 milhões de euros",
+  "data": "2026-12-23",
+  "hora": null,
+  "descricao": "Uma usina que derrete sucata em forno elétrico para fazer vigas de construção vai trocar de dono. A CSN assinou em 23 de dezembro o contrato de venda da Stahlwerk Thüringen, na Alemanha, para o grupo espanhol Megasa, por 550 milhões de euros, valor ainda sujeito a ajustes. A usina tem capacidade de 1,1 milhão de toneladas por ano. Falta uma autorização regulatória para o negócio fechar.",
+  "confianca": "agenda",
+  "fonte": "Crusoé, CSN acerta venda da Stahlwerk Thüringen, dezembro de 2026, com dados da CSN"
+ },
+ {
+  "area": "materiais",
+  "titulo": "Produção de aço de novembro: 2,8 milhões de toneladas, com importação 38,1% menor",
+  "data": "2026-12-17",
+  "hora": null,
+  "descricao": "O Brasil fez 2,8 milhões de toneladas de aço bruto em novembro, 3,1% menos que em outubro. A importação caiu mais: 317 mil toneladas, 38,1% abaixo de outubro. De janeiro a novembro, a produção soma 30,1 milhões de toneladas, 2,3% menos que no mesmo período do ano passado.",
+  "confianca": "agenda",
+  "fonte": "Instituto Aço Brasil, com dados do MDIC, via Times Brasil | CNBC, 17/12/2026"
+ },
+ {
+  "area": "materiais",
+  "titulo": "Começa a construção da Golden Gate, ponte de aço pendurada em cabos (1933)",
+  "data": "2027-01-05",
+  "hora": null,
+  "descricao": "Em 5 de janeiro de 1933, São Francisco começou a erguer a ponte que atravessa a entrada da baía, num lugar de vento, neblina e correnteza fortes. O tabuleiro fica pendurado em dois cabos de quase um metro de diâmetro, e cada um tem 27.572 fios finos de aço. O cabo inteiro pesaria demais para ser içado, então ele foi montado no alto, fio por fio, em idas e voltas de uma margem à outra, e depois prensado. Fio fino também aguenta mais tração por área do que barra grossa, e se um se rompe os outros seguram.",
+  "confianca": "agenda",
+  "fonte": "Golden Gate Bridge, Highway and Transportation District, Bridge Construction e Spinning the Main Cables (goldengate.org)"
+ },
+ {
+  "area": "agro",
+  "titulo": "Tomate sobe 16,52% e cebola 15,76% na prévia da inflação de dezembro",
+  "data": "2026-12-23",
+  "hora": null,
+  "descricao": "A salada da ceia ficou mais cara: na prévia da inflação de dezembro, o tomate subiu 16,52%, a cebola, 15,76%, e a batata-inglesa, 11,81%. As carnes subiram 2,47%. Deram alívio o leite longa vida, com queda de 2,11%, e o café moído, com queda de 0,99%. No ano, comida e bebida acumulam alta de 8,13%.",
+  "confianca": "agenda",
+  "fonte": "IBGE, IPCA-15 de dezembro de 2026, via CNN Brasil, 23/12/2026"
  }
 ]

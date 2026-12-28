@@ -65,13 +65,13 @@
   "data": "2026-12-31",
   "hora": "17:00",
   "duracao_min": 180,
-  "descricao": "Na tarde de 31 de dezembro, a imagem do Senhor Bom Jesus dos Navegantes sai por mar da Praia da Boa Viagem até o Porto de Salvador, acompanhada de barcos, depois de procissão terrestre às 14h e missa campal às 15h com o cardeal Dom Sergio da Rocha. É a festa bicentenária da Boa Viagem, que segue até o dia 1º de janeiro, e a procissão sobre o mar é a tradição de pedir proteção a quem vive do mar.",
+  "descricao": "Na tarde de 31 de dezembro, a imagem do Senhor Bom Jesus dos Navegantes sai por mar da Praia da Boa Viagem até o Porto de Salvador, acompanhada de barcos, depois de procissão terrestre às 14h e missa campal às 15h com o cardeal Dom Sergio da Rocha. A festa segue até 1º de janeiro, quando a imagem volta para casa pelo mar: é o jeito antigo de pedir proteção para quem navega e pesca.",
   "confianca": "agenda",
   "fonte": "Arquidiocese de Salvador, programação da Festa do Senhor Bom Jesus dos Navegantes e Nossa Senhora da Boa Viagem 2026/2027, publicada em 25/12/2026: https://arquidiocesesalvador.org.br/missas-procissoes-maritimas-e-terrestres-marcam-a-festa-do-senhor-bom-jesus-dos-navegantes-e-nossa-senhora-da-boa-viagem/"
  },
  {
   "area": "cultura",
-  "titulo": "Dia 1º de janeiro, procissão marítima e missa campal na Boa Viagem",
+  "titulo": "Procissão marítima e missa campal na Boa Viagem, em Salvador",
   "data": "2027-01-01",
   "hora": "10:00",
   "duracao_min": 150,
@@ -85,38 +85,38 @@
   "data": "2026-12-31",
   "hora": null,
   "duracao_min": 360,
-  "descricao": "Na Arena O Canto da Cidade, na Boca do Rio, a Prefeitura de Salvador faz a virada gratuita com Parangolé, Jorge e Mateus, Ivete Sangalo, Dennis e Bell Marques. O festival tem cinco dias, de 30/12 a 3/1, e em 1º/1 vêm Timbalada, Milsinho, Nattan, Zé Vaqueiro e Olodum. Os horários não foram divulgados.",
+  "descricao": "Na Arena O Canto da Cidade, na Boca do Rio, a Prefeitura de Salvador faz a virada gratuita com Parangolé, Jorge e Mateus, Ivete Sangalo, Dennis e Bell Marques. O festival tem cinco dias, de 30/12 a 3/1, e em 1º/1 vêm Timbalada, Milsinho Toque Dez, Nattan, Zé Vaqueiro e Olodum. Os horários não foram divulgados.",
   "confianca": "confirmar",
-  "fonte": "Correio, 04/11/2026, sobre o anúncio da Prefeitura de Salvador (página da prefeitura não aberta): https://www.correio24horas.com.br/salvador/prefeitura-anuncia-atracoes-do-festival-virada-salvador-2027-confira-1126"
+  "fonte": "Correio, 04/11/2026, sobre o anúncio da Prefeitura de Salvador: https://www.correio24horas.com.br/salvador/prefeitura-anuncia-atracoes-do-festival-virada-salvador-2027-confira-1126"
  },
  {
   "area": "cultura",
-  "titulo": "Réveillon de Fortaleza em três polos, com 26 atrações",
+  "titulo": "Réveillon de Fortaleza: a virada é só no Aterro da Praia de Iracema",
   "data": "2026-12-31",
   "hora": null,
   "duracao_min": 360,
-  "descricao": "Fortaleza celebra a virada em três polos gratuitos: o Aterro da Praia de Iracema, o estacionamento da Arena Castelão e a Areninha do Conjunto Esperança. São 26 atrações, entre elas Ivete Sangalo, Alceu Valença, Martinho da Vila e Mart'nália, Belo, Alok e Luísa Sonza. Os shows começam em 30/12, e a grade por polo não foi divulgada.",
+  "descricao": "Quem for ver a virada em Fortaleza deve ir ao Aterro da Praia de Iracema, o único palco da cidade no dia 31. Tocam Martinho da Vila e Mart'nália, Natanzinho Lima, Luísa Sonza, Rey Vaqueiro, Diogo Nogueira, Marcos Lessa e Dose Dupla, com Alok na contagem regressiva e 11 minutos de fogos silenciosos. Os palcos do Castelão e do Conjunto Esperança funcionam só na véspera, 30 de dezembro, das 17h à meia-noite. Ivete Sangalo, Alceu Valença e Belo também tocam no dia 30.",
   "confianca": "confirmar",
-  "fonte": "Diário do Nordeste, 27/10/2026, sobre o anúncio da Prefeitura de Fortaleza (página da prefeitura não aberta): https://diariodonordeste.verdesmares.com.br/ceara/reveillon-2027-fortaleza-anuncia-26-atracoes-em-tres-polos-da-cidade-1.3801839"
+  "fonte": "O Povo, 4/12/2026 e 23/12/2026, e Diário do Nordeste, sobre a programação da Prefeitura de Fortaleza"
  },
  {
   "area": "cultura",
-  "titulo": "Virada Recife 2027 na Praia do Pina e em Boa Viagem",
+  "titulo": "Virada Recife 2027: Nattan, Zé Vaqueiro e Spok na Praia do Pina",
   "data": "2026-12-31",
   "hora": null,
   "duracao_min": 600,
-  "descricao": "Em Recife, a virada tem mais de 20 atrações na Praia do Pina, polo no Acaiaca e a Virada na Praia, com cerca de 10 minutos de fogos em dois pontos da orla de Boa Viagem e término previsto por volta das 4h30. A Avenida Boa Viagem é interditada a partir das 15h, e a Prefeitura do Recife abriu cadastro para idosos.",
+  "descricao": "No dia 31, a festa gratuita do Recife é na Praia do Pina, com Nattan, Natanzinho Lima, Zé Vaqueiro, Spok, Sheldon e Matheus Moraes, e deve terminar por volta das 4h30. São cerca de 10 minutos de fogos, em dois pontos da orla de Boa Viagem. A Avenida Boa Viagem fecha para carros a partir das 15h, então quem vai de carro precisa chegar antes ou parar longe da orla.",
   "confianca": "confirmar",
   "fonte": "Folha de Pernambuco, 22/12/2026, sobre a Virada Recife da Prefeitura do Recife: https://www.folhape.com.br/noticias/com-cadastro-para-idosos-e-interdicao-no-transito-virada-recife/531211/"
  },
  {
   "area": "cultura",
-  "titulo": "Jegue Folia abre o calendário do Carnaval 2027 em São Luís",
-  "data": "2027-01-01",
+  "titulo": "São Luís: Rey Vaqueiro antes da meia-noite, Jegue Folia e Bicho Terra depois dos fogos",
+  "data": "2026-12-31",
   "hora": null,
   "duracao_min": 180,
-  "descricao": "No primeiro dia do ano, a Cidade da Alegria, na Praia Grande, em São Luís, recebe Jegue Folia e Bicho Terra, em show gratuito que abre o calendário do Carnaval 2027. A virada tem programação desde 30/12 (Theuzinho e Thiago Aquino) e, no dia 31, Rey Vaqueiro, Márcia Fellipe e Tarcísio do Acordeon, com fogos. Horários e organizador não constam na matéria.",
+  "descricao": "A virada gratuita da prefeitura é na Cidade da Alegria, na Praia Grande, com Rey Vaqueiro, Márcia Fellipe, Tarcísio do Acordeon e Argumento. Logo depois dos fogos entram Jegue Folia e Bicho Terra, que abrem ali mesmo, de madrugada, a temporada do Carnaval 2027. O governo do estado faz outra festa, na Avenida Litorânea, das 18h às 2h. Na véspera, dia 30, a Praia Grande recebe Thiago Aquino, Theuzinho, Erick Andrade e Paulinha Barbosa.",
   "confianca": "confirmar",
-  "fonte": "Imirante, 18/12/2026: https://m.imirante.com/entretenimento/sao-luis/2026/12/18/virada-ano-sl-shows-rey-vaqueiro"
+  "fonte": "Prefeitura de São Luís (saoluis.ma.gov.br), programação do Réveillon 2027; Jornal Pequeno, 27/12/2026 (festa da Litorânea); Imirante, 18/12/2026"
  }
 ]
