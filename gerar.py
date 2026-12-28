@@ -2635,6 +2635,8 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
         # de UID. Por isso, num dia que os textos atuais já cobrem, a versão antiga sai em vez de ficar duplicada.
         reescritos = {e["inicio"][:10] for e in extra if not e.get("eco")}
         fora = retirados(escopo_textos, aid)
+        if area.get("nacional_tambem"):
+            fora |= retirados("brasil", aid)
         junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite and e["uid"] not in fora
                  and not (e["uid"].startswith("txt-") and e["inicio"][:10] in reescritos)}
         junto.update({e["uid"]: e for e in novos + extra})
