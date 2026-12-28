@@ -1,443 +1,13 @@
 [
  {
-  "area": "dias",
-  "titulo": "Dia da Cobertura Universal de Saúde",
-  "data": "2026-12-12",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A fila da vacina no posto do bairro é um retrato do que a data defende: atendimento de saúde para todos sem que a conta empurre a família para a pobreza. Em 12 de dezembro de 2012, a Assembleia Geral aprovou a primeira resolução sobre o tema. No Brasil, esse princípio está no SUS desde a Constituição de 1988.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resoluções A/RES/67/81 e A/RES/72/138; Constituição Federal, art. 196"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Internacional da Neutralidade",
-  "data": "2026-12-12",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Alguns países prometem ficar fora das guerras dos outros e, por isso, costumam sediar conversas entre inimigos. A ONU marcou 12 de dezembro, data em que reconheceu em 1995 a neutralidade permanente do Turcomenistão, para falar de mediação e diplomacia preventiva.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/71/275"
- },
- {
-  "area": "esporte",
-  "titulo": "Palmeiras cai nos pênaltis para o Mamelodi Sundowns",
-  "data": "2026-12-12",
-  "hora": "14:00",
-  "duracao_min": 120,
-  "descricao": "Noite de sábado em Doha e um grito preso: 0 a 0 com o campeão africano e derrota por 5 a 4 nas cobranças. Quem vai encarar o PSG na final de quarta é o time sul-africano.",
-  "confianca": "agenda",
-  "fonte": "Jogos Futebol, ficha de Palmeiras x Mamelodi Sundowns, 12 de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Marconi ouve um sinal vindo do outro lado do Atlântico (1901)",
-  "data": "2026-12-12",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Três cliques curtos no fone, a letra S em código Morse: foi o que Guglielmo Marconi disse ter escutado em 12 de dezembro de 1901, em St. John's, no Canadá, com uma antena erguida por uma pipa. O sinal saíra da Cornualha, na Inglaterra. As ondas contornaram a curvatura da Terra porque se refletem em camadas eletrizadas da alta atmosfera, que na época ninguém conhecia.",
-  "confianca": "agenda",
-  "fonte": "IEEE History Center, Milestones: Reception of Transatlantic Radio Signals, 1901"
- },
- {
-  "area": "materiais",
-  "titulo": "Os plásticos feitos sob medida viram aula de Nobel (1963)",
-  "data": "2026-12-12",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Pote de margarina, tampa de garrafa, para-choque: muito disso é polipropileno ou polietileno. Em 12 de dezembro de 1963, Karl Ziegler e Giulio Natta apresentaram em Estocolmo os catalisadores que encaixam as moléculas em fila, sempre na mesma posição. Cadeia arrumada se empacota melhor e dá um material mais firme e resistente ao calor.",
-  "confianca": "agenda",
-  "fonte": "Nobel Prize Outreach, Prêmio de Química 1963, conferências de 12 de dezembro"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Nacional do Forró",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Sanfona, zabumba e triângulo: o 13 de dezembro celebra o forró no aniversário de Luiz Gonzaga, nascido em 1912 em Exu, no sertão de Pernambuco. Foi ele quem levou o baião do Nordeste às rádios do país inteiro e fez do chapéu de couro uma imagem nacional.",
-  "confianca": "agenda",
-  "fonte": "Lei nº 11.176, de 6 de setembro de 2005"
- },
- {
-  "area": "dias",
-  "titulo": "Dia do Marinheiro",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Formaturas e navios embandeirados nas bases navais marcam o aniversário do almirante Tamandaré, patrono da Marinha, nascido em Rio Grande (RS) em 13 de dezembro de 1807. A carreira dele atravessou as guerras da Independência e a do Paraguai.",
-  "confianca": "agenda",
-  "fonte": "Marinha do Brasil, biografia do Almirante Joaquim Marques Lisboa"
- },
- {
-  "area": "esporte",
-  "titulo": "Rei e Rainha do Mar enche Copacabana de touca colorida",
-  "data": "2026-12-13",
-  "hora": "07:00",
-  "duracao_min": 180,
-  "descricao": "Cedo, a areia do Posto 5 vira fila de nadador esperando a largada. A primeira prova sai às 7h, e as distâncias vão de 1 a 3,5 quilômetros em mar aberto.",
-  "confianca": "agenda",
-  "fonte": "Lance!, programação publicada em 27 de novembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Stock Car decide o campeão em Interlagos",
-  "data": "2026-12-13",
-  "hora": "12:15",
-  "duracao_min": 60,
-  "descricao": "Ronco em São Paulo na hora do almoço de domingo: a corrida que fecha a temporada larga às 12h15, com cerca de 50 minutos mais uma volta e 80 pontos para o vencedor.",
-  "confianca": "agenda",
-  "fonte": "Terra, horários da final da Stock Car, 12 de dezembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "Mundial de vôlei feminino entrega medalhas em São Paulo",
-  "data": "2026-12-13",
-  "hora": "16:00",
-  "duracao_min": 360,
-  "descricao": "O Ginásio Wlamir Marques recebe a rodada final. Às 16h sai o bronze, com o Sesi Bauru em quadra depois de cair na semifinal para o Eczacibasi por 3 sets a 1. Às 20h, o time turco disputa o título contra quem passar entre VakifBank e Osasco.",
-  "confianca": "confirmar",
-  "fonte": "FIVB, tabela do Mundial de Clubes, via Itatiaia, Gazeta Web e Lance!, 7 a 12 de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Tasman avista a Nova Zelândia (1642)",
-  "data": "2026-12-13",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Do convés, o que os marinheiros de Abel Tasman viram em 13 de dezembro de 1642 foi uma terra alta e montanhosa saindo do mar: a costa oeste da Ilha Sul. Foi o primeiro registro europeu da Nova Zelândia, onde os maoris já viviam havia séculos. O nome europeu veio depois, da província holandesa da Zelândia.",
-  "confianca": "agenda",
-  "fonte": "Te Ara, Encyclopedia of New Zealand, verbete European discovery of New Zealand"
- },
- {
-  "area": "agro",
-  "titulo": "Soja sobe 0,8% para R$ 142,65 e frango vivo cai 3,8% na semana",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na semana de 7 a 13 de dezembro, o produtor de soja recebeu em média R$ 142,65 por saca de 60 kg, alta de 0,80%, com Chicago praticamente parada a US$ 12,65 o bushel; o dólar médio subiu de R$ 5,60 para R$ 5,72, o que sustentou o preço em reais. Na mesa, a carne suína subiu 2,0% nas granjas e no atacado, enquanto o frango vivo recuou 3,8%. O etanol hidratado ficou em R$ 2,98 o litro (+0,57%).",
-  "confianca": "agenda",
-  "fonte": "Conab, acompanhamento de safra 7 a 13/12/2026, desempenho de mercado (14 de dezembro de 2026)"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Nacional do Ministério Público",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O promotor que cobra vaga em creche ou remédio no posto trabalha nesta instituição, que defende interesses da sociedade e não só acusa em processo criminal. A data lembra a primeira lei orgânica nacional da carreira, de 14 de dezembro de 1981.",
-  "confianca": "agenda",
-  "fonte": "Lei nº 8.625, de 1993, art. 82; Lei Complementar nº 40, de 14 de dezembro de 1981"
- },
- {
-  "area": "historia",
-  "titulo": "Amundsen chega ao Polo Sul (1911)",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Só branco em todas as direções e uma bandeira norueguesa fincada no meio. Em 14 de dezembro de 1911, Roald Amundsen e quatro companheiros foram os primeiros a alcançar o Polo Sul, de esqui e com trenós puxados por cães. Voltaram todos. O grupo britânico de Scott chegou um mês depois e morreu no caminho de volta.",
-  "confianca": "agenda",
-  "fonte": "Fram Museum (Oslo), expedição polar de Amundsen, 1910 a 1912"
- },
- {
-  "area": "investidor",
-  "titulo": "Boletim Focus depois da decisão do Copom",
-  "data": "2026-12-14",
-  "hora": "08:25",
-  "duracao_min": 30,
-  "descricao": "Às 8h25 o Banco Central mostra o que bancos e consultorias passaram a esperar de inflação, juros e dólar depois de uma semana com Selic mantida, IPCA de 4,82% em 12 meses e câmbio em alta.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil, Relatório Focus; agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "agro",
-  "titulo": "Conab e IBGE atualizam o tamanho da safra",
-  "data": "2026-12-15",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Às 9h saem duas contas do que o campo deve colher: a da Conab para 2026/27 e a do IBGE, com o segundo prognóstico para 2027. Em novembro a Conab falava em 366 milhões de toneladas de grãos, um recorde. Safra grande ajuda a segurar o preço do arroz à ração.",
-  "confianca": "agenda",
-  "fonte": "Conab e IBGE (LSPA), via agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "agro",
-  "titulo": "IBGE conta quanto boi, frango, leite e ovo o país produziu",
-  "data": "2026-12-15",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "A bandeja do açougue e a cartela de ovos entram na estatística: às 9h saem as pesquisas trimestrais de abate de animais, leite, couro e ovos. Elas mostram se houve mais ou menos produto para vender, o que ajuda a explicar o preço.",
-  "confianca": "agenda",
-  "fonte": "IBGE, Pesquisas Trimestrais da Pecuária; agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Nacional do Arquiteto e Urbanista",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A sombra de uma marquise, a calçada que dá para andar, a janela que ventila: tudo isso é projeto. A data é o aniversário de Oscar Niemeyer, nascido no Rio em 1907, autor dos palácios de Brasília.",
-  "confianca": "agenda",
-  "fonte": "Lei nº 13.627, de 16 de janeiro de 2018"
- },
- {
-  "area": "esporte",
-  "titulo": "Brasileiros estreiam no Mundial de vôlei na Polônia",
-  "data": "2026-12-15",
-  "hora": "12:00",
-  "duracao_min": 390,
-  "descricao": "Saque no horário do almoço: o Vôlei Renata, de Campinas, abre contra o Ziraat Bankkart, da Turquia, às 12h. Às 16h30 é a vez do Sada Cruzeiro, que pega logo o Perugia, da Itália.",
-  "confianca": "agenda",
-  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
- },
- {
-  "area": "historia",
-  "titulo": "Uma sonda manda sinal da superfície de Vênus (1970)",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em 15 de dezembro de 1970, a soviética Venera 7 pousou em Vênus e transmitiu por alguns minutos, fraquinho, a temperatura do lugar: cerca de 475 graus. Foi o primeiro sinal enviado da superfície de outro planeta. O calor vem da atmosfera densa de gás carbônico, um efeito estufa levado ao extremo.",
-  "confianca": "agenda",
-  "fonte": "NASA Space Science Data Coordinated Archive, Venera 7"
- },
- {
-  "area": "investidor",
-  "titulo": "Ata do Copom explica a Selic parada",
-  "data": "2026-12-15",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Às 8h sai o texto longo por trás do comunicado. O que o mercado procura ali é alguma pista sobre quando os juros voltam a cair.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil; agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "agro",
-  "titulo": "Café arábica cai a R$ 1.652,74 e o robusta perde 7,85% em dezembro",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem compra café na prateleira ainda não sente, mas na roça o saco ficou mais barato esta semana: o indicador Cepea/Esalq do arábica fechou a R$ 1.652,74 por saca de 60 kg em 16 de dezembro (-1,19% no dia), e o robusta a R$ 807,19, com queda de 7,85% no mês. Para o robusta, o Cepea aponta o avanço da colheita no Vietnã; no arábica, as vendas mais espaçadas dos produtores, por questões fiscais e oscilação de preço. As exportações brasileiras de novembro somaram 4,4 milhões de sacas.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, indicadores de 16 de dezembro de 2026, via Brasil 61"
- },
- {
-  "area": "agro",
-  "titulo": "Açúcar cristal sobe 3,65% em dezembro, a R$ 137,20 a saca",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na usina, a saca de açúcar cristal branco de 50 kg fechou a R$ 137,20 em 16 de dezembro, alta de 0,85% no dia e de 3,65% no acumulado do mês; no porto de Santos, o cristal saiu a R$ 137,76. O movimento aparece no preço do doce que sai da usina, mais que no do pacote no mercado.",
-  "confianca": "agenda",
-  "fonte": "Cepea/Esalq, 16 de dezembro de 2026, via Brasil 61"
- },
- {
-  "area": "dias",
-  "titulo": "Dia do Reservista",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quem prestou ou foi dispensado do serviço militar continua na reserva, disponível para convocação. A data é o aniversário de Olavo Bilac, nascido em 1865, poeta que fez campanha pelo serviço militar obrigatório.",
-  "confianca": "agenda",
-  "fonte": "Exército Brasileiro, Dia do Reservista; Decreto nº 58.222, de 1966"
- },
- {
   "area": "economia",
-  "titulo": "Dólar fecha a R$ 5,77 depois de passar de R$ 5,80 de manhã",
-  "data": "2026-12-16",
+  "titulo": "Dólar fecha a R$ 5,6551 em dia de pouca liquidez",
+  "data": "2026-12-21",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "O dólar abriu o dia acima de R$ 5,80 e terminou 16 de dezembro a R$ 5,77 (PTAX de R$ 5,7691, -0,31%). A reportagem cita os dados de atividade dos Estados Unidos (varejo, produção industrial e PMIs) e as tensões comerciais entre Brasil e EUA, com o governo avaliando retaliação.",
+  "descricao": "Segunda-feira antes do Natal, mesa de operação quase vazia: o dólar à vista fechou em R$ 5,6551, queda de 0,07%, e o Ibovespa subiu 1,41%, a 167.388,40 pontos. A Reuters atribui o dólar à baixa liquidez da véspera de Natal e à fraqueza da moeda americana no exterior, e a bolsa ao bom humor das bolsas dos Estados Unidos. Na sexta anterior, o dólar havia fechado em R$ 5,6603, com perda de 1,57% na semana.",
   "confianca": "agenda",
-  "fonte": "Brasil 61, 16 de dezembro de 2026 (Reuters e CNN Brasil citadas na matéria); Banco Central, PTAX"
- },
- {
-  "area": "energia",
-  "titulo": "Cantareira chega a 68,5%, contra 20,1% um ano atrás",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A torneira em São Paulo voltou a ser assunto de conversa só quando a pressão cai, e em dezembro de 2026 ela quase não caiu: o Cantareira marcava 68,5% do volume útil em 13 de dezembro, e o Sistema Integrado Metropolitano, 74,7%. Há um ano, os dois estavam em 20,1% e 25,4%. A explicação foi a chuva: choveu em 23 dos 31 dias anteriores à medição, e setembro foi o mês mais chuvoso do ano na bacia (283,5 mm). A faixa de operação normal vale desde 1º de dezembro, mas o Cemaden lembra que a recuperação depende das chuvas de janeiro a março.",
-  "confianca": "agenda",
-  "fonte": "Sabesp, via NC News, 16 de dezembro de 2026 (dados de 13/12); Correio da Manhã, 14 de dezembro de 2026"
- },
- {
-  "area": "esporte",
-  "titulo": "PSG e Mamelodi Sundowns decidem a Copa Intercontinental",
-  "data": "2026-12-16",
-  "hora": "13:00",
-  "duracao_min": 120,
-  "descricao": "Quarta à tarde, do Catar: o campeão europeu enfrenta o time sul-africano que eliminou o Palmeiras. A bola rola às 13h de Brasília, no estádio Ahmad Bin Ali.",
-  "confianca": "agenda",
-  "fonte": "FIFA, tabela da Copa Intercontinental, via Agência Brasil, 9 de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "O monte Fuji entra em erupção pela última vez (1707)",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Cinza escurecendo o céu de Edo, a atual Tóquio, a cem quilômetros da montanha: em 16 de dezembro de 1707 começou a erupção Hoei, que durou pouco mais de duas semanas e soterrou campos e aldeias. Desde então, o vulcão do cartão-postal está quieto.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian Institution, Global Volcanism Program, Fujisan"
- },
- {
-  "area": "materiais",
-  "titulo": "O primeiro diamante fabricado em laboratório (1954)",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Disco de corte e broca que furam concreto levam grãos de diamante que nunca viram uma mina. Em 16 de dezembro de 1954, H. Tracy Hall, da General Electric, apertou carbono a dezenas de milhares de atmosferas e mais de 1.500 graus, com metal fundido como solvente, e encontrou cristais minúsculos. Nessas condições, o diamante passa a ser a forma estável do carbono, no lugar do grafite.",
-  "confianca": "agenda",
-  "fonte": "Bundy, Hall, Strong e Wentorf, Man-made diamonds, Nature, 1955; relato de H. Tracy Hall sobre 16 de dezembro de 1954"
- },
- {
-  "area": "telas",
-  "titulo": "Vingadores: Doutor Destino chega aos cinemas",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Fila e camiseta de herói numa quarta-feira. Robert Downey Jr., o antigo Homem de Ferro, volta como o vilão Destino, e heróis de três universos se juntam contra a ameaça. A direção é dos irmãos Anthony e Joe Russo.",
-  "confianca": "agenda",
-  "fonte": "Olhar Digital, 5 de dezembro de 2026, com calendário da Disney Brasil"
- },
- {
-  "area": "telas",
-  "titulo": "Beast Games volta com competidores de 196 países",
-  "data": "2026-12-16",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O reality de MrBeast estreia três episódios no Prime Video, com prêmio de 5 milhões de dólares. Depois saem dois por semana até a final, em 13 de janeiro.",
-  "confianca": "agenda",
-  "fonte": "Foyer, estreias de dezembro, 1º de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Os irmãos Wright voam por 12 segundos (1903)",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Vento frio na praia de Kitty Hawk, nos Estados Unidos, e uma máquina de madeira e pano sai do chão: em 17 de dezembro de 1903, Orville Wright voou 36 metros. No Brasil, a conversa sempre volta a Santos Dumont, que decolou o 14 Bis em Paris em 1906, diante do público e sem trilho de lançamento.",
-  "confianca": "agenda",
-  "fonte": "Smithsonian National Air and Space Museum, 1903 Wright Flyer"
- },
- {
-  "area": "investidor",
-  "titulo": "Banco Central publica o Relatório de Política Monetária",
-  "data": "2026-12-17",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Às 8h de quinta chegam as projeções do próprio Banco Central para inflação e crescimento, no último relatório do ano. É a régua para julgar se os juros ficam onde estão por muito tempo.",
-  "confianca": "agenda",
-  "fonte": "Banco Central do Brasil; agenda Safras & Mercado, 11 de dezembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "Duna: Parte Três encerra a trilogia",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quase vinte anos depois de tomar o poder, Paul Atreides governa como imperador implacável e paga a conta, enquanto Chani está no centro de uma conspiração. Denis Villeneuve adapta a continuação escrita por Frank Herbert, que desmonta a ideia do herói salvador.",
-  "confianca": "agenda",
-  "fonte": "Olhar Digital, 5 de dezembro de 2026, com calendário da Warner Bros.; Foyer"
- },
- {
-  "area": "telas",
-  "titulo": "Malu Tatu: animação goiana sobre a seca",
-  "data": "2026-12-17",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Uma mulita tenta salvar a comunidade onde vive da falta de água. O filme é de Carol Sakura e Iuri Moreno, com Tainá Müller entre as vozes.",
-  "confianca": "confirmar",
-  "fonte": "Foyer, estreias de dezembro, 1º de dezembro de 2026"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Internacional dos Migrantes",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O sotaque novo na padaria e a comida de outro país na feira têm história de travessia. A data marca a convenção da ONU de 18 de dezembro de 1990 sobre os direitos dos trabalhadores migrantes e de suas famílias.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/55/93"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Mundial da Língua Árabe",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Alface, azeite, almofada, algodão: o português está cheio de árabe. A data é a de 1973 em que a Assembleia Geral adotou o idioma como língua oficial das Nações Unidas.",
-  "confianca": "agenda",
-  "fonte": "UNESCO, World Arabic Language Day; Nações Unidas, resolução 3190 (XXVIII)"
- },
- {
-  "area": "historia",
-  "titulo": "O primeiro satélite de comunicação sobe ao espaço (1958)",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Toda chamada de vídeo entre continentes tem parentesco com este foguete. Em 18 de dezembro de 1958, os Estados Unidos lançaram o SCORE, que no dia seguinte retransmitiu do espaço uma mensagem de Natal gravada pelo presidente Eisenhower: a primeira voz humana enviada por um satélite.",
-  "confianca": "agenda",
-  "fonte": "NASA Space Science Data Coordinated Archive, SCORE"
- },
- {
-  "area": "telas",
-  "titulo": "Ray Gunn: a animação de Brad Bird na Netflix",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O diretor de Os Incríveis e Ratatouille lança um desenho novo direto no streaming.",
-  "confianca": "agenda",
-  "fonte": "O Vício e Foyer, lançamentos de dezembro de 2026"
- },
- {
-  "area": "telas",
-  "titulo": "Samuel L. Jackson ganha série própria em Frisco King",
-  "data": "2026-12-18",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Derivada de Tulsa King, acompanha um gângster de Nova Orleans que se muda para Frisco, no Texas. Taylor Sheridan escreveu os oito episódios; dois estreiam no Paramount+, os outros saem às sextas.",
-  "confianca": "agenda",
-  "fonte": "Foyer, estreias de dezembro, 1º de dezembro de 2026"
- },
- {
-  "area": "historia",
-  "titulo": "Dickens publica Um Conto de Natal (1843)",
-  "data": "2026-12-19",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O velho avarento que detesta a festa e recebe a visita de três espíritos apareceu nas livrarias de Londres em 19 de dezembro de 1843. A primeira tiragem acabou antes do Natal, e o nome Scrooge virou sinônimo de pão-duro em inglês.",
-  "confianca": "agenda",
-  "fonte": "Charles Dickens Museum (Londres), A Christmas Carol"
- },
- {
-  "area": "dias",
-  "titulo": "Dia Internacional da Solidariedade Humana",
-  "data": "2026-12-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Cesta de alimentos montada no trabalho, mutirão no bairro: dezembro é quando isso mais aparece. A ONU escolheu o 20 de dezembro para lembrar que combater a pobreza depende de cooperação, entre pessoas e entre países.",
-  "confianca": "agenda",
-  "fonte": "Nações Unidas, resolução A/RES/60/209"
- },
- {
-  "area": "esporte",
-  "titulo": "Final do Mundial de Clubes de vôlei masculino",
-  "data": "2026-12-20",
-  "hora": "14:00",
-  "duracao_min": 150,
-  "descricao": "Domingo à tarde com a taça em jogo em Częstochowa, na Polônia: a decisão começa às 14h de Brasília, depois da disputa do bronze às 10h30. Sada Cruzeiro e Vôlei Renata precisam passar pelos grupos e pela semifinal de sábado para estar lá.",
-  "confianca": "agenda",
-  "fonte": "FIVB, tabela do Mundial de Clubes masculino, via O Tempo e Web Vôlei"
- },
- {
-  "area": "historia",
-  "titulo": "Um reator nuclear acende quatro lâmpadas (1951)",
-  "data": "2026-12-20",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Quatro lâmpadas penduradas num galpão no deserto de Idaho se acenderam em 20 de dezembro de 1951 com eletricidade vinda da fissão de átomos. O reator experimental EBR-I fez o que as usinas fazem até hoje: o calor vira vapor ou gás quente, que gira uma turbina ligada a um gerador.",
-  "confianca": "agenda",
-  "fonte": "Idaho National Laboratory, Experimental Breeder Reactor I"
+  "fonte": "Reuters via Forbes Brasil, 21/12/2026; Agência Estado via Correio Braziliense, 18/12/2026"
  },
  {
   "area": "historia",
@@ -460,6 +30,16 @@
   "fonte": "Banco Central do Brasil, calendário do Boletim Focus"
  },
  {
+  "area": "agro",
+  "titulo": "Boi gordo fecha novembro com a maior média real da série do Cepea",
+  "data": "2026-12-22",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O churrasco de fim de ano pesa no bolso porque o boi anda raro: em novembro, o Indicador do Boi Gordo Cepea/Esalq teve média de R$ 394,55 por arroba, o maior valor real desde o início da série, em 1994. Em 22 de dezembro o indicador fechou em R$ 394,00, queda de 0,15% no dia e de 1,03% no mês. O Cepea aponta oferta restrita de animais prontos para o abate, bezerro de MS 16,07% mais caro em termos reais de janeiro a novembro e frigoríficos com dificuldade de repassar o custo.",
+  "confianca": "agenda",
+  "fonte": "Canal Rural, 23/12/2026, com dados do Cepea/Esalq"
+ },
+ {
   "area": "historia",
   "titulo": "Röntgen radiografa a mão da esposa (1895)",
   "data": "2026-12-22",
@@ -468,6 +48,46 @@
   "descricao": "Uma mão em chapa fotográfica, com os ossos nítidos e o anel flutuando em volta de um dedo. Em 22 de dezembro de 1895, Wilhelm Röntgen fez a radiografia da mão da esposa, Anna Bertha, com os raios X que tinha descoberto semanas antes, em Würzburg. Os raios atravessam o tecido mole e são barrados pelo osso, que absorve mais. Em 1901 ele recebeu o primeiro Nobel de Física.",
   "confianca": "agenda",
   "fonte": "Nobel Prize, Wilhelm Conrad Röntgen, biographical; Deutsches Röntgen-Museum"
+ },
+ {
+  "area": "agro",
+  "titulo": "Café arábica sobe 2,23% e passa de R$ 1.737 a saca",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A saca de arábica fechou em R$ 1.737,00 em 23 de dezembro, alta de 2,23% no dia e de 4,93% em dezembro. O robusta ficou em R$ 834,29, com queda de 4,75% no mês: há café de sobra no Vietnã e embarques mais rápidos.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, via Brasil 61, 23/12/2026 (indicadores de café arábica e robusta)"
+ },
+ {
+  "area": "agro",
+  "titulo": "Média do café em 2026 fica abaixo da de 2025",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Para quem compra o pó no mercado, o ano foi de alívio: até 21 de dezembro, a média do Indicador Cepea/Esalq do arábica estava 23,7% abaixo da de 2025 em valores nominais, e a do robusta, 33,9%. O Cepea cita safra recorde de arábica e a oferta ampla do Vietnã; os estoques certificados baixos na bolsa de Nova York seguraram os preços no segundo semestre.",
+  "confianca": "agenda",
+  "fonte": "Cepea, Retro 2026 Café, publicado pelo Notícias Agrícolas em 23/12/2026"
+ },
+ {
+  "area": "agro",
+  "titulo": "Açúcar cristal sobe 5,45% em dezembro, a R$ 139,59 a saca",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A saca de 50 kg do açúcar cristal em São Paulo fechou em R$ 139,59 em 23 de dezembro, alta de 0,29% no dia e de 5,45% no mês. O Cepea explica que, no segundo semestre, as usinas priorizaram o etanol e as chuvas atrasaram a colheita da cana, o que reduziu a oferta.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, via Brasil 61, 23/12/2026 (indicador do açúcar cristal)"
+ },
+ {
+  "area": "agro",
+  "titulo": "Milho cai 3,02% em dezembro, a R$ 65,92 a saca",
+  "data": "2026-12-23",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A saca de 60 kg do milho fechou em R$ 65,92 em 23 de dezembro, com alta de 0,08% no dia, mas queda de 3,02% em dezembro. A demanda interna enfraquece no fim do ano, e os compradores devem voltar em janeiro, segundo o Cepea. No Sul, o excesso de chuva e a pouca luz preocupam a lavoura.",
+  "confianca": "agenda",
+  "fonte": "Cepea/Esalq, via Brasil 61, 23/12/2026 (indicador do milho ESALQ/B3)"
  },
  {
   "area": "energia",
@@ -608,5 +228,205 @@
   "descricao": "Depois de duas tentativas frustradas por mau tempo, o HMS Beagle deixou Plymouth em 27 de dezembro de 1831. A bordo ia o naturalista Charles Darwin, de 22 anos, para uma viagem de quase cinco anos que passou por Salvador, Rio de Janeiro e as ilhas Galápagos, e que o levou à ideia de seleção natural.",
   "confianca": "agenda",
   "fonte": "Darwin Online (darwin-online.org.uk), The Voyage of the Beagle; Natural History Museum, Londres"
+ },
+ {
+  "area": "historia",
+  "titulo": "Os irmãos Lumière cobram ingresso para exibir um filme (1895)",
+  "data": "2026-12-28",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma sala no subsolo do Grand Café, em Paris, e gente pagando um franco para ver a imagem de operários saindo de uma fábrica se mexer na parede. Foi em 28 de dezembro de 1895, a primeira sessão pública com ingresso do cinematógrafo de Auguste e Louis Lumière. O aparelho filmava, revelava e projetava com o mesmo mecanismo, e por ser leve podia ir para a rua, o que ajudou o cinema a se espalhar pelo mundo em poucos anos.",
+  "confianca": "agenda",
+  "fonte": "Institut Lumière, histórico da primeira exibição pública, 28 de dezembro de 1895"
+ },
+ {
+  "area": "historia",
+  "titulo": "Feynman convida a física a olhar para o muito pequeno (1959)",
+  "data": "2026-12-29",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Uma plateia de físicos no Caltech ouviu, em 29 de dezembro de 1959, que daria para escrever a Enciclopédia Britânica inteira na cabeça de um alfinete. Richard Feynman fez essa conta na palestra \"There's Plenty of Room at the Bottom\", na reunião anual da Sociedade Americana de Física, e apontou que nada nas leis da física impede de manipular átomos um a um. A fala é lembrada como a semente da nanotecnologia.",
+  "confianca": "agenda",
+  "fonte": "Richard Feynman, There's Plenty of Room at the Bottom, palestra de 29/12/1959, publicada em Engineering and Science, Caltech, fevereiro de 1960"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Último pregão do ano na B3",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A bolsa abre normalmente em 30 de dezembro e fecha para negociação em 31 de dezembro e 1º de janeiro. Em 31 de dezembro funcionam só alguns serviços: registro de operações de títulos do agronegócio até 12h e Balcão B3 até 13h.",
+  "confianca": "agenda",
+  "fonte": "B3, calendário de funcionamento de fim de ano, notícia de 2 de dezembro de 2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "101ª Corrida de São Silvestre na Avenida Paulista",
+  "data": "2026-12-31",
+  "hora": "07:40",
+  "duracao_min": 300,
+  "descricao": "Antes das oito da manhã do último dia do ano, a Paulista fecha para a prova de 15 km, com largada e chegada na própria avenida. A elite feminina sai às 07h40, a masculina às 08h05 e o pelotão geral a partir das 08h08. O tempo limite é de 3 horas e a transmissão está prevista na TV Globo e na TV Gazeta. A prova esgotou as inscrições.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, São Silvestre 2026: horário, percurso e onde assistir, 23/12/2026 (horários de largada e transmissão ainda sujeitos a confirmação da organização)"
+ },
+ {
+  "area": "historia",
+  "titulo": "Edison acende lâmpadas ao ar livre em Menlo Park (1879)",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na noite de 31 de dezembro de 1879, os visitantes que desceram do trem em Menlo Park, em Nova Jersey, encontraram a rua e o laboratório de Thomas Edison iluminados por lâmpadas elétricas. Era a primeira demonstração pública do sistema de lâmpadas incandescentes, em que um filamento fino de carbono esquenta até brilhar dentro de uma ampola sem ar, onde não pega fogo.",
+  "confianca": "agenda",
+  "fonte": "Thomas A. Edison Papers, Rutgers University, cronologia de Menlo Park, 31 de dezembro de 1879"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia da Confraternização Universal",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Ruas vazias de manhã depois da virada e todo mundo de folga: 1º de janeiro é feriado nacional no Brasil. A data marca o começo do calendário civil e é tradicionalmente dedicada à paz entre as pessoas, daí o nome.",
+  "confianca": "agenda",
+  "fonte": "Lei federal 10.607/2002, feriados nacionais"
+ },
+ {
+  "area": "historia",
+  "titulo": "Piazzi encontra um astro que não estava no mapa (1801)",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na primeira noite do século XIX, o padre Giuseppe Piazzi, em Palermo, notou um ponto fraco que mudava de lugar entre as estrelas fixas, em 1º de janeiro de 1801. Era Ceres, que ocupava justamente a lacuna que os astrônomos esperavam preencher entre Marte e Júpiter. Foi chamado de planeta, depois de asteroide e, desde 2006, é classificado como planeta anão.",
+  "confianca": "agenda",
+  "fonte": "NASA Solar System Exploration, Ceres: descoberta por Giuseppe Piazzi em 1º de janeiro de 1801"
+ },
+ {
+  "area": "telas",
+  "titulo": "Eu Ainda Sei o que Vocês Fizeram no Verão Passado chega à Netflix",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 120,
+  "descricao": "Quem quer começar o ano com susto tem opção na Netflix a partir de 1º de janeiro. A história de adolescentes perseguidos por um segredo vem da franquia que nasceu com o filme de 1997, baseado no romance de Lois Duncan, de 1973.",
+  "confianca": "confirmar",
+  "fonte": "Mundo Conectado, lançamentos da Netflix em janeiro de 2027, 17/12/2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Copinha 2027 abre com América-SP x Athletic, Grêmio x Araucária e Atlético-MG x Ponte Preta",
+  "data": "2027-01-02",
+  "hora": "12:45",
+  "duracao_min": 120,
+  "descricao": "O campo de grama em Rio Preto e em Franca enche de garotos de 17 e 18 anos. Na abertura da Copa São Paulo de Futebol Júnior, que vai até 25 de janeiro com 128 times: América-SP x Athletic-MG às 12h45 e Grêmio x Araucária-PR às 15h, no Teixeirão, em São José do Rio Preto, e Atlético-MG x Ponte Preta às 19h, no Lanchão, em Franca.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+ },
+ {
+  "area": "historia",
+  "titulo": "A Luna 1 parte rumo à Lua (1959)",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em 2 de janeiro de 1959, a União Soviética lançou a Luna 1, a primeira sonda a escapar da gravidade da Terra. Ela passou pela Lua dois dias depois, a cerca de 6 mil quilômetros da superfície, e seguiu para uma órbita em torno do Sol. Errou o alvo de impacto, mas mediu o vento solar e mostrou que a Lua não tem campo magnético global.",
+  "confianca": "agenda",
+  "fonte": "NASA NSSDCA, Luna 1 (1959-012A), dados da missão"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Corinthians estreia na Copinha contra o Cerrado-GO",
+  "data": "2027-01-03",
+  "hora": "11:00",
+  "duracao_min": 120,
+  "descricao": "Sorocaba amanhece com torcida de camisa preta e branca no Walter Ribeiro. Pelo Grupo 8, o Corinthians enfrenta o Cerrado-GO às 11h, com transmissão da Record.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Santos estreia na Copinha contra o Itabaiana-SE",
+  "data": "2027-01-03",
+  "hora": "19:00",
+  "duracao_min": 120,
+  "descricao": "À noite em Araras, no estádio Hermínio Ometto, o Santos abre o Grupo 18 diante do Itabaiana-SE, às 19h, com transmissão da CazéTV.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+ },
+ {
+  "area": "dias",
+  "titulo": "Dia Mundial do Braille",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Seis pontinhos em relevo que, combinados, formam todas as letras: o sistema que Louis Braille, nascido em 4 de janeiro de 1809 em Coupvray, na França, aperfeiçoou ainda adolescente. A ONU escolheu a data de seu nascimento para lembrar que ler e escrever em braille é condição para pessoas cegas exercerem seus direitos.",
+  "confianca": "agenda",
+  "fonte": "Nações Unidas, resolução A/RES/73/161"
+ },
+ {
+  "area": "esporte",
+  "titulo": "São Paulo estreia na Copinha contra o Quixadá-CE",
+  "data": "2027-01-04",
+  "hora": "19:00",
+  "duracao_min": 120,
+  "descricao": "Em São Carlos, no Luisão, o São Paulo começa o Grupo 15 contra o Quixadá-CE às 19h, com transmissão da CazéTV.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+ },
+ {
+  "area": "historia",
+  "titulo": "O jipe Spirit chega a Marte (2004)",
+  "data": "2027-01-04",
+  "hora": "01:35",
+  "duracao_min": 30,
+  "descricao": "Uma bola de airbags quicando num deserto vermelho, a 19 mil km/h no começo da descida e parada em minutos: assim o Spirit pousou na cratera Gusev, às 04h35 UTC de 4 de janeiro de 2004 (01h35 em Brasília). Previsto para 90 dias, rodou mais de seis anos e achou rochas com minerais que só se formam na presença de água.",
+  "confianca": "agenda",
+  "fonte": "NASA/JPL, Mars Exploration Rover Spirit, dados do pouso e da missão"
+ },
+ {
+  "area": "investidor",
+  "titulo": "B3 volta a negociar depois do feriado de Ano Novo",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A B3 retoma as atividades na segunda-feira, 4 de janeiro de 2027, depois de dois dias sem negociação.",
+  "confianca": "agenda",
+  "fonte": "B3, calendário de funcionamento de fim de ano, notícia de 2 de dezembro de 2026"
+ },
+ {
+  "area": "investidor",
+  "titulo": "Boletim Focus da primeira semana do ano",
+  "data": "2027-01-04",
+  "hora": "08:30",
+  "duracao_min": 30,
+  "descricao": "O Banco Central divulga toda segunda-feira o Focus, que resume o que bancos e consultorias esperam para inflação, juros, câmbio e PIB. É a primeira leitura de 2027 sobre essas projeções.",
+  "confianca": "confirmar",
+  "fonte": "Banco Central do Brasil, Relatório de Mercado (Focus), divulgação semanal às segundas"
+ },
+ {
+  "area": "telas",
+  "titulo": "Sítio do Pica-pau Amarelo estreia série na Netflix",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 60,
+  "descricao": "Dona Benta, Narizinho, Pedrinho e Emília voltam à tela em série da Netflix prevista para 4 de janeiro. Os personagens foram criados por Monteiro Lobato (1882-1948) e já passaram por várias gerações de adaptações na TV brasileira.",
+  "confianca": "confirmar",
+  "fonte": "Mundo Conectado, lançamentos da Netflix em janeiro de 2027, 17/12/2026"
+ },
+ {
+  "area": "esporte",
+  "titulo": "Palmeiras estreia na Copinha contra o Pinheiro-MA",
+  "data": "2027-01-05",
+  "hora": "21:00",
+  "duracao_min": 120,
+  "descricao": "Na Arena Crefisa, em Barueri, o Palmeiras abre o Grupo 25 contra o Pinheiro-MA às 21h, com transmissão da CazéTV.",
+  "confianca": "confirmar",
+  "fonte": "Revista Oeste, tabela da Copinha 2027 publicada em 21/12/2026, com base na FPF (horários de Brasília; conferir na tabela oficial)"
+ },
+ {
+  "area": "historia",
+  "titulo": "Um jornal de Viena anuncia os raios X ao público (1896)",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nas bancas de Viena, em 5 de janeiro de 1896, o jornal Die Presse trouxe na primeira página que um professor de Würzburg fotografava ossos através da carne. A notícia, vinda do artigo que Wilhelm Röntgen enviara aos colegas no ano-novo, correu o mundo em dias e, em semanas, hospitais já usavam a técnica para localizar balas e fraturas.",
+  "confianca": "agenda",
+  "fonte": "Deutsches Röntgen-Museum, cronologia da descoberta dos raios X, 1895 e 1896"
  }
 ]
