@@ -2222,6 +2222,23 @@ def area_reservatorios(reg):
 SELO = {"sazonal": "", "agenda": "", "confirmar": "Data provável: confira antes de contar com ela."}
 
 
+def uid_texto(aid, d, titulo):
+    slug = unicodedata.normalize("NFKD", titulo).encode("ascii", "ignore").decode().lower()[:40]
+    return f"txt-{aid}-{d:%Y%m%d}-" + "".join(c if c.isalnum() else "-" for c in slug)
+
+
+def retirados(escopo, aid):
+    """UIDs dos textos tirados de propósito (repetidos ou sem sustentação), listados em textos/retirados.json.
+    Sem a lista, o site os traz de volta do histórico quando nenhum texto novo cai no mesmo dia."""
+    arq = RAIZ / "textos" / "retirados.json"
+    try:
+        lista = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
+        return {uid_texto(aid, date.fromisoformat(x["data"]), x["titulo"]) for x in lista if (x["escopo"], x["area"]) == (escopo, aid)}
+    except (ValueError, KeyError, TypeError) as ex:
+        log(f"[textos/retirados.json] ignorado: {ex}")
+        return set()
+
+
 def textos(escopo, aid, desde=None):
     """Eventos escritos pelas tarefas semanais em textos/<escopo>/*.json para a área aid."""
     pasta = RAIZ / "textos" / escopo
@@ -2242,8 +2259,7 @@ def textos(escopo, aid, desde=None):
                 selo = SELO.get(x.get("confianca"), "")
                 desc = x["descricao"].strip() + (f"\n\n{selo}" if selo else "") + (f"\n\nFonte: {x['fonte']}" if x.get("fonte") else "") + \
                     "\n\nTexto do Claude (IA), com pesquisa."
-                slug = unicodedata.normalize("NFKD", x["titulo"]).encode("ascii", "ignore").decode().lower()[:40]
-                uid = f"txt-{aid}-{d:%Y%m%d}-" + "".join(c if c.isalnum() else "-" for c in slug)
+                uid = uid_texto(aid, d, x["titulo"])
                 hora = str(x.get("hora") or "")
                 if len(hora) == 5 and hora[2] == ":":
                     t = datetime(d.year, d.month, d.day, int(hora[:2]), int(hora[3:]), tzinfo=ZoneInfo(FUSO_BR))
@@ -2618,7 +2634,8 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
         # Um texto reescrito (a prévia de um jogo que virou resultado, uma notícia atualizada) muda de título e, com ele,
         # de UID. Por isso, num dia que os textos atuais já cobrem, a versão antiga sai em vez de ficar duplicada.
         reescritos = {e["inicio"][:10] for e in extra if not e.get("eco")}
-        junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite
+        fora = retirados(escopo_textos, aid)
+        junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite and e["uid"] not in fora
                  and not (e["uid"].startswith("txt-") and e["inicio"][:10] in reescritos)}
         junto.update({e["uid"]: e for e in novos + extra})
         eventos = list(junto.values())
