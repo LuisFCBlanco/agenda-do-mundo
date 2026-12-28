@@ -2811,6 +2811,13 @@ SERIES = {"Culturas e tradições": "Tradições", "Céu, espaço e tempo": "Cé
           "Artes, lazer e história": "Arte e História"}
 
 
+# Área que também é assunto de outra série. Calor e ar ruim são céu e são corpo: a pauta mostra o mesmo fato nas duas,
+# e a pergunta da série decide quem conta.
+SERIE_TAMBEM = {"clima": ["Corpo"], "ar": ["Corpo"]}
+# Sai igual todo dia. Não conta como assunto: sem isto, a série do Corpo nunca aparece vazia.
+ROTINEIRAS = {"ayurveda"}
+
+
 def lua_da_noite(d):
     """A Lua às 20h de Brasília: quanto está acesa e a distância, para a abertura dos vídeos."""
     m = ephem.Moon(ephem.Date(datetime(d.year, d.month, d.day, 23)))
@@ -2842,11 +2849,12 @@ def pauta_por_serie(por_lugar, locais, dias=8):
                     if e["inicio"][:10] != d.isoformat() or (aid, e["titulo"]) in vistos:
                         continue
                     vistos.add((aid, e["titulo"]))
-                    out[serie[aid]].append({"area": aid, "lugar": nomes.get(lugar, "cálculo para São Paulo"),
-                                            "titulo": e["titulo"], "texto": e["descricao"]})
+                    for s in [serie[aid], *SERIE_TAMBEM.get(aid, [])]:
+                        out[s].append({"area": aid, "lugar": nomes.get(lugar, "cálculo para São Paulo"),
+                                       "titulo": e["titulo"], "texto": e["descricao"]})
         (pasta / f"{d}.json").write_text(json.dumps(
             {"dia": d.isoformat(), "lua": lua_da_noite(d), "series": out, "recentes": recentes,
-             "sem_assunto": [s for s, itens in out.items() if not itens and not recentes.get(s)]}, ensure_ascii=False, indent=1), encoding="utf-8")
+             "sem_assunto": [s for s, itens in out.items() if all(x["area"] in ROTINEIRAS for x in itens) and not recentes.get(s)]}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"[pauta por série] {dias} dias")
 
 
