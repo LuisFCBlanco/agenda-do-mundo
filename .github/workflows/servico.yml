@@ -19,10 +19,14 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Teste do serviço
+        run: node servico/teste.mjs
 
       - name: Conferir o token
         id: token

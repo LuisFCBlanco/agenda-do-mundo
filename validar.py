@@ -8,7 +8,7 @@ problemas entra na issue "falha". Assim a regra vale mesmo se uma tarefa esquece
 """
 import glob, json, math, os, re, sys, unicodedata
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
@@ -53,18 +53,32 @@ def arquivos():
     return sorted(glob.glob(os.path.join(RAIZ, "textos", "*", "*.json")))
 
 
+# Cada arquivo seca no ritmo da rodada que o escreve. O aviso sai quando uma rodada foi perdida, nunca no intervalo normal:
+# a issue "falha" só serve se ficar vazia quando está tudo certo.
+def limite(escopo, nome, hoje):
+    """O último texto do arquivo precisa ser desta data em diante."""
+    if escopo not in BRASIL:
+        return hoje - timedelta(days=31)  # mundo: poucas datas, espalhadas pelo mês
+    if nome == "atualidade":
+        return hoje - timedelta(days=7)  # escrita às quartas, cobre poucos dias
+    if nome == "regional":
+        return hoje - timedelta(days=3)  # festas e safra, não há uma por dia
+    return hoje + timedelta(days=2)  # natureza, nacional e culturas: escritas no fim de semana, com 8 dias
+
+
 def sem_texto(hoje):
-    """Arquivos semanais do Brasil sem nenhum texto de amanhã em diante: sinal de que a rodada da semana não escreveu nada."""
+    """Arquivos que secaram porque a rodada deles não escreveu."""
     faltam = []
-    for escopo in BRASIL:
-        for nome in (("nacional", "culturas") if escopo == "brasil" else ("natureza", "regional")):
-            c = os.path.join(RAIZ, "textos", escopo, nome + ".json")
-            try:
-                ultimo = max((str(x.get("data")) for x in json.load(open(c, encoding="utf-8"))), default="")
-            except (OSError, ValueError, AttributeError):
-                ultimo = ""
-            if ultimo <= hoje.isoformat():
-                faltam.append(f"textos/{escopo}/{nome}.json sem texto novo: o último é de {ultimo or 'nunca'}")
+    for c in arquivos():
+        escopo, nome = c.replace("\\", "/")[:-len(".json")].split("/")[-2:]
+        if escopo == "homilias":
+            continue
+        try:
+            ultimo = max(date.fromisoformat(str(x.get("data"))) for x in json.load(open(c, encoding="utf-8")))
+        except (OSError, ValueError, AttributeError, TypeError):
+            ultimo = None
+        if ultimo is None or ultimo < limite(escopo, nome, hoje):
+            faltam.append(f"textos/{escopo}/{nome}.json sem texto novo: o último é de {ultimo or 'nunca'}")
     return faltam
 
 
@@ -116,7 +130,13 @@ def conferir(caminhos):
         if not isinstance(itens, list):
             problemas.append(f"{caminho}: precisa ser uma lista JSON")
             continue
+        vistos = {}
         for i, x in enumerate(itens):
+            chave = (str(x.get("data")), str(x.get("titulo", "")).strip().lower())
+            if chave in vistos:
+                problemas.append(f"{caminho} item {i} ({x.get('titulo', '?')}): duplicado exato do item {vistos[chave]} no mesmo arquivo")
+            else:
+                vistos[chave] = i
             onde = f"{caminho} item {i} ({x.get('titulo', '?')})"
             area = x.get("area")
             if area not in AREAS:
@@ -133,8 +153,11 @@ def conferir(caminhos):
             except ValueError:
                 problemas.append(f"{onde}: data inválida {x.get('data')!r}")
             h = x.get("hora")
-            if h not in (None, "") and not (isinstance(h, str) and len(h) == 5 and h[2] == ":"):
-                problemas.append(f"{onde}: hora deve ser HH:MM ou null")
+            if h not in (None, "") and not (isinstance(h, str) and re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", h)):
+                problemas.append(f"{onde}: hora deve ser HH:MM válida ou null")
+            dur = x.get("duracao_min")
+            if dur is not None and not (isinstance(dur, (int, float)) and not isinstance(dur, bool) and 1 <= dur <= 1440):
+                problemas.append(f"{onde}: duracao_min deve ser número entre 1 e 1440")
             texto = f"{x.get('titulo', '')} {x.get('descricao', '')} {x.get('fonte', '')}"
             if "—" in texto or "–" in texto:
                 problemas.append(f"{onde}: tem travessão")

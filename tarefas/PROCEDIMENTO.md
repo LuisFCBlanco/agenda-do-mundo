@@ -17,7 +17,7 @@ Cada tarefa agendada recebe no prompt qual arquivo de tarefa seguir (`nacional.m
 
 ## Rodada que não escreveu nada
 
-Se o limite de uso ou uma falha impedir a rodada, não termine como se tivesse dado certo: diga no resumo, na primeira linha, "Rodada sem textos" e o motivo. O gerador também percebe sozinho: arquivo do Brasil sem nenhum texto de amanhã em diante vira aviso na issue `falha`. Ao começar, se o seu arquivo estiver nessa situação, ele é a prioridade.
+Se o limite de uso ou uma falha impedir a rodada, não termine como se tivesse dado certo: diga no resumo, na primeira linha, "Rodada sem textos" e o motivo. O gerador também percebe sozinho: arquivo cuja rodada foi perdida vira aviso na issue `falha` (os prazos de cada um estão em `limite`, no `validar.py`). Ao começar, se o seu arquivo estiver nessa situação, ele é a prioridade.
 
 ## Teto de consumo
 

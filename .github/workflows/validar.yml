@@ -2,7 +2,7 @@ name: Conferir contribuição
 
 on:
   pull_request:
-    paths: ["textos/**", "gerar.py", "config.json", "validar.py"]
+    paths: ["textos/**", "gerar.py", "config.json", "validar.py", "servico/**", "docs/**", ".github/workflows/**"]
 
 permissions:
   contents: read
@@ -10,6 +10,7 @@ permissions:
 jobs:
   conferir:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,3 +22,5 @@ jobs:
         run: python validar.py textos/*/*.json
       - name: O gerador roda com os textos novos
         run: SEM_REDE=1 python gerar.py
+      - name: Teste do serviço do link pessoal
+        run: node servico/teste.mjs

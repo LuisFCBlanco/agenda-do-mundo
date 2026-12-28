@@ -56,13 +56,15 @@ footer{color:var(--muted);font-size:13px}
 .rot textarea{width:100%;min-height:64px;resize:vertical}
 .rot input[type=number]{width:72px}
 .dias{display:flex;gap:3px}.dias label{font:500 12px var(--f-mono);border:1px solid var(--line);border-radius:6px;padding:3px 6px;cursor:pointer}
-.dias label:has(input:checked){background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.dias input{display:none}
+.dias label:has(input:checked){background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.dias input{position:absolute;opacity:0;width:1px;height:1px}.dias label{position:relative}.dias label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.pular{position:absolute;left:-9999px}.pular:focus{left:12px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 12px;border-radius:6px;z-index:9}
 .linha{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
 a{color:var(--accent)}
 </style>
 </head>
 <body>
-<main class="wrap">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<main class="wrap" id="conteudo">
   <header>
     <h1>Agenda do Mundo</h1>
     <p class="lede">O mundo acontecendo, direto na sua agenda. Cada área é uma cultura, a de quem vive aquilo por profissão, por gosto ou por curiosidade: o que nela se repete todo ano e o que é novo nesta semana.</p>
@@ -181,11 +183,11 @@ a{color:var(--accent)}
   }
 
   const SEM=['D','S','T','Q','Q','S','S'];
-  function el(tag,attrs,html){const e=document.createElement(tag);Object.assign(e,attrs||{});if(html!=null)e.innerHTML=html;return e;}
+  function el(tag,attrs,html){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(k.startsWith('aria-'))e.setAttribute(k,v);else e[k]=v;}if(html!=null)e.innerHTML=html;return e;}
   function caixa(titulo,resumo){const c=el('div',{className:'caixa'});c.appendChild(el('h3',{},esc(titulo)));if(resumo)c.appendChild(el('p',{className:'r'},esc(resumo)));return c;}
   function linhaItem(lista,x,i,comDuracao){
     const d=el('div',{className:'item'});
-    const t=el('input',{type:'text',value:x.titulo,placeholder:comDuracao?'Ex.: Aula na EEL':'Ex.: Ler 20 páginas',maxLength:80});t.addEventListener('input',()=>{x.titulo=t.value;salvaMeu();});d.appendChild(t);
+    const t=el('input',{type:'text',value:x.titulo,placeholder:comDuracao?'Ex.: Aula na EEL':'Ex.: Ler 20 páginas',maxLength:80,'aria-label':comDuracao?'Nome do compromisso':'Nome do hábito'});t.addEventListener('input',()=>{x.titulo=t.value;salvaMeu();});d.appendChild(t);
     const ds=el('div',{className:'dias'});SEM.forEach((n,k)=>{const l=el('label',{title:['domingo','segunda','terça','quarta','quinta','sexta','sábado'][k]},'<input type="checkbox"'+(x.dias.includes(k)?' checked':'')+'>'+n);l.querySelector('input').addEventListener('change',e=>{x.dias=e.target.checked?[...x.dias,k].sort():x.dias.filter(v=>v!==k);salvaMeu();});ds.appendChild(l);});d.appendChild(ds);
     const h=el('input',{type:'time',value:x.hora||''});h.addEventListener('change',()=>{x.hora=h.value||null;salvaMeu();});d.appendChild(h);
     if(comDuracao){const m=el('input',{type:'number',min:5,max:720,step:5,value:x.duracao||60,title:'minutos'});m.addEventListener('change',()=>{x.duracao=Math.max(5,Math.min(720,parseInt(m.value)||60));salvaMeu();});d.appendChild(m);d.appendChild(el('span',{className:'r'},'min'));}
@@ -196,7 +198,7 @@ a{color:var(--accent)}
     const sec=$('secRotina'),box=$('rotina');sec.hidden=!(cat.servico&&modo==='areas');if(sec.hidden)return;box.innerHTML='';
     box.appendChild(caixa('Seus dados','O que fica guardado: a cidade, as áreas e o que você escrever aqui, sob um código sem seu nome nem e-mail, num servidor da Cloudflare, só para montar o seu calendário. Quem tiver o seu link vê esse calendário, então guarde-o como guarda uma senha. Evite escrever dados de saúde, religião ou outros dados sensíveis. Você apaga tudo quando quiser no botão "Apagar meu link", e um link sem uso por um ano é apagado sozinho.'));
     const m=caixa('Suas metas','Uma por linha. O botão marca acima as áreas que combinam com elas; você confere antes de salvar.');
-    const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
+    const ta=el('textarea',{value:meu.metas.join('\n'),placeholder:'Ex.: entender as plantas da estação\nfazer vídeos de ciência','aria-label':'Suas metas, uma por linha'});ta.addEventListener('input',()=>{meu.metas=ta.value.split('\n').map(v=>v.trim()).filter(Boolean).slice(0,10);salvaMeu();});m.appendChild(ta);
     const bs=el('button',{type:'button',className:'btn ghost'},'Sugerir áreas pelas metas');bs.addEventListener('click',async()=>{bs.disabled=true;try{const r=await fetch(cat.servico+'/sugerir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({metas:meu.metas})});const j=await r.json();const novas=(j.areas||[]).filter(a=>cat.areas.some(x=>x.id===a&&existe(x))&&!marcadas.has(a));novas.forEach(a=>marcadas.add(a));salvaMarcas();renderAreas();renderSaida();bs.textContent=novas.length?novas.length+' áreas marcadas acima':'Nenhuma área nova combinou';}catch(e){bs.textContent='Não deu agora, tente de novo';}bs.disabled=false;});m.appendChild(bs);box.appendChild(m);
     const den=caixa('Quanto do mundo por dia','Quando passa do limite, ficam as áreas que você marcou primeiro. Sua rotina nunca é cortada.');const dl=el('div',{className:'linha'});
     [['leve','Leve, até 3'],['media','Média, até 6'],['cheia','Tudo']].forEach(([v,t])=>{const l=el('label',{className:'linha'},'<input type="radio" name="dens"'+(meu.densidade===v?' checked':'')+'> '+esc(t));l.querySelector('input').addEventListener('change',()=>{meu.densidade=v;salvaMeu();});dl.appendChild(l);});den.appendChild(dl);box.appendChild(den);

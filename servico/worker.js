@@ -395,12 +395,19 @@ async function sugerir(metas, ctx) {
 }
 
 // ---------------------------------------------------------------- rotas
+// Corpo grande demais não entra: o pedido legítimo tem poucos KB.
+async function corpoJson(req) {
+  const bruto = await req.text();
+  if (bruto.length > 32768) return null;
+  try { return JSON.parse(bruto); } catch { return null; }
+}
+
 export default {
   async fetch(req, env, ctx) {
     const u = new URL(req.url), p = u.pathname;
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     if (req.method === "POST" && p === "/novo") {
-      const b = await req.json().catch(() => null), sel = valida(b, true);
+      const b = await corpoJson(req), sel = valida(b, true);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
       // A origem só entra na contagem, nunca no link guardado.
       const origem = b && typeof b.origem === "string" && ID.test(b.origem) ? b.origem : "direto";
@@ -410,7 +417,7 @@ export default {
       return json({ id, token });
     }
     if (req.method === "POST" && p === "/sugerir") {
-      const b = await req.json().catch(() => null), metas = lista(b && b.metas, 10, (x) => texto(x, 120) || null);
+      const b = await corpoJson(req), metas = lista(b && b.metas, 10, (x) => texto(x, 120) || null);
       if (!metas) return json({ erro: "pedido inválido" }, 400);
       return json({ areas: await sugerir(metas, ctx) });
     }
@@ -425,7 +432,7 @@ export default {
     if (!salvo) return new Response("não encontrado", { status: 404 });
     if (req.method === "PUT" && !m[3]) {
       if (req.headers.get("Authorization") !== salvo.token) return json({ erro: "sem permissão" }, 403);
-      const sel = valida(await req.json().catch(() => null), false);
+      const sel = valida(await corpoJson(req), false);
       if (!sel) return json({ erro: "pedido inválido" }, 400);
       await grava(env, m[1], { ...salvo, ...sel, token: salvo.token }); // o que não veio fica como estava
       return json({ ok: true });
