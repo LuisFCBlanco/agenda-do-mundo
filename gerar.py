@@ -2804,7 +2804,7 @@ def pauta_da_semana(por_lugar, dias=8):
 SERIE_LUGAR = "sao-paulo"
 # Safra, preço e boletim valem por dias, mas ficam na data em que saíram, às vezes antes da janela do calendário.
 # Entram em "recentes", com essa data à vista, para ninguém contar um número antigo como se fosse do dia.
-RECENTES = ("campo", "agro", "economia")
+RECENTES = ("campo", "agro", "economia", "preco-casa", "trabalho-ar-livre")
 RECENTES_DIAS = 14
 SERIES = {"Culturas e tradições": "Tradições", "Céu, espaço e tempo": "Céu", "Natureza": "Natureza",
           "Ciência e tecnologia": "Ciência", "Economia e trabalho": "Trabalho e Safra", "Corpo e saúde": "Corpo",

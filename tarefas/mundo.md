@@ -4,6 +4,8 @@ Arquivo por região do mundo: `textos/<região>/regional.json`, para as sete reg
 
 Feriados oficiais de cada país já entram sozinhos (área Feriados, calculada). Esta tarefa cobre o que a biblioteca de feriados não sabe: a cultura viva de cada região e o que acontece no campo e na feira de lá.
 
+As sete regiões de uma vez não cabem no teto, então elas se revezam pelo número da semana (`date +%V`): **ímpar**, `oriente-medio`, `africa`, `asia` e `oceania`; **par**, `america-latina`, `america-do-norte` e `europa`. Como cada região volta a cada duas semanas, a janela aqui é de **16 dias**, e não os 8 do procedimento.
+
 Ordem de prioridade (se o teto chegar, pare aqui e deixe o resto para a semana seguinte):
 
 | ordem | área | quanto | o quê |

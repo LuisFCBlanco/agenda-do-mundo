@@ -58,7 +58,7 @@ def arquivos():
 def limite(escopo, nome, hoje):
     """O último texto do arquivo precisa ser desta data em diante."""
     if escopo not in BRASIL:
-        return hoje - timedelta(days=31)  # mundo: poucas datas, espalhadas pelo mês
+        return hoje - timedelta(days=14)  # mundo: cada região volta a cada duas semanas
     if nome == "atualidade":
         return hoje - timedelta(days=7)  # escrita às quartas, cobre poucos dias
     if nome == "regional":

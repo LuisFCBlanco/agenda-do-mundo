@@ -2233,6 +2233,36 @@
       "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
       "resumo": "O que está na época na cozinha, festivais de comida e a história dos pratos.",
       "alcance": "brasil"
+    },
+    {
+      "id": "metodo",
+      "nome": "Como se sabe: método e medida",
+      "grupo": "Ciência e tecnologia",
+      "escopo": "nacional",
+      "emoji": "📏",
+      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
+      "resumo": "Instrumento, medida e erro: como um número do dia foi obtido e quem o conferiu.",
+      "alcance": "mundo"
+    },
+    {
+      "id": "preco-casa",
+      "nome": "Preço na porta de casa",
+      "grupo": "Economia e trabalho",
+      "escopo": "nacional",
+      "emoji": "🏠",
+      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
+      "resumo": "Botijão, reajuste da luz e da água, passagem e entrega: o preço que chega na porta, com número e fonte.",
+      "alcance": "brasil"
+    },
+    {
+      "id": "trabalho-ar-livre",
+      "nome": "Corpo e trabalho ao ar livre",
+      "grupo": "Corpo e saúde",
+      "escopo": "nacional",
+      "emoji": "☀️",
+      "fonte": "texto do Claude com pesquisa na web, fonte em cada evento",
+      "resumo": "Calor, sol, sombra, água e pausa de quem trabalha na rua, com fato e fonte da semana.",
+      "alcance": "brasil"
     }
   ],
   "macros": {

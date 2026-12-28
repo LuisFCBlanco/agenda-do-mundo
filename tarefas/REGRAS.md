@@ -35,6 +35,11 @@ Cada fato aparece uma vez só para quem lê. Quando dois arquivos poderiam conta
 | Número da semana (dólar, bolsa, Focus, IPCA, boi, café) | `atualidade.json`, a partir de quarta | `nacional.json`, que só anuncia a data antes de o número sair |
 | Boletim Focus com os números de cada segunda | `gerar.py`, que já calcula | qualquer texto que só repita os números |
 | Evento de uma cidade com interesse nacional (São Silvestre, Copinha) | `nacional.json`, área `esporte` | `regional.json` |
+| Calor, chuva ou ar ruim que muda o trabalho na rua | `nacional.json`, área `trabalho-ar-livre` | área `saude` e `regional.json` |
+| Botijão, passagem, água, entrega e reajuste da distribuidora de luz | `nacional.json`, área `preco-casa` | áreas `agro`, `economia` e `energia` |
+| Bandeira tarifária, reservatório e carga | `nacional.json`, área `energia` | área `preco-casa` |
+| Diesel, frete e preço de alimento | área `agro` | área `preco-casa` |
+| Resultado ou prêmio científico | `culturas.json`, área do assunto | área `metodo`, que só conta como se mediu |
 | Festa de uma cidade ou região | `regional.json` | `nacional.json` e `culturas.json` |
 
 ## Cobertura
