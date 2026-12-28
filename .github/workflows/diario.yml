@@ -21,7 +21,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60   # a geração leva de 5 a 33 minutos, conforme as fontes respondem
     environment:
       name: github-pages
       url: ${{ steps.publicar.outputs.page_url || steps.publicar_de_novo.outputs.page_url }}
