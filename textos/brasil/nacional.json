@@ -221,13 +221,16 @@
  },
  {
   "area": "esporte",
-  "titulo": "101ª São Silvestre: largadas a partir das 7h25 na Avenida Paulista",
+  "titulo": "101ª São Silvestre: largadas a partir das 5h50 na Avenida Paulista",
   "data": "2026-12-31",
-  "hora": "07:25",
-  "duracao_min": 300,
-  "descricao": "Antes das oito da manhã do último dia do ano, a Paulista fecha para os 15 km da São Silvestre. A largada é entre as ruas Frei Caneca e Augusta, e a chegada, em frente ao prédio da Fundação Cásper Líbero, no número 900. O trecho mais duro é a subida da Brigadeiro Luís Antônio, depois do km 13. Os cadeirantes saem às 7h25, a elite feminina às 7h40, a masculina às 8h05 e o pelotão geral a partir das 8h08. O percurso fecha às 12h50, e as inscrições estão esgotadas. Por causa do calor em São Paulo, a organização marcou para segunda, 28, às 18h, o aviso sobre eventuais mudanças. TV Globo e TV Gazeta transmitem.",
+  "hora": "05:50",
+  "duracao_min": 275,
+  "descricao": "Antes das seis da manhã do último dia do ano, a Paulista fecha para os 15 km da São Silvestre. A largada é entre as ruas Frei Caneca e Augusta, e a chegada, em frente ao prédio da Fundação Cásper Líbero, no número 900. O trecho mais duro é a subida da Brigadeiro Luís Antônio, depois do km 13. Por causa do calor previsto em São Paulo, a organização antecipou as largadas em 28 de dezembro: cadeirantes às 5h50, elite feminina às 6h, masculina às 6h10 e pelotões gerais das 6h13 às 7h25. A chegada fecha às 10h25, e as inscrições estão esgotadas. TV Globo e TV Gazeta transmitem.",
   "confianca": "confirmar",
-  "fonte": "Gazeta Esportiva (data, percurso e organização), 14/10/2026; Portal Viu, 24/12/2026, e Revista Oeste, 23/12/2026 (horários); A Gazeta, 27/12/2026 (aviso sobre o calor)"
+  "fonte": "Gazeta Esportiva, 28/12/2026 (novos horários por causa do calor) e 14/10/2026 (data, percurso e organização); SpaceMoney, 28/12/2026 (transmissão)",
+  "links": [
+   "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-101-edicao-antecipa-largadas-calor-novos-horarios/"
+  ]
  },
  {
   "area": "historia",
