@@ -1,66 +1,6 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Colhereiro cor-de-rosa peneira a água rasa",
-  "data": "2026-12-22",
-  "hora": "17:00",
-  "duracao_min": 30,
-  "descricao": "No baixio de lagoa ou estuário, uma ave rosada anda balançando a cabeça de um lado para o outro, com um bico achatado de uns 20 cm em forma de colher. O colhereiro (Platalea ajaja) pesca pelo tato: a colher entreaberta varre a água e fecha no que encostar, seja camarão, peixinho ou inseto. O rosa vem dos carotenoides dessa comida. Faz migrações sazonais e cria em colônias nas árvores, junto de garças e biguás.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha colhereiro, https://www.wikiaves.com.br/wiki/colhereiro"
- },
- {
-  "area": "avifauna",
-  "titulo": "Quero-quero grita de dia e de noite no campo",
-  "data": "2026-12-23",
-  "hora": "05:45",
-  "duracao_min": 30,
-  "descricao": "O \"tero-tero\" vem de cima do pasto antes de a pessoa chegar perto, e vem de dia e de noite. O quero-quero (Vanellus chilensis) é o alarme dos campos e banhados do Sul: grita quando há intruso. Tem uns 37 cm, pesa cerca de 277 g e leva um esporão ósseo de cerca de 1 cm na dobra da asa, usado contra rivais. A ficha põe a reprodução na primavera. O ninho é uma cavidade no chão, com 3 a 4 ovos manchados que somem no terreno, e os filhotes saem andando quase logo ao nascer. Se alguém se aproxima do ninho, a ave finge estar ferida para levar a pessoa embora.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha quero-quero, https://www.wikiaves.com.br/wiki/quero-quero"
- },
- {
-  "area": "avifauna",
-  "titulo": "Caturrita carrega um condomínio de gravetos",
-  "data": "2026-12-24",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Um montão de gravetos no alto da árvore ou do poste, e um bando verde e cinza gritando em volta: é o ninho da caturrita (Myiopsitta monachus), comum no Sul do Brasil, do campo às cidades. Ela é a única do grupo dos papagaios que constrói o próprio ninho, cilíndrico e fechado, e vários casais podem juntar tudo num ninho comunitário de até 1 metro de diâmetro e 200 kg. A ficha dá a reprodução de julho a dezembro, então a temporada fecha agora. A postura chega a 11 ovos. A ave não migra e mede de 28 a 33 cm.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha caturrita, https://www.wikiaves.com.br/wiki/caturrita"
- },
- {
-  "area": "avifauna",
-  "titulo": "Ema macho choca ovos de várias fêmeas",
-  "data": "2026-12-25",
-  "hora": "07:00",
-  "duracao_min": 30,
-  "descricao": "Uma ave cinza, alta como uma pessoa, parada no campo aberto, pode estar guardando um ninho raso com dezenas de ovos embaixo de si. A ema (Rhea americana) é a maior e mais pesada ave do Brasil, de 134 a 170 cm de altura e macho de até 34,4 kg. Quem faz o ninho, choca e cria os filhotes é o macho. Várias fêmeas põem no mesmo ninho, 20 a 30 ovos no total, de cerca de 605 g cada um. A incubação dura de 27 a 41 dias, e o macho vira os ovos a cada 24 horas. A reprodução vai de agosto a janeiro. No Pampa gaúcho a coisa é rara: a ficha diz que a subespécie do Sul está praticamente extinta no Rio Grande do Sul e a classifica como Quase Ameaçada.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha ema, https://www.wikiaves.com.br/wiki/ema"
- },
- {
-  "area": "avifauna",
-  "titulo": "Sabiá-do-campo canta imitando meia dúzia de aves",
-  "data": "2026-12-26",
-  "hora": "06:15",
-  "duracao_min": 30,
-  "descricao": "Do alto de um poste ou de um arbusto no campo, um pássaro cinza de sobrancelha branca emenda o canto de outras aves, até seis espécies diferentes. É o sabiá-do-campo (Mimus saturninus), que mede de 23,5 a 26 cm e vive em campos, parques e terrenos baldios do Sul do Brasil. A ficha liga as imitações à época de reprodução, de julho a dezembro. O ninho é uma tigela rasa de gravetos, grama e algodão, com 3 a 4 ovos verde-azulados. Os ovos eclodem em 12 ou 14 dias e os filhotes saem do ninho com 11 a 14 dias. No sul da distribuição ele vive em casais, e não em bando.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha sabiá-do-campo, https://www.wikiaves.com.br/wiki/sabia-do-campo"
- },
- {
-  "area": "avifauna",
-  "titulo": "Pica-pau-do-campo anda no chão atrás de formiga",
-  "data": "2026-12-27",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Uma ave de peito amarelo anda de cabeça baixa no chão do campo, e só quando levanta voo aparece o branco da rabadilha. É o pica-pau-do-campo (Colaptes campestris), que come sobretudo formiga e cupim e vive em casais. No Sul, de Santa Catarina central ao Rio Grande do Sul, ocorre a subespécie de garganta branca. Mede 32 cm, e o macho tem duas faixas vermelhas de cada lado da cabeça. Faz o ninho em cavidade de árvore, cupinzeiro ou barranco, de preferência na face inclinada. São 4 a 5 ovos brancos, chocados pelo casal, e os filhotes comem bolas de insetos e larvas de cupim que os pais regurgitam. A voz forte e o tamborilar marcam território e estão ligados à época de reprodução.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha pica-pau-do-campo, https://www.wikiaves.com.br/wiki/pica-pau-do-campo"
- },
- {
-  "area": "avifauna",
   "titulo": "João-de-barro canta em dueto ao lado da casa de barro",
   "data": "2026-12-28",
   "hora": "07:30",
@@ -80,64 +20,74 @@
   "fonte": "WikiAves, ficha tesourinha, https://www.wikiaves.com.br/wiki/tesourinha"
  },
  {
-  "area": "botanica",
-  "titulo": "Canafístula amarela começa o espetáculo de verão",
-  "data": "2026-12-22",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Tachã grita o próprio nome no banhado gaúcho",
+  "data": "2026-12-30",
+  "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "Panículas amarelas em pé, no alto de uma árvore de borda de mata ou pasto, são a canafístula (Peltophorum dubium). No Rio Grande do Sul e no Paraná a florada vai de dezembro a março, mais tarde que em São Paulo, onde começa na primavera: com inverno mais longo, a árvore espera o calor firmar. Abelhas e insetos pequenos são os visitantes principais.",
+  "descricao": "Um grito alto, que soa como \"tachã\", atravessa o banhado logo cedo, às vezes dos dois do casal juntos, o macho mais grave e a fêmea mais estridente. A tachã (Chauna torquata) é de brejo e banhado do Sul, passa a noite em pé na água rasa e come folhas de planta aquática, além de insetos e moluscos. O casal é monogâmico e territorialista, faz o ninho de folhas emaranhadas sobre arbusto, sempre acima da água, e põe de 2 a 7 ovos, chocados por cerca de 45 dias. Os filhotes saem do ninho quase de imediato e os pais cuidam deles por 3 a 4 meses.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. (2003) Espécies Arbóreas Brasileiras, vol. 1, Embrapa, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139719/1/Especies-Arboreas-Brasileiras-vol-1-Canafistula.pdf"
+  "fonte": "WikiAves, verbete tachã (Chauna torquata). Som: https://xeno-canto.org/species/Chauna-torquata (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Butiá-da-serra abre flor amarela entre os pinheiros",
-  "data": "2026-12-23",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Curicaca grita em bando no campo e extrai larva da terra fofa",
+  "data": "2026-12-31",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Uma palmeira de flores amarelas aparece no meio da floresta com araucária e dos campos de altitude. É o butiá-da-serra (Butia eriospatha), que em Santa Catarina floresce de novembro a dezembro e no Paraná de novembro a janeiro. Quem faz o trabalho de polinização são abelhas e pequenos insetos. Depois vêm os frutos, redondos e doces, de uns 2 cm, que amadurecem em janeiro e fevereiro em Santa Catarina e a fauna silvestre aprecia muito. No Paraná, na floresta com araucária, ela é rara e aparece como relicto de campos antigos.",
+  "descricao": "Gritos fortes e ásperos, que dão nome à ave, vêm de um grupo de curicacas (Theristicus caudatus) andando devagar no campo seco ou alagado do Pampa. O bico longo e curvo serve para enfiar na terra fofa e puxar larvas de besouro, e ela também pega centopeia, aranha, lagartixa, rato e caramujo, de dia e ao pôr do sol. Os ninhos de graveto ficam em árvores ou grandes rochas do campo e formam colônias numerosas na época de criar. A ficha da espécie não diz em que mês isso acontece.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, Embrapa, vol. 5, Butiá-da-serra, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140461/1/Especies-Arboreas-Brasileiras-vol-5-Butia-da-Serra.pdf"
+  "fonte": "WikiAves, verbete curicaca (Theristicus caudatus). Som: https://xeno-canto.org/species/Theristicus-caudatus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Sete-capotes enche de frutos verdes a mata do Sul",
-  "data": "2026-12-24",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Maçarico-de-papo-vermelho descansa na Lagoa do Peixe",
+  "data": "2027-01-01",
+  "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Bagas verdes de 3 a 5 cm, que amolecem ao amadurecer, aparecem nos sete-capotes (Campomanesia guazumifolia) da Mata Atlântica gaúcha e paranaense. Segundo a fonte, a floração aqui foi antes, de setembro a novembro no Paraná e de outubro a novembro no Rio Grande do Sul, com flores brancas grandes e muitos estames visitadas por abelhas. A frutificação segue de dezembro a maio. Das sementes se encarregam aves, como sanhaços, tiribas-de-testa-vermelha e charões, e pequenos mamíferos.",
+  "descricao": "Bandos de maçaricos de papo avermelhado esparramam-se pelo baixio de lama e areia da costa gaúcha, e uma das paradas mais importantes é a Lagoa do Peixe (RS). É o maçarico-de-papo-vermelho (Calidris canutus), subespécie rufa, que cria no baixo Ártico canadense e passa o inverno do hemisfério norte no sul da América do Sul. Fora da época de criar ele come sobretudo moluscos, mas também pequenos crustáceos, anelídeos e insetos. A espécie faz viagens enormes entre os hemisférios com poucas paradas, e no verão daqui o litoral do Sul é sua casa.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, Embrapa, vol. 3, Sete-capotes, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136658/1/Especies-Arboreas-Brasileiras-vol-3-Sete-capotes.pdf"
+  "fonte": "WikiAves, verbete maçarico-de-papo-vermelho (Calidris canutus). Som: https://xeno-canto.org/species/Calidris-canutus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Sabiá semeia a erva-mate na floresta com araucária",
-  "data": "2026-12-25",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Papagaio-charão voltou da serra catarinense para a mata de araucária",
+  "data": "2027-01-02",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Frutinhos roxos e brilhantes, de 4 a 6 mm, pendem em cachinhos na erva-mate (Ilex paraguariensis), árvore típica da floresta com araucária. No Rio Grande do Sul eles amadurecem de dezembro a abril, e a dispersão é de aves, sobretudo os sabiás. Cada pé é macho ou fêmea, e só o feminino dá fruto. A floração, de flores pequenas e brancas, é de setembro a outubro no Rio Grande do Sul e vai até dezembro em Santa Catarina, com moscas e vespas como transportadores do pólen.",
+  "descricao": "Bandos barulhentos de papagaio-charão (Amazona pretrei) cruzam o céu sobre a floresta com araucária do Sul, voltando para as terras gaúchas depois da temporada em Santa Catarina. Segundo o PAN Papagaios do ICMBio, entre abril e julho toda a população conhecida se desloca para Urupema, Painel e Urubici, áreas altas com araucária, e agora, em dezembro, já está fora dessa janela. A espécie vive principalmente em florestas com araucária, e as principais áreas de alimentação e reprodução ficam em propriedades particulares. A estimativa populacional do documento é de 19.872 indivíduos, com dados de 2019 de Nêmora Prestes e Jaime Martinez.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, Embrapa, vol. 1, Erva-mate, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf"
+  "fonte": "ICMBio/CEMAVE, PAN Papagaios, 2º ciclo, sumário (Brasília, maio de 2020). Som: https://xeno-canto.org/species/Amazona-pretrei (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Tarumã carrega frutos quase pretos",
-  "data": "2026-12-26",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Gralha-azul, o azul do Paraná, já saiu do ninho de araucária",
+  "data": "2027-01-03",
+  "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Frutos adocicados, de roxo tão escuro que parece preto, começam a aparecer nos galhos da tarumã (Vitex megapotamica). No Rio Grande do Sul a frutificação vai de dezembro a fevereiro, logo depois da florada de setembro a novembro, de flores lilás a roxas, perfumadas, visitadas sobretudo por abelhas. As sementes saem pelas aves, que comem o fruto, e a fonte lista ainda a água e os peixes como vias de dispersão.",
+  "descricao": "Um azul forte voa de araucária em araucária no Paraná e em Santa Catarina: é a gralha-azul (Cyanocorax caeruleus), que no outono e inverno vive quase só de sementes da própria araucária, o pinhão. O ninho acompanhado num estudo ficou a 18 m de altura numa araucária jovem, com incubação de cerca de 16 dias começando em 6 de outubro, e havia três aves cuidando, o que sugere criação cooperativa. Os autores seguiram territórios de setembro a novembro de 2009 e 2010, então dezembro já vem depois dessa fase de ninho. Num dos locais, o território estimado foi de 38 ha.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, Embrapa, vol. 2, Tarumã, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140777/1/Especies-Arboreas-Brasileiras-vol-2-Taruma.pdf"
+  "fonte": "Boesing, A. L. e Anjos, L. dos (2012), Bird Conservation International 22: 205 a 212. Som: https://xeno-canto.org/species/Cyanocorax-caeruleus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Jerivá solta cachos de um metro e pouco",
-  "data": "2026-12-27",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Tucano-de-bico-verde balança a cauda na copa da Mata Atlântica",
+  "data": "2027-01-04",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "No alto do jerivá (Syagrus romanzoffiana) pendem inflorescências de 1 a 1,5 m, entre as folhas. A palmeira floresce com mais intensidade de setembro a março no Rio Grande do Sul e de dezembro a abril no Paraná, polinizada por abelhas de várias espécies. As flores são separadas em machos e fêmeas na mesma planta. Os frutos amarelo-alaranjados, de 3 a 5 cm, são dispersos por animais: aves, lagarto-teiú, caxinguelê, bugio e até anta. Cresce na Mata Atlântica e também nos campos do Pampa gaúcho.",
+  "descricao": "Sons secos como \"äk\" e \"rrät\" descem da copa alta da Mata Atlântica, e quem olha vê o tucano-de-bico-verde (Ramphastos dicolorus) sacudindo a cauda com a cabeça erguida. Esse balanço faz parte da corte: o macho traz alimento para a fêmea e se exibe. Ele ocorre no Sul e Sudeste, do litoral às florestas de planalto, e até em bairro arborizado de cidade. Come palmito juçara, embaúba, pitanga, artrópodes e pequenos vertebrados, e muitas vezes ovos e filhotes de ninho alheio. O ninho é em oco de árvore, que o macho amplia se precisar, com 2 a 4 ovos incubados por 18 dias.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, Embrapa, vol. 2, Jerivá, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140835/1/Especies-Arboreas-Brasileiras-vol-2-Jeriva.pdf"
+  "fonte": "WikiAves, verbete tucano-de-bico-verde (Ramphastos dicolorus). Som: https://xeno-canto.org/species/Ramphastos-dicolorus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Gralha-picaça imita outras aves e rouba pinhão da pinha",
+  "data": "2027-01-05",
+  "hora": "08:30",
+  "duracao_min": 30,
+  "descricao": "Um falatório tagarela na mata, com imitação de outras aves e até de mamíferos, entrega o bando de gralha-picaça (Cyanocorax chrysops). Fora da época de reprodução ela anda em grupos de 10 a 20, e na hora de criar o bando se desfaz em casais, que fazem o ninho em árvore alta e espinhosa, com 6 a 7 ovos azul-celeste desenhados de branco. Come insetos, frutos e às vezes ovos de outras aves, e na região da araucária tira pinhão direto da pinha. Também desce em comedouro de quintal que ofereça semente ou quirera.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, verbete gralha-picaça (Cyanocorax chrysops). Som: https://xeno-canto.org/species/Cyanocorax-chrysops (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
   "area": "botanica",
@@ -160,63 +110,163 @@
   "fonte": "Welter, S.C. (2013) Catálogo científico de espécies arbóreas do Parque Municipal de Feliz (RS), https://www.feliz.rs.gov.br/web/imgs/arquivos/catalogo-cientifico-214-mb.pdf"
  },
  {
-  "area": "entomologia",
-  "titulo": "Besourinho preto trabalha no esterco do Pampa",
-  "data": "2026-12-22",
-  "hora": "16:00",
-  "duracao_min": 30,
-  "descricao": "Vire uma placa de esterco seco no campo e aparecem pontinhos pretos cavoucando: Ataenius picinus, um rola-bosta miúdo que nem rola bola, come ali mesmo. Numa reserva do Pampa gaúcho, 78% dos indivíduos dessa espécie foram capturados no verão. Picando e enterrando o esterco, eles devolvem nutrientes ao pasto e tiram criadouro de mosca.",
-  "confianca": "sazonal",
-  "fonte": "Costa Silva, V. e outros (2014), Biotemas 27(4), https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2014v27n4p63/28019/119883"
- },
- {
-  "area": "entomologia",
-  "titulo": "Cigarra das dunas sai da areia do litoral gaúcho",
-  "data": "2026-12-23",
+  "area": "botanica",
+  "titulo": "Pitanga madura no Sul e a semente cai perto ou vai na barriga de bicho",
+  "data": "2026-12-30",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Entre as touceiras de capim das dunas ao sul do Cassino, no litoral do Rio Grande do Sul, aparece uma cigarra pequena, a Proarna gianucai. O corpo mede em média 19,6 mm (oito machos medidos). Os adultos ficam ativos de dezembro a março. Antes disso, as ninfas passam o ano inteiro enterradas, entre 20 cm e 1 m de profundidade, presas às raízes da gramínea Panicum racemosum. Quem vê a cigarra no verão está vendo o fim de uma vida quase toda subterrânea.",
+  "descricao": "A pitangueira está dando fruto no Sul agora: em Santa Catarina o fruto maduro vai de outubro a fevereiro, e no Rio Grande do Sul, de janeiro a fevereiro. A florada, de agosto a dezembro em Santa Catarina, foi visitada essencialmente por abelhas, em especial a abelha-europeia. A semente, de 0,5 cm a 0,6 cm, cai por gravidade ou é levada por algumas aves e mamíferos. A espécie aparece da mata atlântica, incluindo restinga e mata de araucária, até os campos do Pampa gaúcho.",
   "confianca": "sazonal",
-  "fonte": "Sanborn, A.F. (2008) New records of Brazilian cicadas including the description of a new species, Neotropical Entomology 37(6), https://www.scielo.br/j/ne/a/dHVc3kbydYFLSyZkhFV6tSF/?lang=en"
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 2, ficha de pitangueira (Eugenia uniflora). Embrapa Florestas, 2006"
  },
  {
-  "area": "entomologia",
-  "titulo": "Libélula pousa na ponta do capim no Pampa",
-  "data": "2026-12-24",
-  "hora": "11:00",
-  "duracao_min": 30,
-  "descricao": "Num dia de sol, a libélula pousa na ponta de uma haste à beira do açude e sai disparada atrás de outra. No Pampa gaúcho, o verão é a época dela: na pesquisa de Renner e colegas, a Idiataphe longipes era comum sobretudo de dezembro a fevereiro. Foram 82 espécies de libélulas e donzelinhas contadas no sul do Rio Grande do Sul (Alegrete, Manoel Viana, Santana da Boa Vista e São Francisco de Assis). Várias dependem de vegetação de margem preservada e de água limpa, e por isso os autores as tratam como bioindicadores: onde elas estão, o ambiente aquático está inteiro.",
-  "confianca": "sazonal",
-  "fonte": "Renner, S., Périco, E., Ely, G.J. e Sahlén, G. (2017) A preliminary dragonfly (Odonata) species list from the Pampa biome in Rio Grande do Sul, Biota Neotropica 17(4), https://www.scielo.br/j/bn/a/wzpNP9JGhg5TDXmPHtjkJrB/"
- },
- {
-  "area": "entomologia",
-  "titulo": "Mariposa Rothschildia voa grande no verão gaúcho",
-  "data": "2026-12-25",
+  "area": "botanica",
+  "titulo": "Uvaia amadurece na zona dos pinhais e dá cinco quilos por árvore",
+  "data": "2026-12-31",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma mariposa de asas largas, com a manchinha transparente em cada asa, pode bater na lâmpada de uma casa gaúcha. Em dezembro, os registros do Rio Grande do Sul incluem Rothschildia aurota speculifera e R. jacobaeae, esta com adultos o ano todo. A asa anterior do macho da primeira mede em média 74 mm (29 machos medidos). Elas aparecem em lugares que vão de Pelotas a São Francisco de Paula. As lagartas comem folhas de muitas plantas, o que as põe na base da cadeia alimentar da mata. A R. jacobaeae às vezes ataca mamona.",
+  "descricao": "Na zona dos pinhais, a uvaieira está com fruto e flor ao mesmo tempo: no Rio Grande do Sul a floração vai de setembro a fevereiro e o fruto amadurece de outubro a fevereiro. O fruto mede de 2 cm a 4 cm de diâmetro, com 1 a 4 sementes, e uma árvore rende cerca de 5 kg por ano. As flores são visitadas essencialmente por abelhas, como a europeia e a mamangava Bombus morio. A semente cai por gravidade ou é levada por aves e mamíferos, inclusive macacos.",
   "confianca": "sazonal",
-  "fonte": "Nunes, F.G. (2006) Saturniidae (Lepidoptera) do Rio Grande do Sul, dissertação, PUCRS, https://tede2.pucrs.br/tede2/bitstream/tede/150/1/385076.pdf"
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 4, ficha de uvaieira (Eugenia pyriformis). Embrapa Florestas, 2010"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Corticeira-do-banhado dá vagem no alagado e só 6% das flores viram semente",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na beira de rio e banhado gaúcho a corticeira-do-banhado (Erythrina crista-galli) está passando da flor para a vagem. No Rio Grande do Sul ela floresce de setembro a dezembro e o fruto amadurece de dezembro a abril. Quem poliniza são abelhas, insetos pequenos e beija-flores. Em populações bem conservadas, apenas 6% das flores desenvolvem sementes. A semente cai por gravidade ou viaja pela água, e a árvore ocorre em campos do Pampa, restinga e mata ribeirinha.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 2, ficha de corticeira-do-banhado. Embrapa Florestas, 2006"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Açoita-cavalo abre flor em janeiro e as abelhas são as visitas",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Rio Grande do Sul, janeiro é quando o açoita-cavalo (Luehea divaricata) começa a florir, e a florada vai até março; no Paraná ela vai de dezembro a abril. As flores são visitadas principalmente por abelhas, com destaque para Apis mellifera, e esporadicamente por beija-flores. O fruto só amadurece de maio a julho, e a semente é levada pelo vento. A árvore chega a 30 m de altura na idade adulta e é comum na floresta estacional gaúcha e na mata com araucária; são de 200 mil a 303.951 sementes por quilo.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 1, ficha de açoita-cavalo. Embrapa Florestas, 2003"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Capororoca alimenta mais de 35 espécies de aves na mata de araucária",
+  "data": "2027-01-03",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na floresta com araucária do Sul, a capororoca (Myrsine ferruginea) tem fruto maduro de outubro a março no Paraná, e por isso ainda dá comida para a passarinhada neste começo de janeiro. A ficha da Embrapa registra mais de 35 espécies de aves comendo o fruto, entre elas o sabiá (Turdus albicollis) e o jacu (Penelope pileata), e o macaco-bugio também aparece. A florada, de julho a outubro no Rio Grande do Sul, é polinizada principalmente pelo vento. São de 49.500 a 74 mil sementes por quilo.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 1, ficha de capororoca (Myrsine ferruginea). Embrapa Florestas, 2003"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Murta floresce em dezembro e janeiro nos campos e na restinga gaúcha",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A murta (Blepharocalyx salicifolius) está em flor no Rio Grande do Sul de dezembro a janeiro, e no Paraná o fruto maduro aparece de dezembro a maio. A flor é visitada essencialmente por abelhas e insetos pequenos. O fruto é minúsculo, de 5 mm a 6 mm, e quem dispersa são principalmente as aves e o lagarto-teiú. No Sul ela aparece em campo do Pampa gaúcho, restinga, mata de araucária e beira de rio.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 2, ficha de murta (Blepharocalyx salicifolius). Embrapa Florestas, 2006"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Corticeira solta vagem de 20 cm na mata gaúcha e o vento leva a semente",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "A corticeira (Erythrina falcata) está com fruto no Sul: no Rio Grande do Sul o fruto amadurece de novembro a fevereiro e no Paraná, de dezembro a janeiro. A vagem mede de 10 cm a 20 cm de comprimento, com sementes de 1 cm a 1,5 cm, e é o vento que leva a semente embora. O beija-flor é quem poliniza a flor vermelha a alaranjada, que no Rio Grande do Sul abre de outubro a novembro. A árvore vive na floresta com araucária e na estacional decidual, perto de cursos d'água.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 1, ficha de corticeira (Erythrina falcata). Embrapa Florestas, 2003"
  },
  {
   "area": "entomologia",
-  "titulo": "Mandaçaia voa entre as árvores nativas de Canoas",
-  "data": "2026-12-26",
+  "titulo": "Morpho epistrophus domina a armadilha de fruta no litoral catarinense",
+  "data": "2026-12-28",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma abelha preta, sem ferrão, entra e sai do pequeno cano de cera na caixa do meliponário. A mandaçaia (Melipona quadrifasciata quadrifasciata) trabalha também em dezembro: há amostras de mel de Canoas e Cachoeirinha, na região metropolitana de Porto Alegre, colhidas nesse mês em 2019. Na análise de 46 amostras de mel, cerca de 85,3% dos grãos de pólen vinham de plantas nativas, e das 34 plantas identificadas 22 eram árvores. Ou seja, ela carrega pólen de árvore da mata de uma flor a outra, e os autores sugerem manter essas árvores perto dos meliponários para a colônia sobreviver o ano todo.",
+  "descricao": "Das 331 borboletas frugívoras de 20 espécies pegas em armadilhas com isca no Parque Estadual da Serra do Tabuleiro (SC), 246 eram Morpho epistrophus. As coletas foram seis campanhas entre novembro de 2009 e agosto de 2010, na Mata Atlântica de encosta, com armadilhas de 10 dias cada. Essas borboletas vivem de fruta caída e fermentada, por isso a armadilha de banana funciona. Onze das espécies eram novas na lista de Mata Atlântica de Santa Catarina.",
   "confianca": "sazonal",
-  "fonte": "Radaeski, J.N., Sattler, A. e Bauermann, S.G. (2022) Análise polínica do mel de mandaçaia no Rio Grande do Sul, Acta Biológica Catarinense, https://periodicos.univille.br/ABC/article/download/1673/1487/3698"
+  "fonte": "Corso & Hernández (2012). Borboletas frugívoras da Mata Atlântica no Parque Estadual da Serra do Tabuleiro, SC. Revista Biotemas 25(4). https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2012v25n4p139/23254/88856 ; hábito de comer fruta fermentada: Pedrotti et al. (2011), Biota Neotropica 11(1)."
  },
  {
   "area": "entomologia",
-  "titulo": "Quenquém corta folha e para na hora do calor",
-  "data": "2026-12-27",
+  "titulo": "Mamangava peluda do campo gaúcho: só quatro espécies nativas",
+  "data": "2026-12-29",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma fila fina de pedacinhos de folha anda sobre o chão do campo, cada um carregado por uma formiga marrom: é a quenquém, do gênero Acromyrmex. Ela corta as folhas para alimentar o fungo que cria dentro do ninho. No Sul e no Sudeste está a maior diversidade de quenquéns do Brasil. Na Zona Sul do Rio Grande do Sul, no verão, as espécies mais abundantes forrageavam de dia e paravam só nas horas mais quentes. Em janeiro (fotofase de mais de 15 horas, uns 23 °C), a pesquisa coletou 42% das amostras do levantamento. Abaixo de 10 a 11 °C ou com umidade relativa menor que 40%, elas não saem para forragear.",
+  "descricao": "A abelha grande e peluda que zune no campo do Rio Grande do Sul é uma mamangava do gênero Bombus, e o estado só tem quatro espécies nativas: B. pauloensis, B. morio, B. bellicosus e B. brasiliensis. Em 425 registros de museu, entre 1989 e 2009 e em 21 municípios, B. pauloensis aparece 203 vezes e B. morio 141, contra 72 de B. bellicosus e 9 de B. brasiliensis. Os pesquisadores se preocupam com a possível invasão da Bombus terrestris, usada em estufa, que poderia competir com elas. Abelha em geral poliniza planta nativa, então perder mamangava é perder visitante de flor do campo.",
   "confianca": "sazonal",
-  "fonte": "Gusmão, L.G. e Loeck, A.E. (1999) Distribuição geográfica de formigas cortadeiras do gênero Acromyrmex na Zona Sul do RS, Revista Brasileira de Agrociência 5(1), https://periodicos.ufpel.edu.br/index.php/CAST/article/view/246/238; limite de temperatura e umidade em Nickele (2013), citado em Embrapa, Comunicado Técnico 354 (W. Reis Filho), https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1023168/1/CT354WilsonReis.pdf"
+  "fonte": "Guidi, Oliveira & Blochtein (2011). Distribuição geográfica de abelhas do gênero Bombus no Rio Grande do Sul. Resumo, XII Salão de Iniciação Científica da PUCRS. https://meriva.pucrs.br/dspace/bitstream/10923/22665/2/Distribuio_geogrfica_de_abelhas_do_gnero_Bombus_no_Rio_Grande_do_Sul_Brasil_uma_viso_para_o_futuro.pdf ; função de polinização: Liebl, Dec & Mouga (2019), Acta Biológica Catarinense 6(1)."
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Grilos da planície costeira gaúcha têm 19 cantos catalogados",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "À noite, na planície costeira do Rio Grande do Sul, de Pelotas a São Lourenço do Sul, o que parece um coro só é feito por dezenas de grilos diferentes. Dois pesquisadores da UFPel gravaram o canto de 19 espécies de 2004 a 2019, e o catálogo traz a frequência dominante e o número de pulsos de cada uma, que funcionam como assinatura. Isso deixa identificar a espécie de ouvido ou por gravação, sem capturar o bicho.",
+  "confianca": "sazonal",
+  "fonte": "Demari & Zefa. A catalog of calling songs of cricket species (Orthoptera: Grylloidea) from the coastal plain of Rio Grande do Sul. Anais do SIEPE, UFPel (2020). https://anais-siiepe.ufpel.edu.br/2020/CB_01734.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Vespa visita flor de Eryngium no Pampa de Canguçu",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em Canguçu, na Serra do Sudeste gaúcha, uma flor de Eryngium horridum no campo está coberta de vespas. Coletando em novembro e dezembro de 2009 e 2010, os pesquisadores registraram 1.457 visitas de vespas a ela, e na outra espécie, Eryngium eburneum (fevereiro e março), foram 1.077. No total foram 2.534 vespas de 18 espécies, e a Polybia scutellaris, com cerca de 60%, foi a mais comum. A conclusão é que o Eryngium é fonte importante de néctar para as vespas do Pampa, e cada uma das duas plantas atrai um grupo diferente de visitantes.",
+  "confianca": "sazonal",
+  "fonte": "Luz, Abeijon & Garcia (2014). Vespas visitantes florais de duas espécies de Eryngium (Apiaceae) no bioma Pampa. Revista de Ciências Ambientais (Canoas) 8(1): 49-55. https://revistas.unilasalle.edu.br/index.php/Rbca/article/view/1461/1133"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Borboletas de Prepona a Satyrinae comem fruta fermentada na mata com araucária",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Numa mata com araucária em São Francisco de Paula, no nordeste gaúcho, armadilhas de banana fermentada com caldo de cana pegaram 30 espécies de borboletas frugívoras em um ano de coleta mensal. Dessas, 19 são da subfamília Satyrinae, seis Charaxinae e cinco Biblidinae, e três eram registros novos para esse tipo de floresta no estado, entre elas Prepona pylene. A trilha aberta à beira do lago teve 27 espécies e a da mata, 18. Como essas borboletas se alimentam de fruta caída e fermentada e acompanham a riqueza de árvores, elas servem de termômetro do estado da floresta.",
+  "confianca": "sazonal",
+  "fonte": "Pedrotti, Barros, Romanowski & Iserhard (2011). Borboletas frugívoras ocorrentes em um fragmento de Floresta Ombrófila Mista no RS. Biota Neotropica 11(1). https://www.redalyc.org/pdf/1991/199119839033.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Abelhas da mata de Mafra: 1.304 visitaram 48 plantas",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nos pés de Asteraceae de uma mata com araucária em Mafra, no planalto norte catarinense, as abelhas chegam de todo tamanho. Em dois locais, entre setembro de 2016 e agosto de 2017, coletaram 1.304 abelhas de 56 táxons, que visitaram 48 espécies de plantas de 16 famílias, e as Asteraceae responderam por 41,7% dos táxons visitados. A abelha-europeia Apis mellifera foi 36,34% do total. Uma das áreas tinha sido queimada no início de 2016, e a diversidade e a abundância ficaram menores que em estudos próximos, o que os autores ligam a fogo, monocultura e agrotóxico.",
+  "confianca": "sazonal",
+  "fonte": "Liebl, Dec & Mouga (2019). Diversidade de abelhas (Hymenoptera: Apoidea) em mata de araucária em Santa Catarina. Acta Biológica Catarinense 6(1): 20-37. https://periodicos.univille.br/ABC/article/download/206/173/394"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Abelha sem ferrão Scaptotrigona depilis lidera na mata de Foz do Iguaçu",
+  "data": "2027-01-03",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Refúgio Biológico Bela Vista, em Foz do Iguaçu, no oeste do Paraná, quem procura abelhas nativas sem ferrão encontra 8 espécies de 7 gêneros em Mata Atlântica do Alto Paraná. Em 17 meses de inventário foram 442 exemplares, e a Scaptotrigona depilis foi a mais comum, com 31,4%. A área incluiu uma floresta em restauração de 30 anos, e o trabalho aponta o potencial das espécies para a criação de meliponíneos e para a conservação. Como abelha em geral poliniza planta nativa, o levantamento mostra quais dessas polinizadoras a floresta está conseguindo manter.",
+  "confianca": "sazonal",
+  "fonte": "Schuhli, Agostini, Ojeda & Zanella (2025). Stingless bees (Hymenoptera: Meliponini) of the Bela Vista Biological Refuge, Foz do Iguaçu, PR. Pesquisa Florestal Brasileira 45. https://www.alice.cnptia.embrapa.br/alice/handle/doc/1177801 ; polinização por abelhas: Liebl, Dec & Mouga (2019)."
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Satyrinae lota a restinga de Capão do Leão",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "De 2.059 borboletas frugívoras capturadas em armadilhas em fragmentos de restinga em Capão do Leão, no litoral sul gaúcho, 1.584 eram Satyrinae. A coleta foi mensal, de dezembro de 2014 a fevereiro de 2019, e deu 32 espécies; na mata semidecídua de Morro Redondo e Canguçu, de novembro de 2022 a março de 2023, foram 753 borboletas e também 32 espécies. As lagartas comem muita planta diferente e viram comida para vários predadores, então essas borboletas ajudam a passar energia pela teia alimentar. Como reagem à mudança do ambiente, também servem de indicador da qualidade do habitat.",
+  "confianca": "sazonal",
+  "fonte": "Roloff, Oliveira, Santos, Freitas & Iserhard. A preliminary study of fruit-feeding butterfly diversity in seasonal semideciduous forest and restinga forest in southern Brazil. Anais do SIEPE, UFPel (2023). https://anais-siiepe.ufpel.edu.br/2023/CB_06286.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Pampa tem 30 espécies de vespas sociais, 15 só de Polistes",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O marimbondo que faz ninho de papel no beiral do interior gaúcho tem muitos parentes: o bioma Pampa, no Brasil, na Argentina e no Uruguai, tem 30 espécies de vespas sociais. Quinze são do gênero Polistes, oito de Polybia, quatro de Mischocyttarus e uma de cada de Agelaia, Brachygastra e Protonectarina. Os autores examinaram material do centro-sul do Rio Grande do Sul e de museus de vários países. Em Canguçu, essas vespas também aparecem em flor de Eryngium atrás de néctar, o que as põe na lista de visitantes de flor do campo.",
+  "confianca": "sazonal",
+  "fonte": "Somavilla & Köhler (2017). Social wasps (Polistinae) from Pampa Biome. EntomoBrasilis 10(2): 139-142. https://www.entomobrasilis.org/index.php/ebras/article/view/ebrasilis.v10i2.689 ; néctar: Luz, Abeijon & Garcia (2014)."
  }
 ]

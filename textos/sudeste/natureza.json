@@ -1,66 +1,6 @@
 [
  {
   "area": "avifauna",
-  "titulo": "Tico-tico-rei ergue o topete vermelho no cafezal",
-  "data": "2026-12-22",
-  "hora": "06:30",
-  "duracao_min": 30,
-  "descricao": "Na borda do cafezal, do pomar ou do cerrado, um passarinho cor de vinho abre por um instante um topete vermelho vivo. O tico-tico-rei (Coryphospingus cucullatus) está em plena temporada: em 16 ninhos acompanhados no Sudeste, a reprodução foi de outubro a fevereiro, com 2 ou 3 ovos, cerca de 11 dias de choco e outros 12 até os filhotes deixarem o ninho. A vida é apertada: só 28% dos ninhos deram certo nesse estudo.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha tico-tico-rei, https://www.wikiaves.com.br/wiki/tico-tico-rei; dados de ninho: Zima e Francisco (2016), citados na ficha"
- },
- {
-  "area": "avifauna",
-  "titulo": "Sabiá-laranjeira canta forte antes de o sol subir",
-  "data": "2026-12-23",
-  "hora": "05:30",
-  "duracao_min": 30,
-  "descricao": "O primeiro canto potente do quintal, ainda no escuro, costuma ser dele: o sabiá-laranjeira (Turdus rufiventris), pardo de barriga alaranjada, solto num galho ou fio. Quem canta é sobretudo o macho, para marcar território e atrair fêmea, e o canto é em parte aprendido, por isso muda de uma região para outra. A fêmea canta bem menos. Ele vive de minhoca, larva, artrópode e fruta madura, e se adaptou a lavoura e cidade. Segundo a matéria, o casal constrói o ninho junto, com gravetos, fibra e barro, a fêmea põe 3 ou 4 ovos e choca 13 dias, e os filhotes saem com cerca de 3 semanas.",
-  "confianca": "sazonal",
-  "fonte": "O Eco, O polêmico sabiá-laranjeira (artigo editado em 21/09/2013), https://oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/27598-o-polemico-sabia-laranjeira.pdf"
- },
- {
-  "area": "avifauna",
-  "titulo": "Beija-flor-tesoura de 9 gramas defende o quintal",
-  "data": "2026-12-24",
-  "hora": "09:00",
-  "duracao_min": 30,
-  "descricao": "Um beija-flor azul-escuro de cauda longa e bifurcada paira diante de uma flor do jardim: é o beija-flor-tesoura (Eupetomena macroura), comum em quintais e onde há planta florida. Pesa pouco, 9,01 g em média (± 0,90 g, 478 aves medidas). Dezembro está entre os meses com ninho ou filhote registrados em São Paulo, Espírito Santo e Bahia, e a ave se reproduz boa parte do ano. O ninho é uma xícara de 44 mm de diâmetro externo, e em Rio Claro (SP) um filhote ficou no ninho ao menos 24 dias, alimentado a cada 40 a 50 minutos. Larvas de mosca parasita (Philornis) podem encher o ninho: foram 58 num só.",
-  "confianca": "sazonal",
-  "fonte": "Oniki, Y. e Willis, E.O. (2000) Nesting behavior of the swallow-tailed hummingbird, Eupetomena macroura, Revista Brasileira de Biologia 60(4), https://scielo.br/j/rbbio/a/gZZQSQMdtdwB67HsB6tP9QP/?lang=en"
- },
- {
-  "area": "avifauna",
-  "titulo": "Saíra-sete-cores faz ninho de tigela na Mata Atlântica",
-  "data": "2026-12-25",
-  "hora": "08:00",
-  "duracao_min": 30,
-  "descricao": "Entre 9 e 25 m de altura, na copa de uma mata atlântica ou na borda dela, um passarinho de 13,5 cm exibe sete cores de uma vez: é a saíra-sete-cores (Tangara seledon). Dezembro cai no meio da reprodução dela, de novembro a fevereiro. Os dois adultos tecem uma tigela de capim e folhas, escondida na vegetação, e a fêmea choca de 2 a 4 ovos por 15 a 17 dias. Os filhotes saem 14 a 18 dias depois de nascer. A mesa é de fruta pequena e escura, como as de melastomatáceas e mirtáceas, e ela aceita banana em comedouro de quintal. No Sudeste é bastante comum, sobretudo abaixo de 900 m.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha saíra-sete-cores, https://www.wikiaves.com.br/wiki/saira-sete-cores"
- },
- {
-  "area": "avifauna",
-  "titulo": "Anu-branco cruza o pasto em bando e dividindo ninho",
-  "data": "2026-12-26",
-  "hora": "07:00",
-  "duracao_min": 30,
-  "descricao": "Um bando de aves magras de cauda comprida cruza o pasto em voo meio desajeitado, soltando \"iä, iä, iä\". São os anus-brancos (Guira guira), de 36 a 42 cm, comuns em campo aberto, cerrado e periferia de cidade. A vida em grupo vai até o ninho: até 18 indivíduos dividem um só, com muita disputa, e as fêmeas chegam a tirar ovos de outras. Os ovos são grandes, de casca verde-mar com rede branca de cálcio, e pesam de 17 a 25% do peso da fêmea. A dieta é de carne: gafanhotos, aranhas, lagartas, e também lagartixa, sapo e filhote de ave.",
-  "confianca": "sazonal",
-  "fonte": "WikiAves, ficha anu-branco, https://www.wikiaves.com.br/wiki/anu-branco; ninho coletivo: Cavalcanti et al. (1991), citado na ficha"
- },
- {
-  "area": "avifauna",
-  "titulo": "Bem-te-vi grita o próprio nome do poste",
-  "data": "2026-12-27",
-  "hora": "06:00",
-  "duracao_min": 30,
-  "descricao": "\"Bem-ti-virr\" ecoa do alto de um poste logo cedo: o bem-te-vi (Pitangus sulphuratus) batizou-se sozinho. Está em praia, jardim, clareira, floresta e eucaliptal, mais perto de área aberta e úmida. A dieta larga explica o sucesso nas cidades: inseto, minhoca, fruta, ovo de outra ave, peixe pequeno, cobra, camundongo, rã e aranha. Segundo a ficha da Prefeitura de São Paulo, a fêmea põe de 2 a 3 ovos e a incubação dura 17 dias.",
-  "confianca": "sazonal",
-  "fonte": "Prefeitura de São Paulo, Secretaria do Verde e do Meio Ambiente, Espécies da cidade, bem-te-vi (publicado em 17/11/2009), https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11315"
- },
- {
-  "area": "avifauna",
   "titulo": "Sanhaço-cinzento aproveita cupim alado no ar",
   "data": "2026-12-28",
   "hora": "07:30",
@@ -80,64 +20,74 @@
   "fonte": "WikiAves, ficha suiriri, https://www.wikiaves.com.br/wiki/suiriri; medidas: Mobley (2016), nidificação: Brusque (2007), ambos citados na ficha"
  },
  {
-  "area": "botanica",
-  "titulo": "Buriti solta coco vermelho na vereda",
-  "data": "2026-12-22",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Seriema grita de cima do cupinzeiro no campo sujo",
+  "data": "2026-12-30",
+  "hora": "07:00",
   "duracao_min": 30,
-  "descricao": "Nas veredas de Minas, onde o Cerrado encharca, palmeiras altas com folhas em leque deixam cair frutos cor de vinho, cobertos de escamas, do tamanho de um ovo pequeno. É a safra do buriti (Mauritia), que a Embrapa indica colher de outubro a março. Sob a casca há uma polpa amarelo-ouro rica em vitamina A, base de doce e óleo. Onde há buriti há água perto da superfície: é o marco da vereda para quem anda no chapadão.",
+  "descricao": "Um grito de risada, cada vez mais agudo e acelerado, rola pelo pasto de manhã cedo: é a seriema (Cariama cristata) chamando, às vezes em dueto, no cerrado e nos campos abertos do Sudeste. Ela faz isso porque o som é o jeito de o casal marcar território, e o grito é alto a ponto de ser ouvido a mais de 1 km. Anda a pé pelo campo atrás de insetos, roedores, lagartos e até cobra pequena, que mata com o bico. O ninho é de gravetos forrado com esterco de gado, em árvore baixa, com 2 ovos.",
   "confianca": "sazonal",
-  "fonte": "Fonseca, C.E.L. e Ribeiro, J.F., Fruteiras nativas do cerrado, Embrapa Cerrados, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/545366/1/Fruteiras-nativas-do-cerrado.pdf"
+  "fonte": "WikiAves, verbete seriema (Cariama cristata). Som: https://xeno-canto.org/species/Cariama-cristata (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Embaúba abre flor em Minas e as abelhas aparecem",
-  "data": "2026-12-23",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Urutau parece galho seco e geme no escuro",
+  "data": "2026-12-31",
+  "hora": "21:00",
   "duracao_min": 30,
-  "descricao": "Quem passa por uma embaúba (Cecropia pachystachya) à beira de estrada ou clareira em Minas Gerais agora encontra a árvore em flor. Cada pé é só macho ou só fêmea (a espécie é dióica), e quem leva o pólen de um ao outro são abelhas de várias espécies. A fonte registra a floração em Minas de dezembro a fevereiro, enquanto em São Paulo e no Rio Grande do Sul ela vem de setembro a outubro: a mesma árvore florece em meses diferentes conforme a região. Os frutos só amadurecem meses depois, e então morcegos, macacos e muitas aves espalham as sementes.",
+  "descricao": "Na virada do ano, num poste de pasto ou numa árvore da beira de mata, um \"galho\" quebrado no topo pode ser o urutau (Nyctibius griseus), e depois que escurece ele canta um lamento que gerou lenda de criança chorando. De dia ele fica imóvel, disfarçado de toco, e as fendas na pálpebra deixam a ave vigiar mesmo de olho fechado. À noite sai para pegar no ar mariposas grandes, cupins e besouros, e por isso gosta de lugar com lâmpada e inseto. Põe um único ovo em cavidade de toco, a poucos metros do chão, e o filhote fica cerca de sete semanas no ninho.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 2, Embrapa, 2006, ficha da embaúba (Cecropia pachystachya), https://ainfo.cnptia.embrapa.br/digital/bitstream/item/232390/1/Especies-Arboreas-Brasileiras-vol-2-Embauba.pdf"
+  "fonte": "WikiAves, verbete urutau (Nyctibius griseus). Som: https://xeno-canto.org/species/Nyctibius-griseus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Jacarandá da mata atlântica floresce no começo do verão",
-  "data": "2026-12-24",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Vira-pedras do Ártico revira as pedras da praia",
+  "data": "2027-01-01",
+  "hora": "08:00",
   "duracao_min": 30,
-  "descricao": "Em dezembro o jacarandá (Dalbergia brasiliensis) está em flor nas matas de São Paulo, do Rio e de Minas, e quem o visita são principalmente abelhas e pequenos insetos. Nada de bicho levando a semente depois: o fruto é levado pelo vento (dispersão anemocórica), e só amadurece de abril a outubro em São Paulo. A fonte dá a floração de novembro a janeiro em São Paulo e descreve o clima do Sudeste como de chuvas concentradas no verão, a estação em que a árvore está em flor.",
+  "descricao": "No costão e na faixa de areia com pedra do litoral do Sudeste, uma ave rechonchuda de pernas laranja vai empurrando seixos e conchas com o bico: é o vira-pedras (Arenaria interpres), visitante que veio do hemisfério norte. Ele cria entre maio e julho nas costas pedregosas e na tundra de lá, então é verão aqui que ele passa na nossa costa, longe de casa. Debaixo de cada pedra revirada há insetos, crustáceos, moluscos e vermes, que ele come, e objetos grandes ele empurra com o peito. Quem for à praia no começo do ano pode achar um bando pequeno trabalhando a linha da maré.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 1, Embrapa, 2003, ficha do jacarandá (Dalbergia brasiliensis), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140087/1/Especies-Arboreas-Brasileiras-vol-1-Jacaranda.pdf"
+  "fonte": "WikiAves, verbete vira-pedras (Arenaria interpres). Som: https://xeno-canto.org/species/Arenaria-interpres (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Jacatirão-açu floresce e as abelhas sem ferrão vão atrás",
-  "data": "2026-12-25",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Tangará dança em fila no sub-bosque da Mata Atlântica",
+  "data": "2027-01-02",
+  "hora": "07:30",
   "duracao_min": 30,
-  "descricao": "Na Mata Atlântica paulista, o jacatirão-açu (Miconia cinnamomifolia) está em flor e é visitado por abelhas sem ferrão dos gêneros Melipona e Trigona, além de insetos pequenos. A árvore é de polinização cruzada, então depende desses visitantes para dar fruto. A floração em São Paulo vai de dezembro a janeiro, e os frutos amadurecem de fevereiro a março. Quando chegam, são disputados por aves, mamíferos (a fonte cita o mico-leão-dourado) e por saúvas do gênero Atta.",
+  "descricao": "Dentro da Mata Atlântica, no sub-bosque, machos de tangará (Chiroxiphia caudata) se enfileiram num galho e cada um salta para se exibir diante da fêmea e volta ao fim da fila, e o bando solta gritos estranhos que se ouvem de longe. A dança é cooperativa: grupos de 2 a 7 machos formam um lek, com um macho dominante de sentinela. Ela é a plateia que escolhe, e depois cuida sozinha do ninho, uma cestinha rala em forquilha alta perto da água, com 2 ovos incubados por 18 dias. Na dieta entram pequenos frutos escuros, como os de pixirica, apanhados em voo curto de um poleiro.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 1, Embrapa, 2003, ficha do jacatirão-açu (Miconia cinnamomifolia), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140089/1/Especies-Arboreas-Brasileiras-vol-1-Jacatirao-Acu.pdf"
+  "fonte": "WikiAves, verbete tangará (Chiroxiphia caudata). Som: https://xeno-canto.org/species/Chiroxiphia-caudata (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Cerejeira dá fruta em Minas e o sabiá-laranjeira não perde",
-  "data": "2026-12-26",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Bem-te-vi-rajado soluça na mata ciliar do interior paulista",
+  "data": "2027-01-03",
+  "hora": "06:00",
   "duracao_min": 30,
-  "descricao": "Sabiá-laranjeira, sanhaço, gaturamo, saíra e bem-te-vi se alimentam dos frutos da cerejeira (Eugenia involucrata) e levam as sementes embora. Em dezembro, essa fartura é típica de Minas Gerais, onde a fonte registra frutos de dezembro a janeiro; em São Paulo a safra vai de novembro a dezembro. A flor, bem antes, vem de setembro a outubro nos dois estados, e é visitada sobretudo por abelhas Apis mellifera, no começo da manhã e no fim da tarde. A planta é hermafrodita e autógama.",
+  "descricao": "Um soluço agudo, meio anasalado e repetido, sai da copa de uma mata ciliar ou de um cerradão: é o bem-te-vi-rajado (Myiodynastes maculatus), que no interior de São Paulo aparece de setembro a março. A subespécie solitarius é migratória: cria no sul do continente e passa a época sem reprodução no norte, sobretudo na Amazônia. Ele caça insetos em voo a partir de um poleiro e tem fama de comer cigarra: pega no ar, bate no galho até as asas caírem e engole. Também come frutos pequenos, como os da embaúba e da aroeira-do-campo.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 3, Embrapa, 2008, ficha da cerejeira (Eugenia involucrata), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136623/1/Especies-Arboreas-Brasileiras-vol-3-Cerejeira.pdf"
+  "fonte": "WikiAves, verbete bem-te-vi-rajado (Myiodynastes maculatus). Som: https://xeno-canto.org/species/Myiodynastes-maculatus (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
-  "area": "botanica",
-  "titulo": "Sete-capotes dá fruta em São Paulo e atrai tiriba e sanhaço",
-  "data": "2026-12-27",
-  "hora": null,
+  "area": "avifauna",
+  "titulo": "Tucanuçu grunhe como boi no cerrado e na borda de mata",
+  "data": "2027-01-04",
+  "hora": "06:30",
   "duracao_min": 30,
-  "descricao": "A sete-capotes (Campomanesia guazumifolia) está em plena frutificação em São Paulo, com safra de dezembro a janeiro, e quem aparece para comer são a tiriba-de-testa-vermelha, o sanhaço e o charão, além de pequenos mamíferos. Eles dispersam as sementes. Algumas semanas antes foi a vez da flor: em São Paulo ela abre de outubro a novembro e em Minas de outubro a dezembro, polinizada essencialmente por abelhas. Em Minas, os frutos só vêm de março a abril.",
+  "descricao": "Um grunhido grave, que lembra mugido de gado, vem de uma árvore alta do cerrado ou da Mata Atlântica: é o tucanuçu (Ramphastos toco), o tucano de bico laranja. Ele faz séries irregulares de sons, de um \"grrr\" a um \"gruuunkt\", e vive em matas de galeria, capões e campos abertos com árvores. Come fruta e inseto, e também assalta ninho de outras aves atrás de ovo e filhote. Ele mesmo nidifica em árvore oca, buraco de barranco ou cupinzeiro, põe de 2 a 4 ovos, e o macho alimenta a fêmea na fase reprodutiva.",
   "confianca": "sazonal",
-  "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 3, Embrapa, 2008, ficha da sete-capotes (Campomanesia guazumifolia), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136658/1/Especies-Arboreas-Brasileiras-vol-3-Sete-capotes.pdf"
+  "fonte": "WikiAves, verbete tucanuçu (Ramphastos toco). Som: https://xeno-canto.org/species/Ramphastos-toco (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
+ },
+ {
+  "area": "avifauna",
+  "titulo": "Jacanã caminha sobre o aguapé e ri no brejo",
+  "data": "2027-01-05",
+  "hora": "07:00",
+  "duracao_min": 30,
+  "descricao": "Num brejo ou beira de rio com aguapé, uma ave de dedos compridos anda por cima das folhas flutuantes como se fosse no chão: é a jacanã (Jacana jacana). Os dedos longos espalham o peso sobre a vegetação, e é ali que ela acha insetos, peixes pequenos e outros invertebrados na superfície ou logo abaixo. O chamado é uma risada fina e comprida, dada principalmente na defesa do território. O ninho é flutuante, feito de hastes de planta aquática, com 4 ovos incubados por 28 dias, e quem cria os filhotes é o macho.",
+  "confianca": "sazonal",
+  "fonte": "WikiAves, verbete jacanã (Jacana jacana). Som: https://xeno-canto.org/species/Jacana-jacana (só para ouvir; licença não confirmada, página do xeno-canto bloqueada na consulta)"
  },
  {
   "area": "botanica",
@@ -160,64 +110,74 @@
   "fonte": "Carvalho, P.E.R. Espécies Arbóreas Brasileiras, vol. 4, Embrapa, 2010, ficha do embiribá (Eschweilera ovata), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139868/1/Especies-Arboreas-Brasileiras-vol-4-Embiriba.pdf"
  },
  {
-  "area": "entomologia",
-  "titulo": "Cigarra Carineta passa voando e zumbindo",
-  "data": "2026-12-22",
-  "hora": "17:30",
-  "duracao_min": 30,
-  "descricao": "Um zumbido grosso cruza o caminho e não é besouro: é a cigarra Carineta diardi, que faz barulho também em voo. As cigarras passam quase toda a vida como ninfas debaixo da terra, sugando raiz, e saem para uma fase adulta curta e sonora. A casca oca agarrada no tronco é a roupa deixada na última muda. A espécie está registrada no parque Burle Marx, na capital paulista.",
-  "confianca": "sazonal",
-  "fonte": "Guia da Fauna do Parque Burle Marx, São Paulo (2021), https://static1.squarespace.com/static/51a4d5a3e4b0643b1ca8eec8/t/601bf58264f8e80b140cf681/1612445070411/Guia+da+Fauna+Parque+Burle+Marx+2021+-+novo.pdf"
- },
- {
-  "area": "entomologia",
-  "titulo": "Nuvem de asinhas na lâmpada: é noite de siriri",
-  "data": "2026-12-23",
-  "hora": "19:00",
-  "duracao_min": 30,
-  "descricao": "Depois de um dia de chuva, a lâmpada da varanda vira um redemoinho de cupins alados, e de manhã o chão amanhece cheio de asas soltas. É a revoada, que o povo chama de siriri ou aleluia. Reis e rainhas jovens saem do ninho nas noites quentes, quando o solo está mole de chuva, para acasalar e fundar outra colônia, e a luz acesa só os atrapalha. A saída coincide com o começo da estação chuvosa. Quem sobra vira comida de ave, sapo e peixe, e os cupins que fundam colônia depois decompõem madeira e vegetal morto, devolvendo nutriente ao solo.",
-  "confianca": "sazonal",
-  "fonte": "Aranda, A.T. (Fiocruz/IOC), citado em Diário do Rio, 08/09/2026, https://www.diariodorio.com/meio-ambiente/2026/09/08/cupins-voadores-tomam-conta-de-casas-no-rio-calor-e-chuva-favorecem-fenomeno.html (primavera e verão, noites quentes após chuva); Constantino, R. (1999) Papéis Avulsos de Zoologia 40(25), Museu de Zoologia da USP, https://www.revistas.usp.br/paz/article/download/211666/193890 (revoada no início da estação chuvosa); Zorzenon, F.J. (Instituto Biológico, SP), 16/10/2021, https://comprerural.com/aleluia-nas-lampadas-pesquisador-explica-o-que-fazer/ (decomposição e presa de aves, sapos e peixes)"
- },
- {
-  "area": "entomologia",
-  "titulo": "Vaga-lume que não liga para poste de rua",
-  "data": "2026-12-24",
-  "hora": "20:00",
-  "duracao_min": 30,
-  "descricao": "No começo da noite, num brejo ou beira de rio de cidade do interior paulista, piscam pontos de luz mesmo ao lado de um poste. São vaga-lumes Bicellonycha lividipennis, uma espécie que tolera luz artificial: os adultos começam a voar com cerca de 4,5 lux, enquanto a maioria das espécies da região sai com menos de 0,1 lux. Em estudo em Sorocaba, Campinas, Limeira e arredores, a atividade da espécie foi registrada de novembro a março, dezembro incluído. O pico, que nos anos 1980 e 90 era em janeiro e fevereiro, passou para fevereiro e março entre 2005 e 2025. A luz é o recado com que os adultos se encontram para acasalar.",
-  "confianca": "sazonal",
-  "fonte": "Viviani, V.R. e outros (2025) Fotoecological aspects of Bicellonycha lividipennis, Biota Neotropica 25(4), https://www.scielo.br/j/bn/a/ND9DjxNV8XwnSXvDLHTH8bJ/; Viviani, V.R., Rocha, M.Y. e Hagen, O. (2010) Biota Neotropica 10(2), https://www.redalyc.org/pdf/1991/199115791013.pdf (4,5 lux; brejos)"
- },
- {
-  "area": "entomologia",
-  "titulo": "Abelha minúscula faz guarda na porta do ninho",
-  "data": "2026-12-25",
+  "area": "botanica",
+  "titulo": "Pequi já tem fruto maduro no Cerrado paulista e mineiro",
+  "data": "2026-12-30",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Na entrada do ninho, algumas abelhas ficam de plantão, quase paradas no ar, olhando quem chega. São guardas da jataí (Tetragonisca angustula), cerca de 30% maiores que as operárias que saem para coletar: foi o primeiro caso descrito de uma subcasta de defesa em abelha social. Em colônias acompanhadas em Mogi Mirim e Nova Odessa, no interior paulista, a estação chuvosa, de outubro a março, é quando se mede a coleta de pólen, e o frio pesa mais no voo de abelhas pequenas como a jataí: o estudo só amostrou com 21 °C ou mais. Por visitar flores atrás de pólen e néctar, ela também polinizou morangueiros em cultivo protegido.",
+  "descricao": "Quem anda por cerrado nesta virada de ano encontra o pequizeiro com fruto maduro, e no interior de São Paulo ele vai de dezembro a maio. O fruto às vezes passa de 10 cm de diâmetro e, por dentro, o caroço tem espinhos de cerca de 4 mm. Quem leva a semente embora é principalmente o gambá-de-orelha-branca e a gralha-do-cerrado. A florada já ficou para trás: as flores, de 5 a 7 cm, abrem à noite e quem poliniza são sobretudo os morcegos, e em São Paulo isso vai de setembro a dezembro. Uma árvore produz de 500 a 2.000 frutos, então tem fartura para a bicharada.",
   "confianca": "sazonal",
-  "fonte": "Menezes, C. e outros, cap. 8 de Agricultura & Meio Ambiente, Embrapa (guardas 30% maiores: Menezes et al., 2012; morango: Antunes et al., 2007), https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1171711/1/cap-8.pdf; Secco, M.A.C.L., Pereira, I.M.T.F. e Malagodi-Braga, K.S. (2023) 17º CIIC, Embrapa/Unicamp, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1160518/1/Malagodi-Braga-Avaliacao-atividade-2023.pdf"
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 3, ficha de pequizeiro (Caryocar brasiliense). Embrapa Florestas, 2008"
  },
  {
-  "area": "entomologia",
-  "titulo": "Buraco redondo em tronco morto é casa de mamangava",
-  "data": "2026-12-26",
+  "area": "botanica",
+  "titulo": "Lobeira em flor no cerrado e só abelha que vibra pega o pólen",
+  "data": "2026-12-31",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Uma abelha grande e escura zumbe numa flor de maracujá, e num tronco seco ali perto há um furo por onde ela entra. Mamangavas-de-toco (Xylocopa) fazem o ninho em madeira morta, onde escavam galerias ramificadas, ou em gomo de bambu. Os adultos são vistos o ano todo, porque têm várias gerações por ano: o levantamento em cerrado do Triângulo Mineiro contou indivíduos mês a mês de 2006 a 2007. O trabalho ecológico mais conhecido é no maracujá, que só frutifica com pólen de outra planta, e Xylocopa está entre seus polinizadores importantes. O raio de voo pode chegar a 12 km.",
+  "descricao": "Na lobeira, o pólen só sai se a abelha agarrar a flor e vibrar o corpo, e esse zunido alto é o que se ouve nela no cerrado e nas bordas de mata do Sudeste. A flor tem polinização por vibração, e por isso depende de abelhas de comportamento especial, como as da família Halictidae. Em São Paulo a floração vai de setembro a dezembro, então dezembro fecha a florada. Depois vem o fruto grande, de 7 a 16 cm de diâmetro e de 400 g a 900 g, com de 300 a 500 sementes. O lobo-guará é o principal dispersor, e o fruto chega a ser até 50% da dieta dele.",
   "confianca": "sazonal",
-  "fonte": "Silva, C.I., Oliveira, P.E.A.M. e Garófalo, C.A., Manejo e conservação de polinizadores do maracujazeiro amarelo, Embrapa (ano não impresso na cópia; bibliografia até 2010), https://ainfo.cnptia.embrapa.br/digital/bitstream/item/69194/1/Claudia.pdf"
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 4, ficha de lobeira (Solanum lycocarpum). Embrapa Florestas, 2010"
  },
  {
-  "area": "entomologia",
-  "titulo": "Içá sai do buraco no dia seguinte à chuva forte",
-  "data": "2026-12-27",
+  "area": "botanica",
+  "titulo": "Macaúba tem cacho de fruto que demorou mais de um ano para amadurecer",
+  "data": "2027-01-01",
   "hora": null,
   "duracao_min": 30,
-  "descricao": "Formigas grandes e aladas saem aos borbotões de um formigueiro de cortadeira no pasto ou na beira de estrada, e as aves ficam de olho. É a revoada da içá (Atta), o voo nupcial que acontece uma vez por ano em ninhos adultos, a partir de 38 meses de vida. Ela vem no começo das chuvas, de setembro a dezembro conforme a região, então no fim de dezembro já é a ponta da janela, e a crônica de Anchieta (1560) já a ligava ao dia seguinte de chuva e trovoada. As aves são inimigos naturais importantes nesse momento. Quem escapa funda um ninho que, na espécie A. sexdens, pode chegar a oito milhões de indivíduos, e a literatura chama a cortadeira de engenheira do ecossistema.",
+  "descricao": "A palmeira macaúba, comum em cerrado e mata semidecidual de Minas e São Paulo, carrega agora cachos de frutos que levam de 13 a 14 meses para amadurecer, ou seja, começaram a se formar no fim do ano passado. Em São Paulo a frutificação vai de outubro a janeiro e a floração, de novembro a dezembro; em Minas, a flor aparece de julho a dezembro. Quem polinizou foram diversas abelhas, como a abelha-limão (Lestrimelitta limao), e um besouro pequeno do gênero Derelomus. O fruto tem de 3 cm a 5 cm de diâmetro e pesa de 30 g a 50 g. Cai por gravidade ou é levado por tatu-peba, ema e arara.",
   "confianca": "sazonal",
-  "fonte": "Reis Filho, W., Nickele, M.A. e Strapasson, P. (2011) Combate às formigas cortadeiras, SENAR-PR (Paraná, época 'conforme a região'), https://www.sistemafaep.org.br/wp-content/uploads/2021/11/PR.0003-Combate-Formigas-Cortadeiras_web.pdf; Nickele, M.A. e outros (2013) Pesquisa Florestal Brasileira 33(73), Embrapa Florestas, https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/956104/1/formigas.pdf; Amante, E. (1972) tese ESALQ/USP, https://teses.usp.br/teses/disponiveis/11/0/tde-20240301-143447/publico/724997.pdf (cita Anchieta, 1560)"
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 3, ficha de macaubeira (Acrocomia aculeata). Embrapa Florestas, 2008"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Guanandi da restinga floresce e o morcego espalha a semente depois",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na restinga e na mata de baixada de São Paulo, o guanandi segue em flor: em São Paulo ele floresce de novembro a junho. Quem visita a flor são principalmente abelhas e outros insetos pequenos. O fruto, de 19 mm a 30 mm de diâmetro e massa média de 3,74 g, vem depois, e quem espalha a semente são morcegos como Platyrrhinus lineatus e Artibeus lituratus, além do bugio. A espécie aguenta de áreas alagáveis a cerradão, mas a restinga é um dos ambientes onde ela aparece nas fichas da Embrapa.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 1, ficha de guanandi (Calophyllum brasiliense). Embrapa Florestas, 2003"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Aroeira-pimenteira cobre a duna de flor enquanto as abelhas trabalham",
+  "data": "2027-01-03",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Aroeira-pimenteira é a árvore que dá o ar lenhoso às dunas da restinga, e no Sudeste ela é do tipo que está sempre com alguma coisa acontecendo: em São Paulo floresce de agosto a março, e no Rio de Janeiro o fruto amadurece de janeiro a fevereiro. A flor é visitada por abelhas, como a Apis mellifera e a jataí (Tetragonisca angustula). Quem espalha a semente são principalmente as aves, e as formigas ainda mexem nas que caem no chão. São de 31 mil a 42 mil sementes por quilo.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 1, ficha de aroeira-pimenteira (Schinus terebinthifolia). Embrapa Florestas, 2003"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Guamirim-chorão amadurece fruto miúdo e as aves aparecem",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "O guamirim-chorão (Myrcia rostrata) está com fruto maduro na Mata Atlântica de Minas e São Paulo: em Minas ele amadurece de dezembro a janeiro, em São Paulo de dezembro a fevereiro. O fruto é miúdo, de 5 mm a 8 mm de comprimento, com 1 ou 2 sementes. A dispersão é feita principalmente pelas aves, e a ficha da Embrapa lista 22 espécies de aves em Lavras, em Minas. A florada foi antes, de outubro a dezembro em Minas, e quem visitou foram abelhas, insetos pequenos e sirfídeos (moscas que imitam abelhas). A espécie ocorre também em cerrado mineiro e em restinga paulista.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 3, ficha de guamirim-chorão (Myrcia rostrata). Embrapa Florestas, 2008"
+ },
+ {
+  "area": "botanica",
+  "titulo": "Pessegueiro-bravo dá fruto pequeno e sabiá e sanhaço aparecem",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Sabiá e sanhaço são os que mais rondam o pessegueiro-bravo (Prunus myrtifolia) na mata atlântica e no cerradão paulista nesta época, porque o fruto de 0,5 cm a 0,8 cm de diâmetro amadurece de janeiro a fevereiro em São Paulo. A flor vem antes, de setembro a dezembro, e é visitada sobretudo pela abelha Apis mellifera e pela abelha-mirim Friesella schrottkyi. O fruto tem semente de 3 mm a 5 mm, e a dispersão é feita notadamente pela avifauna.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, P. E. R. Espécies Arbóreas Brasileiras, vol. 3, ficha de pessegueiro-bravo (Prunus myrtifolia). Embrapa Florestas, 2008"
  },
  {
   "area": "entomologia",
@@ -238,5 +198,75 @@
   "descricao": "Dentro da mata de Salesópolis, na Serra do Mar paulista, a luz dos besouros acende já com o céu escuro: a maioria dos vaga-lumes começou a atividade com menos de 0,3 lux. O levantamento da Estação Biológica de Boracéia achou 39 espécies bioluminescentes, 30 delas vaga-lumes (Lampyridae), 5 de larva-trem (Phengodidae), 3 de pirilampos tec-tec (Elateridae) e 1 de Staphylinidae. A maior parte dos vaga-lumes adultos está ativa de outubro a dezembro, e os tec-tec de novembro a janeiro. Das 39 espécies, 22 viviam em mata fechada, e a luz de Cratomorphus distinctus, de 554 nm, é verde-amarelada. A luz é o sinal com que os adultos se encontram.",
   "confianca": "sazonal",
   "fonte": "Viviani, V.R. e Santos, R.M. (2012) Bioluminescent Coleoptera of Biological Station of Boracéia, Biota Neotropica 12(3), https://www.redalyc.org/pdf/1991/199124391001.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Abelha-das-orquídeas atrás de cheiro nos fragmentos de mata do Rio",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Num pedaço pequeno de Mata Atlântica no norte do estado do Rio, um macho de abelha-das-orquídeas paira em volta de qualquer coisa cheirosa. Em nove fragmentos de mata de menos de 20 hectares, pesquisadores usaram cinco iscas aromáticas e atraíram 1.558 machos de 10 espécies, e cada fragmento tinha de 5 a 7 espécies. O motivo de tanto cuidado com esses bichos é que eles polinizam plantas de mais de 40 famílias, e cerca de 700 espécies de orquídeas dependem só deles para dar semente. Perder um fragmento, portanto, pode custar flor que ninguém mais visita.",
+  "confianca": "sazonal",
+  "fonte": "Aguiar & Gaglianone (2012). Euglossine bee communities in small forest fragments of the Atlantic Forest, Rio de Janeiro state. Revista Brasileira de Entomologia. https://scielo.br/j/rbent/a/8Nh3PdmgX8Q3NNnFtjLJFrf/"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Joaninha Eriopis connexa tem larva que come ovo de praga",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Quem olha o milharal em Minas e vê uma joaninha andando na folha pensa em passeio, mas a larva dela é caçadora. Na Embrapa Milho e Sorgo, em Sete Lagoas (MG), a joaninha Eriopis connexa foi criada com ovos de traça-da-farinha (Anagasta kuehniella) e de lagarta-do-cartucho (Spodoptera frugiperda), e a fase de larva, com quatro estágios, durou de 11 a 13 dias conforme a dieta. Ou seja, em menos de duas semanas uma larva vira adulta comendo ovo de praga, e é por isso que a espécie interessa ao controle biológico.",
+  "confianca": "sazonal",
+  "fonte": "Silva, Fellet, Redoan, Figueiredo & Cruz. Aspectos biológicos de Eriopis connexa (experimento de março a junho de 2006), Embrapa Milho e Sorgo, Sete Lagoas, MG. https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/490106/1/Aspectosbiologicos.pdf"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Esperança espinhosa caça no escuro da Mata Atlântica",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na virada do ano, a serapilheira e a folhagem da Mata Atlântica, do norte do Rio ao sul da Bahia, escondem esperanças de pernas cheias de espinhos que são predadoras de outros bichos. Foram 104 exemplares coletados em 10 de 15 unidades de conservação entre novembro de 2011 e janeiro de 2012, e o trabalho descreveu oito espécies novas e um gênero novo. Várias delas têm distribuição estreita e muito endemismo, e por isso os autores consideram o grupo seriamente ameaçado. Como são predadoras, o que acontece com elas diz algo sobre a teia de insetos da mata.",
+  "confianca": "sazonal",
+  "fonte": "Fialho, Chamorro-Rengifo, Lopes-Andrade & Yotoko (2014). Systematics of Spiny Predatory Katydids (Tettigoniidae: Listroscelidinae) from the Brazilian Atlantic Forest. PLoS ONE 9(8): e103758. https://pmc.ncbi.nlm.nih.gov/articles/PMC4131907"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Duas borboletas brigam por bromélia em Ilha Grande",
+  "data": "2027-01-02",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Duas borboletas Heliconius, a Heliconius ethilla narcaea e a Heliconius sara apseudes, brigam pela mesma bromélia em flor numa mata secundária de Ilha Grande, no Rio. As duas bebem néctar e comem pólen da Aechmea gracilis, e a ethilla se mostrou mais agressiva na defesa das flores, enquanto a sara passava menos tempo em cada visita. O estudo nasceu de uma pesquisa sobre a polinização da própria bromélia.",
+  "confianca": "sazonal",
+  "fonte": "Rocha & Duarte (2001). Territorial-like defensive behavior of floral resources by Heliconius ethilla narcaea over H. sara apseudes. Revista Brasileira de Zoologia 18 (supl. 1): 323-328. https://scielo.br/j/rbzool/a/L97S7wnH98bJw59bq7fPjTQ/"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Vespas de papel no Cerrado de Bambuí caem na isca de mel",
+  "data": "2027-01-03",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em novembro e dezembro de 2024, dez armadilhas de mel em cada uma de duas áreas perto de uma usina em Bambuí (MG), no Cerrado mineiro, pegaram 69 vespas sociais de nove espécies e cinco gêneros. Uma área a 500 m do pátio da usina rendeu 22 vespas, e a outra, a 1.500 m e com mais mata, rendeu 47, número que os autores ligam em boa parte a um único ninho de Apoica gelida perto de uma armadilha. Várias dessas espécies são predadoras de lagartas que atacam a cana, então o marimbondo que assusta no beiral também trabalha de graça na lavoura. A amostragem durou só seis semanas e usou só isca, por isso é provável que tenham faltado espécies.",
+  "confianca": "sazonal",
+  "fonte": "Carvalho, Gomes, Castro, Rossoni & Jacques (2026). Vespas sociais (Polistinae) em área de usina de etanol, Bambuí, MG. Acta Biológica Paranaense 55: e102496. https://revistas.ufpr.br/acta/article/download/102496/77090/462989"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Formiga da Serra do Mar espalha semente e come praga",
+  "data": "2027-01-04",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Nas montanhas da Mata Atlântica, uma formiga arrastando uma semente ou um bichinho morto está fazendo serviço que ninguém vê. Pesquisadores da UFLA e do Instituto Nacional da Mata Atlântica mediram duas funções, dispersão de sementes e predação de insetos, ao longo de uma subida de altitude em 10 unidades de conservação do Sudeste, na Serra do Mar e arredores, onde registraram 58 espécies de formigas. A conclusão divulgada em julho de 2026 é que a diversidade de formigas fortalece essas funções na montanha. Quem planta sem querer a árvore da próxima geração, portanto, é a formiga.",
+  "confianca": "sazonal",
+  "fonte": "Rabelo, Lasmar et al. (2026). Ant-mediated ecosystem functions along a tropical elevational gradient. Journal of Biogeography; notícia do INMA de 22/07/2026. https://www.gov.br/inma/pt-br/diversidade-de-formigas-fortalece-funcoes-ecossistemicas-nas-montanhas-da-mata-atlantica"
+ },
+ {
+  "area": "entomologia",
+  "titulo": "Vespa Polistes leva um louva-a-deus no sul de Minas",
+  "data": "2027-01-05",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Parque Estadual do Papagaio, sul de Minas, uma vespa Polistes cinerascens foi flagrada predando um louva-a-deus adulto, um pouco maior que ela, em mata ciliar ligada à floresta com araucária. A vespa tem cerca de 1,70 cm, e a cena durou uns cinco minutos de observação, em 13 de outubro de 2014. Vespa social come de tudo: lagartas, moscas, gafanhotos, percevejos, e o registro é valioso justamente porque a dieta de muitas espécies é pouco conhecida. Cada louva-a-deus que cai assim é um predador a menos de outros insetos na mata.",
+  "confianca": "sazonal",
+  "fonte": "Crispim, Silva, Clemente & Souza (2023). Predação de louva-deus (Mantodea) pela vespa social Polistes cinerascens. Acta Ambiental Catarinense 20(1). https://bell.unochapeco.edu.br/revistas/index.php/acta/article/view/7493/3995"
  }
 ]
