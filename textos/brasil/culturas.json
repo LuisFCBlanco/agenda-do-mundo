@@ -191,6 +191,16 @@
  },
  {
   "area": "letras",
+  "titulo": "Os irmãos Lumière cobram ingresso para o cinematógrafo, Paris, 1895",
+  "data": "2026-12-28",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Num porão do Grand Café, no Boulevard des Capucines, em Paris, 33 pessoas pagaram um franco, em 28 de dezembro de 1895, para ver filmes de cerca de um minuto, entre eles a saída dos operários da fábrica Lumière. A data ficou como aniversário do cinema, mas não foi a primeira sessão paga: em 1º de novembro daquele ano, os irmãos Skladanowsky já tinham exibido filmes para um público pagante em Berlim. Conta a lenda que o público recuou na cadeira diante do trem que chega à estação.",
+  "confianca": "agenda",
+  "fonte": "History.com, This Day in History, 28 de dezembro; National Geographic, How the Lumière brothers invented the movies; Senses of Cinema, The Skladanowsky Brothers: The Devil Knows (2010)"
+ },
+ {
+  "area": "letras",
   "titulo": "Chega às livrarias Carl e o livro anarquista de receitas, de Matt Dinniman",
   "data": "2026-12-22",
   "hora": null,
