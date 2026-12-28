@@ -8,11 +8,14 @@ Cada arquivo é uma lista JSON. Cada item:
 
 ```json
 {"area": "avifauna", "titulo": "...", "data": "AAAA-MM-DD", "hora": "HH:MM" ou null, "duracao_min": 30,
- "descricao": "...", "confianca": "sazonal" | "agenda" | "confirmar", "fonte": "..."}
+ "descricao": "...", "confianca": "sazonal" | "agenda" | "confirmar", "fonte": "...",
+ "links": ["https://..."]}
 ```
 
 - `hora` é a do fenômeno no mundo, em horário de Brasília (canto ao amanhecer 05:30, revoada no fim da tarde 18:00, jogo 16:00). Sem hora própria, `null`.
 - `confianca`: `sazonal` para o que é típico da época e da região; `agenda` para data fixa e certa (efeméride com ano, feriado, jogo confirmado na tabela oficial), e só se você abriu nesta execução a página que confirma a data; `confirmar` para data provável que ainda pode mudar.
+- `links`: o endereço completo de cada página que você abriu nesta execução para confirmar a data, o lugar, a hora e os números do texto. Nunca a página inicial do site nem um resultado de busca que você não abriu. Não aparece no calendário: serve para outra pessoa conferir em um clique. É obrigatório; sem link, o texto não passa. Não abriu nenhuma página que confirme? O item não entra.
+- O gerador aplica estas regras a cada geração: texto com frase de bastidor não vai para o site, e o que faltar vira aviso na issue `falha`.
 - Antes do commit, rode `python3 validar.py <arquivo>` e corrija até sair `ok`.
 
 ## Em que dia o evento entra

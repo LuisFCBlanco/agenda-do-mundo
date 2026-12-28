@@ -12,6 +12,8 @@ from zoneinfo import ZoneInfo
 import ephem, holidays
 from icalendar import Calendar, Event
 
+import validar
+
 RAIZ = Path(__file__).parent
 CFG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
 FUSO_BR = "America/Sao_Paulo"
@@ -2222,6 +2224,9 @@ def area_reservatorios(reg):
 SELO = {"sazonal": "", "agenda": "", "confirmar": "Data provável: confira antes de contar com ela."}
 
 
+BARRADOS = set()  # textos que ficaram fora do site por quebrar uma regra; vão para a issue "falha", não para o catálogo
+
+
 def uid_texto(aid, d, titulo):
     slug = unicodedata.normalize("NFKD", titulo).encode("ascii", "ignore").decode().lower()[:40]
     return f"txt-{aid}-{d:%Y%m%d}-" + "".join(c if c.isalnum() else "-" for c in slug)
@@ -2256,6 +2261,9 @@ def textos(escopo, aid, desde=None):
                 d = date.fromisoformat(str(x["data"]))
                 if not ((desde or INI) <= d <= FIM):
                     continue
+                if validar.bastidor(x):  # recado da pesquisa não vai a público: o texto espera a correção
+                    BARRADOS.add(f"textos/{escopo}/{arq.name}: \"{x['titulo']}\" ficou fora do site por causa da frase \"{validar.bastidor(x)}\"")
+                    continue
                 selo = SELO.get(x.get("confianca"), "")
                 desc = x["descricao"].strip() + (f"\n\n{selo}" if selo else "") + (f"\n\nFonte: {x['fonte']}" if x.get("fonte") else "") + \
                     "\n\nTexto do Claude (IA), com pesquisa."
@@ -2281,7 +2289,11 @@ AO_VIVO = {"tecnologia", "economia", "investidor", "clima", "ar", "aves", "terre
 
 
 # ---------------------------------------------------------------- saída
-DTSTAMP = datetime(2026, 1, 1, tzinfo=timezone.utc)  # fixo: evita reescrever todos os arquivos todo dia
+# Carimbo da geração em todos os eventos. Com um carimbo fixo (era 1/1/2026), o Google Agenda nunca atualizava um evento que
+# já tinha importado: a homilia nova do Natal, o horário novo das festas e a previsão do tempo ficavam na versão de novembro.
+# SEQUENCE cresce a cada geração (minutos desde 1/1/2026), que é o sinal que os aplicativos de calendário usam para trocar o evento.
+DTSTAMP = datetime.now(timezone.utc).replace(second=0, microsecond=0)
+SEQUENCIA = int((DTSTAMP - datetime(2026, 1, 1, tzinfo=timezone.utc)).total_seconds() // 60)
 
 
 # O mesmo fenômeno marcado por várias áreas (a Lua cheia na Lua e no Uposatha; o equinócio nas Estações, na Roda do Ano,
@@ -2337,6 +2349,8 @@ def para_ics(eventos, nome_cal, descricao):
         uid = unicodedata.normalize("NFKD", e["uid"]).encode("ascii", "ignore").decode().replace(" ", "_")
         v.add("uid", uid + "@agenda-do-mundo")
         v.add("dtstamp", DTSTAMP)
+        v.add("last-modified", DTSTAMP)
+        v.add("sequence", SEQUENCIA)
         v.add("summary", e["titulo"])
         v.add("description", e["descricao"])
         if e["dia_todo"]:
@@ -2638,6 +2652,7 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
         if area.get("nacional_tambem"):
             fora |= retirados("brasil", aid)
         junto = {e["uid"]: e for e in antigos if e["inicio"][:10] >= limite and e["uid"] not in fora
+                 and not (e["uid"].startswith("txt-") and validar.bastidor(e))
                  and not (e["uid"].startswith("txt-") and e["inicio"][:10] in reescritos)}
         junto.update({e["uid"]: e for e in novos + extra})
         eventos = list(junto.values())
@@ -2653,6 +2668,17 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
     catalogo["feeds"].setdefault(lugar["id"], {})[aid] = {"n": len(eventos), "atualizado": ok,
                                                           "proximos": [{"titulo": e["titulo"], "inicio": e["inicio"]} for e in prox[:3]]}
     return eventos
+
+
+def confere_textos():
+    """Regras de validar.py aplicadas a todos os textos, para a issue "falha". Nunca derruba a geração."""
+    try:
+        caminhos = validar.arquivos()
+        achados = [p for p in validar.conferir(caminhos) if "frase de bastidor" not in p]  # essas já saem em textos()
+        return [a.replace(str(RAIZ) + os.sep, "") for a in sorted(BARRADOS) + achados + validar.repetidos(caminhos) + validar.sem_texto(HOJE)]
+    except Exception as ex:
+        log(f"[textos] conferência não rodou: {type(ex).__name__}: {ex}")
+        return sorted(BARRADOS) + [f"conferência dos textos não rodou: {type(ex).__name__}: {ex}"]
 
 
 def main():
@@ -2713,7 +2739,8 @@ def main():
             vistos.add(resto)
             avisos.append(a)
     catalogo["avisos"] = avisos + sorted(set(PARCIAIS))
-    falhas = [a for a in catalogo["avisos"] if "sem EBIRD_KEY" not in a]
+    avisos_textos = confere_textos()
+    falhas = [a for a in catalogo["avisos"] if "sem EBIRD_KEY" not in a] + avisos_textos
     (RAIZ / "falhas.txt").write_text("\n".join(falhas), encoding="utf-8")
     (RAIZ / "docs" / "catalogo.json").write_text(json.dumps(catalogo, ensure_ascii=False, indent=1), encoding="utf-8")
     pauta_da_semana(por_lugar)
