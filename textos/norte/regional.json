@@ -1,35 +1,5 @@
 [
  {
-  "area": "campo",
-  "titulo": "Em Santarém, a soja ainda espera para ser semeada",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Enquanto o Brasil já tem 94,1% da soja no chão, no Baixo Amazonas paraense o trator segue parado: em Santarém a semeadura não começou. O calor e a falta de chuva atrasaram a primeira safra na região, e a semente precisa de solo úmido por alguns dias seguidos para germinar. Em Paragominas, a chuva fraca também limita a implantação.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Chuva demais alaga arroz irrigado recém-semeado no Tocantins",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Tocantins, os aguaceiros de dezembro deixaram poças fora do lugar em lavouras de arroz irrigado semeadas há pouco: a água acima do nível planejado cobre a plântula e atrapalha o estabelecimento. A soja do estado vai melhor, com chuva regular, boa nodulação (as raízes já abrigam as bactérias que fixam nitrogênio) e parte das lavouras em floração.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Pará colhe arroz irrigado e já semeia o de sequeiro",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Pará convivem duas etapas do arroz: o irrigado está em colheita, com áreas ainda em maturação, e o de sequeiro começou a ser semeado no Sudeste e no Sudoeste do estado, onde a chuva de dezembro permite entrar com a semeadora. A soja está em fase vegetativa e, em parte, em floração.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
   "area": "cultura",
   "titulo": "Cantata de Natal na Igreja de São Benedito, em Bragança",
   "data": "2026-12-24",
@@ -58,5 +28,55 @@
   "descricao": "A Marujada de São Benedito é a festa mais tradicional de Bragança, organizada pela Irmandade do Glorioso São Benedito, fundada em 1798 (Diário do Pará, 26/12/2023). A prefeitura marca a procissão em homenagem ao santo para este dia; a programação cita ainda a chegada das comitivas dos Campos e da Colônia, a ladainha e apresentações da Marujada e da Cavalhada, sem data e hora para cada uma.",
   "confianca": "agenda",
   "fonte": "Prefeitura de Bragança, programação da Festividade de São Benedito, publicada em O Liberal em 11/12/2026; Diário do Pará, 26/12/2023"
+ },
+ {
+  "area": "campo",
+  "titulo": "Em Paragominas, a chuva falhou e a soja já tem perda",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na semana de 14 a 20 de dezembro, Paragominas, no nordeste do Pará, ficou sem a chuva que a soja esperava, e algumas lavouras já registram perdas pontuais. A planta em floração e formação de vagem gasta muita água, e sem chuva regular ela perde flores e vagens.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Norte de Roraima segue quente e seco",
+  "data": "2026-12-29",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No norte de Roraima, o começo de dezembro foi de calor e pouca chuva, e quem olha o campo vê solo seco onde outros estados da região já têm lavoura verde. É a época mais seca do ano naquela parte do estado, e a lavoura de verão só avança onde a água permite.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Tocantins semeia arroz irrigado e o de sequeiro mal começou",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Tocantins, o arroz irrigado já tem a semeadura avançando, enquanto o de sequeiro está só no começo. O arroz irrigado depende do controle da lâmina de água nos tabuleiros, e o de sequeiro depende da chuva, que no início de dezembro estava favorável.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon gratuito em Mosqueiro, Icoaraci e Outeiro, em Belém",
+  "data": "2026-12-31",
+  "hora": "20:00",
+  "duracao_min": 360,
+  "descricao": "Na virada, Belém leva a festa para os distritos: em Mosqueiro, a música começa às 20h na Praça do Farol e no coreto da Praça Matriz; em Icoaraci, às 21h, ao lado da Igreja São Sebastião, com fogos à meia-noite; em Outeiro, às 22h, no Pistão, com show pirotécnico. A entrada é gratuita e a Prefeitura de Belém organiza com a Secult.",
+  "confianca": "confirmar",
+  "fonte": "Prensa Mercosur, 24/12/2026 (reprodução de material da Prefeitura de Belém; página original da prefeitura não localizada): https://prensamercosur.org/2026/12/24/brasil-belem-leva-o-reveillon-2027-a-icoaraci-outeiro-e-mosqueiro-com-festas-gratuitas/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon da Gente 2027 em Manaus, com Raça Negra e Simaria",
+  "data": "2026-12-31",
+  "hora": "18:00",
+  "duracao_min": 360,
+  "descricao": "Manaus recebe a virada com shows gratuitos em mais de um ponto da cidade, com Raça Negra, Simaria e mais de 40 artistas locais, e fogos de baixo ruído à meia-noite. A programação anunciada pela ManausCult cita Ponta Negra às 18h, Alphaville às 19h e Educandos às 20h, e há noite gospel na Ponta Negra no dia 30. A matéria é inconsistente sobre o local de um dos palcos, então vale conferir no canal da prefeitura.",
+  "confianca": "confirmar",
+  "fonte": "Prensa Mercosur, 24/12/2026, creditando noarportal.com.br e o anúncio da ManausCult de 23/12/2026: https://prensamercosur.org/2026/12/24/raca-negra-e-simaria-sao-atracoes-do-reveillon-2027-em-manaus/"
  }
 ]

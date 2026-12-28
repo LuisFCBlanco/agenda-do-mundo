@@ -1,45 +1,5 @@
 [
  {
-  "area": "campo",
-  "titulo": "Mato Grosso começa a colher soja na segunda quinzena de dezembro",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em Mato Grosso a soja está enchendo grãos, com expectativa de boa produtividade, e a colheita pontual das lavouras mais adiantadas pode começar na segunda quinzena de dezembro. As chuvas regulares e bem distribuídas do mês ajudam o enchimento.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Chuva impede Mato Grosso do Sul de terminar a soja",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Mato Grosso do Sul as chuvas recorrentes não deixam concluir a semeadura da soja nem fazer os tratos. No sul do estado houve abortamento de flores e queda de vagens, e há registros pontuais de ferrugem-asiática, doença de fungo que se espalha com umidade.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Goiás tem soja enchendo grãos e milho praticamente plantado",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em Goiás as lavouras de soja semeadas mais cedo já estão em enchimento de grãos, com bom vigor, e a semeadura do milho está praticamente concluída. O arroz irrigado do Vale do Araguaia está com a semeadura quase fechada.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Arroz de Mato Grosso passa da metade semeada",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A semeadura do arroz em Mato Grosso ultrapassou a metade da área prevista, no mesmo mês em que a soja do estado entra em colheita pontual.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
   "area": "cultura",
   "titulo": "Natal do Cerrado em Pirenópolis: Natal na Savana e show de João Marcelo",
   "data": "2026-12-22",
@@ -68,5 +28,55 @@
   "descricao": "A Cidade do Natal, na Vila Morena, nos altos da Avenida Afonso Pena, funciona de 9 a 27 de dezembro com decoração, casa do Papai Noel e presépio, e encerra com show de Flávio Vitor Jr. O horário não foi divulgado.",
   "confianca": "agenda",
   "fonte": "A Crítica de Campo Grande, 03/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Chuva em excesso acumula água no Sul de Mato Grosso do Sul",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Sul de Mato Grosso do Sul, a chuva da semana de 14 a 20 de dezembro foi tanta que a água ficou empoçada nas lavouras. Com o solo encharcado, o trator não entra e a semeadura da soja que falta fica para quando secar.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Arroz irrigado do Vale do Araguaia, em Goiás, perfilha",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Vale do Araguaia, em Goiás, o arroz irrigado está quase todo semeado e já em perfilhamento: cada planta emite novos colmos a partir da base, e é isso que define quantas panículas ela vai ter. A chuva em Goiás está regular.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Cidade de Goiás abre os 300 anos com Réveillon gratuito",
+  "data": "2026-12-31",
+  "hora": "23:35",
+  "duracao_min": 90,
+  "descricao": "No centro histórico da Cidade de Goiás, a virada abre as comemorações dos 300 anos do município: às 23h35 acontece a abertura oficial do tricentenário, à meia-noite o show pirotécnico e às 0h30 sobem ao palco Edy Brito e Samuel. A festa segue até 2 de janeiro nas praças de Eventos, do Coreto e do Chafariz, com capoeira, blocos e cortejos de escolas de samba, e começa às 16h no dia 31.",
+  "confianca": "agenda",
+  "fonte": "O Hoje, 24/12/2026, sobre iniciativa da Prefeitura de Goiás: https://ohoje.com/2026/12/24/cidade-de-goias-abre-comemoracoes-dos-300-anos-com-reveillon-gratuito/; Mais Goiás, 12/12/2026: https://www.maisgoias.com.br/divirta-se/shows/cidade-de-goias-prepara-reveillon-com-shows-cortejos-e-programacao-especial-pelos-300-anos-veja-a-programacao/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Encontro de Violeiros abre o dia 1º na Cidade de Goiás",
+  "data": "2027-01-01",
+  "hora": "11:00",
+  "duracao_min": 120,
+  "descricao": "No primeiro dia do ano, às 11h, a programação dos 300 anos da Cidade de Goiás começa com o Encontro de Violeiros, a viola caipira tocada por mestres da região no centro histórico. A grade do dia vai até a meia-noite, com encerramento de Maíra Lemos.",
+  "confianca": "confirmar",
+  "fonte": "Mais Goiás, 12/12/2026: https://www.maisgoias.com.br/divirta-se/shows/cidade-de-goias-prepara-reveillon-com-shows-cortejos-e-programacao-especial-pelos-300-anos-veja-a-programacao/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon Bonito 2027 com fogos silenciosos na Praça da Liberdade",
+  "data": "2026-12-31",
+  "hora": "20:00",
+  "duracao_min": 240,
+  "descricao": "Em Bonito, a virada é gratuita na Praça da Liberdade, com Talles & Rafael e Ícaro & Gilmar na noite do dia 31, e fogos sem estampido, como manda a Lei Municipal 1.723/2024. A Prefeitura de Bonito espera mais de 25 mil pessoas nos dois dias (30 e 31). Os shows começam às 20h.",
+  "confianca": "agenda",
+  "fonte": "A Crítica de Campo Grande, 18/12/2026, sobre o evento da Prefeitura de Bonito: https://acritica.net/entretenimento/reveillon-bonito-2027-shows-gratuitos-praca-da-liberdade-fogos-silenciosos/"
  }
 ]

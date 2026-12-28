@@ -1,35 +1,5 @@
 [
  {
-  "area": "campo",
-  "titulo": "Soja e milho de Minas e São Paulo estão plantados",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A semeadura de soja e milho em São Paulo e Minas está concluída. Em São Paulo as lavouras mais adiantadas já estão em floração e enchimento de grãos.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Triângulo Mineiro e Alto Paranaíba tem chuva demais para pulverizar",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Triângulo e no Alto Paranaíba o excesso de chuva atrasa as aplicações: o pulverizador não entra com solo encharcado nem com folha molhada. Já no Noroeste de Minas a escassez restringe as lavouras.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Norte de Minas e norte capixaba com pouca água",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "O Norte de Minas tem restrição hídrica, o Noroeste do estado recebeu baixo volume de chuva em dezembro (atenção ao milho e à soja de sequeiro), e no norte do Espírito Santo os volumes foram inexpressivos.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
   "area": "cultura",
   "titulo": "Missa do Galo na Catedral Metropolitana do Rio, com Dom Orani Tempesta",
   "data": "2026-12-24",
@@ -68,5 +38,45 @@
   "descricao": "Show gratuito na Praia de Copacabana, no Palco Rio, com os três sambistas, na programação de fim de ano da Prefeitura. O horário não foi divulgado, e a Agência Brasil fala em expectativa de meio milhão de pessoas.",
   "confianca": "agenda",
   "fonte": "Prefeitura do Rio, conforme Diário do Rio, 19/11/2026, e Agência Brasil, 19/11/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Chuva irregular no Noroeste de Minas, sem perda grande",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Noroeste de Minas, a chuva da semana de 14 a 20 de dezembro veio irregular, mas sem perdas significativas nas lavouras. Em dezembro, soja e milho do estado já estão semeados e o que importa é a água cair com regularidade durante o crescimento.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "101ª Corrida Internacional de São Silvestre, na Avenida Paulista",
+  "data": "2026-12-31",
+  "hora": "08:05",
+  "duracao_min": 180,
+  "descricao": "Na manhã de 31 de dezembro, milhares de corredores tomam a Avenida Paulista na 101ª Corrida Internacional de São Silvestre, de 15 km, com largada entre as ruas Frei Caneca e Augusta e chegada em frente à Fundação Cásper Líbero. A elite masculina larga às 8h05, e o trecho mais duro é a subida da Brigadeiro Luís Antônio, depois do km 13. A prova é organizada pela Fundação Cásper Líbero.",
+  "confianca": "agenda",
+  "fonte": "Gazeta Esportiva (data, 15 km e organização): https://www.gazetaesportiva.com/?p=3864193; Revista Oeste (horários e percurso): https://revistaoeste.com/esporte/sao-silvestre-2026-horario-percurso-quantos-km-premiacao-onde-assistir/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon do Rio: Copacabana, 12 palcos e 2.027 drones",
+  "data": "2026-12-31",
+  "hora": "18:00",
+  "duracao_min": 360,
+  "descricao": "Em Copacabana, o Palco Rio, em frente ao Copacabana Palace, começa às 18h e tem Djavan e Simone Mendes antes da meia-noite, quando vêm 12 minutos de fogos (24 mil tiros, 19 balsas) e cerca de 10 minutos de show com 2.027 drones. São mais de 70 atrações em 13 palcos gratuitos, e os horários dos palcos fora de Copacabana ainda não estão confirmados pela Riotur.",
+  "confianca": "agenda",
+  "fonte": "Diário do Rio, 22/12/2026 (página da prefeitura não abriu): https://diariodorio.com/agenda/2026/12/22/de-copacabana-a-sepetiba-veja-quem-vai-cantar-no-reveillon-2027-do-rio.html"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon da Paulista: 14 horas de shows e 16 minutos de fogos silenciosos",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 840,
+  "descricao": "Na Avenida Paulista, a Prefeitura de São Paulo prepara a virada com 14 horas de shows e 16 minutos de queima de fogos silenciosos, com nomes como Alcione, Jão, Joelma, Lauana Prado, Péricles e Baby do Brasil. Os horários por palco não foram conferidos nesta execução.",
+  "confianca": "confirmar",
+  "fonte": "Prefeitura de São Paulo, nota 'Réveillon da Paulista terá 14 horas de shows e 16 minutos de queima de fogos silenciosos', 17/12/2026 (título lido na busca; página não abriu): https://prefeitura.sp.gov.br/web/sampa-news/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos; Catraca Livre (atrações): https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/"
  }
 ]

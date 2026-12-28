@@ -1,45 +1,5 @@
 [
  {
-  "area": "campo",
-  "titulo": "Maranhão colhe 45% do arroz irrigado e planta soja de ritmo desigual",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No sul do Maranhão a soja está quase toda semeada, mas em outras regiões do estado a semeadura segue lenta. Enquanto isso, o arroz irrigado já foi colhido em 45% da área desse sistema.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Falta de chuva atrasa milho e feijão da Bahia",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Bahia o milho e o feijão de primeira safra foram semeados com atraso porque a chuva não veio no tempo certo: sem solo molhado a semente não germina por igual. Nas áreas de soja de sequeiro há replantio pontual, e as lavouras irrigadas já estão enchendo grãos. A chuva no Nordeste está abaixo da média em quase todo o território.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Soja de sequeiro do Piauí sofre com solo seco",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em algumas lavouras do Piauí a umidade do solo chegou a nível crítico para a soja de sequeiro, e produtores fizeram replantios pontuais. O milho começou a ser semeado só em dezembro, quando a chuva enfim deu as caras.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026; Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Milho avança nos Gerais de Balsas, no Maranhão",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Nos Gerais de Balsas, no sul do Maranhão, a semeadura do milho anda. É a região onde a soja já foi toda plantada, então a máquina passa de uma cultura para a outra conforme a chuva deixa.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
   "area": "cultura",
   "titulo": "Corais e orquestras no Palco Anunciação, na Praça Municipal de Salvador",
   "data": "2026-12-22",
@@ -58,5 +18,105 @@
   "descricao": "À noite, o largo do bairro Santo Antônio Além do Carmo recebe a missa campal do Natal de Salvador, ao ar livre, na programação do Natal oficial da cidade.",
   "confianca": "agenda",
   "fonte": "Natal de Salvador, conforme Correio, 04/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Estiagem para o plantio no Centro-Norte e no Sul da Bahia",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Na semana de 14 a 20 de dezembro, a falta de chuva parou o plantio no Centro-Norte e no Sul da Bahia, e parte das lavouras já tem perdas. Semente jogada em solo seco não germina: ela precisa de umidade por alguns dias seguidos, e a previsão para 21 a 28 de dezembro era de pouca chuva no Sertão baiano e no Matopiba.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Maranhão passa da metade da soja semeada",
+  "data": "2026-12-29",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Maranhão, mais da metade da área prevista de soja já está semeada, e o arroz irrigado está sendo colhido (45% até meados do mês). O arroz de sequeiro começa a ser semeado agora, aproveitando a chuva que entrou em dezembro.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Piauí começa o milho de primeira safra",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Piauí, a semeadura do milho de primeira safra começou em dezembro, mas em parte da soja de sequeiro a umidade do solo está em nível crítico. O milho semeado em solo com pouca água demora a emergir e pode falhar o estande.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Semiárido nordestino com estresse hídrico",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No semiárido do Nordeste, a vegetação e as lavouras de sequeiro mostram o efeito de dezembro com pouca água: o boletim da Conab aponta estresse hídrico nas lavouras da região. Sem chuva regular, a planta fecha os estômatos para economizar água e para de crescer.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Procissão marítima do Bom Jesus dos Navegantes, em Salvador",
+  "data": "2026-12-31",
+  "hora": "17:00",
+  "duracao_min": 180,
+  "descricao": "Na tarde de 31 de dezembro, a imagem do Senhor Bom Jesus dos Navegantes sai por mar da Praia da Boa Viagem até o Porto de Salvador, acompanhada de barcos, depois de procissão terrestre às 14h e missa campal às 15h com o cardeal Dom Sergio da Rocha. É a festa bicentenária da Boa Viagem, que segue até o dia 1º de janeiro, e a procissão sobre o mar é a tradição de pedir proteção a quem vive do mar.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese de Salvador, programação da Festa do Senhor Bom Jesus dos Navegantes e Nossa Senhora da Boa Viagem 2026/2027, publicada em 25/12/2026: https://arquidiocesesalvador.org.br/missas-procissoes-maritimas-e-terrestres-marcam-a-festa-do-senhor-bom-jesus-dos-navegantes-e-nossa-senhora-da-boa-viagem/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Dia 1º de janeiro, procissão marítima e missa campal na Boa Viagem",
+  "data": "2027-01-01",
+  "hora": "10:00",
+  "duracao_min": 150,
+  "descricao": "Às 10h do primeiro dia do ano, a imagem do Bom Jesus dos Navegantes volta ao mar em procissão marítima pelo Porto da Barra, Cais do Porto e Ponta do Humaitá, com missa campal na frente da Igreja da Boa Viagem. Por volta do meio-dia, a procissão terrestre leva a imagem de volta ao Largo da Boa Viagem, onde a festa termina. Às 8h há missa na Basílica da Conceição da Praia.",
+  "confianca": "agenda",
+  "fonte": "Arquidiocese de Salvador, programação da Festa do Senhor Bom Jesus dos Navegantes e Nossa Senhora da Boa Viagem 2026/2027, publicada em 25/12/2026: https://arquidiocesesalvador.org.br/missas-procissoes-maritimas-e-terrestres-marcam-a-festa-do-senhor-bom-jesus-dos-navegantes-e-nossa-senhora-da-boa-viagem/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Festival Virada Salvador no Canto da Cidade, na Boca do Rio",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 360,
+  "descricao": "Na Arena O Canto da Cidade, na Boca do Rio, a Prefeitura de Salvador faz a virada gratuita com Parangolé, Jorge e Mateus, Ivete Sangalo, Dennis e Bell Marques. O festival tem cinco dias, de 30/12 a 3/1, e em 1º/1 vêm Timbalada, Milsinho, Nattan, Zé Vaqueiro e Olodum. Os horários não foram divulgados.",
+  "confianca": "confirmar",
+  "fonte": "Correio, 04/11/2026, sobre o anúncio da Prefeitura de Salvador (página da prefeitura não aberta): https://www.correio24horas.com.br/salvador/prefeitura-anuncia-atracoes-do-festival-virada-salvador-2027-confira-1126"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon de Fortaleza em três polos, com 26 atrações",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 360,
+  "descricao": "Fortaleza celebra a virada em três polos gratuitos: o Aterro da Praia de Iracema, o estacionamento da Arena Castelão e a Areninha do Conjunto Esperança. São 26 atrações, entre elas Ivete Sangalo, Alceu Valença, Martinho da Vila e Mart'nália, Belo, Alok e Luísa Sonza. Os shows começam em 30/12, e a grade por polo não foi divulgada.",
+  "confianca": "confirmar",
+  "fonte": "Diário do Nordeste, 27/10/2026, sobre o anúncio da Prefeitura de Fortaleza (página da prefeitura não aberta): https://diariodonordeste.verdesmares.com.br/ceara/reveillon-2027-fortaleza-anuncia-26-atracoes-em-tres-polos-da-cidade-1.3801839"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Virada Recife 2027 na Praia do Pina e em Boa Viagem",
+  "data": "2026-12-31",
+  "hora": null,
+  "duracao_min": 600,
+  "descricao": "Em Recife, a virada tem mais de 20 atrações na Praia do Pina, polo no Acaiaca e a Virada na Praia, com cerca de 10 minutos de fogos em dois pontos da orla de Boa Viagem e término previsto por volta das 4h30. A Avenida Boa Viagem é interditada a partir das 15h, e a Prefeitura do Recife abriu cadastro para idosos.",
+  "confianca": "confirmar",
+  "fonte": "Folha de Pernambuco, 22/12/2026, sobre a Virada Recife da Prefeitura do Recife: https://www.folhape.com.br/noticias/com-cadastro-para-idosos-e-interdicao-no-transito-virada-recife/531211/"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Jegue Folia abre o calendário do Carnaval 2027 em São Luís",
+  "data": "2027-01-01",
+  "hora": null,
+  "duracao_min": 180,
+  "descricao": "No primeiro dia do ano, a Cidade da Alegria, na Praia Grande, em São Luís, recebe Jegue Folia e Bicho Terra, em show gratuito que abre o calendário do Carnaval 2027. A virada tem programação desde 30/12 (Theuzinho e Thiago Aquino) e, no dia 31, Rey Vaqueiro, Márcia Fellipe e Tarcísio do Acordeon, com fogos. Horários e organizador não constam na matéria.",
+  "confianca": "confirmar",
+  "fonte": "Imirante, 18/12/2026: https://m.imirante.com/entretenimento/sao-luis/2026/12/18/virada-ano-sl-shows-rey-vaqueiro"
  }
 ]

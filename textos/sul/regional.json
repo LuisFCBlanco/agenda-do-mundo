@@ -1,45 +1,5 @@
 [
  {
-  "area": "campo",
-  "titulo": "Trigo gaúcho 99% colhido e abaixo do esperado",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "A colheita do trigo no Rio Grande do Sul está em 99% da área, com produtividade abaixo da expectativa inicial: grãos chochos e avariados. No Paraná a colheita terminou, mas com qualidade prejudicada pela chuva na maturação, e em Santa Catarina 93,9% da área monitorada foi colhida, com perdas.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Soja gaúcha quase toda semeada, com atraso na Campanha",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Na Campanha e no sul do Rio Grande do Sul a soja entra tarde porque o solo estava seco; no estado, a semeadura se aproxima da conclusão.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Santa Catarina ainda semeia soja em dezembro",
-  "data": "2026-12-14",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "Em Santa Catarina persistem atrasos na semeadura, depois de semanas de chuva em excesso, e há ressemeadura pontual no Meio-Oeste.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 07 a 13/12/2026, divulgado em 14/12/2026; Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
-  "area": "campo",
-  "titulo": "Milho gaúcho 93% plantado e adiantado frente ao ano passado",
-  "data": "2026-12-15",
-  "hora": null,
-  "duracao_min": 30,
-  "descricao": "No Rio Grande do Sul a semeadura do milho de primeira safra está em 93% da área, adiantada em relação à safra anterior. No Paraná está concluída, com 76% das lavouras em boas condições. O arroz gaúcho está praticamente todo semeado, e em Santa Catarina o plantio terminou com replantios onde a chuva forte lavou.",
-  "confianca": "sazonal",
-  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
- },
- {
   "area": "cultura",
   "titulo": "Grande Concerto de Natal no Guairão, em Curitiba",
   "data": "2026-12-22",
@@ -88,5 +48,65 @@
   "descricao": "O Natal do Parque Harmonia encerra a temporada (3 a 23/12): corais, feira e acendimento da árvore de 11 metros entre 19h30 e 20h. A Área Encantos de Natal é gratuita.",
   "confianca": "agenda",
   "fonte": "Prefeitura de Porto Alegre, 20/10/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Chuva forte no RS e previsão de 100 a 200 mm no Centro-Sul",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No norte e no noroeste do Rio Grande do Sul, a chuva intensa da semana de 14 a 20 de dezembro deixou danos pontuais nas folhas das lavouras. Para 21 a 28 de dezembro a previsão era de 100 a 200 mm no Centro-Sul gaúcho, com pontos de até 300 mm.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Enxurrada e ferrugem-asiática atingem lavouras no Paraná",
+  "data": "2026-12-21",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Paraná, a semana de 14 a 20 de dezembro teve danos por enxurrada e casos de ferrugem-asiática em algumas lavouras de soja. O fungo avança com folha molhada e tempo úmido, e é por isso que dezembro chuvoso preocupa o produtor.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Monitoramento Semanal das Condições das Lavouras, semana de 14 a 20/12/2026, divulgado em 21/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Santa Catarina quase termina o trigo: 93,9% colhido",
+  "data": "2026-12-29",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "Em Santa Catarina, o trigo está com 93,9% da área colhida até a metade de dezembro e o arroz já está plantado em toda a área. No Oeste o milho está em floração e enchimento de grãos, e parte da soja já floresce, enquanto no Planalto Sul e na Serra ela ainda está só vegetativa.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "campo",
+  "titulo": "Paraná tem milho todo semeado e soja enchendo grão",
+  "data": "2026-12-30",
+  "hora": null,
+  "duracao_min": 30,
+  "descricao": "No Paraná, a semeadura do milho terminou e 76% das lavouras estão em boas condições. A soja já está em enchimento de grãos, e as mais precoces começam a maturar. O trigo do estado já foi todo colhido.",
+  "confianca": "sazonal",
+  "fonte": "Conab, Boletim de Monitoramento Agrícola dos cultivos de verão e inverno, v. 15 n. 12, período de 1 a 15/12/2026"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon Porto Alegre 2027 no Parque Harmonia, com Projota e fogos",
+  "data": "2026-12-31",
+  "hora": "19:00",
+  "duracao_min": 480,
+  "descricao": "No Parque Harmonia, das 19h de 31 de dezembro até as 3h de 1º de janeiro, a Prefeitura de Porto Alegre faz a virada gratuita com Projota, Os Travessos, Tchê Guri, Imperadores do Samba e Dalaya, e show de fogos. Os setores VIP e camarote são pagos. É o terceiro ano seguido da festa no Harmonia.",
+  "confianca": "agenda",
+  "fonte": "Prefeitura de Porto Alegre: https://prefeitura.poa.br/reveillonpoa; Jornal do Comércio: https://www.jornaldocomercio.com/geral/2026/12/1273759-parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita.html"
+ },
+ {
+  "area": "cultura",
+  "titulo": "Réveillon de Florianópolis tem o maior show de fogos da história da cidade",
+  "data": "2026-12-31",
+  "hora": "20:00",
+  "duracao_min": 420,
+  "descricao": "Em Florianópolis, a virada espalha shows por Beira-Mar Norte, Beira-Mar Continental, Ingleses, Lagoa da Conceição e Coqueiros, com festas a partir das 20h. À meia-noite, 16 balsas lançam 15 minutos de fogos de baixo impacto sonoro e a Ponte Hercílio Luz recebe uma cascata, e Ana Castela e Sorriso Maroto estão entre as atrações. A Prefeitura de Florianópolis organiza.",
+  "confianca": "confirmar",
+  "fonte": "NSC Total, 22/12/2026, sobre o evento da Prefeitura de Florianópolis: https://www.nsctotal.com.br/cotidiano/reveillon-2027-de-florianopolis-sera-o-maior-evento-de-santa-catarina-e-da-historia-da-cidade-confira-a-programacao-completa"
  }
 ]
