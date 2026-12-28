@@ -2110,24 +2110,38 @@ def area_terremotos(reg):
     return out
 
 
+# A fonte dá uma data a todo lançamento, mesmo quando só se sabe o mês ou o ano: põe o último dia à meia-noite UTC, que
+# aqui virava 21h da véspera (33 foguetes às 21h de 30/12/2026). net_precision diz o que se sabe de verdade.
+PRECISAO_HORA, PRECISAO_DIA = {0, 1, 2}, {3, 4, 5}  # segundo, minuto, hora | manhã, tarde, dia
+
+
 def area_lancamentos(reg):
-    j = busca_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=40&mode=normal")
+    j = busca_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&mode=normal")
+    if j.get("results") and not any(x.get("net_precision") for x in j["results"]):
+        raise ValueError("a fonte de foguetes parou de dizer a precisão da data")  # mantém os anteriores e avisa, em vez de esvaziar a área
     out = []
     for x in j.get("results", []):
         try:
             t = datetime.fromisoformat(x["net"].replace("Z", "+00:00")).astimezone(ZoneInfo(FUSO_BR))
         except (KeyError, ValueError):
             continue
-        if not (INI <= t.date() <= FIM):
+        precisao = (x.get("net_precision") or {}).get("id")
+        so_dia = precisao in PRECISAO_DIA
+        if not so_dia and precisao not in PRECISAO_HORA:
+            continue  # só o mês, o trimestre ou o ano: ainda não é um evento com data
+        if so_dia:
+            t = date.fromisoformat(x["net"][:10])  # o dia como a fonte escreve, sem converter uma hora que não existe
+        if not (INI <= (t if so_dia else t.date()) <= FIM):
             continue
         st = (x.get("status") or {}).get("name", "")
         lsp = (x.get("launch_service_provider") or {}).get("name", "")
         pad = x.get("pad") or {}
         missao = x.get("mission") or {}
         foguete = ((x.get("rocket") or {}).get("configuration") or {}).get("full_name", "")
-        out.append(ev(f"lanc-{x.get('id', x.get('name'))}", f"Lançamento: {x.get('name', '')}", t, t + timedelta(minutes=30), descricao=
+        out.append(ev(f"lanc-{x.get('id', x.get('name'))}", f"Lançamento: {x.get('name', '')}", t, None if so_dia else t + timedelta(minutes=30), dia_todo=so_dia, descricao=
                       f"{lsp} lança o {foguete} de {pad.get('name', '')}, {(pad.get('location') or {}).get('name', '')}. Situação: {st}.\n\n"
                       f"{missao.get('description') or ''}\n\n"
+                      + ("O dia está previsto, a hora ainda não saiu. " if so_dia else "") +
                       "Data e hora podem mudar até o último minuto por clima ou problema técnico; a agenda se atualiza todo dia.\n\nBase: The Space Devs, Launch Library 2."))
     return out
 
@@ -2324,7 +2338,7 @@ def fenomeno(e):
     for chave, nomes in LUNISSOLAR.items():  # o mesmo dia lunar em países vizinhos: ano-novo, Meio do Outono e Chuseok
         if e["dia_todo"] and any(n in tit for n in nomes):
             return f"{chave}-{e['inicio'][:10].replace('-', '')}"
-    if not e["dia_todo"]:  # solstícios, equinócios e os pontos de 5 em 5 graus do Sol: pelo instante
+    if not e["dia_todo"] and not uid.startswith(("sol-nasce-", "sol-poe-")):  # (nascer e pôr do sol podem coincidir por acaso) solstícios, equinócios e os pontos de 5 em 5 graus do Sol: pelo instante
         ini = datetime.fromisoformat(e["inicio"]).astimezone(timezone.utc)
         for u, lon in _sol():
             if abs((u - ini).total_seconds()) <= 600:  # o equinócio do PyEphem e o cruzamento calculado aqui diferem uns 4 minutos
@@ -2332,6 +2346,31 @@ def fenomeno(e):
     if eh_eco(e):  # o mesmo evento na tradição e na área de tema
         return f"eco-{e['uid']}"
     return None
+
+
+def com_fio(por_area):
+    """Quando áreas diferentes marcam o mesmo fenômeno, cada evento diz como as outras contam. Só entra o que tem a mesma
+    chave de fenômeno (o mesmo instante do Sol, a mesma fase da Lua, o mesmo dia lunar): cair na mesma data não basta.
+    por_area: {nome da área: eventos}. Devolve no mesmo formato, sem mexer nos originais."""
+    grupos = {}
+    for nome, evs in por_area.items():
+        for e in evs:
+            f = fenomeno(e)
+            if f and not f.startswith("eco-") and not e.get("eco"):
+                grupos.setdefault(f, []).append((nome, e))
+    out = {}
+    for nome, evs in por_area.items():
+        out[nome] = []
+        for e in evs:
+            f = fenomeno(e)
+            outras = [] if e.get("eco") else [f"{n}: {x['titulo']}" for n, x in grupos.get(f, []) if n != nome]
+            if outras:
+                abre = ("No mesmo instante do Sol" if f.startswith("sol") else "Na mesma Lua" if f.startswith("lua-") else "No mesmo dia lunar")
+                fio = f"{abre}, outras contagens marcam:\n" + "\n".join(outras)
+                d, i = e["descricao"], e["descricao"].rfind("\n\nBase:")
+                e = dict(e, descricao=(d[:i] + "\n\n" + fio + d[i:]) if i >= 0 else (d + "\n\n" + fio).strip())
+            out[nome].append(e)
+    return out
 
 
 def para_ics(eventos, nome_cal, descricao):
@@ -2635,6 +2674,9 @@ def gerar_area(area, lugar, escopo_textos, catalogo):
     if aid in CALC:
         try:
             novos = com_homilia(aid, CALC[aid](lugar))
+            if aid == "lancamentos":  # adiado ou sem data firme não fica no dia antigo: do passado, só o que tinha data de verdade
+                antigos = [e for e in antigos if (e["inicio"][:10] < HOJE.isoformat() if e["dia_todo"] else datetime.fromisoformat(e["inicio"]) <= AGORA)
+                           and "Situação: To Be Determined" not in e["descricao"]]
         except Exception as ex:
             ok = False
             log(f"[{lugar['id']}/{aid}] não atualizou: {type(ex).__name__}: {ex}")
@@ -2698,7 +2740,7 @@ def main():
     catalogo["grupos_id"] = gslug
     livro_areas, areas_serie = {}, {}
     for reg in CFG["regioes"]:
-        tudo, grupos, daqui = [], {}, []
+        tudo, grupos, daqui, da_area = [], {}, [], {}
         for area in CFG["areas"]:
             if area["escopo"] == "local":
                 evs = gerar_area(area, reg, None, catalogo)
@@ -2712,6 +2754,10 @@ def main():
                 livro_areas[area["id"]] = evs
             if reg["id"] == SERIE_LUGAR and area["escopo"] == "local":
                 areas_serie[area["id"]] = evs
+            da_area[area["nome"]] = evs
+        da_area = com_fio(da_area)
+        for area in CFG["areas"]:
+            evs = da_area[area["nome"]]
             evs = com_emoji(evs, area["emoji"])
             if area["id"] in SO_DAQUI:
                 evs = [dict(e, titulo=f"{reg['nome']}: {e['titulo']}") for e in evs]
