@@ -5,7 +5,7 @@ Calendários assináveis com o que acontece no mundo ao redor de cada região: o
 ## Como funciona
 
 - `gerar.py` monta um `.ics` por lugar e área, um por grupo e um com tudo, dentro de `docs/feeds/`, e o `docs/catalogo.json` que o site lê. Esses arquivos não ficam no repositório: são gerados e publicados direto no site.
-- O GitHub Actions (`.github/workflows/diario.yml`) roda todo dia às 5h17 e a cada mudança nos textos, e publica no GitHub Pages (fonte: GitHub Actions).
+- O GitHub Actions (`.github/workflows/diario.yml`) roda todo dia à 0h37 (o GitHub costuma atrasar algumas horas, e assim o site amanhece atualizado) e a cada mudança nos textos, e publica no GitHub Pages (fonte: GitHub Actions).
 - Áreas calculadas não precisam de internet. Áreas com dados ao vivo buscam a fonte; se ela falhar, o calendário mantém os dados da geração anterior, lidos do próprio site, e a falha vira uma issue com o rótulo `falha`.
 - Cada área tem um emoji, que entra no título dos eventos.
 

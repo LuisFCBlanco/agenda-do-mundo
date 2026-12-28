@@ -10,10 +10,12 @@ Roteiro de vídeo passa antes por um júri de quatro leitores, simulados por IA,
 
 | Jurado | Quem é | O que pega | Nota |
 | --- | --- | --- | --- |
-| Leigo | Brasileiro comum, nunca estudou o tema, ouve uma vez no celular sem voltar | Nó, porquê que atrapalha, promessa sem resposta, contradição | A menor de quatro: elos que ele reconta certo; responde ao título com as palavras dele; 10 menos 2 por nó grave e 0,5 por nó leve; promessas cumpridas, menos 3 por contradição |
-| Especialista | O oposto do leigo, na área exata do episódio | Erro de fato e imprecisão | 10 menos 3 por erro e 1 por imprecisão |
-| Coringa | Quem vive aquilo de dentro, um por série (abaixo) | Ofensa, retrato errado, o que é certo no livro e errado na vida | 10 menos 3 por ofensa ou erro e 1 por incômodo |
+| Leigo | Brasileiro comum, nunca estudou o tema, ouve uma vez no celular sem voltar | Nó, porquê que atrapalha, promessa sem resposta, contradição | A menor de três. Presença: quantas de seis coisas o texto prova com uma frase exata, dividido por 6, vezes 10 (pergunta que dá vontade da resposta; alguém ou algo agindo em lugar e hora; o que estava em jogo; causa que ele explica a outro; prova que dá para conferir; algo que mudou). Clareza: 10 menos 2 por nó grave e 0,5 por nó leve. Promessas: 10 menos 3 por promessa sem resposta ou contradição. Sem alguém ou algo agindo em lugar e hora, não passa de 7 |
+| Especialista | O oposto do leigo, na área exata do episódio | Erro de fato e imprecisão | 10 menos 3 por erro e 1 por imprecisão. Explicação central errada não passa de 5; menos de três afirmações que dá para conferir, não passa de 7 |
+| Coringa | Quem vive aquilo de dentro, um por série (abaixo) | Ofensa, retrato errado, o que é certo no livro e errado na vida | 10 menos 3 por ofensa ou erro e 1 por incômodo. Sem uma frase em que se reconheça, não passa de 7 |
 | Jurado Luís | Os pedidos que o Luís já fez, com a data de cada um | Fidelidade ao que já foi pedido | 10 menos 3 por regra dura quebrada e 1 por pedido de forma não cumprido |
+
+Quem escreveu não ocupa cadeira: cada jurado é um leitor novo, que recebe só a fala e a regra dele, sem ver a nota dos outros. Sem leitor de fora, a nota sai marcada como autoavaliação e não libera a peça.
 
 O júri roda em todo roteiro de vídeo. Vale a menor das quatro notas, nunca a média, porque a média esconde um erro de fato atrás de uma boa clareza. A meta é 9. Se a menor nota ficar entre 8 e 9, o roteiro passa por mais uma volta de correção; se não subir, grava com 8, que é o mínimo. Curiosidade que não atrapalha não tira ponto.
 
