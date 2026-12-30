@@ -25,6 +25,10 @@ Entram pela lista `feriados_municipais` da cidade em `config.json`: `"data": "MM
 
 A cada geração sai `docs/pauta-da-semana.md` (e `.json`): os assuntos com data e fonte dos próximos 8 dias (textos pesquisados, efemérides, lançamentos), por área, para servir de ponto de partida de roteiro de vídeo. O site tem o link.
 
+### O que está em andamento
+
+`docs/pauta/DIA.json` (a pauta de cada dia, por série) traz também `em_andamento`: o que segue acontecendo mesmo sem evento marcado. A luz e a Lua são calculadas em `inercia.py`. O resto vem de `textos/andamento.json`, com início, fim, estado, quem vive aquilo, fonte, data da conferência e por quantos dias ela vale. Item sem fonte ou com conferência vencida não sai: vai para `a_conferir`. Em teste desde 30/12/2026, só na pauta dos roteiros, fora das páginas do site.
+
 ## Pontos em aberto
 
 - Banco Central, Open-Meteo e eBird foram testados com respostas no formato documentado de cada um, não contra os servidores reais. O primeiro "Run workflow" é o teste real.

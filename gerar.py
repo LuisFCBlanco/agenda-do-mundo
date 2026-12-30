@@ -10,6 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import ephem, holidays
+from inercia import em_andamento
 from icalendar import Calendar, Event
 
 import validar
@@ -2898,8 +2899,15 @@ def pauta_por_serie(por_lugar, locais, dias=8):
                     for s in [serie[aid], *SERIE_TAMBEM.get(aid, [])]:
                         out[s].append({"area": aid, "lugar": nomes.get(lugar, "cálculo para São Paulo"),
                                        "titulo": e["titulo"], "texto": e["descricao"]})
+        # O que já está em andamento no dia, mesmo sem evento marcado. Um erro aqui não pode derrubar a pauta.
+        try:
+            andamento = em_andamento(d)
+        except Exception as ex:
+            log(f"[inércia] {d} não saiu: {type(ex).__name__}: {ex}")
+            andamento = {"em_andamento": [], "a_conferir": []}
         (pasta / f"{d}.json").write_text(json.dumps(
-            {"dia": d.isoformat(), "lua": lua_da_noite(d), "series": out, "recentes": recentes,
+            {"dia": d.isoformat(), "lua": lua_da_noite(d), "em_andamento": andamento["em_andamento"],
+             "a_conferir": andamento["a_conferir"], "series": out, "recentes": recentes,
              "sem_assunto": [s for s, itens in out.items() if all(x["area"] in ROTINEIRAS for x in itens) and not recentes.get(s)]}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"[pauta por série] {dias} dias")
 

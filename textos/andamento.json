@@ -1,0 +1,47 @@
+[
+ {
+  "titulo": "Aviso vermelho de onda de calor",
+  "serie": "Natureza",
+  "inicio": "2026-12-24",
+  "fim": "2027-01-02",
+  "estado": "1.964 municípios em 13 estados e no DF; no Norte há aviso com prazo maior",
+  "quem": "quem trabalha ao sol, quem dorme em casa quente, posto de saúde",
+  "fonte": "Agência Brasil, 30/12/2026",
+  "conferido": "2026-12-30",
+  "vale_dias": 1
+ },
+ {
+  "titulo": "Reservatório de Furnas enchendo",
+  "serie": "Trabalho e Safra",
+  "inicio": "2026-11-01",
+  "fim": "2027-04-30",
+  "estado": "85,82% do volume útil em 23/12/2026; 30,93% em 23/12/2025",
+  "quem": "operador da usina, quem paga conta de luz",
+  "fonte": "ANA, boletins diários de 24/12/2026 e 26/12/2025",
+  "conferido": "2026-12-30",
+  "vale_dias": 8,
+  "fim_estimado": true
+ },
+ {
+  "titulo": "Bandeira verde na conta de luz de janeiro",
+  "serie": "Trabalho e Safra",
+  "inicio": "2026-12-23",
+  "fim": "2027-01-31",
+  "estado": "sem cobrança a mais; verde desde outubro",
+  "quem": "todo consumidor ligado ao sistema nacional",
+  "fonte": "ANEEL, 23/12/2026",
+  "conferido": "2026-12-30",
+  "vale_dias": 40
+ },
+ {
+  "titulo": "Prazo da Tarifa Social para acertar nome e endereço",
+  "serie": "Trabalho e Safra",
+  "inicio": "2026-12-01",
+  "fim": "2027-04-30",
+  "estado": "cerca de 2,7 milhões de famílias com pendência em 1º/12",
+  "quem": "família de baixa renda, atendente do CRAS",
+  "fonte": "Eixos e Cenário Energia, 1º/12/2026 (fontes secundárias)",
+  "conferido": "2026-12-30",
+  "vale_dias": 30
+ }
+]
