@@ -15,9 +15,10 @@
   "data": "2026-12-30",
   "hora": "06:00",
   "duracao_min": 40,
-  "descricao": "De manhã, sobre o buritizal, um casal de araras azul e amarelo passa gritando, uma asa quase encostando na outra. É a arara-canindé (Ara ararauna), que cria os filhotes de dezembro a maio no oco de palmeiras mortas, de 10 a 25 metros de altura. Palmeira morta de pé parece lixo, e para ela é maternidade: onde se limpa o buritizal, falta ninho. O casal fica junto por muitos anos e come frutos de palmeiras e sementes duras, que quebra com o bico.",
+  "descricao": "De manhã, sobre o buritizal, um casal de araras azul e amarelo passa gritando, uma asa quase encostando na outra. É a arara-canindé (Ara ararauna), que faz o ninho no oco de palmeiras mortas, de 10 a 25 metros de altura. A época varia de lugar para lugar: em Campo Grande, pesquisadores acompanharam os ninhos da cidade de 2011 a 2017 e viram a postura se concentrar em agosto e o primeiro voo dos filhotes, em dezembro. Palmeira morta de pé parece lixo, e para ela é maternidade: onde se limpa o buritizal, falta ninho. O casal fica junto por muitos anos e come frutos de palmeiras e sementes duras, que quebra com o bico.",
   "confianca": "sazonal",
-  "fonte": "Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da arara-canindé; Som (só para ouvir): https://xeno-canto.org/species/Ara-ararauna"
+  "fonte": "Barbosa, L. T. (2018), tese de doutorado, Universidade Anhanguera-Uniderp (época do ninho em Campo Grande, MS); Sick, H. (1997), Ornitologia Brasileira, Nova Fronteira; WikiAves, ficha da arara-canindé; Som (só para ouvir): https://xeno-canto.org/species/Ara-ararauna",
+  "links": ["https://repositorio.pgsscogna.com.br/bitstream/123456789/22926/1/LARISSA%20TINOCO%20BARBOSA.pdf", "https://www.wikiaves.com.br/wiki/arara-caninde"]
  },
  {
   "area": "avifauna",
