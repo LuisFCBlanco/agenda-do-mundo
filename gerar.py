@@ -88,6 +88,8 @@ def observador(reg, horizonte="0"):
     o = ephem.Observer()
     o.lat, o.lon, o.elevation = str(reg["lat"]), str(reg["lon"]), reg.get("alt", 0)
     o.horizon = horizonte
+    if horizonte != "0":  # o horizonte pedido já traz a refração (-0:34) ou é altura geométrica (-6, -12, -18)
+        o.pressure = 0    # sem isto o PyEphem soma a refração de novo
     return o
 
 
@@ -174,7 +176,7 @@ def area_lua(reg):
                     lua.compute(o)
                     dica = f"Ao pôr do sol ({hm(ver)}) ela já está {altura_txt(math.degrees(lua.alt))}, a {rumo(lua.az)}."
                 else:
-                    o.horizon = "-18"
+                    o.horizon, o.pressure = "-18", 0
                     o.date = meio_dia_utc(quando.date())
                     ver = local(o.next_setting(sol, use_center=True))
                     dica = f"Céu totalmente escuro a partir das {hm(ver)}."
@@ -315,6 +317,21 @@ def _minimo(f, t, janela=0.6, passo=1 / 144):
     m = min(xs, key=f)
     xs = [m - passo + i * passo / 30 for i in range(61)]
     m = min(xs, key=f)
+    return m, f(m)
+
+
+def _vertice(f, t):
+    """Instante em que f é mínima perto de t, por uma curva ajustada a quatro dias de pontos, com margem de uns 30 minutos.
+    A distância do PyEphem anda em degraus de uns 9 km: no periélio ela fica igual por horas, e o menor valor não diz a hora."""
+    m = _minimo(f, t, janela=1.2, passo=1 / 24)[0]
+    xs = [i / 48 for i in range(-96, 97)]
+    s = {k: sum(x**k for x in xs) for k in (0, 2, 4, 6)}
+    for _ in range(4):
+        ys = [f(m + x) for x in xs]
+        soma = lambda k: sum(x**k * y for x, y in zip(xs, ys))
+        a = (s[0] * soma(2) - s[2] * soma(0)) / (s[0] * s[4] - s[2]**2)
+        b = (s[6] * soma(1) - s[4] * soma(3)) / (s[2] * s[6] - s[4]**2)
+        m -= b / (2 * a)
     return m, f(m)
 
 
@@ -472,13 +489,13 @@ def area_perielio(reg):
         if (b < a and b <= c) or (b > a and b >= c):
             perto = b < a
             f = dist if perto else (lambda x: -dist(x))
-            m, _ = _minimo(f, t, janela=1.2, passo=1 / 24)
-            q, km = local(ephem.Date(m)), dist(m) * UA_KM
+            m, _ = _vertice(f, t)
+            q, km = local(ephem.Date(round(m * 48) / 48)), dist(m) * UA_KM  # meia hora mais próxima
             if INI <= q.date() <= FIM_ANO:
                 out.append(ev(f"sol-{'perielio' if perto else 'afelio'}-{q:%Y%m%d}",
                               f"{'Periélio: a Terra no ponto mais perto do Sol' if perto else 'Afélio: a Terra no ponto mais longe do Sol'}",
                               q, descricao=
-                              f"Às {hm(q)} de {q:%d/%m}, a Terra passa a {br(km / 1e6, 1)} milhões de km do Sol. "
+                              f"Por volta das {hm(q)} de {q:%d/%m}, a Terra passa a {br(km / 1e6, 1)} milhões de km do Sol. "
                               + ("É em janeiro, no meio do verão do sul e do inverno do norte: prova de que a estação não vem da distância, e sim da inclinação do eixo. "
                                  "Perto do Sol a Terra também anda mais rápido, e por isso o verão do sul é uns quatro dias mais curto que o do norte."
                                  if perto else "É em julho, no inverno do sul e no verão do norte. A diferença de distância ao longo do ano é de uns 3%, pequena demais para fazer estação.")
