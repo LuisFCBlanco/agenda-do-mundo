@@ -18,9 +18,10 @@ OBRIGATORIOS = ("titulo", "serie", "inicio", "fim", "estado", "quem", "fonte", "
 
 def sol(d, lat, lon, fuso):
     o = ephem.Observer(); o.lat, o.lon = lat, lon
+    o.pressure, o.horizon = 0, "-0:34"  # mesma regra de gerar.py
     o.date = ephem.Date(datetime(d.year, d.month, d.day) - timedelta(hours=fuso))
     s = ephem.Sun(); a = o.next_rising(s); p = o.next_setting(s)
-    hora = lambda x: (ephem.Date(x).datetime() + timedelta(hours=fuso)).strftime("%H:%M")
+    hora = lambda x: (ephem.Date(x).datetime() + timedelta(hours=fuso, seconds=30)).strftime("%H:%M")
     return hora(a), hora(p), float(p - a) * 1440
 
 
